@@ -26,7 +26,8 @@
   },
   "verification": {
     "selected_static_source_and_metadata_review": "DONE",
-    "full_repository_json_csv_lint": "NOT RUN",
+    "full_repository_json_csv_lint": "PASS_800_FILES_591_JSON_OR_UPROJECT_209_CSV",
+    "active_cpp_static_review": "PASS_66_FILES_32_REFLECTED_HEADERS_19_UNIQUE_TYPES_110_PROJECT_INCLUDES_DELIMITERS_BALANCED",
     "ue58_compile": "NOT RUN",
     "pie": "NOT RUN",
     "blender_generation": "NOT RUN"
@@ -34,6 +35,7 @@
   "notes": [
     "Legacy V212/V213 files remain for provenance and compatibility; they are not the current task baseline.",
     "No canonical master is changed by this candidate branch.",
-    "Do not mark visual animation fit or UE build as PASS until checked in the installed tools."
+    "Do not mark visual animation fit or UE build as PASS until checked in the installed tools.",
+    "Static review is limited to syntax, source structure and metadata consistency; it does not establish animation visual fit or runtime behavior."
   ]
 }
