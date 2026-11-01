@@ -1,4 +1,5 @@
 #include "IronOathFemaleBAnimInstance.h"
+#include "IronOathWeaponEquipComponent.h"
 #include "GameFramework/Pawn.h"
 #include "GameFramework/Character.h"
 #include "GameFramework/CharacterMovementComponent.h"
@@ -496,6 +497,25 @@ void UIronOathFemaleBAnimInstance::ResetFingerGrip(float DeltaSeconds)
     RightFingerPoseAlpha=FMath::FInterpTo(RightFingerPoseAlpha,0.f,DeltaSeconds,FingerReleaseInterpSpeed);
     bLeftFingerPoseActive=LeftFingerPoseAlpha>0.01f;
     bRightFingerPoseActive=RightFingerPoseAlpha>0.01f;
+    if (APawn* OwnerPawn = TryGetPawnOwner())
+    {
+        if (UIronOathWeaponEquipComponent* Equip = OwnerPawn->FindComponentByClass<UIronOathWeaponEquipComponent>())
+        {
+            if (Equip->ActiveWeaponProfile)
+            {
+                const FIOFingerCurlProfile& L = Equip->LeftHandPose;
+                const FIOFingerCurlProfile& R = Equip->RightHandPose;
+                LeftFingerChannels.ThumbCurl=L.ThumbCurl; LeftFingerChannels.ThumbOpposition=L.ThumbOpposition;
+                LeftFingerChannels.IndexCurl=L.IndexCurl; LeftFingerChannels.MiddleCurl=L.MiddleCurl;
+                LeftFingerChannels.RingCurl=L.RingCurl; LeftFingerChannels.PinkyCurl=L.PinkyCurl;
+                RightFingerChannels.ThumbCurl=R.ThumbCurl; RightFingerChannels.ThumbOpposition=R.ThumbOpposition;
+                RightFingerChannels.IndexCurl=R.IndexCurl; RightFingerChannels.MiddleCurl=R.MiddleCurl;
+                RightFingerChannels.RingCurl=R.RingCurl; RightFingerChannels.PinkyCurl=R.PinkyCurl;
+                LeftFingerPoseAlpha=Equip->GripAlpha; RightFingerPoseAlpha=Equip->GripAlpha;
+                bLeftFingerPoseActive=Equip->GripAlpha>0.01f; bRightFingerPoseActive=Equip->GripAlpha>0.01f;
+            }
+        }
+    }
 }
 
 void UIronOathFemaleBAnimInstance::UpdateFingerGrip(float DeltaSeconds)
@@ -723,6 +743,38 @@ void UIronOathFemaleBAnimInstance::ResetHandIK(float DeltaSeconds)
 
 void UIronOathFemaleBAnimInstance::UpdateHandIKAndImpulses(float DeltaSeconds)
 {
+    if (APawn* OwnerPawn = TryGetPawnOwner())
+    {
+        if (UIronOathWeaponEquipComponent* Equip = OwnerPawn->FindComponentByClass<UIronOathWeaponEquipComponent>())
+        {
+            if (Equip->ActiveWeaponProfile)
+            {
+                const FIOWeaponAttachmentProfile& Profile = Equip->ActiveWeaponProfile->Profile;
+                const EIronOathHandGripMode WeaponGripMode =
+                    Profile.EquipMode == EIOWeaponEquipMode::TwoHanded ? EIronOathHandGripMode::CustomTwoHand :
+                    (Profile.WeaponType == EIOWeaponType::Sword ? EIronOathHandGripMode::Sword :
+                    (Profile.WeaponType == EIOWeaponType::Axe ? EIronOathHandGripMode::Axe :
+                    (Profile.WeaponType == EIOWeaponType::Spear || Profile.WeaponType == EIOWeaponType::Polearm ? EIronOathHandGripMode::Spear :
+                    (Profile.WeaponType == EIOWeaponType::Dagger ? EIronOathHandGripMode::Knife : EIronOathHandGripMode::CustomOneHand))));
+                GripModeRequested = WeaponGripMode;
+                bHandIKRequested = Profile.bEnableSupportHandIK;
+                bRightHandIKRequested = false;
+                if (Profile.bEnableSupportHandIK)
+                {
+                    USkeletalMeshComponent* Mesh = GetSkelMeshComponent();
+                    if (Mesh)
+                    {
+                        const FTransform RightTarget = Mesh->GetSocketTransform(Profile.ActiveHandSocket);
+                        const FTransform LeftTarget = Equip->GetSupportHandIKWorldTransform();
+                        const FTransform MeshWorld = Mesh->GetComponentTransform();
+                        const FVector RightPole = MeshWorld.TransformPosition(FVector(20.f, 35.f, 5.f));
+                        const FVector LeftPole = MeshWorld.TransformPosition(FVector(20.f, -35.f, 5.f));
+                        SetHandGripTargetsWorldSpace(RightTarget, LeftTarget, RightPole, LeftPole);
+                    }
+                }
+            }
+        }
+    }
     const bool bValidMode = GripModeRequested != EIronOathHandGripMode::None;
     const bool bRequested = bHandIKRequested && bValidMode;
     bTwoHandGripActive = bRequested && IsTwoHandGripMode(GripModeRequested);
