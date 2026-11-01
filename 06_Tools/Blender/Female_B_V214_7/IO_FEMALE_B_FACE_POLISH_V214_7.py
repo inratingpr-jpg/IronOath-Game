@@ -577,8 +577,12 @@ def main():
     audit = binary_audit(source)
     qa_dir = SCRIPT_DIR / "QA"
     qa_dir.mkdir(parents=True, exist_ok=True)
+    if root.name == "build" and (root.parent / "build").is_dir():
+        source_display_path = str(Path("build") / source.relative_to(root))
+    else:
+        source_display_path = str(source.relative_to(root))
     offline_qa = {
-        "version": "V214.7", "source_path": str(source),
+        "version": "V214.7", "source_path": source_display_path,
         "source_bytes": source.stat().st_size,
         "source_sha256": sha256_file(source),
         "source_git_blob_sha1": git_blob_sha1(source),
