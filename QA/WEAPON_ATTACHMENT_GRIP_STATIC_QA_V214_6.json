@@ -1,23 +1,28 @@
 {
   "version": "V214.6",
   "branch": "feature/v214-6-weapon-grip-system",
-  "staticChecks": {
+  "checks": {
     "uprojectEngineAssociation": "PASS_5.8",
-    "activeRuntimePluginFound": "PASS",
-    "jsonProfileParse": "PASS",
-    "notifyCsvHeaderAndRows": "PASS_8_ROWS",
-    "legacyJianContractsPreserved": "PASS",
-    "profileDeclarationsDuplicateScan": "PASS_INSPECTED_ACTIVE_PLUGIN",
-    "includesAndUht": "STATIC_REVIEW_ONLY",
-    "buildCsDependencies": "PASS_EXISTING_CORE_COREUOBJECT_ENGINE",
-    "multiWeaponSwitchFlow": "SOURCE_ADDED_REQUIRES_UE_VALIDATION",
-    "fingerPoseOutput": "SOURCE_ADDED_ANIMBP_BINDING_REQUIRED",
-    "supportHandIk": "PROFILE_TARGET_EXPOSED_ANIMGRAPH_BINDING_REQUIRED",
-    "debugShippingGuard": "SOURCE_GUARDED_WITH_UE_BUILD_SHIPPING"
+    "activePluginStructure": "PASS",
+    "profileJsonParse": "PASS",
+    "notifyCsvShape": "PASS_8_ROWS",
+    "requiredNotifyEvents": "PASS_8_OF_8",
+    "componentDeclarations": "PASS_23_DEFINITIONS_MATCHED",
+    "femaleBAnimInstanceBridge": "PASS_STATIC_WIRING_TO_V187_V188_CHANNELS",
+    "buildCs": "PASS_EXISTING_CORE_COREUOBJECT_ENGINE",
+    "legacyJianContract": "PASS_PRESERVED",
+    "duplicateProfileTypes": "PASS_INSPECTED_ACTIVE_PLUGIN"
   },
-  "staticQa": "PASS_FOR_SOURCE_AND_CONFIG_CONSISTENCY",
-  "featureCompletion": "INCOMPLETE_PENDING_UE_INTEGRATION_AND_VISUAL_QA",
+  "staticQa": "PASS_SOURCE_AND_CONFIG_CONSISTENCY",
   "compile": "NOT RUN",
   "pie": "NOT RUN",
-  "candidateArchive": "BRANCH_ZIP_AVAILABLE; CUSTOM_FILENAME_ARCHIVE_NOT_GENERATED"
+  "knownRemaining": [
+    "No serialized AnimBP assets are present",
+    "Blueprint must bind PlayDraw and PlaySheath to profile animations",
+    "Jian/scabbard transforms require UE visual calibration",
+    "Runtime inventory registry needs component references per equipped item",
+    "AllowedStances enforcement remains project integration work",
+    "Network and montage interruption behavior require UE PIE validation"
+  ],
+  "archive": "GitHub branch ZIP; separately named candidate ZIP not generated"
 }
