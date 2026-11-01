@@ -1,0 +1,23 @@
+{
+  "version": "V214.6",
+  "branch": "feature/v214-6-weapon-grip-system",
+  "staticChecks": {
+    "uprojectEngineAssociation": "PASS_5.8",
+    "activeRuntimePluginFound": "PASS",
+    "jsonProfileParse": "PASS",
+    "notifyCsvHeaderAndRows": "PASS_8_ROWS",
+    "legacyJianContractsPreserved": "PASS",
+    "profileDeclarationsDuplicateScan": "PASS_INSPECTED_ACTIVE_PLUGIN",
+    "includesAndUht": "STATIC_REVIEW_ONLY",
+    "buildCsDependencies": "PASS_EXISTING_CORE_COREUOBJECT_ENGINE",
+    "multiWeaponSwitchFlow": "SOURCE_ADDED_REQUIRES_UE_VALIDATION",
+    "fingerPoseOutput": "SOURCE_ADDED_ANIMBP_BINDING_REQUIRED",
+    "supportHandIk": "PROFILE_TARGET_EXPOSED_ANIMGRAPH_BINDING_REQUIRED",
+    "debugShippingGuard": "SOURCE_GUARDED_WITH_UE_BUILD_SHIPPING"
+  },
+  "staticQa": "PASS_FOR_SOURCE_AND_CONFIG_CONSISTENCY",
+  "featureCompletion": "INCOMPLETE_PENDING_UE_INTEGRATION_AND_VISUAL_QA",
+  "compile": "NOT RUN",
+  "pie": "NOT RUN",
+  "candidateArchive": "BRANCH_ZIP_AVAILABLE; CUSTOM_FILENAME_ARCHIVE_NOT_GENERATED"
+}
