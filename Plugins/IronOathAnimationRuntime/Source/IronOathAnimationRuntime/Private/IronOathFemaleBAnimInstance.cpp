@@ -758,17 +758,20 @@ void UIronOathFemaleBAnimInstance::UpdateHandIKAndImpulses(float DeltaSeconds)
                     (Profile.WeaponType == EIOWeaponType::Dagger ? EIronOathHandGripMode::Knife : EIronOathHandGripMode::CustomOneHand))));
                 GripModeRequested = WeaponGripMode;
                 bHandIKRequested = Profile.bEnableSupportHandIK;
-                bRightHandIKRequested = false;
+                bRightHandIKRequested = Profile.bEnableSupportHandIK && Profile.SupportHand == EIOWeaponHand::Right;
                 if (Profile.bEnableSupportHandIK)
                 {
                     USkeletalMeshComponent* Mesh = GetSkelMeshComponent();
                     if (Mesh)
                     {
-                        const FTransform RightTarget = Mesh->GetSocketTransform(Profile.ActiveHandSocket);
-                        const FTransform LeftTarget = Equip->GetSupportHandIKWorldTransform();
-                        const FTransform MeshWorld = Mesh->GetComponentTransform();
-                        const FVector RightPole = MeshWorld.TransformPosition(FVector(20.f, 35.f, 5.f));
-                        const FVector LeftPole = MeshWorld.TransformPosition(FVector(20.f, -35.f, 5.f));
+                        const FTransform PrimaryTarget = Mesh->GetSocketTransform(Profile.ActiveHandSocket);
+                        const FTransform SupportTarget = Equip->GetSupportHandIKWorldTransform();
+                        const FTransform LeftSocket = Mesh->GetSocketTransform(TEXT("SCK_Hand_L_Primary"));
+                        const FTransform RightSocket = Mesh->GetSocketTransform(TEXT("SCK_Hand_R_Primary"));
+                        const FTransform RightTarget = Profile.SupportHand == EIOWeaponHand::Right ? SupportTarget : PrimaryTarget;
+                        const FTransform LeftTarget = Profile.SupportHand == EIOWeaponHand::Left ? SupportTarget : LeftSocket;
+                        const FVector RightPole = Mesh->GetComponentTransform().TransformPosition(FVector(20.f, 35.f, 5.f));
+                        const FVector LeftPole = Mesh->GetComponentTransform().TransformPosition(FVector(20.f, -35.f, 5.f));
                         SetHandGripTargetsWorldSpace(RightTarget, LeftTarget, RightPole, LeftPole);
                     }
                 }
