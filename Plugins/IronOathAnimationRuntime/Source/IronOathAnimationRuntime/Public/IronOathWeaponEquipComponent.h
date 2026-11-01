@@ -67,6 +67,7 @@ public:
 private:
     void SetCarryState(EIronOathWeaponCarryState NewState);
     bool ActivateWeaponIndex(int32 Index);
+    void RequestProfileAnimation(bool bDraw);
     void UpdateGripPose(float DeltaTime);
     USceneComponent* FindTaggedSceneComponent(FName Tag) const;
     FName GetResolvedHandSocket() const;
