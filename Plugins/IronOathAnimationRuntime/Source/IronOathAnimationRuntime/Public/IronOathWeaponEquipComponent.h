@@ -9,13 +9,7 @@ class USceneComponent;
 class USkeletalMeshComponent;
 
 UENUM(BlueprintType)
-enum class EIronOathWeaponCarryState : uint8
-{
-    Stored,
-    Drawing,
-    InHand,
-    Sheathing
-};
+enum class EIronOathWeaponCarryState : uint8 { Stored, Drawing, InHand, Sheathing };
 
 DECLARE_DYNAMIC_MULTICAST_DELEGATE_OneParam(FIronOathWeaponCarryStateChanged, EIronOathWeaponCarryState, NewState);
 DECLARE_DYNAMIC_MULTICAST_DELEGATE_TwoParams(FIronOathWeaponNotifyEvent, FName, EventName, float, GripAlpha);
@@ -39,6 +33,7 @@ public:
     UPROPERTY(EditAnywhere, BlueprintReadWrite, Category="IronOath|WeaponEquip") bool bAutoFindComponents = true;
     UPROPERTY(EditAnywhere, BlueprintReadWrite, Category="IronOath|WeaponEquip|Grip") EIOWeaponGripPhase GripPhase = EIOWeaponGripPhase::Open;
     UPROPERTY(EditAnywhere, BlueprintReadWrite, Category="IronOath|WeaponEquip|Grip", meta=(ClampMin="0.01")) float GripInterpSpeed = 5.0f;
+    UPROPERTY(EditAnywhere, BlueprintReadWrite, Category="IronOath|WeaponEquip|Debug") bool bEnableWeaponDebugDraw = false;
     UPROPERTY(BlueprintReadOnly, Category="IronOath|WeaponEquip|Grip") float GripAlpha = 0.0f;
 
     UPROPERTY(BlueprintReadOnly, Category="IronOath|WeaponEquip") TObjectPtr<USkeletalMeshComponent> CharacterMesh = nullptr;
