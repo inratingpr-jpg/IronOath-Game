@@ -1,0 +1,77 @@
+{
+  "project": "IronOath",
+  "audit": "WORLD_MINE_CAVE_NPC_ZONE_INTEGRITY",
+  "candidate": "V214.6",
+  "worldAuthority": "V214.3_ACCESS_ROAD_REPROFILE",
+  "sourceAuthorities": {
+    "locations": "V214.0_LOCATION_FOUNDATION",
+    "factionsAndNpcZones": "V214.1_NPC_FACTION_TERRITORY",
+    "mineAndCaveEntrances": "V213.9_PREBLENDER"
+  },
+  "staticQa": "PASS",
+  "checks": {
+    "mineCount": "PASS_22",
+    "mineOreCounts": {
+      "copper": 6,
+      "tin": 4,
+      "iron": 4,
+      "silver": 5,
+      "gold": 3
+    },
+    "oneMineOnePrimaryOre": "PASS_22_OF_22_NO_SECONDARY_ORES",
+    "activeOreCanon": "PASS_NO_BRONZE_OR_LEAD",
+    "mineSecurityAndReserveJoin": "PASS_22_OF_22",
+    "caveCount": "PASS_5",
+    "cavesAreNaturalRidgeSitesWithNoMetalOreOrMineConversion": "PASS_5_OF_5",
+    "mineCaveClearanceMetadata": "PASS_AFTER_FIX",
+    "locationOwnershipAndGarrisonJoin": "PASS_27_OF_27",
+    "patrolReferences": "PASS_60_OF_60_TO_LOCATION_MINE_OR_DEEP_LODE",
+    "deepLodeOwnership": "PASS_28_OF_28",
+    "coordinatesWithinWorldBounds": "PASS",
+    "settlementNearestMineOrCaveMetadata": "PASS_27_OF_27_WITHIN_2M",
+    "factionReferences": "PASS; UNCLAIMED_IS_INTENTIONAL_NEUTRAL_PSEUDO_OWNER"
+  },
+  "repairs": [
+    {
+      "file": "05_World/00_Master_V213_9_World_Canon_Fix/POI/CAVE_ENTRANCES_V213_9_PREBLENDER.json",
+      "record": "ridge_collapsed_cave_05",
+      "field": "nearest_mine,mine_clearance_m",
+      "before": {
+        "nearest_mine": "desert_gold_mine_01",
+        "mine_clearance_m": 2353.1
+      },
+      "after": {
+        "nearest_mine": "ridge_iron_mine_03",
+        "mine_clearance_m": 492.4
+      },
+      "basis": "XY distance recomputed from the current V213.9 mine and cave coordinates."
+    },
+    {
+      "file": "05_World/00_Master_V213_9_World_Canon_Fix/POI/MINE_ENTRANCES_V213_9_PREBLENDER.json",
+      "field": "version",
+      "before": "V213_8_PREBLENDER",
+      "after": "V213_9_PREBLENDER",
+      "basis": "File location, filename, V213.9 registry and current world pointer."
+    }
+  ],
+  "metrics": {
+    "minMineToCaveCenterDistance_m": 492.4,
+    "minMineToMineCenterDistance_m": 1112.6,
+    "mineSlopeRange_deg": [
+      0.916,
+      34.617
+    ],
+    "npcLocationGarrisons": 27,
+    "patrolRows": 60,
+    "ordinaryMineSecurityRows": 22,
+    "deepLodes": 28,
+    "minCaveToCaveCenterDistance_m": 1660.8
+  },
+  "limitations": [
+    "NPC spawn behavior and global AI cap require runtime profiling; this dataset is a planning/data foundation.",
+    "Mine/cave meshes, landscape cuts and visual entrances require Blender/UE5.8 inspection.",
+    "UE5.8 compile and PIE were not run."
+  ],
+  "compile": "NOT RUN",
+  "pie": "NOT RUN"
+}
