@@ -222,7 +222,7 @@ bool UIronOathWeaponEquipComponent::AttachWeaponToHand()
     if(ActiveWeaponProfile)
     {
         const FIOWeaponGripProfile& G=ActiveWeaponProfile->Profile.GripProfile;
-        WeaponComponent->SetRelativeTransform(ActiveWeaponProfile->Profile.HandGripTransform*G.PalmGripOffset*G.CharacterGripCorrection);
+        WeaponComponent->SetRelativeTransform(ActiveWeaponProfile->Profile.HandGripTransform*G.PalmGripOffset*G.CharacterGripCorrection*FTransform(G.WristRotation,FVector::ZeroVector));
     }
     SetCarryState(EIronOathWeaponCarryState::InHand);
     SetGripPhase(EIOWeaponGripPhase::Contact);
