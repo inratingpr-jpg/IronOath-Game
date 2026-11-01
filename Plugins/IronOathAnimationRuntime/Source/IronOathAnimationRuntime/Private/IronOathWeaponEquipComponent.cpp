@@ -3,6 +3,9 @@
 #include "Components/SceneComponent.h"
 #include "Components/SkeletalMeshComponent.h"
 #include "GameFramework/Actor.h"
+#if ENABLE_DRAW_DEBUG && !UE_BUILD_SHIPPING
+#include "DrawDebugHelpers.h"
+#endif
 
 UIronOathWeaponEquipComponent::UIronOathWeaponEquipComponent()
 {
@@ -29,6 +32,29 @@ void UIronOathWeaponEquipComponent::TickComponent(float DeltaTime, ELevelTick Ti
     const float Target = (GripPhase == EIOWeaponGripPhase::Grip) ? 1.0f :
         (GripPhase == EIOWeaponGripPhase::Contact ? 0.35f : 0.0f);
     GripAlpha = FMath::FInterpTo(GripAlpha, Target, DeltaTime, FMath::Max(GripInterpSpeed, 0.01f));
+#if ENABLE_DRAW_DEBUG && !UE_BUILD_SHIPPING
+    if (bEnableWeaponDebugDraw && IsValid(CharacterMesh))
+    {
+        const FVector TextAt = CharacterMesh->GetComponentLocation() + FVector(0, 0, 60);
+        const FString DebugText = FString::Printf(TEXT("Weapon: %s | State: %d | Grip: %.2f"),
+            *GetActiveProfileName().ToString(), static_cast<int32>(CarryState), GripAlpha);
+        DrawDebugString(GetWorld(), TextAt, DebugText, nullptr, FColor::White, 0.0f, true);
+        const FTransform Stored = CharacterMesh->GetSocketTransform(GetResolvedStorageSocket());
+        const FTransform Active = CharacterMesh->GetSocketTransform(GetResolvedHandSocket());
+        DrawDebugCoordinateSystem(GetWorld(), Stored.GetLocation(), Stored.Rotator(), 18.0f, false, 0.0f, 0, 1.0f);
+        DrawDebugCoordinateSystem(GetWorld(), Active.GetLocation(), Active.Rotator(), 18.0f, false, 0.0f, 0, 1.0f);
+        if (IsValid(WeaponComponent) && ActiveWeaponProfile)
+        {
+            const FTransform Grip = ActiveWeaponProfile->Profile.GripProfile.PalmGripOffset * WeaponComponent->GetComponentTransform();
+            DrawDebugCoordinateSystem(GetWorld(), Grip.GetLocation(), Grip.Rotator(), 12.0f, false, 0.0f, 0, 1.0f);
+            if (ActiveWeaponProfile->Profile.bEnableSupportHandIK)
+            {
+                const FTransform Support = ActiveWeaponProfile->Profile.SupportHandIKTarget * CharacterMesh->GetComponentTransform();
+                DrawDebugCoordinateSystem(GetWorld(), Support.GetLocation(), Support.Rotator(), 12.0f, false, 0.0f, 0, 1.0f);
+            }
+        }
+    }
+#endif
 }
 
 FName UIronOathWeaponEquipComponent::GetResolvedHandSocket() const
