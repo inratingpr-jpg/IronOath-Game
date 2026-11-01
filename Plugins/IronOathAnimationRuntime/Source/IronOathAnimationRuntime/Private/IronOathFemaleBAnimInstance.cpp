@@ -788,7 +788,7 @@ void UIronOathFemaleBAnimInstance::UpdateHandIKAndImpulses(float DeltaSeconds)
     if (bIsStarting || bIsStopping || bIsPivoting) ModeWeight *= FMath::Clamp(TransitionHandGripWeight, 0.f, 1.f);
 
     const float TargetHand = bRequested ? ModeWeight : 0.f;
-    const float TargetLeft = bTwoHandGripActive ? ModeWeight : 0.f;
+    const float TargetLeft = (bTwoHandGripActive && !bRightHandIKRequested) ? ModeWeight : 0.f;
     const float TargetRight = (bRequested && bRightHandIKRequested) ? ModeWeight : 0.f;
     const float InterpHand = TargetHand > HandIKAlpha ? HandGripInterpSpeed : HandReleaseInterpSpeed;
     const float InterpLeft = TargetLeft > LeftHandIKAlpha ? HandGripInterpSpeed : HandReleaseInterpSpeed;
