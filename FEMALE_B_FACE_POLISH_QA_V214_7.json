@@ -1,55 +1,1431 @@
 {
-  "project": "IronOath UE 5.8",
-  "branch": "feature/v214-7-female-b-face-final-polish",
-  "baseline": "main / V214.5",
-  "status": "BLENDER_AUDIT_NOT_RUN; NO_GEOMETRY_CHANGED",
-  "source": {
-    "path": "02_Animation/43_Jian_1H_Animation_Blockout_V204/GeneratorPackage/CharacterSource/FemaleB/IronOath_Female_B_v212_1P_FULL_CHARACTER_PRODUCTION_READY.fbx",
-    "repository_presence": "PASS",
-    "size_bytes": 12314903,
-    "git_blob_sha1": "80907a004ade8c72ceb518b9b00dd08b307efd12",
-    "sha256": "NOT_COMPUTED_WITHOUT_BINARY_READ",
-    "selection_basis": "V214.5 Jian manifest says it reuses the v212.1P production-ready Female B source; the SourceAssets copy and V204/V205 generator copies have the same Git blob SHA. No distinct newer FBX or BLEND was found in main.",
-    "other_fbx_copies_same_blob": [
-      "SourceAssets/Character/Female_B/IronOath_Female_B_v212_1P_FULL_CHARACTER_PRODUCTION_READY.fbx",
-      "02_Animation/44_Female_B_Physical_Map_V205/GeneratorPackage/CharacterSource/FemaleB/IronOath_Female_B_v212_1P_FULL_CHARACTER_PRODUCTION_READY.fbx"
+  "version": "V214.7",
+  "source_path": "/workspace/scratch/058ec505dec3/V214_5_unpacked/build/02_Animation/43_Jian_1H_Animation_Blockout_V204/GeneratorPackage/CharacterSource/FemaleB/IronOath_Female_B_v212_1P_FULL_CHARACTER_PRODUCTION_READY.fbx",
+  "source_bytes": 12314903,
+  "source_sha256": "84315441f246f14b222a13789374f4b3f663b3be1c4bebcaeb55d1eb96b0ea1b",
+  "source_git_blob_sha1": "80907a004ade8c72ceb518b9b00dd08b307efd12",
+  "binary_fbx_audit": {
+    "fbx_version": 7400,
+    "object_counts": {
+      "geometry_total": 88,
+      "mesh_geometry": 1,
+      "shape_geometry": 87,
+      "model_total": 63,
+      "limb_bones": 61,
+      "skin_clusters": 61,
+      "materials": 1,
+      "textures": 4,
+      "videos": 4
+    },
+    "mesh": {
+      "name": "tripo_mesh_4e868213",
+      "vertices": 38012,
+      "polygons": 37759,
+      "polygon_vertex_indices": 150993,
+      "triangles_if_fan_triangulated": 75475,
+      "edges": 75732,
+      "connected_component_count": 43,
+      "connected_components": [
+        {
+          "vertices": 36794,
+          "bounds_min": [
+            -0.291560986231798,
+            -0.18103147117867185,
+            -3.034957684560888e-08
+          ],
+          "bounds_max": [
+            0.2915610932884732,
+            0.1840407089174952,
+            1.7599999696504232
+          ]
+        },
+        {
+          "vertices": 90,
+          "bounds_min": [
+            0.12374136174690564,
+            0.08666185956978635,
+            1.4676834331004394
+          ],
+          "bounds_max": [
+            0.1333794220817072,
+            0.09745302243501515,
+            1.4789187971747373
+          ]
+        },
+        {
+          "vertices": 84,
+          "bounds_min": [
+            -0.1901790240712701,
+            -0.03410819649819669,
+            0.9435127462944095
+          ],
+          "bounds_max": [
+            -0.18874859968771765,
+            -0.03215218740433077,
+            0.9476723263524909
+          ]
+        },
+        {
+          "vertices": 70,
+          "bounds_min": [
+            -0.17223841430716874,
+            -0.014392093833644289,
+            1.2480324987625104
+          ],
+          "bounds_max": [
+            -0.16709262759009558,
+            -0.008805054765460415,
+            1.2535334576355046
+          ]
+        },
+        {
+          "vertices": 69,
+          "bounds_min": [
+            0.18462822410665733,
+            -0.037192117921199905,
+            0.9517624266283697
+          ],
+          "bounds_max": [
+            0.1901815210324144,
+            -0.03143531853274054,
+            0.9586577467656114
+          ]
+        },
+        {
+          "vertices": 57,
+          "bounds_min": [
+            0.0780384481741743,
+            -0.049522618055507915,
+            1.5684331776249658
+          ],
+          "bounds_max": [
+            0.08371383700531942,
+            -0.04452966869144451,
+            1.5759577630978208
+          ]
+        },
+        {
+          "vertices": 57,
+          "bounds_min": [
+            0.06267804994060705,
+            -0.047558660003508654,
+            1.5304426176380665
+          ],
+          "bounds_max": [
+            0.0688335412736897,
+            -0.04114035195665684,
+            1.5356017848020975
+          ]
+        },
+        {
+          "vertices": 48,
+          "bounds_min": [
+            -0.06499690947953429,
+            -0.06856610699812625,
+            1.4584257668875975
+          ],
+          "bounds_max": [
+            -0.057807455503887814,
+            -0.06198392567032805,
+            1.4657694291276735
+          ]
+        },
+        {
+          "vertices": 46,
+          "bounds_min": [
+            -0.11650450087936778,
+            0.053424729364769434,
+            1.4903459316800285
+          ],
+          "bounds_max": [
+            -0.10496681544460125,
+            0.06338490517165277,
+            1.505717507060463
+          ]
+        },
+        {
+          "vertices": 46,
+          "bounds_min": [
+            0.12708734942569036,
+            0.10463211860756481,
+            1.4453424555623333
+          ],
+          "bounds_max": [
+            0.1336778439471549,
+            0.1112480940537894,
+            1.4519260305554995
+          ]
+        },
+        {
+          "vertices": 44,
+          "bounds_min": [
+            -0.1226666491530527,
+            -0.06410338928306468,
+            1.3526912810890563
+          ],
+          "bounds_max": [
+            -0.1180406766894782,
+            -0.05849539931999789,
+            1.3585828240384652
+          ]
+        },
+        {
+          "vertices": 43,
+          "bounds_min": [
+            -0.1721400338549191,
+            0.07821335510811034,
+            1.2383859929586194
+          ],
+          "bounds_max": [
+            -0.16061712979717518,
+            0.08251690953963377,
+            1.2479520617406221
+          ]
+        },
+        {
+          "vertices": 41,
+          "bounds_min": [
+            0.06824190172546837,
+            -0.046929562462010355,
+            1.5400778254624188
+          ],
+          "bounds_max": [
+            0.07529688730740701,
+            -0.04131353215152848,
+            1.5465593217574456
+          ]
+        },
+        {
+          "vertices": 41,
+          "bounds_min": [
+            -0.12770600374085586,
+            0.07336934397590504,
+            1.468303358202977
+          ],
+          "bounds_max": [
+            -0.12132051851913303,
+            0.08065893249542903,
+            1.4753358930261578
+          ]
+        },
+        {
+          "vertices": 40,
+          "bounds_min": [
+            0.1191053553243065,
+            -0.06300689474257644,
+            1.3545472156102614
+          ],
+          "bounds_max": [
+            0.12552562442834164,
+            -0.06009909726139552,
+            1.3596192397110416
+          ]
+        },
+        {
+          "vertices": 38,
+          "bounds_min": [
+            0.10791292786671614,
+            -0.025468776338183938,
+            1.408378737712623
+          ],
+          "bounds_max": [
+            0.11530355867473155,
+            -0.019244538042996712,
+            1.4184747174670205
+          ]
+        },
+        {
+          "vertices": 38,
+          "bounds_min": [
+            0.16901979411999107,
+            -0.0187526226570325,
+            1.2452758589740622
+          ],
+          "bounds_max": [
+            0.17057617068191208,
+            -0.014741409554264518,
+            1.258057569539112
+          ]
+        },
+        {
+          "vertices": 24,
+          "bounds_min": [
+            0.1101061176789586,
+            -0.018270531393778114,
+            1.4182386574982124
+          ],
+          "bounds_max": [
+            0.1140166839105331,
+            -0.013820870401308518,
+            1.4223678334605379
+          ]
+        },
+        {
+          "vertices": 18,
+          "bounds_min": [
+            0.18559912612428323,
+            -0.050670573401554626,
+            0.9264374207139324
+          ],
+          "bounds_max": [
+            0.19118023147979132,
+            -0.04438139854181858,
+            0.955081504729484
+          ]
+        },
+        {
+          "vertices": 18,
+          "bounds_min": [
+            -0.12656562649953718,
+            -0.07229165254067316,
+            1.341789913967156
+          ],
+          "bounds_max": [
+            -0.11783827266293498,
+            -0.06083692953780939,
+            1.3571004102570206
+          ]
+        },
+        {
+          "vertices": 18,
+          "bounds_min": [
+            -0.019222377043589367,
+            0.07701938237402187,
+            0.8492219372751195
+          ],
+          "bounds_max": [
+            -0.013033653887072876,
+            0.094239070206983,
+            0.8655358757815997
+          ]
+        },
+        {
+          "vertices": 17,
+          "bounds_min": [
+            0.07677481809057786,
+            -0.05480600883385808,
+            1.5756825203858906
+          ],
+          "bounds_max": [
+            0.08338845831418654,
+            -0.049237874063654256,
+            1.5854332075561535
+          ]
+        },
+        {
+          "vertices": 17,
+          "bounds_min": [
+            0.11227113820354001,
+            -0.05584161823584946,
+            1.3584113192448006
+          ],
+          "bounds_max": [
+            0.11930655496325375,
+            -0.04578590182788909,
+            1.3670248852177533
+          ]
+        },
+        {
+          "vertices": 17,
+          "bounds_min": [
+            -0.17955330112383192,
+            -0.07366756500342403,
+            0.9397216553123543
+          ],
+          "bounds_max": [
+            -0.17784633596616276,
+            -0.06804402505828497,
+            0.9509993266475698
+          ]
+        },
+        {
+          "vertices": 16,
+          "bounds_min": [
+            0.16939011654157984,
+            -0.016125933602750966,
+            1.2487026360904243
+          ],
+          "bounds_max": [
+            0.1701823627022021,
+            -0.014133148868194525,
+            1.252245462642699
+          ]
+        },
+        {
+          "vertices": 16,
+          "bounds_min": [
+            -0.19126775031176438,
+            -0.006169101180130114,
+            0.9355191455275191
+          ],
+          "bounds_max": [
+            -0.18715261215597395,
+            -0.0016421371134610271,
+            0.9478518603967953
+          ]
+        },
+        {
+          "vertices": 16,
+          "bounds_min": [
+            0.12724179938481217,
+            0.09471688789552954,
+            1.4636084199930497
+          ],
+          "bounds_max": [
+            0.1323569206321921,
+            0.09998365478554622,
+            1.4705928747625263
+          ]
+        },
+        {
+          "vertices": 15,
+          "bounds_min": [
+            0.07104201342631646,
+            -0.0859842146803785,
+            1.606719749318783
+          ],
+          "bounds_max": [
+            0.07748603573016082,
+            -0.07968554188623987,
+            1.6175625564393508
+          ]
+        },
+        {
+          "vertices": 15,
+          "bounds_min": [
+            0.07079473927078155,
+            -0.046883791422146694,
+            1.5447335015183115
+          ],
+          "bounds_max": [
+            0.07911753931390092,
+            -0.04276010214295423,
+            1.5544824081667712
+          ]
+        },
+        {
+          "vertices": 15,
+          "bounds_min": [
+            -0.19513417085828247,
+            -0.0329328848261162,
+            0.9225450541171413
+          ],
+          "bounds_max": [
+            -0.1901281855326362,
+            -0.02607814126064136,
+            0.944297364666924
+          ]
+        },
+        {
+          "vertices": 15,
+          "bounds_min": [
+            -0.19019110562676017,
+            -0.035617140261963505,
+            0.9484128373748245
+          ],
+          "bounds_max": [
+            -0.18479977407684484,
+            -0.031494963129778904,
+            0.9557001852554442
+          ]
+        },
+        {
+          "vertices": 15,
+          "bounds_min": [
+            -0.11354139499713801,
+            -0.07473569621602742,
+            1.635118673548135
+          ],
+          "bounds_max": [
+            -0.10240221896619188,
+            -0.06258311885977742,
+            1.646559071029649
+          ]
+        },
+        {
+          "vertices": 15,
+          "bounds_min": [
+            -0.12580813361210058,
+            0.07797499032995163,
+            1.4683772595896738
+          ],
+          "bounds_max": [
+            -0.12179817220090118,
+            0.0810348350965577,
+            1.4713331377702141
+          ]
+        },
+        {
+          "vertices": 14,
+          "bounds_min": [
+            0.0634823125299483,
+            -0.047176281200202355,
+            1.5238653766840247
+          ],
+          "bounds_max": [
+            0.06833770159147533,
+            -0.044057813049995224,
+            1.5317499937555652
+          ]
+        },
+        {
+          "vertices": 14,
+          "bounds_min": [
+            0.1274447625341657,
+            0.10067913508786344,
+            1.4539861660263964
+          ],
+          "bounds_max": [
+            0.13439106799386283,
+            0.10567246852036981,
+            1.4625835749712774
+          ]
+        },
+        {
+          "vertices": 13,
+          "bounds_min": [
+            -0.12520315634056567,
+            0.07168097450118403,
+            1.472320906333884
+          ],
+          "bounds_max": [
+            -0.11980718748620461,
+            0.07723996596222187,
+            1.4785292879140726
+          ]
+        },
+        {
+          "vertices": 12,
+          "bounds_min": [
+            0.17906888305065258,
+            -0.07252995400861817,
+            0.954542543742358
+          ],
+          "bounds_max": [
+            0.18346117161250214,
+            -0.05686539452971054,
+            0.9654789560812347
+          ]
+        },
+        {
+          "vertices": 12,
+          "bounds_min": [
+            -0.11563349396560249,
+            -0.06040377153892251,
+            1.6268868716789324
+          ],
+          "bounds_max": [
+            -0.11016922089794469,
+            -0.053117219109679356,
+            1.6323138624958755
+          ]
+        },
+        {
+          "vertices": 12,
+          "bounds_min": [
+            -0.17285655550459308,
+            0.07940789769642095,
+            1.2470031113716813
+          ],
+          "bounds_max": [
+            -0.16531333698418876,
+            0.08206085302999384,
+            1.2512506291833625
+          ]
+        },
+        {
+          "vertices": 9,
+          "bounds_min": [
+            0.07050613407553016,
+            0.014779580611126528,
+            1.478856716354625
+          ],
+          "bounds_max": [
+            0.07497290704409387,
+            0.020619769692203756,
+            1.4854487311298439
+          ]
+        },
+        {
+          "vertices": 7,
+          "bounds_min": [
+            0.11977287667720489,
+            -0.0666472030886598,
+            1.3453122926944685
+          ],
+          "bounds_max": [
+            0.1275462121159987,
+            -0.059845397376309034,
+            1.3591729204321479
+          ]
+        },
+        {
+          "vertices": 3,
+          "bounds_min": [
+            0.11079920928522237,
+            -0.018194897525512402,
+            1.417780561985047
+          ],
+          "bounds_max": [
+            0.11146638648504639,
+            -0.017426279107658118,
+            1.4186260956057481
+          ]
+        },
+        {
+          "vertices": 3,
+          "bounds_min": [
+            -0.11137216991983136,
+            -0.06367528971208083,
+            1.634990098481224
+          ],
+          "bounds_max": [
+            -0.11072135900922797,
+            -0.06304447163557038,
+            1.6356123118774655
+          ]
+        }
+      ],
+      "loose_vertices": 0,
+      "duplicate_position_groups_1e-6": 0,
+      "boundary_edges": 471,
+      "edges_used_by_more_than_two_polygons": 0,
+      "zero_length_edges": 0,
+      "bounds_min": [
+        -0.291560986231798,
+        -0.18103147117867185,
+        -3.034957684560888e-08
+      ],
+      "bounds_max": [
+        0.2915610932884732,
+        0.1840407089174952,
+        1.7599999696504232
+      ],
+      "uv_layers": [
+        {
+          "name": "Retopo_Untitled_NewUVMap",
+          "uv": {
+            "present": true,
+            "count": 112094,
+            "finite": true,
+            "min": 0.0005396534106694162,
+            "max": 0.9994603395462036
+          },
+          "indices": {
+            "present": true,
+            "count": 150993,
+            "finite": true,
+            "min": 0.0,
+            "max": 56046.0
+          },
+          "mapping": "ByPolygonVertex",
+          "reference": "IndexToDirect"
+        }
+      ],
+      "normal_values": {
+        "present": true,
+        "count": 114114,
+        "finite": true,
+        "min": -0.9999972797867188,
+        "max": 0.9999974687681714
+      }
+    },
+    "morphs": {
+      "count": 87,
+      "unique": true,
+      "names": [
+        "Body_Fat",
+        "Hips_Fullness",
+        "Thigh_Fullness",
+        "UpperArm_Fullness",
+        "Calf_Fullness",
+        "Back_Width",
+        "Ribcage_Width",
+        "Ribcage_Depth",
+        "Pelvis_Soft_Width",
+        "Belly_Fullness",
+        "Abdomen_Depth",
+        "Lower_Abdomen_Fullness",
+        "Flank_Fullness",
+        "Lumbar_Curve",
+        "Trapezius_Fullness",
+        "Neck_Base_Width",
+        "Shoulder_Roundness",
+        "Forearm_Fullness",
+        "Butt_Size",
+        "Butt_Projection",
+        "Glute_Width",
+        "Glute_Upper_Fullness",
+        "Glute_Lower_Fullness",
+        "OuterThigh_Fullness",
+        "Ankle_Width",
+        "Foot_Instep_Height",
+        "Breast_Size",
+        "Breast_Fullness",
+        "Breast_Height",
+        "Breast_Spacing",
+        "Breast_Projection",
+        "Underbust_Width",
+        "Breast_Upper_Fullness",
+        "Breast_Lower_Fullness",
+        "Breast_Base_Width",
+        "Palm_Thickness",
+        "Wrist_Width",
+        "Finger_Thickness",
+        "Face_Width",
+        "Face_Height",
+        "Jaw_Width",
+        "Jaw_Height",
+        "Jaw_Angle",
+        "Chin_Width",
+        "Chin_Height",
+        "Chin_Depth",
+        "Cheeks_Width",
+        "Cheeks_Height",
+        "Temples_Width",
+        "Eyes_Size",
+        "Eyes_Spacing",
+        "Eyes_Height",
+        "Eyes_Tilt",
+        "Eyes_Depth",
+        "Brows_Height",
+        "Brows_Width",
+        "Nose_Overall",
+        "Nose_Width",
+        "Nose_Length",
+        "Nose_Bridge",
+        "Nose_Tip",
+        "Mouth_Width",
+        "Mouth_Height",
+        "Lips_Fullness",
+        "Upper_Lip_Fullness",
+        "Lower_Lip_Fullness",
+        "Ears_Size",
+        "Ears_Length",
+        "Ears_Angle",
+        "Face_Asymmetry",
+        "Upper_Lid",
+        "Lower_Lid",
+        "Nose_Projection",
+        "Brows_Angle",
+        "Corrective_Shoulder_Raise_L",
+        "Corrective_Shoulder_Raise_R",
+        "Corrective_Elbow_Flex_L",
+        "Corrective_Elbow_Flex_R",
+        "Corrective_Knee_Flex_L",
+        "Corrective_Knee_Flex_R",
+        "Corrective_Squat_Pelvis",
+        "Corrective_Lunge_Hip_L",
+        "Corrective_Lunge_Hip_R",
+        "Corrective_Torso_Twist_L",
+        "Corrective_Torso_Twist_R",
+        "Corrective_Torso_Bend_Fwd",
+        "Corrective_Seated_Hip"
+      ],
+      "facial_names": [
+        "Face_Width",
+        "Face_Height",
+        "Jaw_Width",
+        "Jaw_Height",
+        "Jaw_Angle",
+        "Chin_Width",
+        "Chin_Height",
+        "Chin_Depth",
+        "Cheeks_Width",
+        "Cheeks_Height",
+        "Temples_Width",
+        "Eyes_Size",
+        "Eyes_Spacing",
+        "Eyes_Height",
+        "Eyes_Tilt",
+        "Eyes_Depth",
+        "Brows_Height",
+        "Brows_Width",
+        "Nose_Overall",
+        "Nose_Width",
+        "Nose_Length",
+        "Nose_Bridge",
+        "Nose_Tip",
+        "Mouth_Width",
+        "Mouth_Height",
+        "Lips_Fullness",
+        "Upper_Lip_Fullness",
+        "Lower_Lip_Fullness",
+        "Ears_Size",
+        "Ears_Length",
+        "Ears_Angle",
+        "Face_Asymmetry",
+        "Upper_Lid",
+        "Lower_Lid",
+        "Nose_Projection",
+        "Brows_Angle"
+      ],
+      "per_morph_metrics": {
+        "Body_Fat": {
+          "affected_vertex_count": 30179,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.019316822619532846
+        },
+        "Hips_Fullness": {
+          "affected_vertex_count": 9853,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.026545625085140648
+        },
+        "Thigh_Fullness": {
+          "affected_vertex_count": 14090,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.02059210482393116
+        },
+        "UpperArm_Fullness": {
+          "affected_vertex_count": 15628,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.01716008735327597
+        },
+        "Calf_Fullness": {
+          "affected_vertex_count": 6058,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.01716008735327597
+        },
+        "Back_Width": {
+          "affected_vertex_count": 20623,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.020409270273423052
+        },
+        "Ribcage_Width": {
+          "affected_vertex_count": 20261,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.017493662262236913
+        },
+        "Ribcage_Depth": {
+          "affected_vertex_count": 20210,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.01448410965337509
+        },
+        "Pelvis_Soft_Width": {
+          "affected_vertex_count": 9508,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.020409272754664167
+        },
+        "Belly_Fullness": {
+          "affected_vertex_count": 11892,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.021680693970760608
+        },
+        "Abdomen_Depth": {
+          "affected_vertex_count": 19320,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.016266878069022085
+        },
+        "Lower_Abdomen_Fullness": {
+          "affected_vertex_count": 8725,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.017980510320564573
+        },
+        "Flank_Fullness": {
+          "affected_vertex_count": 11259,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.021424767121868048
+        },
+        "Lumbar_Curve": {
+          "affected_vertex_count": 11876,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.012635833455623214
+        },
+        "Trapezius_Fullness": {
+          "affected_vertex_count": 12904,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.012355262894188559
+        },
+        "Neck_Base_Width": {
+          "affected_vertex_count": 7159,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.011589257214026349
+        },
+        "Shoulder_Roundness": {
+          "affected_vertex_count": 11310,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.014319265999140041
+        },
+        "Forearm_Fullness": {
+          "affected_vertex_count": 7878,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.013728069882620772
+        },
+        "Butt_Size": {
+          "affected_vertex_count": 9387,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.020910367927078607
+        },
+        "Butt_Projection": {
+          "affected_vertex_count": 9069,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.025312438059191464
+        },
+        "Glute_Width": {
+          "affected_vertex_count": 9196,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.023324883164239796
+        },
+        "Glute_Upper_Fullness": {
+          "affected_vertex_count": 7506,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.016810157932348725
+        },
+        "Glute_Lower_Fullness": {
+          "affected_vertex_count": 7048,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.016810167504837766
+        },
+        "OuterThigh_Fullness": {
+          "affected_vertex_count": 7512,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.02002741637529147
+        },
+        "Ankle_Width": {
+          "affected_vertex_count": 2977,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.010496197431129582
+        },
+        "Foot_Instep_Height": {
+          "affected_vertex_count": 2931,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.021098451314617215
+        },
+        "Breast_Size": {
+          "affected_vertex_count": 13029,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.02245439516714504
+        },
+        "Breast_Fullness": {
+          "affected_vertex_count": 12988,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.014446859406309794
+        },
+        "Breast_Height": {
+          "affected_vertex_count": 13056,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.03156629584833336
+        },
+        "Breast_Spacing": {
+          "affected_vertex_count": 12990,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.014540560037410444
+        },
+        "Breast_Projection": {
+          "affected_vertex_count": 13024,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.02167028910946469
+        },
+        "Underbust_Width": {
+          "affected_vertex_count": 6680,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.014578049836558969
+        },
+        "Breast_Upper_Fullness": {
+          "affected_vertex_count": 10264,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.01259520769120184
+        },
+        "Breast_Lower_Fullness": {
+          "affected_vertex_count": 7296,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.012553565856947144
+        },
+        "Breast_Base_Width": {
+          "affected_vertex_count": 12990,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.014540560037410444
+        },
+        "Palm_Thickness": {
+          "affected_vertex_count": 2340,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.010070346301809283
+        },
+        "Wrist_Width": {
+          "affected_vertex_count": 7588,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.005772908587250684
+        },
+        "Finger_Thickness": {
+          "affected_vertex_count": 2982,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.008236841929572466
+        },
+        "Face_Width": {
+          "affected_vertex_count": 4601,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.01090549438650407
+        },
+        "Face_Height": {
+          "affected_vertex_count": 4570,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.007248501392036709
+        },
+        "Jaw_Width": {
+          "affected_vertex_count": 2891,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.019485991187550906
+        },
+        "Jaw_Height": {
+          "affected_vertex_count": 2891,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.026281415165452644
+        },
+        "Jaw_Angle": {
+          "affected_vertex_count": 306,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.00015807032436341897
+        },
+        "Chin_Width": {
+          "affected_vertex_count": 618,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.000347647109993558
+        },
+        "Chin_Height": {
+          "affected_vertex_count": 627,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.0007577345107148461
+        },
+        "Chin_Depth": {
+          "affected_vertex_count": 615,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.00030520187291223664
+        },
+        "Cheeks_Width": {
+          "affected_vertex_count": 3951,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.010669546010539077
+        },
+        "Cheeks_Height": {
+          "affected_vertex_count": 3967,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.012057081377174919
+        },
+        "Temples_Width": {
+          "affected_vertex_count": 2853,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.013724502370530096
+        },
+        "Eyes_Size": {
+          "affected_vertex_count": 2997,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.017581915466369617
+        },
+        "Eyes_Spacing": {
+          "affected_vertex_count": 2997,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.014113580308872713
+        },
+        "Eyes_Height": {
+          "affected_vertex_count": 3001,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.02675969935547115
+        },
+        "Eyes_Tilt": {
+          "affected_vertex_count": 2999,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.017635437950124247
+        },
+        "Eyes_Depth": {
+          "affected_vertex_count": 2989,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.008266750502121285
+        },
+        "Brows_Height": {
+          "affected_vertex_count": 1993,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.007642265215985241
+        },
+        "Brows_Width": {
+          "affected_vertex_count": 1962,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.012698061680716155
+        },
+        "Nose_Overall": {
+          "affected_vertex_count": 3811,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.015752365764964117
+        },
+        "Nose_Width": {
+          "affected_vertex_count": 3781,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.007603581945865573
+        },
+        "Nose_Length": {
+          "affected_vertex_count": 3828,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.03169836351898874
+        },
+        "Nose_Bridge": {
+          "affected_vertex_count": 2871,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.006254759243375537
+        },
+        "Nose_Tip": {
+          "affected_vertex_count": 2062,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.006836737100627554
+        },
+        "Mouth_Width": {
+          "affected_vertex_count": 2096,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.011033492507826368
+        },
+        "Mouth_Height": {
+          "affected_vertex_count": 2070,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.010974920702077128
+        },
+        "Lips_Fullness": {
+          "affected_vertex_count": 2054,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.007888349262156466
+        },
+        "Upper_Lip_Fullness": {
+          "affected_vertex_count": 1457,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.007144289640041861
+        },
+        "Lower_Lip_Fullness": {
+          "affected_vertex_count": 659,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.007769164387718118
+        },
+        "Ears_Size": {
+          "affected_vertex_count": 2078,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.027270031648349364
+        },
+        "Ears_Length": {
+          "affected_vertex_count": 2096,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.028769531243127134
+        },
+        "Ears_Angle": {
+          "affected_vertex_count": 2008,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.011234781471313323
+        },
+        "Face_Asymmetry": {
+          "affected_vertex_count": 2734,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.003498732477121627
+        },
+        "Upper_Lid": {
+          "affected_vertex_count": 2130,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.008847546735026964
+        },
+        "Lower_Lid": {
+          "affected_vertex_count": 2422,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.011982301605075116
+        },
+        "Nose_Projection": {
+          "affected_vertex_count": 3800,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.013184098653444096
+        },
+        "Brows_Angle": {
+          "affected_vertex_count": 1968,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.013812872857822093
+        },
+        "Corrective_Shoulder_Raise_L": {
+          "affected_vertex_count": 6921,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.01115252113769323
+        },
+        "Corrective_Shoulder_Raise_R": {
+          "affected_vertex_count": 6428,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.011665484164320368
+        },
+        "Corrective_Elbow_Flex_L": {
+          "affected_vertex_count": 1092,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.00764590111201417
+        },
+        "Corrective_Elbow_Flex_R": {
+          "affected_vertex_count": 1031,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.00767285613178117
+        },
+        "Corrective_Knee_Flex_L": {
+          "affected_vertex_count": 1737,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.00908140223698941
+        },
+        "Corrective_Knee_Flex_R": {
+          "affected_vertex_count": 1709,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.009032087122662806
+        },
+        "Corrective_Squat_Pelvis": {
+          "affected_vertex_count": 11822,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.01761410212951793
+        },
+        "Corrective_Lunge_Hip_L": {
+          "affected_vertex_count": 3905,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.009927036754352608
+        },
+        "Corrective_Lunge_Hip_R": {
+          "affected_vertex_count": 4068,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.009960434616366592
+        },
+        "Corrective_Torso_Twist_L": {
+          "affected_vertex_count": 14050,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.00529912651281787
+        },
+        "Corrective_Torso_Twist_R": {
+          "affected_vertex_count": 14050,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.005405350677978151
+        },
+        "Corrective_Torso_Bend_Fwd": {
+          "affected_vertex_count": 14225,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.0073729084060957404
+        },
+        "Corrective_Seated_Hip": {
+          "affected_vertex_count": 12346,
+          "indices_valid": true,
+          "deltas_finite": true,
+          "max_delta_length": 0.018968238819040723
+        }
+      },
+      "blink_or_eye_close_names": []
+    },
+    "skeleton": {
+      "count": 61,
+      "parent_by_bone": {
+        "root": "Armature",
+        "pelvis": "root",
+        "spine_01": "pelvis",
+        "spine_02": "spine_01",
+        "spine_03": "spine_02",
+        "clavicle_l": "spine_03",
+        "upperarm_l": "clavicle_l",
+        "lowerarm_l": "upperarm_l",
+        "hand_l": "lowerarm_l",
+        "index_01_l": "hand_l",
+        "index_02_l": "index_01_l",
+        "index_03_l": "index_02_l",
+        "middle_01_l": "hand_l",
+        "middle_02_l": "middle_01_l",
+        "middle_03_l": "middle_02_l",
+        "pinky_01_l": "hand_l",
+        "pinky_02_l": "pinky_01_l",
+        "pinky_03_l": "pinky_02_l",
+        "ring_01_l": "hand_l",
+        "ring_02_l": "ring_01_l",
+        "ring_03_l": "ring_02_l",
+        "thumb_01_l": "hand_l",
+        "thumb_02_l": "thumb_01_l",
+        "thumb_03_l": "thumb_02_l",
+        "lowerarm_twist_01_l": "lowerarm_l",
+        "upperarm_twist_01_l": "upperarm_l",
+        "clavicle_r": "spine_03",
+        "upperarm_r": "clavicle_r",
+        "lowerarm_r": "upperarm_r",
+        "hand_r": "lowerarm_r",
+        "index_01_r": "hand_r",
+        "index_02_r": "index_01_r",
+        "index_03_r": "index_02_r",
+        "middle_01_r": "hand_r",
+        "middle_02_r": "middle_01_r",
+        "middle_03_r": "middle_02_r",
+        "pinky_01_r": "hand_r",
+        "pinky_02_r": "pinky_01_r",
+        "pinky_03_r": "pinky_02_r",
+        "ring_01_r": "hand_r",
+        "ring_02_r": "ring_01_r",
+        "ring_03_r": "ring_02_r",
+        "thumb_01_r": "hand_r",
+        "thumb_02_r": "thumb_01_r",
+        "thumb_03_r": "thumb_02_r",
+        "lowerarm_twist_01_r": "lowerarm_r",
+        "upperarm_twist_01_r": "upperarm_r",
+        "neck_01": "spine_03",
+        "head": "neck_01",
+        "thigh_l": "pelvis",
+        "calf_l": "thigh_l",
+        "calf_twist_01_l": "calf_l",
+        "foot_l": "calf_l",
+        "ball_l": "foot_l",
+        "thigh_twist_01_l": "thigh_l",
+        "thigh_r": "pelvis",
+        "calf_r": "thigh_r",
+        "calf_twist_01_r": "calf_r",
+        "foot_r": "calf_r",
+        "ball_r": "foot_r",
+        "thigh_twist_01_r": "thigh_r"
+      },
+      "facial_bones": []
+    },
+    "skin_weights": {
+      "all_weights_finite": true,
+      "zero_weight_vertices": 0,
+      "vertices_outside_unit_sum_tolerance_0_001": 0,
+      "minimum_vertex_weight_sum": 0.9999999552965164,
+      "maximum_vertex_weight_sum": 1.0000000447034836,
+      "max_influences_per_vertex": 4
+    },
+    "materials": [
+      "tripo_mat_4e868213"
     ],
-    "v212_1f7_active_asset_template": "PENDING_FINAL_EXPORT; referenced target asset is absent and was not used"
+    "textures": [
+      "base_color_texture",
+      "normalmap_texture",
+      "roughness_texture",
+      "metallic_texture"
+    ],
+    "texture_files": [
+      {
+        "name": "base_color_texture",
+        "paths": {
+          "FileName": "tripo_convert_4e868213-779b-4a00-8901-fd0e3f2cd8c6.fbm/tripo_rgb_94e79176-86db-49e0-bb6f-1da8965a99e2.jpg",
+          "RelativeFilename": "tripo_convert_4e868213-779b-4a00-8901-fd0e3f2cd8c6.fbm/tripo_rgb_94e79176-86db-49e0-bb6f-1da8965a99e2.jpg"
+        },
+        "relative_file_exists": true
+      },
+      {
+        "name": "normalmap_texture",
+        "paths": {
+          "FileName": "tripo_convert_4e868213-779b-4a00-8901-fd0e3f2cd8c6.fbm/extracted_normal_tripo_node_843bf588.png",
+          "RelativeFilename": "tripo_convert_4e868213-779b-4a00-8901-fd0e3f2cd8c6.fbm/extracted_normal_tripo_node_843bf588.png"
+        },
+        "relative_file_exists": true
+      },
+      {
+        "name": "roughness_texture",
+        "paths": {
+          "FileName": "tripo_convert_4e868213-779b-4a00-8901-fd0e3f2cd8c6.fbm/IronOath_Female_Base_B_roughness_v212_1M.png",
+          "RelativeFilename": "tripo_convert_4e868213-779b-4a00-8901-fd0e3f2cd8c6.fbm/IronOath_Female_Base_B_roughness_v212_1M.png"
+        },
+        "relative_file_exists": true
+      },
+      {
+        "name": "metallic_texture",
+        "paths": {
+          "FileName": "tripo_convert_4e868213-779b-4a00-8901-fd0e3f2cd8c6.fbm/IronOath_Female_Base_B_metallic_v212_1M.png",
+          "RelativeFilename": "tripo_convert_4e868213-779b-4a00-8901-fd0e3f2cd8c6.fbm/IronOath_Female_Base_B_metallic_v212_1M.png"
+        },
+        "relative_file_exists": true
+      }
+    ],
+    "separate_eye_related_objects": []
   },
-  "blender": {
-    "available_in_execution_environment": false,
-    "target_version": "5.2.x",
-    "run_status": "NOT RUN"
-  },
-  "audit": {
-    "vertex_count_before_after": "NOT RUN",
-    "shape_key_count_and_names_before_after": "NOT RUN",
-    "bone_count_and_hierarchy_before_after": "NOT RUN",
-    "object_and_material_counts": "NOT RUN",
-    "missing_textures": "NOT RUN",
-    "duplicate_object_names": "NOT RUN",
-    "non_manifold_and_loose_vertices": "NOT RUN",
-    "normals_uv_and_scales": "NOT RUN",
-    "eye_L_R_symmetry_and_eye_distance": "VISUAL_QA_REQUIRED",
-    "eyelid_eyeball_proximity_and_blink": "VISUAL_QA_REQUIRED",
-    "lip_seam_and_mouth_morphs": "VISUAL_QA_REQUIRED",
-    "ear_head_and_head_neck_seams": "VISUAL_QA_REQUIRED",
-    "facial_morph_mapping": "BLENDER_AUDIT_NOT_RUN"
-  },
-  "changes_to_model": {
-    "vertices": 0,
-    "shape_keys_removed": 0,
-    "skeleton_changed": false,
-    "uv_or_materials_changed": false,
-    "identity_redesign": false
-  },
+  "blender": "NOT AVAILABLE",
+  "blender_import": "NOT RUN",
+  "geometry_changed": false,
   "candidate_blend": "NOT GENERATED",
-  "candidate_fbx": "NOT EXPORTED",
-  "visual_checkpoints": "VISUAL_QA_REQUIRED",
-  "ue58_import": "NOT RUN",
-  "pie": "NOT RUN",
-  "notes": [
-    "The legacy Female B pipeline records 38012 vertices, 61 bones and 87 morphs as prior expectations; those figures were not independently read from the current FBX in this run.",
-    "A non-destructive Blender 5.2.x audit/candidate pipeline is included. It defaults to audit-only and will not export a face-polish candidate without explicit visually approved same-topology correction records."
-  ]
+  "candidate_fbx": "NOT GENERATED",
+  "visual_checkpoints": {
+    "FRONT": "VISUAL_QA_REQUIRED",
+    "LEFT_3_4": "VISUAL_QA_REQUIRED",
+    "RIGHT_3_4": "VISUAL_QA_REQUIRED",
+    "LEFT_PROFILE": "VISUAL_QA_REQUIRED",
+    "RIGHT_PROFILE": "VISUAL_QA_REQUIRED",
+    "EYES_CLOSEUP": "VISUAL_QA_REQUIRED",
+    "LIPS_CLOSEUP": "VISUAL_QA_REQUIRED",
+    "LEFT_EAR": "VISUAL_QA_REQUIRED",
+    "RIGHT_EAR": "VISUAL_QA_REQUIRED",
+    "EYES_OPEN": "VISUAL_QA_REQUIRED",
+    "BLINK": "VISUAL_QA_REQUIRED",
+    "MOUTH_CLOSED": "VISUAL_QA_REQUIRED",
+    "MOUTH_OPEN": "VISUAL_QA_REQUIRED",
+    "SMILE": "VISUAL_QA_REQUIRED"
+  },
+  "status": "BINARY_AUDIT_ONLY; NO_FACE_GEOMETRY_CHANGED"
 }
