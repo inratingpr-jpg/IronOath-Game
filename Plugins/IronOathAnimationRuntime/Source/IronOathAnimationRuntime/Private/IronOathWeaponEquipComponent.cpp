@@ -3,6 +3,8 @@
 #include "Components/SceneComponent.h"
 #include "Components/SkeletalMeshComponent.h"
 #include "GameFramework/Actor.h"
+#include "Animation/AnimInstance.h"
+#include "Animation/AnimMontage.h"
 #if ENABLE_DRAW_DEBUG && !UE_BUILD_SHIPPING
 #include "DrawDebugHelpers.h"
 #endif
@@ -154,7 +156,6 @@ bool UIronOathWeaponEquipComponent::SwitchToWeapon(int32 InventoryIndex)
     if(CarryState==EIronOathWeaponCarryState::Stored)
     {
         if(!ActivateWeaponIndex(InventoryIndex)||!BeginDraw()) { PendingWeaponIndex=INDEX_NONE; return false; }
-        OnWeaponNotifyEvent.Broadcast(TEXT("PlayDraw"),GripAlpha);
         return true;
     }
     PendingWeaponIndex=INDEX_NONE;
@@ -187,6 +188,20 @@ bool UIronOathWeaponEquipComponent::AutoFindEquipmentComponents()
 void UIronOathWeaponEquipComponent::ConfigureEquipment(USkeletalMeshComponent* InCharacterMesh,USceneComponent* InWeapon,USceneComponent* InScabbard)
 {
     CharacterMesh=InCharacterMesh; WeaponComponent=InWeapon; ScabbardComponent=InScabbard;
+}
+
+void UIronOathWeaponEquipComponent::RequestProfileAnimation(bool bDraw)
+{
+    UAnimSequenceBase* Sequence = nullptr;
+    if (ActiveWeaponProfile)
+        Sequence = bDraw ? ActiveWeaponProfile->Profile.DrawAnimation : ActiveWeaponProfile->Profile.SheathAnimation;
+    UAnimMontage* Montage = Cast<UAnimMontage>(Sequence);
+    if (Montage && CharacterMesh && CharacterMesh->GetAnimInstance())
+    {
+        CharacterMesh->GetAnimInstance()->Montage_Play(Montage, 1.0f);
+        return;
+    }
+    OnWeaponNotifyEvent.Broadcast(bDraw ? TEXT("PlayDraw") : TEXT("PlaySheath"), GripAlpha);
 }
 
 void UIronOathWeaponEquipComponent::SetCarryState(EIronOathWeaponCarryState NewState)
@@ -243,7 +258,7 @@ bool UIronOathWeaponEquipComponent::AttachWeaponToStorage()
     if(PendingWeaponIndex!=INDEX_NONE)
     {
         const int32 Next=PendingWeaponIndex;
-        if(ActivateWeaponIndex(Next)&&BeginDraw()) OnWeaponNotifyEvent.Broadcast(TEXT("PlayDraw"),GripAlpha);
+        if(ActivateWeaponIndex(Next)&&BeginDraw()) {}
         else PendingWeaponIndex=INDEX_NONE;
     }
     return true;
@@ -253,6 +268,7 @@ bool UIronOathWeaponEquipComponent::BeginDraw()
 {
     if(!AutoFindEquipmentComponents()||CarryState!=EIronOathWeaponCarryState::Stored) return false;
     SetGripPhase(EIOWeaponGripPhase::Open); SetCarryState(EIronOathWeaponCarryState::Drawing);
+    RequestProfileAnimation(true);
     return true;
 }
 
@@ -260,5 +276,6 @@ bool UIronOathWeaponEquipComponent::BeginSheath()
 {
     if(!AutoFindEquipmentComponents()||CarryState!=EIronOathWeaponCarryState::InHand) return false;
     SetGripPhase(EIOWeaponGripPhase::Release); SetCarryState(EIronOathWeaponCarryState::Sheathing);
+    RequestProfileAnimation(false);
     return true;
 }
