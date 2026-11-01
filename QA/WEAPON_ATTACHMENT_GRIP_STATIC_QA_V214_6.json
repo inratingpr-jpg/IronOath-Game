@@ -15,9 +15,14 @@
     "cplusplusIncludes": "PASS_SOURCE_REVIEW",
     "uhtDeclarations": "PASS_STATIC_REVIEW_COMPILE_NOT_RUN",
     "profileAnimationHelper": "PASS_DECLARED_DEFINED_MONTAGE_AND_BLUEPRINT_FALLBACK",
-    "notifySemanticDispatch": "PASS_EVENT_BROADCAST_HAND_AND_STORAGE_ROUTES"
+    "notifySemanticDispatch": "PASS_EVENT_BROADCAST_HAND_AND_STORAGE_ROUTES",
+    "activeAnimationRegistry": "PASS_V202_949_STATES_666_KEEP_220_POLISH_49_REPLACE_14_REMOVE",
+    "jianDrawSheathNotifySequence": "PASS_ORDER_METADATA_ONLY_TIMING_VISUAL_UNVERIFIED",
+    "animationSourceAssets": "NOT_PRESENT_NO_UE_ANIMATION_ASSETS_OR_JIAN_CLIPS",
+    "animationVisualFit": "NOT VERIFIED_NO_PLAYABLE_ANIMATION_ASSETS_OR_UE5_8",
+    "productionAnimationBlockers": "63_REPLACE_OR_REMOVE_NOT_APPROVED"
   },
-  "staticQa": "PASS_STATIC_SOURCE_AND_CONFIG_REVIEW",
+  "staticQa": "PASS_SOURCE_CONFIG_AND_METADATA_AUDIT; VISUAL_FIT_NOT_VERIFIED",
   "compile": "NOT RUN",
   "pie": "NOT RUN",
   "knownRemaining": [
@@ -28,7 +33,10 @@
     "AllowedStances enforcement remains project integration work",
     "Network and montage interruption behavior require UE PIE validation",
     "Assign actual UAnimMontage assets to profile data assets in Unreal; non-montage assets use Blueprint PlayDraw/PlaySheath events",
-    "Separate candidate ZIP filename is unavailable through the GitHub connector; use branch Download ZIP"
+    "Separate candidate ZIP filename is unavailable through the GitHub connector; use branch Download ZIP",
+    "949 registered animation states still need visual UE5.8 review; 63 states remain REPLACE/REMOVE under V202 policy",
+    "Jian Draw/Sheath and fast clip outputs have not been generated; notify timing is only metadata until matched to actual frames",
+    "Actual montage assets, profile DataAssets, socket existence, retargeting and visual fit require Unreal project/editor"
   ],
   "archive": "GitHub branch ZIP; separately named candidate ZIP not generated"
 }
