@@ -1,62 +1,63 @@
 # IronOath V214.6 Weapon Attachment / Grip System Report
 
 ## Candidate status
-Changes are committed to `feature/v214-6-weapon-grip-system`. V214.5 source contracts remain preserved. This branch is a candidate, not a new canonical master.
+Changes are committed to feature/v214-6-weapon-grip-system. V214.5 source contracts remain preserved. This branch is a candidate, not a new canonical master.
 
 ## Repository analysis
-- `IronOath.uproject` declares EngineAssociation 5.8; project description still identifies V213.7.
-- Active plugin: `Plugins/IronOathAnimationRuntime`.
-- Existing component uses Stored, Drawing, InHand, Sheathing and originally tracked one weapon/holder pair.
-- Existing attach notify supported Hand and Storage; its target behavior remains available alongside semantic events.
-- V214.5 Jian contracts specify separate Jian/scabbard objects, `SCK_Hip_L_Weapon` storage and `SCK_Hand_R_Primary` active attachment.
-- Existing Build.cs already includes Core, CoreUObject and Engine; no dependency changes were needed.
+- IronOath.uproject declares EngineAssociation 5.8; its description still identifies V213.7.
+- Active runtime plugin: Plugins/IronOathAnimationRuntime.
+- Existing equipment component used Stored, Drawing, InHand and Sheathing, initially tracking one weapon/holder pair.
+- Existing notify supported Hand and Storage; semantic event support was added while keeping legacy target behavior.
+- Existing Female B AnimInstance already has V187 hand IK and V188 finger channels. Those runtime channels are now fed by weapon profile data.
+- V214.5 Jian contracts specify separate sword/scabbard objects, left-hip storage and right-hand active socket.
+- Existing Build.cs dependencies include Core, CoreUObject and Engine; no additions were needed.
 
 ## Changed files
-- `Plugins/IronOathAnimationRuntime/Source/IronOathAnimationRuntime/Public/IronOathWeaponEquipComponent.h`: equipment registry arrays, switch API, profile pointer, carry/grip state, finger outputs, IK accessor and debug toggle.
-- `Plugins/IronOathAnimationRuntime/Source/IronOathAnimationRuntime/Private/IronOathWeaponEquipComponent.cpp`: profile-resolved sockets/transforms, notify-gated multi-weapon switching, smooth per-finger outputs, support IK world transform, optional debug axes/state/profile.
-- `Plugins/IronOathAnimationRuntime/Source/IronOathAnimationRuntime/Public/AnimNotify_IronOathWeaponAttach.h`: semantic event name and attachment enable/disable.
-- `Plugins/IronOathAnimationRuntime/Source/IronOathAnimationRuntime/Private/AnimNotify_IronOathWeaponAttach.cpp`: event-only notifications and explicit WeaponAttachHand/WeaponAttachStorage routing; legacy target routing retained.
+- Plugins/IronOathAnimationRuntime/Source/IronOathAnimationRuntime/Public/IronOathWeaponEquipComponent.h: weapon registry, switching API, grip phase/alpha, per-finger outputs, IK accessor and debug control.
+- Plugins/IronOathAnimationRuntime/Source/IronOathAnimationRuntime/Private/IronOathWeaponEquipComponent.cpp: data-driven attachment, notify-gated switching, finger interpolation, support-hand target, and non-Shipping debug draw.
+- Plugins/IronOathAnimationRuntime/Source/IronOathAnimationRuntime/Public/AnimNotify_IronOathWeaponAttach.h: semantic EventName and event-only toggle.
+- Plugins/IronOathAnimationRuntime/Source/IronOathAnimationRuntime/Private/AnimNotify_IronOathWeaponAttach.cpp: event dispatch and explicit hand/storage event routing with legacy compatibility.
+- Plugins/IronOathAnimationRuntime/Source/IronOathAnimationRuntime/Private/IronOathFemaleBAnimInstance.cpp: maps profile type and support-hand configuration to existing Female B IK; maps weapon curl outputs into V188 finger channels.
 
 ## New files
-- `Plugins/IronOathAnimationRuntime/Source/IronOathAnimationRuntime/Public/IOWeaponProfiles.h`: UHT profile enums/structs and UDataAsset wrapper.
-- `SourceAssets/Weapons/Chinese_Jian_01/WEAPON_ATTACHMENT_GRIP_PROFILE_V214_6.json`: Jian attachment/grip data; physical offsets remain pending visual calibration.
-- `02_Animation/45_Jian_Draw_Sheath_V214_5/Config/WEAPON_ATTACHMENT_NOTIFY_EXTENSIONS_V214_6.csv`: additive notify timing proposal.
-- `QA/WEAPON_ATTACHMENT_GRIP_STATIC_QA_V214_6.json`: check record.
-- `WEAPON_ATTACHMENT_GRIP_SYSTEM_REPORT_V214_6.md`: this report.
+- Plugins/IronOathAnimationRuntime/Source/IronOathAnimationRuntime/Public/IOWeaponProfiles.h: UHT profile types and UDataAsset wrapper.
+- SourceAssets/Weapons/Chinese_Jian_01/WEAPON_ATTACHMENT_GRIP_PROFILE_V214_6.json: Jian data profile; physical offsets require visual calibration.
+- 02_Animation/45_Jian_Draw_Sheath_V214_5/Config/WEAPON_ATTACHMENT_NOTIFY_EXTENSIONS_V214_6.csv: additive notify timing plan.
+- QA/WEAPON_ATTACHMENT_GRIP_STATIC_QA_V214_6.json: static check record.
+- WEAPON_ATTACHMENT_GRIP_SYSTEM_REPORT_V214_6.md: this report.
 
 ## Architecture
-Each weapon is represented by a UDataAsset profile and runtime registry entry. Data includes weapon ID/type, stored/active sockets and transforms, draw/support hands, separate holder metadata, animation references, one/two-hand mode, stance labels, support IK target, hand curl values, strength, interpolation speed and character correction. Socket names are FName values so profiles can point to standard or later-added sockets without per-model code branches.
+Each weapon has a UDataAsset profile and an equipment registry entry with actor component references. Profiles hold ID/type, stored and active sockets/transforms, hands, holder, animation asset references, one/two-hand mode, stances, IK target and weapon-owned grip data. Socket names are FName values, allowing profiles to use standard or future-added sockets.
 
-SwitchToWeapon records the requested inventory index. If a weapon is in hand, the component enters Sheathing and requests PlaySheath through OnWeaponNotifyEvent. The storage attach notify stores that weapon; only then is the next profile activated and PlayDraw requested. The hand attach notify finishes the draw. Animation playback is deliberately exposed to Blueprint/AnimBP through the event delegate so project animation assets can be played by the character's montage/animation setup.
+A switch request stores a pending inventory index. The active item enters Sheathing and notifies Blueprint to play Sheath. The storage attach notify attaches the old item at its stored socket; then the next profile is selected, its holder remains attached, and Blueprint receives PlayDraw. The hand attach notify completes the draw. No switch attachment occurs before its notify.
 
-Grip phase and alpha plus smoothed individual finger values for both hands are exposed for AnimBP consumption. Support-hand IK target is available in world space. The separate holder remains attached to its configured socket. Optional debug drawing is compiled out for Shipping builds.
+Grip Alpha interpolates through Open, Contact, Grip and Release. Per-finger channels are consumed by the existing Female B AnimInstance V188 channels. The profile support hand, type and mode drive the existing V187 IK values. The AnimGraph continues using its established V187/V188 contracts; no serialized ABP assets are present in the repository to edit.
 
 ## QA results
-- Repository structure and active plugin paths: PASS, GitHub tree inspected.
-- JSON profile: PASS, parsed with JSON.parse.
-- Notify CSV: PASS, header plus 8 data rows; all 8 requested event names present.
-- C++ declarations: PASS, source scan found 23 component definitions and no missing header declarations.
-- Includes and Build.cs dependencies: PASS by source review; no dependency additions required.
-- Existing Jian references and legacy attach target: PASS, original V214.5 contracts unchanged and Hand/Storage logic retained.
-- Duplicate profile types: PASS in inspected active plugin paths.
-- Static QA overall: PASS for source/config consistency checks.
-- Feature completion: INCOMPLETE pending UE integration and visual QA. AnimBP must bind the event delegate, finger outputs, and support IK to the project skeleton.
+- Project/plugin paths and EngineAssociation: PASS, inspected in repository.
+- JSON profile: PASS, parsed using JSON.parse.
+- Notify CSV: PASS, header plus 8 rows; all 8 requested event names present.
+- C++ member declaration cross-check: PASS, 23 component definitions matched declarations.
+- Female B bridge presence: PASS by static source inspection; V187/V188 runtime variables exist in the active class.
+- Includes and Build.cs dependencies: PASS by source review only.
+- Original Jian contracts and legacy notify target routing: PASS, preserved.
+- Duplicate profile type names: PASS in inspected active plugin paths.
+- Static QA: PASS for source/config consistency and integration wiring.
 - UE 5.8 compile: NOT RUN.
 - PIE: NOT RUN.
 
-## Known limitations and UE integration
-- Bind OnWeaponNotifyEvent PlayDraw/PlaySheath to play the selected profile animation in the character AnimBP/Blueprint.
-- Bind RightHandPose, LeftHandPose and GripAlpha to the skeleton's finger controls; C++ exports curves but does not directly pose arbitrary skeleton bones.
-- Consume GetSupportHandIKWorldTransform in the AnimGraph IK node. Profile data and target are provided; no rig-independent solver is imposed.
-- Populate the runtime profile/component arrays for each equipped weapon.
-- Connect AllowedStances to the project's stance validation.
-- Calibrate Jian/scabbard transforms, wrist/palm offsets and Female B correction in UE/Blender.
-- Verify server authority, replicated state and montage interruption behavior in UE5.8.
+## Remaining integration / limits
+- No serialized AnimBP assets are present, so no graph asset could be directly edited or visually calibrated here.
+- Blueprint must bind PlayDraw/PlaySheath to the selected profile animation.
+- Populate the component profile, weapon component and holder arrays for each equipped item.
+- Calibrate Jian/scabbard transforms and Female B correction in UE/Blender; current profile marks this pending.
+- AllowedStances remains metadata; connect it to project stance rules.
+- Verify replication authority and montage interruption behavior in UE5.8.
 
 ## Visual checks
-Verify Jian starts on the left hip; scabbard remains hip-attached during draw; notify timing moves Jian only at grip contact; sheath aligns/inserts before storage attach; grip curves animate smoothly; switching waits for storage attach before drawing the next item; two-hand IK reaches its target; debug axes/text appear only when enabled and are absent in Shipping.
+Verify separate Jian/scabbard attachment; scabbard stays on hip during draw; blade clears and inserts before storage attach; switching waits for storage notify; right-hand Jian grip and staged finger closure; support-hand target on a two-hand test; debug axes/state/profile appear only in non-Shipping.
 
-## Candidate download and status
-Download the branch snapshot with **Code → Download ZIP**:
-`https://github.com/inratingpr-jpg/IronOath-Game/tree/feature/v214-6-weapon-grip-system`.
-A separately named `IronOath_v214_6_WEAPON_GRIP_SYSTEM_CANDIDATE.zip` was not generated by the GitHub connector workflow. Keep this branch as a candidate until UE5.8 compile and visual checks pass.
+## Candidate download
+Use Code -> Download ZIP on the branch page:
+https://github.com/inratingpr-jpg/IronOath-Game/tree/feature/v214-6-weapon-grip-system
+A separately named IronOath_v214_6_WEAPON_GRIP_SYSTEM_CANDIDATE.zip was not generated by this GitHub connector workflow. Keep this branch a candidate until UE5.8 compile and visual checks pass.
