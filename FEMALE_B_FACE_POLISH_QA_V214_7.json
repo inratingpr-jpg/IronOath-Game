@@ -1,0 +1,55 @@
+{
+  "project": "IronOath UE 5.8",
+  "branch": "feature/v214-7-female-b-face-final-polish",
+  "baseline": "main / V214.5",
+  "status": "BLENDER_AUDIT_NOT_RUN; NO_GEOMETRY_CHANGED",
+  "source": {
+    "path": "02_Animation/43_Jian_1H_Animation_Blockout_V204/GeneratorPackage/CharacterSource/FemaleB/IronOath_Female_B_v212_1P_FULL_CHARACTER_PRODUCTION_READY.fbx",
+    "repository_presence": "PASS",
+    "size_bytes": 12314903,
+    "git_blob_sha1": "80907a004ade8c72ceb518b9b00dd08b307efd12",
+    "sha256": "NOT_COMPUTED_WITHOUT_BINARY_READ",
+    "selection_basis": "V214.5 Jian manifest says it reuses the v212.1P production-ready Female B source; the SourceAssets copy and V204/V205 generator copies have the same Git blob SHA. No distinct newer FBX or BLEND was found in main.",
+    "other_fbx_copies_same_blob": [
+      "SourceAssets/Character/Female_B/IronOath_Female_B_v212_1P_FULL_CHARACTER_PRODUCTION_READY.fbx",
+      "02_Animation/44_Female_B_Physical_Map_V205/GeneratorPackage/CharacterSource/FemaleB/IronOath_Female_B_v212_1P_FULL_CHARACTER_PRODUCTION_READY.fbx"
+    ],
+    "v212_1f7_active_asset_template": "PENDING_FINAL_EXPORT; referenced target asset is absent and was not used"
+  },
+  "blender": {
+    "available_in_execution_environment": false,
+    "target_version": "5.2.x",
+    "run_status": "NOT RUN"
+  },
+  "audit": {
+    "vertex_count_before_after": "NOT RUN",
+    "shape_key_count_and_names_before_after": "NOT RUN",
+    "bone_count_and_hierarchy_before_after": "NOT RUN",
+    "object_and_material_counts": "NOT RUN",
+    "missing_textures": "NOT RUN",
+    "duplicate_object_names": "NOT RUN",
+    "non_manifold_and_loose_vertices": "NOT RUN",
+    "normals_uv_and_scales": "NOT RUN",
+    "eye_L_R_symmetry_and_eye_distance": "VISUAL_QA_REQUIRED",
+    "eyelid_eyeball_proximity_and_blink": "VISUAL_QA_REQUIRED",
+    "lip_seam_and_mouth_morphs": "VISUAL_QA_REQUIRED",
+    "ear_head_and_head_neck_seams": "VISUAL_QA_REQUIRED",
+    "facial_morph_mapping": "BLENDER_AUDIT_NOT_RUN"
+  },
+  "changes_to_model": {
+    "vertices": 0,
+    "shape_keys_removed": 0,
+    "skeleton_changed": false,
+    "uv_or_materials_changed": false,
+    "identity_redesign": false
+  },
+  "candidate_blend": "NOT GENERATED",
+  "candidate_fbx": "NOT EXPORTED",
+  "visual_checkpoints": "VISUAL_QA_REQUIRED",
+  "ue58_import": "NOT RUN",
+  "pie": "NOT RUN",
+  "notes": [
+    "The legacy Female B pipeline records 38012 vertices, 61 bones and 87 morphs as prior expectations; those figures were not independently read from the current FBX in this run.",
+    "A non-destructive Blender 5.2.x audit/candidate pipeline is included. It defaults to audit-only and will not export a face-polish candidate without explicit visually approved same-topology correction records."
+  ]
+}
