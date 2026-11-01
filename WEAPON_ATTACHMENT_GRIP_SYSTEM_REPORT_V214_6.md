@@ -58,6 +58,24 @@ Grip Alpha interpolates through Open, Contact, Grip and Release. Per-finger chan
 ## Visual checks
 Verify separate Jian/scabbard attachment; scabbard stays on hip during draw; blade clears and inserts before storage attach; switching waits for storage notify; right-hand Jian grip and staged finger closure; support-hand target on a two-hand test; debug axes/state/profile appear only in non-Shipping.
 
+## Full animation fit audit
+
+Repository-wide inventory and the active animation registry were reviewed from this candidate branch. This was a static source and metadata audit; no animation playback was available for visual judgment.
+
+- The active V202 registry describes 949 animation states: 666 KEEP, 220 POLISH, 49 REPLACE and 14 REMOVE. The V202 policy still requires UE5.8 visual review for the production clips. The 63 REPLACE/REMOVE states are not production approved.
+- The registry contains semantic clip names and contracts, but this branch contains no Unreal `.uasset`/ `.umap` animation assets and no exported Jian draw/sheath animation clips. The V214.5 Jian docs mark Blender output as not generated; the V204 blockout manifest also says its generator has not been run. Thus names such as `A_Female_Jian1H_Draw` are references/plans, not verified playable sequences.
+- The existing historical blockers include generic sword/2H weapon clips that need Chinese dao/jian/polearm replacements; western-coded siege mechanisms; modern wall-press, cinematic takedown and hands-up surrender poses; plus lute-to-pipa and generic salute-to-gongshou replacements. The V202 alias map supplies replacement names for some weapon states, but does not prove those target clips exist or are visually approved.
+- Jian notify order is coherent on paper: Draw contact (0.19) → hand attachment (0.27) → grip closed (0.32) → blade clear (0.66); Sheath tip alignment (0.28) → insertion (0.36) → storage attachment (0.80) → grip release (0.88). Existing V214.5 standard/fast clip contracts are preserved. These normalized times still need to be matched to actual motion frames; timing alone cannot prove the hand reaches the grip or the blade clears/inserts correctly.
+- Grip, hand IK, retarget scale, root-motion distance, foot sliding, clothing clearance and weapon/body intersections remain unverified visually. The new profile animation properties must be assigned real montage assets in UE; the JSON names are not automatically loaded into UDataAssets.
+
+### Remaining animation work
+
+1. Generate/import the Jian Draw, Sheath and fast variants from the V214.5 authoring package, or provide the authored source clips.
+2. Assign montage assets and notify events in UE5.8; bind the weapon profile DataAsset to Female B and confirm all requested sockets exist on the runtime skeleton.
+3. Review the motion frame-by-frame with sword and separate scabbard attached. Adjust hand contact, blade-mouth alignment, insertion and release times from the actual frames.
+4. Run the 949-state V202 visual checklist by production status, resolve the 63 REPLACE/REMOVE entries before production signoff, and record UE5.8 PIE results.
+5. Compile and run PIE/network checks in the installed UE5.8 project.
+
 ## Candidate download
 Use Code -> Download ZIP on the branch page:
 https://github.com/inratingpr-jpg/IronOath-Game/tree/feature/v214-6-weapon-grip-system
