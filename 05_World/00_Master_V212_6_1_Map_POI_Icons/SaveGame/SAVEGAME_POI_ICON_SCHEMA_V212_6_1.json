@@ -1,0 +1,19 @@
+{
+  "version": "V212.6.1",
+  "poi_knowledge_record": {
+    "poi_id": "string",
+    "state": "HIDDEN|DISCOVERED_MEMORY|CHARTED_PERSONAL|SHE_SHARED|DIRECT_SHARED_COPY",
+    "discovered_at_game_time": "optional",
+    "resource_identified": "bool for mines",
+    "danger_known": "bool for caves",
+    "chart_id": "physical map instance id if inked",
+    "source_player_id": "optional for direct shared copy"
+  },
+  "dynamic_marker_record": {
+    "marker_id": "uuid",
+    "kind": "campfire|home|she|coord_snapshot|manual_pin",
+    "world": "vec3",
+    "created_at": "game time",
+    "expires_with_actor": "optional actor id"
+  }
+}

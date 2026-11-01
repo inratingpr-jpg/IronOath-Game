@@ -1,0 +1,62 @@
+{
+  "version": "v141",
+  "system": "Female Camera Animation & Motion System",
+  "animationStateCount": 575,
+  "addsAnimationStates": false,
+  "modes": [
+    "first",
+    "third",
+    "orbit"
+  ],
+  "controls": {
+    "V": "cycle first/third/orbit",
+    "G": "swap shoulder",
+    "MMB": "recenter orbit",
+    "mouseWheel": "third/orbit distance"
+  },
+  "profiles": [
+    "default",
+    "sprint",
+    "crouch",
+    "combat",
+    "bowAim",
+    "traversal",
+    "swim",
+    "underwater",
+    "mount",
+    "vehicle",
+    "ragdoll",
+    "death",
+    "social"
+  ],
+  "features": {
+    "firstPersonHeadBob": "subtle locomotion phase driven",
+    "sprintFovKick": true,
+    "landingImpulse": true,
+    "hitImpulse": true,
+    "bowRecoil": true,
+    "thirdPersonCameraLag": true,
+    "orbitDetachedFromCharacterYaw": true,
+    "shoulderSwap": true,
+    "terrainCollision": true,
+    "caveCollision": true,
+    "deathAutoThirdPersonWithoutChangingUserMode": true,
+    "contextFovDistanceHeight": true,
+    "mountSpeedFov": true,
+    "underwaterProfile": true
+  },
+  "safety": {
+    "maxShake": 0.14,
+    "noGameplayAuthority": true,
+    "noDamageChanges": true,
+    "noSkeletonChanges": true,
+    "stableAnimationIds": "0-574"
+  },
+  "unrealTarget": {
+    "recommended": "PlayerCameraManager + SpringArmComponent + CameraComponent",
+    "cameraLag": "context profile driven",
+    "collision": "SpringArm probe + custom water/cave rules",
+    "shakes": "CameraShakeBase / impulses",
+    "firstPerson": "separate camera socket/rig after real Skeletal Mesh import"
+  }
+}

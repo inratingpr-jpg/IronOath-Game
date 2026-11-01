@@ -1,0 +1,64 @@
+{
+  "version": "v134",
+  "system": "procedural dual-foot placement + pelvis compensation",
+  "base": "v133",
+  "authoredAnimationStatesAdded": 0,
+  "totalAnimationStates": 394,
+  "bones": {
+    "leftFoot": "foot_l",
+    "rightFoot": "foot_r",
+    "pelvis": "pelvis",
+    "leftIKControl": "CTRL_FootIK_L",
+    "rightIKControl": "CTRL_FootIK_R"
+  },
+  "limits": {
+    "pelvisDownM": 0.18,
+    "pelvisUpM": 0.08,
+    "footDownM": 0.3,
+    "footUpM": 0.34,
+    "pitchDeg": 28,
+    "rollDeg": 22,
+    "bodyPitchDeg": 9,
+    "bodyRollDeg": 7,
+    "pelvisSpeedMps": 0.65,
+    "footSpeedMps": 0.95,
+    "angularSpeedDegS": 220,
+    "slopeFadeStartDeg": 38,
+    "slopeFadeEndDeg": 52
+  },
+  "sampling": {
+    "footHalfWidthM": 0.135,
+    "soleProbeHalfLengthM": 0.11,
+    "soleProbeHalfWidthM": 0.09,
+    "maxStrideProbeM": 0.22,
+    "stairsMinStepM": 0.1,
+    "stairsMaxStepM": 0.34,
+    "unevenFootDeltaM": 0.075,
+    "deadZoneM": 0.006
+  },
+  "modes": [
+    "flat",
+    "slope",
+    "stairs",
+    "rock"
+  ],
+  "enableRules": {
+    "grounded": true,
+    "dryLand": true,
+    "crouch": true,
+    "combat": true,
+    "sprintWeight": 0.62,
+    "combatWeight": 0.88,
+    "crouchWeight": 0.9,
+    "swim": false,
+    "airborne": false,
+    "traversal": false,
+    "interaction": false,
+    "ragdoll": false,
+    "knockdown": false,
+    "conditionFullBody": false
+  },
+  "network": "client-derived cosmetic IK; replicate movement/action, not per-foot transforms",
+  "skeletonTopologyChanged": false,
+  "productionNote": "Final trace offsets and foot-axis calibration require the real production Skeletal Mesh."
+}

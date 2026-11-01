@@ -1,0 +1,50 @@
+[
+  {
+    "id": "ridge_iron_cave_01_existing",
+    "x": 1000.0,
+    "y": -500.0,
+    "z": 786.06,
+    "slope_deg": 11.6,
+    "status": "existing_v100_prototype"
+  },
+  {
+    "id": "ridge_cave_target_02",
+    "x": 1250.0,
+    "y": 1440.0,
+    "z": 620.0,
+    "slope_deg": 18.12,
+    "nearest_road": "road_15",
+    "road_distance_m": 156.2,
+    "status": "reserved_for_v211"
+  },
+  {
+    "id": "ridge_cave_target_03",
+    "x": 950.0,
+    "y": -2160.0,
+    "z": 758.42,
+    "slope_deg": 20.11,
+    "nearest_road": "road_10",
+    "road_distance_m": 159.3,
+    "status": "reserved_for_v211"
+  },
+  {
+    "id": "ridge_cave_target_04",
+    "x": -850.0,
+    "y": 3000.0,
+    "z": 373.47,
+    "slope_deg": 18.04,
+    "nearest_road": "road_25",
+    "road_distance_m": 164.9,
+    "status": "reserved_for_v211"
+  },
+  {
+    "id": "ridge_cave_target_05",
+    "x": 650.0,
+    "y": -4200.0,
+    "z": 271.14,
+    "slope_deg": 18.08,
+    "nearest_road": "road_23",
+    "road_distance_m": 165.5,
+    "status": "reserved_for_v211"
+  }
+]

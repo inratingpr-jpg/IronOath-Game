@@ -1,0 +1,17 @@
+{
+  "entry_condition": "bIsSwimming",
+  "layer_alpha": "SwimmingLayerAlpha",
+  "state_machine": "SwimmingSM",
+  "states": {
+    "SurfaceIdle": "BS_FemaleB_Swim_Surface_V195 at Speed=0",
+    "SurfaceMove": "BS_FemaleB_Swim_Surface_V195 using SwimDirection + SwimSpeed",
+    "DiveTransition": "A_FemaleB_Swim_DiveEnter_V195",
+    "UnderwaterIdle": "BS_FemaleB_Swim_Underwater_V195 at Speed=0",
+    "UnderwaterMove": "BS_FemaleB_Swim_Underwater_V195 using SwimDirection + SwimSpeed",
+    "Ascending": "A_FemaleB_Swim_Ascend_V195",
+    "Descending": "A_FemaleB_Swim_Descend_V195",
+    "SurfaceExit": "A_FemaleB_Swim_SurfaceExit_V195 optional when leaving water onto shore"
+  },
+  "variables": ["bIsSwimming", "bIsUnderwater", "bIsSurfaceSwimming", "SwimState", "SwimSpeed", "SwimVerticalSpeed", "SwimDirection", "SwimPitch", "SwimHeadDepth", "SwimmingLayerAlpha"],
+  "note": "Scaffold clips validate runtime transitions; replace with polished Blender/mocap later without changing V195 component API."
+}

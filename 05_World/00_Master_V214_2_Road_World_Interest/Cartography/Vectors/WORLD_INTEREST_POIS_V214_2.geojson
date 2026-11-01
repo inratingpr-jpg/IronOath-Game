@@ -1,0 +1,561 @@
+{
+  "type": "FeatureCollection",
+  "name": "WORLD_INTEREST_POIS_V214_2",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "watchtower_01",
+        "type": "watchtower",
+        "biome": "jungle",
+        "reserve_radius_m": 55,
+        "road": "road_12",
+        "anchor_site": "fort_jungle_01",
+        "map_icon": "watchtower",
+        "npc_policy": "INHERIT_REGIONAL_SECURITY",
+        "status": "LOCATION_RESERVED_V214_2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5211.94,
+          1217.27,
+          73.11
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "watchtower_02",
+        "type": "watchtower",
+        "biome": "desert",
+        "reserve_radius_m": 55,
+        "road": "road_33",
+        "anchor_site": "fort_desert_01",
+        "map_icon": "watchtower",
+        "npc_policy": "INHERIT_REGIONAL_SECURITY",
+        "status": "LOCATION_RESERVED_V214_2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5885.34,
+          -4317.36,
+          78.55
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "watchtower_03",
+        "type": "watchtower",
+        "biome": "desert",
+        "reserve_radius_m": 55,
+        "road": "road_02",
+        "anchor_site": "fort_desert_02",
+        "map_icon": "watchtower",
+        "npc_policy": "INHERIT_REGIONAL_SECURITY",
+        "status": "LOCATION_RESERVED_V214_2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4817.36,
+          -3785.34,
+          29.77
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "watchtower_04",
+        "type": "watchtower",
+        "biome": "jungle",
+        "reserve_radius_m": 55,
+        "road": "road_09",
+        "anchor_site": "fort_jungle_02",
+        "map_icon": "watchtower",
+        "npc_policy": "INHERIT_REGIONAL_SECURITY",
+        "status": "LOCATION_RESERVED_V214_2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3972.75,
+          597.75,
+          61.77
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "watchtower_05",
+        "type": "watchtower",
+        "biome": "ridge",
+        "reserve_radius_m": 55,
+        "road": "road_11",
+        "anchor_site": "fort_ridge_01",
+        "map_icon": "watchtower",
+        "npc_policy": "INHERIT_REGIONAL_SECURITY",
+        "status": "LOCATION_RESERVED_V214_2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.75,
+          -3650.25,
+          1113.68
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "watchtower_06",
+        "type": "watchtower",
+        "biome": "ridge",
+        "reserve_radius_m": 55,
+        "road": "road_07",
+        "anchor_site": "fort_ridge_02",
+        "map_icon": "watchtower",
+        "npc_policy": "INHERIT_REGIONAL_SECURITY",
+        "status": "LOCATION_RESERVED_V214_2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          253.39,
+          -1332.34,
+          1245.51
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "watchtower_07",
+        "type": "watchtower",
+        "biome": "ridge",
+        "reserve_radius_m": 55,
+        "road": "road_07",
+        "anchor_site": "fort_ridge_03",
+        "map_icon": "watchtower",
+        "npc_policy": "INHERIT_REGIONAL_SECURITY",
+        "status": "LOCATION_RESERVED_V214_2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          155.0,
+          -2187.5,
+          1266.13
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "watchtower_08",
+        "type": "watchtower",
+        "biome": "snow",
+        "reserve_radius_m": 55,
+        "road": "road_22",
+        "anchor_site": "fort_snow_01",
+        "map_icon": "watchtower",
+        "npc_policy": "INHERIT_REGIONAL_SECURITY",
+        "status": "LOCATION_RESERVED_V214_2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1447.66,
+          1886.61,
+          893.22
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "watchtower_09",
+        "type": "watchtower",
+        "biome": "snow",
+        "reserve_radius_m": 55,
+        "road": "road_31",
+        "anchor_site": "fort_snow_02",
+        "map_icon": "watchtower",
+        "npc_policy": "INHERIT_REGIONAL_SECURITY",
+        "status": "LOCATION_RESERVED_V214_2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3693.39,
+          812.34,
+          466.34
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "watchtower_10",
+        "type": "watchtower",
+        "biome": "jungle",
+        "reserve_radius_m": 55,
+        "road": "road_32",
+        "anchor_site": "boss_jungle_palace_01",
+        "map_icon": "watchtower",
+        "npc_policy": "INHERIT_REGIONAL_SECURITY",
+        "status": "LOCATION_RESERVED_V214_2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5384.75,
+          44.75,
+          104.68
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "watchtower_11",
+        "type": "watchtower",
+        "biome": "desert",
+        "reserve_radius_m": 55,
+        "road": "road_01",
+        "anchor_site": "boss_desert_palace_01",
+        "map_icon": "watchtower",
+        "npc_policy": "INHERIT_REGIONAL_SECURITY",
+        "status": "LOCATION_RESERVED_V214_2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3554.75,
+          -1554.75,
+          114.83
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "watchtower_12",
+        "type": "watchtower",
+        "biome": "snow",
+        "reserve_radius_m": 55,
+        "road": "road_06",
+        "anchor_site": "boss_snow_fortress_01",
+        "map_icon": "watchtower",
+        "npc_policy": "INHERIT_REGIONAL_SECURITY",
+        "status": "LOCATION_RESERVED_V214_2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1401.07,
+          2443.2,
+          790.46
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "caravan_camp_01",
+        "type": "caravan_camp",
+        "biome": "jungle",
+        "reserve_radius_m": 70,
+        "road": "road_12",
+        "anchor_site": "",
+        "map_icon": "caravan_camp",
+        "npc_policy": "NEUTRAL_OR_TRADE_NPC",
+        "status": "LOCATION_RESERVED_V214_2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4709.0,
+          1271.0,
+          65.66
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "caravan_camp_02",
+        "type": "caravan_camp",
+        "biome": "jungle",
+        "reserve_radius_m": 70,
+        "road": "road_03",
+        "anchor_site": "",
+        "map_icon": "caravan_camp",
+        "npc_policy": "NEUTRAL_OR_TRADE_NPC",
+        "status": "LOCATION_RESERVED_V214_2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1459.0,
+          2340.0,
+          496.72
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "caravan_camp_03",
+        "type": "caravan_camp",
+        "biome": "desert",
+        "reserve_radius_m": 70,
+        "road": "road_01",
+        "anchor_site": "",
+        "map_icon": "caravan_camp",
+        "npc_policy": "NEUTRAL_OR_TRADE_NPC",
+        "status": "LOCATION_RESERVED_V214_2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2940.0,
+          -2120.0,
+          147.23
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "caravan_camp_04",
+        "type": "caravan_camp",
+        "biome": "desert",
+        "reserve_radius_m": 70,
+        "road": "road_13",
+        "anchor_site": "",
+        "map_icon": "caravan_camp",
+        "npc_policy": "NEUTRAL_OR_TRADE_NPC",
+        "status": "LOCATION_RESERVED_V214_2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6613.0,
+          -3860.0,
+          73.78
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "caravan_camp_05",
+        "type": "caravan_camp",
+        "biome": "desert",
+        "reserve_radius_m": 70,
+        "road": "road_14",
+        "anchor_site": "",
+        "map_icon": "caravan_camp",
+        "npc_policy": "NEUTRAL_OR_TRADE_NPC",
+        "status": "LOCATION_RESERVED_V214_2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2360.0,
+          774.0,
+          349.6
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "caravan_camp_06",
+        "type": "caravan_camp",
+        "biome": "snow",
+        "reserve_radius_m": 70,
+        "road": "road_26",
+        "anchor_site": "",
+        "map_icon": "caravan_camp",
+        "npc_policy": "NEUTRAL_OR_TRADE_NPC",
+        "status": "LOCATION_RESERVED_V214_2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1852.0,
+          1420.0,
+          723.65
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "caravan_camp_07",
+        "type": "caravan_camp",
+        "biome": "snow",
+        "reserve_radius_m": 70,
+        "road": "road_14",
+        "anchor_site": "",
+        "map_icon": "caravan_camp",
+        "npc_policy": "NEUTRAL_OR_TRADE_NPC",
+        "status": "LOCATION_RESERVED_V214_2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2268.0,
+          952.0,
+          414.57
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "caravan_camp_08",
+        "type": "caravan_camp",
+        "biome": "ridge",
+        "reserve_radius_m": 70,
+        "road": "road_30",
+        "anchor_site": "",
+        "map_icon": "caravan_camp",
+        "npc_policy": "NEUTRAL_OR_TRADE_NPC",
+        "status": "LOCATION_RESERVED_V214_2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.0,
+          -3303.0,
+          1157.9
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "bridge_crossing_01",
+        "type": "bridge_crossing",
+        "biome": "ridge",
+        "reserve_radius_m": 50,
+        "road": "road_15",
+        "anchor_site": "",
+        "map_icon": "bridge_crossing",
+        "npc_policy": "NONE_OR_CHECKPOINT",
+        "water_gap_m": 36.4,
+        "status": "CROSSING_CANDIDATE_V214_2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          278.42,
+          1678.14,
+          1352.2
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "bridge_crossing_02",
+        "type": "bridge_crossing",
+        "biome": "snow",
+        "reserve_radius_m": 50,
+        "road": "road_22",
+        "anchor_site": "",
+        "map_icon": "bridge_crossing",
+        "npc_policy": "NONE_OR_CHECKPOINT",
+        "water_gap_m": 41.1,
+        "status": "CROSSING_CANDIDATE_V214_2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1238.14,
+          2180.46,
+          875.29
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "bridge_crossing_03",
+        "type": "bridge_crossing",
+        "biome": "jungle",
+        "reserve_radius_m": 50,
+        "road": "road_05",
+        "anchor_site": "",
+        "map_icon": "bridge_crossing",
+        "npc_policy": "NONE_OR_CHECKPOINT",
+        "water_gap_m": 41.5,
+        "status": "CROSSING_CANDIDATE_V214_2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3450.91,
+          -2529.26,
+          122.77
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "bridge_crossing_04",
+        "type": "bridge_crossing",
+        "biome": "snow",
+        "reserve_radius_m": 50,
+        "road": "road_06",
+        "anchor_site": "",
+        "map_icon": "bridge_crossing",
+        "npc_policy": "NONE_OR_CHECKPOINT",
+        "water_gap_m": 54.7,
+        "status": "CROSSING_CANDIDATE_V214_2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1390.0,
+          2382.66,
+          788.42
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "bridge_crossing_05",
+        "type": "bridge_crossing",
+        "biome": "ridge",
+        "reserve_radius_m": 50,
+        "road": "road_21",
+        "anchor_site": "",
+        "map_icon": "bridge_crossing",
+        "npc_policy": "NONE_OR_CHECKPOINT",
+        "water_gap_m": 58.4,
+        "status": "CROSSING_CANDIDATE_V214_2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -528.49,
+          2186.86,
+          1061.97
+        ]
+      }
+    }
+  ]
+}

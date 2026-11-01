@@ -1,0 +1,13 @@
+parameter,value,unit
+CornerProbeSide,42,cm
+MinCornerAngleDegrees,35,deg
+MaxCornerAngleDegrees,120,deg
+CornerTurnSeconds,0.38,s
+OuterCornerArcCm,24,cm
+MinTransferDistanceCm,78,cm
+MaxTransferHorizontalCm,280,cm
+MaxTransferUpCm,125,cm
+MaxTransferDownCm,165,cm
+TransferBaseSeconds,0.46,s
+TransferArcHeightCm,42,cm
+TransferArcSamples,9,count

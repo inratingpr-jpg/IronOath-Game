@@ -1,0 +1,21 @@
+{
+  "build": "v152_FORGE_BUILDING_SOURCE_INTEGRATION_CLEAN",
+  "actualAnimationStateCount": 954,
+  "animationStateCountExpected": 954,
+  "animationPass": true,
+  "forgeSourcePresent": true,
+  "forgeBaseColorPresent": true,
+  "exactDuplicateGroupsExcludingIndexes": [],
+  "duplicateGroupCount": 0,
+  "sourceBuildV151": {
+    "sameByteForByte": 273,
+    "changedSamePath": [],
+    "missingBecauseVersionMetadataReplaced": [
+      "00_Project/CURRENT_BUILD_V151.json",
+      "00_Project/FILE_INDEX_V151.csv",
+      "00_Project/FOLDER_TREE_V151.txt",
+      "00_Project/PROJECT_STRUCTURE_MANIFEST_V151.json"
+    ]
+  },
+  "zipIntegrity": "PENDING_REPACK"
+}

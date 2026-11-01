@@ -1,0 +1,18 @@
+{
+  "FileVersion": 3,
+  "Version": 13,
+  "VersionName": "1.12.0",
+  "FriendlyName": "IronOath Animation Runtime",
+  "Description": "IronOath V193 runtime: V192 combat/hit reactions plus live knockdown, pose-snapshot ragdoll recovery, capsule realignment and 4-way get-up for UE5.8.",
+  "Category": "IronOath",
+  "CreatedBy": "IronOath",
+  "CanContainContent": false,
+  "EnabledByDefault": true,
+  "Modules": [
+    {
+      "Name": "IronOathAnimationRuntime",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+IRONOATH V198 STATIC QA
+STATUS: PASS (UE5.8 COMPILE/PIE STILL REQUIRED)
+
+Python syntax: PASS
+JSON parse: PASS
+C++ bracket/structure scan: PASS
+Required V198 symbols: PASS
+Traversal classification matrix: PASS
+Known escaped-newline regression scan: PASS
+Skeleton topology changed: NO
+
+Not executable outside Unreal:
+- UHT/UBT full compile
+- AnimMontage/AnimSequence creation
+- CharacterMovement network prediction feel
+- PIE/multiplayer visual verification

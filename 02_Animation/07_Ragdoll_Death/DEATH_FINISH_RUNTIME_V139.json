@@ -1,0 +1,75 @@
+{
+  "version": "v139",
+  "base": "v138",
+  "system": "death-finish-variant-runtime",
+  "stateRange": [
+    537,
+    574
+  ],
+  "stateCount": 38,
+  "totalAnimationStates": 575,
+  "causes": [
+    "combat",
+    "finish",
+    "fall",
+    "drowning",
+    "mounted",
+    "vehicle"
+  ],
+  "directions": [
+    "front",
+    "back",
+    "left",
+    "right"
+  ],
+  "fallThresholds": {
+    "lowMaxHeightM": 3.0,
+    "mediumMaxHeightM": 7.0,
+    "highMaxHeightM": 13.0,
+    "extremeAboveHeightM": 13.0
+  },
+  "impactSpeedThresholdsMps": {
+    "lowMax": 8.0,
+    "mediumMax": 14.0,
+    "highMax": 22.0,
+    "extremeAbove": 22.0
+  },
+  "ragdoll": {
+    "enabledFor": [
+      "combat",
+      "finish",
+      "fall",
+      "mounted",
+      "vehicle"
+    ],
+    "drowningUsesWaterPhysicsContract": true,
+    "noRecoveryWhileDead": true,
+    "transitionOwnedByDeathRuntime": true
+  },
+  "weaponSpecificProfiles": [
+    "oneHand",
+    "swordShield",
+    "twoHand",
+    "spear",
+    "bow"
+  ],
+  "network": {
+    "serverAuthoritativeChoice": true,
+    "replicate": [
+      "cause",
+      "direction",
+      "variant",
+      "startServerTime",
+      "ragdollBlendAt",
+      "detachMountAtRagdoll"
+    ],
+    "clientDerived": [
+      "facialPainWeight",
+      "secondaryClothHairResponse"
+    ],
+    "damageAuthority": "gameplay combat/health system; animation runtime does not deal damage"
+  },
+  "skeletonTopologyChanged": false,
+  "requiresProductionSkeletalMeshForFinalClips": true,
+  "productionNote": "Animation contracts only. Final montages, physical ragdoll impulses, drowning buoyancy and mount/vehicle detach must be validated in Unreal with the production Skeletal Mesh and Physics Asset."
+}

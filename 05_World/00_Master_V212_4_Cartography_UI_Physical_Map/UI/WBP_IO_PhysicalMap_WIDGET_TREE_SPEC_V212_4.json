@@ -1,0 +1,71 @@
+{
+  "version": "V212.4",
+  "widget": "WBP_IO_PhysicalMap",
+  "surface": "render_to_texture_on_3d_map_mesh",
+  "not_fullscreen_menu": true,
+  "widget_tree": [
+    {
+      "name": "MapCanvas",
+      "type": "CanvasPanel",
+      "size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "name": "BaseGeography",
+      "type": "VectorLayerRenderer",
+      "data": [
+        "V212.2 roads",
+        "V212.2 rivers",
+        "V212 water",
+        "V212.1 contours"
+      ]
+    },
+    {
+      "name": "InkLayer",
+      "type": "PersistentCartographyLayer",
+      "visibility": "physical map data"
+    },
+    {
+      "name": "MemoryLayer",
+      "type": "OwnerOnlyKnowledgeLayer",
+      "visibility": "TRAVERSED/SURVEYED ghost detail"
+    },
+    {
+      "name": "KnownPOILayer",
+      "type": "IconLayer",
+      "rules": "V212.3 POI visibility"
+    },
+    {
+      "name": "PersonalAnnotationLayer",
+      "type": "IconAndNoteLayer",
+      "max_markers": 64
+    },
+    {
+      "name": "FocusReticle",
+      "type": "SubtleInspectReticle",
+      "default_visible": false
+    },
+    {
+      "name": "Legend",
+      "type": "ContextLegend",
+      "default_visible": false,
+      "toggle": "L"
+    },
+    {
+      "name": "NoGPS",
+      "type": "Policy",
+      "rule": "Never render automatic exact player position arrow"
+    }
+  ],
+  "input": {
+    "M": "toggle map",
+    "RMB_hold": "inspect closer",
+    "MouseWheel": "inspect magnification only",
+    "L": "legend",
+    "Shift+LMB": "annotation hook",
+    "Esc": "fold/close"
+  },
+  "map_transform": "world XY maps directly to chart UV; paper itself is not panned beyond its physical bounds"
+}

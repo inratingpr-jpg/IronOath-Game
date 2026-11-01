@@ -1,0 +1,28 @@
+{
+  "priority": [
+    "Death/Ragdoll",
+    "Ragdoll Recovery",
+    "Ledge V200",
+    "Traversal",
+    "Agility",
+    "Ladder",
+    "Swimming",
+    "Fall/Landing",
+    "Ground"
+  ],
+  "V199_reused": "BS_FemaleB_LedgeShimmy_V199 for Hang/Shimmy",
+  "slot_transfer": "FullBodyLedgeTransfer",
+  "state_flags": [
+    "bLedgeCornerTurnActive",
+    "bLedgeTransferActive",
+    "LedgeCornerDirectionSign",
+    "bLedgeCornerOuter",
+    "LedgeTransferInput",
+    "LedgeTransferTargetCS"
+  ],
+  "ik_rule": "Ledge IK fades to zero during Transferring; returns on catch; corner keeps ledge IK available",
+  "warp_targets": [
+    "LedgeCornerEnd",
+    "LedgeTransferEnd"
+  ]
+}

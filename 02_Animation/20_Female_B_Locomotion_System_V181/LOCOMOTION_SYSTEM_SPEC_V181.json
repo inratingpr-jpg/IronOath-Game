@@ -1,0 +1,63 @@
+{
+  "version": "v181",
+  "engine": "Unreal Engine 5.8",
+  "base": "Female B Real Locomotion V180 / 15 core UAnimSequence assets",
+  "targetMesh": "/Game/IronOath/Characters/Female/SKM_IronOath_Female_B",
+  "animationRoot": "/Game/IronOath/Characters/Female/Animations",
+  "coreSequenceRoot": "/Game/IronOath/Characters/Female/Animations/RealCore",
+  "generatedAssets": {
+    "groundBlendSpace": "/Game/IronOath/Characters/Female/Animations/Locomotion/BS_FemaleB_Grounded",
+    "crouchBlendSpace": "/Game/IronOath/Characters/Female/Animations/Locomotion/BS_FemaleB_Crouch",
+    "animBlueprint": "/Game/IronOath/Characters/Female/Animations/ABP_FemaleB"
+  },
+  "movementModel": {
+    "rootMotion": false,
+    "movementDriver": "CharacterMovement",
+    "groundSpeed": {
+      "idle": 0,
+      "walk": 170,
+      "run": 380,
+      "sprint": 600
+    },
+    "directionDegrees": {
+      "forward": 0,
+      "right": 90,
+      "back": 180,
+      "left": -90
+    },
+    "turnInPlaceThresholdDegrees": 55,
+    "hardLandingVerticalVelocityCmS": -900
+  },
+  "animVariables": [
+    "Speed",
+    "Direction",
+    "VerticalSpeed",
+    "Acceleration",
+    "YawDelta",
+    "bIsInAir",
+    "bIsCrouching",
+    "bIsSprinting",
+    "bShouldMove",
+    "bJustLanded",
+    "bHardLand",
+    "bTurnLeft90",
+    "bTurnRight90"
+  ],
+  "stateMachine": [
+    "Grounded",
+    "Sprint",
+    "Crouch",
+    "JumpStart",
+    "FallLoop",
+    "LandSoft",
+    "LandHard",
+    "TurnLeft90",
+    "TurnRight90"
+  ],
+  "status": {
+    "blendSpaces": "generated automatically in UE5.8 by Python",
+    "animBlueprintShell": "generated automatically in UE5.8 by Python",
+    "runtimeVariables": "automatic when optional IronOathAnimationRuntime plugin is installed and AnimBP inherits UIronOathFemaleBAnimInstance",
+    "stateMachineGraph": "contract supplied; validate after wiring in the AnimGraph. Graph authoring is intentionally not forced when Editor graph scripting capabilities differ between UE5.8 builds."
+  }
+}

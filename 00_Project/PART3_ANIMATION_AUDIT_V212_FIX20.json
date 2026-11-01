@@ -1,0 +1,15 @@
+{
+  "status": "STATIC_QA_PASS_AWAITING_UE58_COMPILE_PIE",
+  "fix": 20,
+  "version": "V199-ANIMATION",
+  "added_component": "UIronOathLedgeComponent",
+  "animation_assets_scripted": 10,
+  "skeleton_changed": false,
+  "ue_editor_compile": true,
+  "requires_pie": true,
+  "requires_multiplayer_test": true,
+  "python_syntax": "PASS",
+  "json": "PASS",
+  "cpp_structure": "PASS",
+  "zip_integrity": "PASS"
+}

@@ -1,0 +1,23 @@
+﻿module,status,note
+V180 RealCore locomotion,POLISH,"Procedural/generated core clips; verify gait, clothing clearance, foot plants and replace visibly synthetic motion."
+V181 Locomotion AnimBP,KEEP,Architecture approved; compile/PIE required.
+V182 Foot IK,KEEP,"Architecture approved; verify slopes, stairs and Physics/Control Rig axes."
+V183 Anti-slide,KEEP,Architecture approved; calibrate foot-plant curves in PIE.
+V184 Start/Stop/Pivot,POLISH,Transition scaffold clips need visual timing/weight polish.
+V185 8-way locomotion,POLISH,Keep directional system; backward/side speed should remain less athletic than forward sprint.
+V186 Aim/Look,POLISH,Keep system; cap torso twist for robes/armor and period weapon posture.
+V187 Hand IK,KEEP,Architecture approved; verify Grip_L/Grip_R sockets per period item.
+V188 Finger Grip,POLISH,Calibrate 30 finger bones and period item grip thickness.
+V189 Combat/Tools,REPLACE,"System architecture is useful, but combat clips are scaffold and must be re-authored for dao/jian/spear/tools."
+V190 Weapon Trace/Combo,KEEP,Gameplay architecture approved; no animation-era issue.
+V191 Damage/Block/Parry,KEEP,Gameplay architecture approved; shield/weapon visuals still follow V202 policy.
+V192 Hit reactions,POLISH,Technical reactions approved; remove overly cinematic poses during PIE review.
+V193 Ragdoll/Get-Up,POLISH,Technical system approved; get-up clips require clothing/physics polish.
+V194/V201 Fall damage,KEEP,Large cliff falls lethal; fall-recovery roll is automatic mitigation only.
+V195 Swimming,POLISH,System approved; scaffold swim clips need natural survival pace and clothing drag review.
+V196 Ladder,POLISH,Approved as practical climbing; hand/foot rung contact and clothing clearance require visual QA.
+V197 Traversal,POLISH,Historical mode permits cautious step-over/mantle only; no modern parkour.
+V198 Agility,REMOVE,Slide/DiveRoll/SprintVault APIs remain legacy only and are disabled by historical mode.
+V199 Ledge Hang,POLISH,Approved only as risky stamina-driven climbing; no guaranteed grip.
+V200 Ledge Transfer,POLISH,Approved only with V201 range/risk limits; missed catch must fall.
+V201 Historical Pass,KEEP,Historical survival policy approved as current movement baseline.

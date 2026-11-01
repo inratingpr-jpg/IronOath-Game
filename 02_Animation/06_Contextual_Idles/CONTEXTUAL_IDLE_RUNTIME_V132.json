@@ -1,0 +1,140 @@
+{
+  "version": "v132",
+  "system": "female contextual/environmental idle runtime",
+  "base": "v131 injury/condition + v130 interaction + v129 traversal",
+  "stateRange": [
+    293,
+    338
+  ],
+  "stateCount": 46,
+  "inputs": {
+    "automatic": [
+      "biome",
+      "weatherType",
+      "weatherStrength",
+      "hairWindStrength",
+      "bodyClothWetness",
+      "bodySkinWetness",
+      "snowLoad"
+    ],
+    "optionalGameplay": [
+      "coldExposure",
+      "heatExposure",
+      "windExposure",
+      "rainExposure",
+      "wetness",
+      "snowLoad",
+      "dustExposure",
+      "sheltered",
+      "nearFire"
+    ]
+  },
+  "thresholds": {
+    "mild": 0.35,
+    "strong": 0.65,
+    "wetMild": 0.28,
+    "wetHeavy": 0.68,
+    "snowBrush": 0.14,
+    "eventCooldownSeconds": [
+      5.5,
+      12.5
+    ],
+    "calmCooldownSeconds": [
+      7.0,
+      14.0
+    ]
+  },
+  "layers": {
+    "environmentLoops": [
+      "coldIdleMild",
+      "coldIdleSevere",
+      "heatIdleMild",
+      "heatIdleSevere",
+      "windBraceMild",
+      "windBraceStrong",
+      "wetIdleMild",
+      "wetIdleHeavy"
+    ],
+    "environmentOneShots": [
+      "coldShiverBurst",
+      "rubArmsCold",
+      "warmHandsBreath",
+      "stompFeetCold",
+      "snowBrushShoulders",
+      "wipeBrowHeat",
+      "fanFaceHeat",
+      "shadeEyesSun",
+      "dustBrushHeat",
+      "windHairProtect",
+      "rainShieldFace"
+    ],
+    "groomOneShots": [
+      "shakeWaterHands",
+      "wipeFaceWater",
+      "wringSleeveLeft",
+      "wringSleeveRight",
+      "clothingAdjustTop",
+      "clothingAdjustWaist",
+      "clothingAdjustBoot",
+      "hairSweepLeft",
+      "hairSweepRight",
+      "hairRetie",
+      "hairCheck"
+    ],
+    "calmOneShots": [
+      "idleWeightShiftAltA",
+      "idleWeightShiftAltB",
+      "idleLookNear",
+      "idleLookFar",
+      "idleScanHorizon",
+      "idleStretchShoulders",
+      "idleStretchBack",
+      "idleCrackNeck",
+      "idleCrossArms",
+      "idleRelaxArms"
+    ],
+    "weaponOneShots": [
+      "weaponInspect1H",
+      "weaponInspect2H",
+      "weaponInspectSpear",
+      "weaponInspectBow",
+      "weaponCheckShield",
+      "weaponWipeBlade"
+    ]
+  },
+  "priority": [
+    "death/ragdoll/knockdown",
+    "traversal",
+    "interaction",
+    "condition-full-body",
+    "active-combat-action",
+    "condition-mobility/additive",
+    "contextual-environment-loop",
+    "contextual-one-shot",
+    "base-idle"
+  ],
+  "eligibility": [
+    "female",
+    "grounded",
+    "dry movement mode",
+    "speed < 0.18 m/s",
+    "not traversal",
+    "not interaction",
+    "not condition full-body",
+    "combat mode disabled",
+    "not dead/ragdoll/knockdown",
+    "health > 0.40",
+    "stamina > 0.20"
+  ],
+  "network": {
+    "deriveEnvironmentLocallyFromReplicatedWeatherBiome": true,
+    "replicateOnlyGameplayTriggeredContextEvents": true,
+    "doNotReplicatePerFrame": [
+      "loop blend",
+      "idle timer",
+      "random cosmetic selection"
+    ]
+  },
+  "skeletonTopologyChanged": false,
+  "productionNote": "State/runtime contract only. Final production Animation Sequences/Montages require the finished female Skeletal Mesh."
+}

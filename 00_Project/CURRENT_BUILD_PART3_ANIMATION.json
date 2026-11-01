@@ -1,0 +1,19 @@
+{
+  "project": "IronOath_v212_PART_3_ANIMATION_UE5",
+  "current_version": "V202-FINAL-ANIMATION-QA",
+  "runtime": "1.21.0",
+  "base": "V201_HISTORICAL_CHINA",
+  "ue": "5.8",
+  "setting": "China XII century survival",
+  "active_registry": "02_Animation/00_Master/CHARACTER_ANIMATION_RUNTIME_V202_PRODUCTION.json",
+  "active_plugin": "06_Tools/Unreal_5_8/Female_B_FinalQA_V202/PluginSource",
+  "status": "STATIC_PRODUCTION_QA_PASS_AWAITING_UE58_COMPILE_PIE",
+  "counts": {
+    "KEEP": 666,
+    "POLISH": 220,
+    "REPLACE": 49,
+    "REMOVE": 14
+  },
+  "productionBlocked": 63,
+  "finalizationRule": "PART 3 can be called Production Final only after UE5.8 compile + PIE blocker matrix passes."
+}

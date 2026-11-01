@@ -1,0 +1,18 @@
+{
+  "version": "V192",
+  "authority": "server chooses reaction and starts ragdoll",
+  "replicated_state": [
+    "CurrentReaction",
+    "CurrentDirection",
+    "ReactionSerial",
+    "bInRagdoll"
+  ],
+  "rpc": [
+    "MulticastPlayReaction Reliable",
+    "MulticastStartRagdoll Reliable",
+    "MulticastStopRagdoll Reliable",
+    "MulticastPartialPhysicsHit Unreliable"
+  ],
+  "physics_note": "per-body ragdoll transforms are not treated as authoritative gameplay state by V192; server decides death/ragdoll state while each client simulates the visual pose locally",
+  "damage_authority": "V191 remains authoritative; V192 never applies health damage"
+}

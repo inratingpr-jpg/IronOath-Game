@@ -1,0 +1,29 @@
+{
+  "version": "V212.8",
+  "status": "PASS",
+  "fish_species_count": 17,
+  "aquatic_support_species_count": 5,
+  "fish_habitat_count": 8,
+  "river_segments_classified": 39,
+  "water_bodies_classified": 10,
+  "oasis_large_fish_natural_default": false,
+  "oasis_stockable_future": true,
+  "desert_wadi_count": 3,
+  "terrain_modified_cells": 172776,
+  "terrain_max_abs_delta_m": 3.919,
+  "terrain_p95_abs_delta_m": 1.281,
+  "road_buffer_m": 90,
+  "mine_cave_buffer_m": 140,
+  "permanent_water_xy_preserved": true,
+  "oasis_water_preserved": true,
+  "seasonal_wadis_are_not_permanent_water": true,
+  "random_noise_added": false,
+  "live_fish_radar": false,
+  "fish_3d_assets_included": false,
+  "notes": [
+    "V212.8 adds actual desert terrain relief around the oasis: shore terrace, three ephemeral wadis and deterministic low dune belts.",
+    "Fish species/habitat/fishing logic is data-driven; actual 3D fish models, rigs and swim animations remain future asset work."
+  ],
+  "dune_design": "LOCALIZED_CURVED_DETERMINISTIC_CLUSTERS",
+  "visual_artifact_review": "PASS_AFTER_REMOVING_PARALLEL_COMB_PATTERN"
+}

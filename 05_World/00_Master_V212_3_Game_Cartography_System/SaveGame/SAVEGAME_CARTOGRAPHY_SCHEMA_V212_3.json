@@ -1,0 +1,48 @@
+{
+  "version": "V212.3",
+  "savegame_class": "UIronOathCartographySaveGame",
+  "per_player": true,
+  "fields": {
+    "traversed_cells_bitset": {
+      "bits": 9216,
+      "bytes": 1152
+    },
+    "surveyed_cells_bitset": {
+      "bits": 9216,
+      "bytes": 1152
+    },
+    "charted_cells_bitset": {
+      "bits": 9216,
+      "bytes": 1152
+    },
+    "shared_cells_bitset": {
+      "bits": 9216,
+      "bytes": 1152
+    },
+    "known_poi_ids": {
+      "type": "set<string>",
+      "expected_small": true
+    },
+    "personal_markers": {
+      "type": "array",
+      "max": 64,
+      "fields": [
+        "marker_id",
+        "type",
+        "x_m",
+        "y_m",
+        "note",
+        "created_server_time"
+      ]
+    },
+    "last_confirmed_landmark": {
+      "type": "optional",
+      "fields": [
+        "poi_id",
+        "confirmed_at_server_time"
+      ]
+    }
+  },
+  "estimated_core_bitset_bytes": 4608,
+  "authority": "server validates discovery/share/pin writes; client renders local UI cache"
+}

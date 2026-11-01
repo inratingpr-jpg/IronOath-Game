@@ -1,0 +1,19 @@
+{
+  "version": "V192",
+  "checks": [
+    "IronOathHitReactionComponent class loads after plugin compile",
+    "Female B has Physics Asset before ragdoll test",
+    "FullBodyReaction slot exists in ABP",
+    "light front/back/left/right reactions play",
+    "heavy directional reactions play",
+    "GuardBroken and PoiseBroken use full-body reactions",
+    "Parried reaction is applied to attacker, not defender",
+    "knockback executes only on server",
+    "death montage transitions to ragdoll after configured delay",
+    "capsule collision disables while character is ragdolled",
+    "no duplicate reaction from one V190 swing",
+    "animals/NPCs without Female B skeleton override montage maps",
+    "partial physics remains disabled until Physics Asset is tuned",
+    "2-player PIE: both peers see reaction and death ragdoll state"
+  ]
+}

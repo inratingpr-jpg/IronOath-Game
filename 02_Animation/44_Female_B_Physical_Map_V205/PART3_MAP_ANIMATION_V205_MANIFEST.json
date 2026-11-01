@@ -1,0 +1,13 @@
+{
+  "version": "PART3_V205_FEMALE_B_PHYSICAL_MAP",
+  "previous": "PART3_V204_JIAN1H_ANIMATION_BLOCKOUT",
+  "folder": "02_Animation/44_Female_B_Physical_Map_V205",
+  "character": "Female B v212.1P Production Ready",
+  "part4": "V212.5 physical map character integration",
+  "clips": 7,
+  "preview_frames": 227,
+  "fps": 30,
+  "annotation_hand": "left",
+  "right_hand_role": "primary map anchor",
+  "status": "BLOCKOUT_GENERATOR_READY; BLENDER_VISUAL_QA_REQUIRED; UE5 UASSETS NOT GENERATED"
+}

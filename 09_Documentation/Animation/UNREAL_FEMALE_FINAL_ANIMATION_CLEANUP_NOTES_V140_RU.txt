@@ -1,0 +1,18 @@
+IronOath v140 — Final Animation State Cleanup
+
+Цель: привести 575 накопленных состояний к единой ownership/priority/slot модели, не ломая стабильные state IDs.
+
+Исправлено:
+1. Death/finish имеет терминальный приоритет над mount/vehicle до перехода в физический ragdoll.
+2. Condition locomotion (хромота/истощение/low health) больше не может заменить mount/vehicle state.
+3. Condition/context mobility не заменяет committed one-shot/full-body state.
+4. Natural Motion = 0 во время death/physical ragdoll.
+5. Root Motion registry теперь вычисляется по rootMotion=true; удалена устаревшая ссылка context-interaction.
+6. Все 575 ID сохранены без перенумерации для сетевой/SaveGame совместимости.
+
+Ничего не удалялось только ради уменьшения числа states. Legacy states помечены как fallback, но сохраняют ID.
+
+UE рекомендуемые Slot ownership:
+Base_Locomotion; UpperBody_Combat; FullBody_Combat; FullBody_Traversal; FullBody_Interaction; UpperBody_Interaction; FullBody_Condition; UpperBody_Condition; Base_Condition; UpperBody_Context; UpperBody_CombatPolish; FullBody_RagdollRecovery; Base_Swim; FullBody_SwimTransition; UpperBody_Social; FullBody_SocialSync; FullBody_MountVehicle; UpperBody_MountedCombat; FullBody_Death.
+
+Важно: это контракт/runtime QA. Настоящие Animation Sequence/Montage, Retarget, Slot Graph и multiplayer PIE проверяются только после импорта production Skeletal Mesh в Unreal.

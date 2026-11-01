@@ -1,0 +1,792 @@
+{
+  "version": "V211_9",
+  "world_bounds_m": {
+    "x": [
+      -8000.0,
+      8000.0
+    ],
+    "y": [
+      -4500.0,
+      4500.0
+    ]
+  },
+  "mask_resolution": [
+    4096,
+    2304
+  ],
+  "visibility_semantics": "255=keep landscape, 0=cut/opening",
+  "vegetation_semantics": "255=exclude/remove vegetation, 0=unchanged",
+  "coordinate_mapping": "image top = +Y, image right = +X",
+  "cuts": [
+    {
+      "mine_id": "jungle_copper_mine_01",
+      "biome": "jungle",
+      "ore": "copper",
+      "center_world_m": [
+        -1990.4,
+        2680.9,
+        567.97
+      ],
+      "inward_yaw_deg": -38.9,
+      "cut_length_m": 19.97,
+      "cut_width_m": 8.0,
+      "center_offset_inward_m": 4.98,
+      "polygon_xy_world_m": [
+        [
+          -1996.803,
+          2680.927
+        ],
+        [
+          -1981.262,
+          2668.386
+        ],
+        [
+          -1976.238,
+          2674.612
+        ],
+        [
+          -1991.779,
+          2687.153
+        ]
+      ],
+      "vegetation_clear_radius_m": 24.0,
+      "approach_clear_length_m": 34.0,
+      "approach_clear_width_m": 16.0
+    },
+    {
+      "mine_id": "jungle_copper_mine_02",
+      "biome": "jungle",
+      "ore": "copper",
+      "center_world_m": [
+        -3177.0,
+        -3236.2,
+        253.05
+      ],
+      "inward_yaw_deg": -172.3,
+      "cut_length_m": 20.43,
+      "cut_width_m": 8.0,
+      "center_offset_inward_m": 5.21,
+      "polygon_xy_world_m": [
+        [
+          -3172.581,
+          -3231.566
+        ],
+        [
+          -3192.827,
+          -3234.303
+        ],
+        [
+          -3191.755,
+          -3242.231
+        ],
+        [
+          -3171.509,
+          -3239.494
+        ]
+      ],
+      "vegetation_clear_radius_m": 24.0,
+      "approach_clear_length_m": 34.0,
+      "approach_clear_width_m": 16.0
+    },
+    {
+      "mine_id": "jungle_copper_mine_03",
+      "biome": "jungle",
+      "ore": "copper",
+      "center_world_m": [
+        -6698.6,
+        1321.3,
+        356.98
+      ],
+      "inward_yaw_deg": -92.4,
+      "cut_length_m": 22.2,
+      "cut_width_m": 8.0,
+      "center_offset_inward_m": 6.1,
+      "polygon_xy_world_m": [
+        [
+          -6702.387,
+          1326.463
+        ],
+        [
+          -6703.317,
+          1304.283
+        ],
+        [
+          -6695.324,
+          1303.948
+        ],
+        [
+          -6694.394,
+          1326.128
+        ]
+      ],
+      "vegetation_clear_radius_m": 24.0,
+      "approach_clear_length_m": 34.0,
+      "approach_clear_width_m": 16.0
+    },
+    {
+      "mine_id": "jungle_copper_mine_04",
+      "biome": "jungle",
+      "ore": "copper",
+      "center_world_m": [
+        -880.4,
+        -3810.6,
+        373.15
+      ],
+      "inward_yaw_deg": 88.1,
+      "cut_length_m": 21.88,
+      "cut_width_m": 8.0,
+      "center_offset_inward_m": 5.94,
+      "polygon_xy_world_m": [
+        [
+          -876.568,
+          -3815.73
+        ],
+        [
+          -875.843,
+          -3793.862
+        ],
+        [
+          -883.838,
+          -3793.597
+        ],
+        [
+          -884.564,
+          -3815.465
+        ]
+      ],
+      "vegetation_clear_radius_m": 24.0,
+      "approach_clear_length_m": 34.0,
+      "approach_clear_width_m": 16.0
+    },
+    {
+      "mine_id": "jungle_copper_mine_05",
+      "biome": "jungle",
+      "ore": "copper",
+      "center_world_m": [
+        -1492.8,
+        248.9,
+        206.23
+      ],
+      "inward_yaw_deg": -31.3,
+      "cut_length_m": 19.57,
+      "cut_width_m": 8.0,
+      "center_offset_inward_m": 4.79,
+      "polygon_xy_world_m": [
+        [
+          -1499.15,
+          248.08
+        ],
+        [
+          -1482.429,
+          237.913
+        ],
+        [
+          -1478.272,
+          244.748
+        ],
+        [
+          -1494.994,
+          254.915
+        ]
+      ],
+      "vegetation_clear_radius_m": 24.0,
+      "approach_clear_length_m": 34.0,
+      "approach_clear_width_m": 16.0
+    },
+    {
+      "mine_id": "jungle_copper_mine_06",
+      "biome": "jungle",
+      "ore": "copper",
+      "center_world_m": [
+        -3980.9,
+        3427.7,
+        337.73
+      ],
+      "inward_yaw_deg": 0.6,
+      "cut_length_m": 22.36,
+      "cut_width_m": 8.0,
+      "center_offset_inward_m": 6.18,
+      "polygon_xy_world_m": [
+        [
+          -3985.858,
+          3423.648
+        ],
+        [
+          -3963.499,
+          3423.882
+        ],
+        [
+          -3963.583,
+          3431.882
+        ],
+        [
+          -3985.942,
+          3431.647
+        ]
+      ],
+      "vegetation_clear_radius_m": 24.0,
+      "approach_clear_length_m": 34.0,
+      "approach_clear_width_m": 16.0
+    },
+    {
+      "mine_id": "jungle_tin_mine_01",
+      "biome": "jungle",
+      "ore": "tin",
+      "center_world_m": [
+        -4593.3,
+        593.6,
+        112.03
+      ],
+      "inward_yaw_deg": 0.7,
+      "cut_length_m": 21.06,
+      "cut_width_m": 8.0,
+      "center_offset_inward_m": 5.53,
+      "polygon_xy_world_m": [
+        [
+          -4598.251,
+          589.539
+        ],
+        [
+          -4577.192,
+          589.797
+        ],
+        [
+          -4577.29,
+          597.796
+        ],
+        [
+          -4598.348,
+          597.539
+        ]
+      ],
+      "vegetation_clear_radius_m": 24.0,
+      "approach_clear_length_m": 34.0,
+      "approach_clear_width_m": 16.0
+    },
+    {
+      "mine_id": "jungle_tin_mine_02",
+      "biome": "jungle",
+      "ore": "tin",
+      "center_world_m": [
+        -842.1,
+        -1819.1,
+        296.62
+      ],
+      "inward_yaw_deg": 14.2,
+      "cut_length_m": 21.75,
+      "cut_width_m": 8.0,
+      "center_offset_inward_m": 5.88,
+      "polygon_xy_world_m": [
+        [
+          -845.966,
+          -1824.204
+        ],
+        [
+          -824.881,
+          -1818.869
+        ],
+        [
+          -826.843,
+          -1811.113
+        ],
+        [
+          -847.928,
+          -1816.449
+        ]
+      ],
+      "vegetation_clear_radius_m": 24.0,
+      "approach_clear_length_m": 34.0,
+      "approach_clear_width_m": 16.0
+    },
+    {
+      "mine_id": "jungle_tin_mine_03",
+      "biome": "jungle",
+      "ore": "tin",
+      "center_world_m": [
+        -4555.0,
+        -2853.2,
+        368.62
+      ],
+      "inward_yaw_deg": -17.2,
+      "cut_length_m": 22.23,
+      "cut_width_m": 8.0,
+      "center_offset_inward_m": 6.12,
+      "polygon_xy_world_m": [
+        [
+          -4560.959,
+          -2855.543
+        ],
+        [
+          -4539.723,
+          -2862.116
+        ],
+        [
+          -4537.358,
+          -2854.474
+        ],
+        [
+          -4558.594,
+          -2847.9
+        ]
+      ],
+      "vegetation_clear_radius_m": 24.0,
+      "approach_clear_length_m": 34.0,
+      "approach_clear_width_m": 16.0
+    },
+    {
+      "mine_id": "jungle_tin_mine_04",
+      "biome": "jungle",
+      "ore": "tin",
+      "center_world_m": [
+        -2756.0,
+        3695.7,
+        428.5
+      ],
+      "inward_yaw_deg": -61.1,
+      "cut_length_m": 19.06,
+      "cut_width_m": 8.0,
+      "center_offset_inward_m": 4.53,
+      "polygon_xy_world_m": [
+        [
+          -2761.918,
+          3698.144
+        ],
+        [
+          -2752.707,
+          3681.458
+        ],
+        [
+          -2745.703,
+          3685.324
+        ],
+        [
+          -2754.915,
+          3702.01
+        ]
+      ],
+      "vegetation_clear_radius_m": 24.0,
+      "approach_clear_length_m": 34.0,
+      "approach_clear_width_m": 16.0
+    },
+    {
+      "mine_id": "ridge_iron_mine_01",
+      "biome": "ridge",
+      "ore": "iron",
+      "center_world_m": [
+        1014.4,
+        -1129.8,
+        811.35
+      ],
+      "inward_yaw_deg": 75.5,
+      "cut_length_m": 22.14,
+      "cut_width_m": 8.0,
+      "center_offset_inward_m": 6.07,
+      "polygon_xy_world_m": [
+        [
+          1017.021,
+          -1135.642
+        ],
+        [
+          1022.564,
+          -1114.207
+        ],
+        [
+          1014.819,
+          -1112.204
+        ],
+        [
+          1009.276,
+          -1133.639
+        ]
+      ],
+      "vegetation_clear_radius_m": 24.0,
+      "approach_clear_length_m": 34.0,
+      "approach_clear_width_m": 16.0
+    },
+    {
+      "mine_id": "ridge_iron_mine_02",
+      "biome": "ridge",
+      "ore": "iron",
+      "center_world_m": [
+        153.1,
+        3772.3,
+        853.61
+      ],
+      "inward_yaw_deg": -159.9,
+      "cut_length_m": 22.15,
+      "cut_width_m": 8.0,
+      "center_offset_inward_m": 6.07,
+      "polygon_xy_world_m": [
+        [
+          156.421,
+          3777.775
+        ],
+        [
+          135.62,
+          3770.163
+        ],
+        [
+          138.369,
+          3762.65
+        ],
+        [
+          159.17,
+          3770.262
+        ]
+      ],
+      "vegetation_clear_radius_m": 24.0,
+      "approach_clear_length_m": 34.0,
+      "approach_clear_width_m": 16.0
+    },
+    {
+      "mine_id": "ridge_iron_mine_03",
+      "biome": "ridge",
+      "ore": "iron",
+      "center_world_m": [
+        995.2,
+        -3848.9,
+        575.45
+      ],
+      "inward_yaw_deg": 76.6,
+      "cut_length_m": 19.21,
+      "cut_width_m": 8.0,
+      "center_offset_inward_m": 4.61,
+      "polygon_xy_world_m": [
+        [
+          997.932,
+          -3854.691
+        ],
+        [
+          1002.384,
+          -3836.004
+        ],
+        [
+          994.602,
+          -3834.15
+        ],
+        [
+          990.15,
+          -3852.837
+        ]
+      ],
+      "vegetation_clear_radius_m": 24.0,
+      "approach_clear_length_m": 34.0,
+      "approach_clear_width_m": 16.0
+    },
+    {
+      "mine_id": "ridge_iron_mine_04",
+      "biome": "ridge",
+      "ore": "iron",
+      "center_world_m": [
+        153.1,
+        1206.4,
+        394.83
+      ],
+      "inward_yaw_deg": -145.1,
+      "cut_length_m": 21.79,
+      "cut_width_m": 8.0,
+      "center_offset_inward_m": 5.89,
+      "polygon_xy_world_m": [
+        [
+          154.912,
+          1212.541
+        ],
+        [
+          137.041,
+          1200.074
+        ],
+        [
+          141.618,
+          1193.513
+        ],
+        [
+          159.489,
+          1205.98
+        ]
+      ],
+      "vegetation_clear_radius_m": 24.0,
+      "approach_clear_length_m": 34.0,
+      "approach_clear_width_m": 16.0
+    },
+    {
+      "mine_id": "snow_silver_mine_01",
+      "biome": "snow",
+      "ore": "silver",
+      "center_world_m": [
+        2009.6,
+        1608.5,
+        690.72
+      ],
+      "inward_yaw_deg": 76.9,
+      "cut_length_m": 21.71,
+      "cut_width_m": 8.0,
+      "center_offset_inward_m": 5.86,
+      "polygon_xy_world_m": [
+        [
+          2012.363,
+          1602.724
+        ],
+        [
+          2017.283,
+          1623.869
+        ],
+        [
+          2009.491,
+          1625.682
+        ],
+        [
+          2004.571,
+          1604.537
+        ]
+      ],
+      "vegetation_clear_radius_m": 24.0,
+      "approach_clear_length_m": 34.0,
+      "approach_clear_width_m": 16.0
+    },
+    {
+      "mine_id": "snow_silver_mine_02",
+      "biome": "snow",
+      "ore": "silver",
+      "center_world_m": [
+        4784.7,
+        1053.2,
+        415.17
+      ],
+      "inward_yaw_deg": 102.0,
+      "cut_length_m": 20.76,
+      "cut_width_m": 8.0,
+      "center_offset_inward_m": 5.38,
+      "polygon_xy_world_m": [
+        [
+          4789.652,
+          1049.141
+        ],
+        [
+          4785.336,
+          1069.447
+        ],
+        [
+          4777.511,
+          1067.784
+        ],
+        [
+          4781.827,
+          1047.478
+        ]
+      ],
+      "vegetation_clear_radius_m": 24.0,
+      "approach_clear_length_m": 34.0,
+      "approach_clear_width_m": 16.0
+    },
+    {
+      "mine_id": "snow_silver_mine_03",
+      "biome": "snow",
+      "ore": "silver",
+      "center_world_m": [
+        2373.2,
+        3772.3,
+        431.18
+      ],
+      "inward_yaw_deg": 81.9,
+      "cut_length_m": 21.38,
+      "cut_width_m": 8.0,
+      "center_offset_inward_m": 5.69,
+      "polygon_xy_world_m": [
+        [
+          2376.456,
+          3766.786
+        ],
+        [
+          2379.468,
+          3787.953
+        ],
+        [
+          2371.548,
+          3789.08
+        ],
+        [
+          2368.535,
+          3767.913
+        ]
+      ],
+      "vegetation_clear_radius_m": 24.0,
+      "approach_clear_length_m": 34.0,
+      "approach_clear_width_m": 16.0
+    },
+    {
+      "mine_id": "snow_lead_mine_01",
+      "biome": "snow",
+      "ore": "lead",
+      "center_world_m": [
+        3406.7,
+        1283.0,
+        638.98
+      ],
+      "inward_yaw_deg": 95.2,
+      "cut_length_m": 22.38,
+      "cut_width_m": 8.0,
+      "center_offset_inward_m": 6.19,
+      "polygon_xy_world_m": [
+        [
+          3411.137,
+          1278.383
+        ],
+        [
+          3409.108,
+          1300.671
+        ],
+        [
+          3401.141,
+          1299.946
+        ],
+        [
+          3403.17,
+          1277.658
+        ]
+      ],
+      "vegetation_clear_radius_m": 24.0,
+      "approach_clear_length_m": 34.0,
+      "approach_clear_width_m": 16.0
+    },
+    {
+      "mine_id": "snow_lead_mine_02",
+      "biome": "snow",
+      "ore": "lead",
+      "center_world_m": [
+        1263.2,
+        3848.9,
+        907.86
+      ],
+      "inward_yaw_deg": 7.0,
+      "cut_length_m": 21.53,
+      "cut_width_m": 8.0,
+      "center_offset_inward_m": 5.77,
+      "polygon_xy_world_m": [
+        [
+          1258.725,
+          3844.32
+        ],
+        [
+          1280.094,
+          3846.944
+        ],
+        [
+          1279.119,
+          3854.885
+        ],
+        [
+          1257.75,
+          3852.261
+        ]
+      ],
+      "vegetation_clear_radius_m": 24.0,
+      "approach_clear_length_m": 34.0,
+      "approach_clear_width_m": 16.0
+    },
+    {
+      "mine_id": "desert_gold_mine_01",
+      "biome": "desert",
+      "ore": "gold",
+      "center_world_m": [
+        2430.6,
+        -2661.7,
+        178.62
+      ],
+      "inward_yaw_deg": -150.0,
+      "cut_length_m": 21.2,
+      "cut_width_m": 8.0,
+      "center_offset_inward_m": 5.6,
+      "polygon_xy_world_m": [
+        [
+          2432.93,
+          -2655.736
+        ],
+        [
+          2414.57,
+          -2666.336
+        ],
+        [
+          2418.57,
+          -2673.264
+        ],
+        [
+          2436.93,
+          -2662.664
+        ]
+      ],
+      "vegetation_clear_radius_m": 24.0,
+      "approach_clear_length_m": 34.0,
+      "approach_clear_width_m": 16.0
+    },
+    {
+      "mine_id": "desert_gold_mine_02",
+      "biome": "desert",
+      "ore": "gold",
+      "center_world_m": [
+        5550.2,
+        -3657.4,
+        142.05
+      ],
+      "inward_yaw_deg": 180.0,
+      "cut_length_m": 21.88,
+      "cut_width_m": 8.0,
+      "center_offset_inward_m": 5.94,
+      "polygon_xy_world_m": [
+        [
+          5555.2,
+          -3653.4
+        ],
+        [
+          5533.32,
+          -3653.4
+        ],
+        [
+          5533.32,
+          -3661.4
+        ],
+        [
+          5555.2,
+          -3661.4
+        ]
+      ],
+      "vegetation_clear_radius_m": 24.0,
+      "approach_clear_length_m": 34.0,
+      "approach_clear_width_m": 16.0
+    },
+    {
+      "mine_id": "desert_gold_mine_03",
+      "biome": "desert",
+      "ore": "gold",
+      "center_world_m": [
+        5052.6,
+        -1014.9,
+        177.4
+      ],
+      "inward_yaw_deg": 156.2,
+      "cut_length_m": 19.71,
+      "cut_width_m": 8.0,
+      "center_offset_inward_m": 4.86,
+      "polygon_xy_world_m": [
+        [
+          5058.789,
+          -1013.258
+        ],
+        [
+          5040.755,
+          -1005.304
+        ],
+        [
+          5037.527,
+          -1012.624
+        ],
+        [
+          5055.561,
+          -1020.578
+        ]
+      ],
+      "vegetation_clear_radius_m": 24.0,
+      "approach_clear_length_m": 34.0,
+      "approach_clear_width_m": 16.0
+    }
+  ]
+}

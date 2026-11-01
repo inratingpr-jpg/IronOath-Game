@@ -1,0 +1,32 @@
+{
+  "project": "IronOath",
+  "version": "V214.0_LOCATION_FOUNDATION_MASTER",
+  "base": "V213.9_WORLD_CANON_FIX_MASTER",
+  "engine": "UE5.8",
+  "changes": [
+    "Reserved 6 peaceful settlements (2 Jungle, 2 Desert, 2 Snow, 0 Ridge)",
+    "Reserved 4 boss complexes including final mountain citadel",
+    "Reserved 9 military forts/garrisons",
+    "Reserved 8 ruins with no permanent peaceful NPCs",
+    "Added 28 Deep Ore Lodes with 10 Rich Strategic PvP lodes",
+    "Added security reserve plans for all 22 existing mines",
+    "Added 20-player resource pressure design and location QA"
+  ],
+  "preserved": [
+    "V212.9.1 terrain authority",
+    "V212.9.2 roads PASS 43/43",
+    "V213.9 ore canon",
+    "22 mines and 5 natural caves",
+    "V213.8 vegetation repin",
+    "runtime plugins unchanged"
+  ],
+  "not_done": [
+    "3D buildings",
+    "NPC spawn/runtime",
+    "faction ownership runtime",
+    "Deep Lode capture/mining runtime",
+    "UE5.8 compile/PIE",
+    "final Blender world"
+  ],
+  "ue5_compile_pie": "NOT_RUN"
+}

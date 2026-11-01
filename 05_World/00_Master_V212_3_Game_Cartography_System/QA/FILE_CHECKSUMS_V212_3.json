@@ -1,0 +1,100 @@
+{
+  "version": "V212.3",
+  "files": [
+    {
+      "path": "Cartography/CARTOGRAPHY_RUNTIME_RULES_V212_3.json",
+      "sha256": "592a9d3b7b4e5454450a5473dd1b4593acacdfb685554c34601dfe67ad433e6a",
+      "bytes": 2459
+    },
+    {
+      "path": "Cartography/KNOWLEDGE_STATE_SCHEMA_V212_3.json",
+      "sha256": "03e3c603e211e71f875b4472048bba804e507f1bccb1f725f193d9bda6fa71f6",
+      "bytes": 1235
+    },
+    {
+      "path": "Cartography/MAP_STYLE_PROFILE_V212_3.json",
+      "sha256": "6f4b261f6a4d823053f4bec38e0575d4b9d16a2b1e6b30fb516012b824231d62",
+      "bytes": 1154
+    },
+    {
+      "path": "DataTables/DT_IO_CartographyLayerRules_V212_3.csv",
+      "sha256": "a224ed2be083ace08c34ab53b97405fe55bb5dd07032f32dafd34b2b02427a90",
+      "bytes": 970
+    },
+    {
+      "path": "DataTables/DT_IO_MapKnowledgeGrid_125m_V212_3.csv",
+      "sha256": "8a2f07c3e0499bb0ed7d3ced98a8bc0b8c848f00afb7525f15b00b24622addf7",
+      "bytes": 747748
+    },
+    {
+      "path": "DataTables/DT_IO_POIMapVisibility_V212_3.csv",
+      "sha256": "e0965e3bba8c1e3d1449b1ec82e8617e0200dc67f85cf2350d10402b20277b89",
+      "bytes": 5461
+    },
+    {
+      "path": "Geography/PLAYER_MAP_POI_VISIBILITY_V212_3.json",
+      "sha256": "1a3a30eda79f1ee3ef93288933b7c339b384bc0221676b46fd329164bd1835a1",
+      "bytes": 21945
+    },
+    {
+      "path": "Geography/RIVER_MAP_CLASSIFICATION_V212_3.json",
+      "sha256": "7b60f69d36607dc4f519241087895d4fca2417b1f90c946dad3983dfe39c9d5e",
+      "bytes": 7857
+    },
+    {
+      "path": "Geography/ROAD_MAP_CLASSIFICATION_V212_3.json",
+      "sha256": "82cf54498de4e127c91157e4a86833916a4bd4daac8e23e5a726a7807327d072",
+      "bytes": 8910
+    },
+    {
+      "path": "PART4_WORLD_V212_3_MANIFEST.json",
+      "sha256": "947e6f41dc6d5c105ca51c3fee44f0b9239ec625ea50d5b27e3c49271c718d78",
+      "bytes": 824
+    },
+    {
+      "path": "QA/GAME_CARTOGRAPHY_QA_V212_3.json",
+      "sha256": "54f245028a7be26776a0d781e08fb402ab568d254ce748ae1da1d2abf26f7e50",
+      "bytes": 1292
+    },
+    {
+      "path": "README_PART4_V212_3_GAME_CARTOGRAPHY_RU.txt",
+      "sha256": "50216271bdc496dbfce04d32c35cd299fc1724c0703ae7d530c58a968c98380e",
+      "bytes": 1992
+    },
+    {
+      "path": "SaveGame/SAVEGAME_CARTOGRAPHY_SCHEMA_V212_3.json",
+      "sha256": "c6eb3861b2a09d189a0e65caf81542b93a8f5afdfd462225f7818cb2bc0002c1",
+      "bytes": 1004
+    },
+    {
+      "path": "Scripts/CARTOGRAPHY_RUNTIME_SIM_CONFIG_V212_3.json",
+      "sha256": "6cf7141958971ef801488c90e652188def3b743bd533709c93bd2be143927353",
+      "bytes": 473
+    },
+    {
+      "path": "Scripts/iron_oath_cartography_runtime_v212_3.py",
+      "sha256": "a3b112f48a2ce3f46d62469addea2fe78aa60e3ac60c3b6783ef7106eaf2ab99",
+      "bytes": 1437
+    },
+    {
+      "path": "UE5/IronOathCartographyRuntimeV212_3.cpp",
+      "sha256": "0436bf13a9b96a338f966944815e956b239902ae15b6ba7579d76318ea50e639",
+      "bytes": 541
+    },
+    {
+      "path": "UE5/IronOathCartographyTypesV212_3.h",
+      "sha256": "9e974e28cf28752d011012947b12d404d83ccd9e9500f279958c1239a1a8e709",
+      "bytes": 1609
+    },
+    {
+      "path": "UE5/README_UE5_GAME_CARTOGRAPHY_V212_3_RU.txt",
+      "sha256": "739a9f7088d570aae8bdfb134226d5c8d1cc4f58e6c2b49e9e16b55bae31dcdf",
+      "bytes": 860
+    },
+    {
+      "path": "WebPreview/IronOath_V212_3_GAME_CARTOGRAPHY_DEMO.html",
+      "sha256": "16d4d9f081ef3adc76a98dafef9f14fa1918ce83fd506306d3514fa79a7edc8a",
+      "bytes": 67964
+    }
+  ]
+}

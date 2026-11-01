@@ -1,0 +1,7 @@
+﻿species_id,label_ru,historical_status,placement_count_target,min_radius_m,max_radius_m,placement_note
+populus_euphratica,евфратский тополь,NATIVE_DOMINANT,28,75,180,riparian ring / north-east patches
+tamarix,тамариск,NATIVE_DOMINANT,55,35,230,outer moist sand / salt-tolerant ring
+phragmites,тростник,NATIVE,90,3,55,water edge
+typha,рогоз,NATIVE,45,2,40,shallow coves
+date_palm,финиковая пальма,CULTIVATED_SILK_ROAD_ACCENT,10,60,115,small human-maintained cluster; not dominant natural vegetation
+ephedra,эфедра,NATIVE_DESERT_EDGE,30,160,300,outer dry transition

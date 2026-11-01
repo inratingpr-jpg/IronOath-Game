@@ -1,0 +1,26 @@
+﻿state,clip_target,role,duration_s,slot,root_motion,root_distance_m,hit_start,hit_end,combo_open,combo_close,parry_open,parry_close,status,notes
+combatIdleJian,A_Female_Jian1H_Idle,stance,0.0,UpperBody_Combat,NO,0,,,,,,,PROCEDURAL_BLOCKOUT_GENERATOR_READY,Compact forward guard; blade remains controlled and does not use broad western longsword posture.
+combatMoveJian,BS_Female_Jian1H_CombatMove,move_overlay,0.0,Base_Locomotion,NO,0,,,,,,,PROCEDURAL_BLOCKOUT_GENERATOR_READY,4-way locked-on strafe overlay; feet remain driven by locomotion system.
+equipJian,A_Female_Jian1H_Equip,equip,0.7,FullBody_Combat,NO,0,,,,,,,PENDING_SCABBARD_ASSET,Final draw path depends on user-provided scabbard geometry.
+unequipJian,A_Female_Jian1H_Unequip,unequip,0.75,FullBody_Combat,NO,0,,,,,,,PENDING_SCABBARD_ASSET,Final sheath path depends on user-provided scabbard geometry.
+jianLight1,A_Female_Jian1H_Light_01_Diag_RL,light_attack,0.62,UpperBody_Combat,NO,0,0.24,0.38,0.34,0.5,,,PROCEDURAL_BLOCKOUT_GENERATOR_READY,Short controlled diagonal cut right-to-left.
+jianLight2,A_Female_Jian1H_Light_02_Diag_LR,light_attack,0.66,UpperBody_Combat,NO,0,0.27,0.43,0.37,0.54,,,PROCEDURAL_BLOCKOUT_GENERATOR_READY,Return diagonal cut left-to-right; avoid exaggerated shoulder wind-up.
+jianLight3,A_Female_Jian1H_Light_03_Thrust,light_attack,0.58,UpperBody_Combat,NO,0,0.25,0.35,0.32,0.47,,,PROCEDURAL_BLOCKOUT_GENERATOR_READY,Short direct thrust finishing the basic chain.
+jianHeavy,A_Female_Jian1H_Heavy_StepCut,heavy_attack,0.9,FullBody_Combat,YES,0.28,0.39,0.57,0.54,0.7,,,PROCEDURAL_BLOCKOUT_GENERATOR_READY,"Committed step cut; moderate root translation, no spinning attack."
+jianLunge,A_Female_Jian1H_Lunge_Thrust,lunge,0.86,FullBody_Combat,YES,0.65,0.42,0.55,,,,,PROCEDURAL_BLOCKOUT_GENERATOR_READY,Straight thrusting lunge; motion-warp limited to preserve footwork.
+parry,A_Female_Parry,parry,0.48,UpperBody_Combat,NO,0,,,,,0.12,0.28,KEEP_EXISTING_CLIP_VISUAL_QA,Neutral timed parry retained from V202; may be replaced by Jian-specific left/right variants after visual QA.
+parrySuccess,A_Female_Parry_Success,parry_success,0.42,UpperBody_Combat,NO,0,,,,,,,KEEP_EXISTING_CLIP_VISUAL_QA,Existing reaction contract retained.
+jianCounterThrust,A_Female_Jian1H_Counter_Thrust,counter_attack,0.52,UpperBody_Combat,NO,0,0.18,0.3,,,,,PROCEDURAL_BLOCKOUT_GENERATOR_READY,Fast counter thrust available only after parry success window.
+jianStanceAlert,A_Female_Jian1H_Stance_Alert,stance_variant,0.0,UpperBody_Combat,NO,0,,,,,,,PROCEDURAL_BLOCKOUT_GENERATOR_READY,Alert stance variant.
+jianStanceGuarded,A_Female_Jian1H_Stance_Guarded,stance_variant,0.0,UpperBody_Combat,NO,0,,,,,,,PROCEDURAL_BLOCKOUT_GENERATOR_READY,Guarded stance variant.
+jianMoveForward,A_Female_Jian1H_Move_F,move_sample,0.0,Base_Locomotion,NO,0,,,,,,,PROCEDURAL_BLOCKOUT_GENERATOR_READY,Blendspace source.
+jianMoveBack,A_Female_Jian1H_Move_B,move_sample,0.0,Base_Locomotion,NO,0,,,,,,,PROCEDURAL_BLOCKOUT_GENERATOR_READY,Blendspace source.
+jianMoveLeft,A_Female_Jian1H_Move_L,move_sample,0.0,Base_Locomotion,NO,0,,,,,,,PROCEDURAL_BLOCKOUT_GENERATOR_READY,Blendspace source.
+jianMoveRight,A_Female_Jian1H_Move_R,move_sample,0.0,Base_Locomotion,NO,0,,,,,,,PROCEDURAL_BLOCKOUT_GENERATOR_READY,Blendspace source.
+jianAnticipation,A_Female_Jian1H_Anticipation,anticipation,0.34,UpperBody_Combat,NO,0,,,,,,,PROCEDURAL_BLOCKOUT_GENERATOR_READY,Small preparatory weight transfer; no theatrical wind-up.
+jianRecovery,A_Female_Jian1H_Recovery,recovery,0.38,UpperBody_Combat,NO,0,,,,,,,PROCEDURAL_BLOCKOUT_GENERATOR_READY,Return blade to controlled line.
+jianTurnLeft,A_Female_Jian1H_Turn_L,turn,0.42,FullBody_Combat,NO,0,,,,,,,PROCEDURAL_BLOCKOUT_GENERATOR_READY,Locked-on combat turn.
+jianTurnRight,A_Female_Jian1H_Turn_R,turn,0.42,FullBody_Combat,NO,0,,,,,,,PROCEDURAL_BLOCKOUT_GENERATOR_READY,Locked-on combat turn.
+jianRecoil,A_Female_Jian1H_Recoil,recoil,0.36,UpperBody_Combat,NO,0,,,,,,,PROCEDURAL_BLOCKOUT_GENERATOR_READY,Small blade/body recoil after weapon contact; no huge stagger.
+guardBreak,A_Female_Guard_Break,guard_break,0.0,FullBody_Combat,NO,0,,,,,,,KEEP_EXISTING_CLIP_VISUAL_QA,Shared combat reaction kept.
+guardBreakRecover,A_Female_GuardBreak_Recover,guard_break_recover,0.0,FullBody_Combat,NO,0,,,,,,,KEEP_EXISTING_CLIP_VISUAL_QA,Shared combat recovery kept.

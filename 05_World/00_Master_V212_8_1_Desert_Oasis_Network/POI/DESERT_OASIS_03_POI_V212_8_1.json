@@ -1,0 +1,16 @@
+{
+  "poi_id": "desert_oasis_03",
+  "type": "OASIS",
+  "role": "NORTHERN_MINOR_SPRING",
+  "world_xy": [
+    2857.14,
+    -428.57
+  ],
+  "world_z_water": 204.15,
+  "coordinate_snapshot": "S22-10/C3-4",
+  "map_icon": "OASIS_WATER",
+  "base_chart_water_visible": true,
+  "poi_name_discovery_optional": true,
+  "permanent_water": true,
+  "seasonal_expansion": true
+}

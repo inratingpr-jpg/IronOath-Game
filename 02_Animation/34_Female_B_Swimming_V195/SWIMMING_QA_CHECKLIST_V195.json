@@ -1,0 +1,15 @@
+{
+  "checks": [
+    "MOVE_Swimming activates inside test water volume",
+    "surface idle/move switches without grounded Foot IK",
+    "dive request reaches underwater state",
+    "ascend/descend react to vertical velocity",
+    "leaving water returns to ground/fall locomotion",
+    "fall damage does not trigger merely by entering water",
+    "ragdoll/death remains higher priority than swimming",
+    "listen server and client agree on CurrentSwimState"
+  ],
+  "requires_editor_compile": true,
+  "requires_pie": true,
+  "requires_multiplayer_test": true
+}

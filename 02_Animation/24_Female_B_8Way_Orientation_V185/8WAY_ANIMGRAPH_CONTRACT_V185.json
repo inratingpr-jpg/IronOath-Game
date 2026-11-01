@@ -1,0 +1,37 @@
+{
+  "version": "V185",
+  "target": "ABP_FemaleB / Grounded locomotion path",
+  "groundedPlayer": {
+    "asset": "BS_FemaleB_8Way",
+    "axes": {
+      "X": "DirectionalBlendAngle (-180..180 wrap)",
+      "Y": "Speed (0..600)"
+    },
+    "playRate": "LocomotionPlayRate"
+  },
+  "directionalWarpFallback": {
+    "when": "DirectionalWarpAlpha > 0 and not transition/airborne",
+    "pelvisYaw": "LowerBodyYawOffset * DirectionalWarpAlpha",
+    "spine_01Yaw": "SpineCounterYaw01 * DirectionalWarpAlpha",
+    "spine_02Yaw": "SpineCounterYaw02 * DirectionalWarpAlpha",
+    "spine_03Yaw": "SpineCounterYaw03 * DirectionalWarpAlpha",
+    "leanRoll": "DirectionalLeanRoll",
+    "leanPitch": "DirectionalLeanPitch",
+    "space": "Component/Control Rig additive rotation; keep root unmodified",
+    "note": "This is a compatibility layer for current 61-bone skeleton; it is not Epic's native Orientation Warping node."
+  },
+  "nativeOrientationWarpingUpgradePath": {
+    "status": "prepared/not enabled",
+    "inputCandidate": "DirectionalWarpAngle",
+    "requiredSkeletonHelpers": [
+      "ik_foot_root",
+      "ik_foot_l",
+      "ik_foot_r"
+    ],
+    "requiredPlugin": "Animation Warping",
+    "downstream": "Leg IK",
+    "doNotEnableUntil": "helper bones + root-motion/AnimGraph validation are complete"
+  },
+  "transitionPriority": "V184 Start/Stop/Pivot states override V185 steady-state directional warping.",
+  "footSystems": "Keep V183 Foot Lock and V182 Foot IK after locomotion/directional warp."
+}

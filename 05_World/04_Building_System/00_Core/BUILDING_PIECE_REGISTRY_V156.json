@@ -1,0 +1,143 @@
+{
+  "build": "v156",
+  "gridCm": 300,
+  "rotationStepDegrees": 90,
+  "detachDelaySeconds": 0.35,
+  "categories": [
+    {
+      "id": "foundation",
+      "label": "Фундамент",
+      "sort": 10
+    },
+    {
+      "id": "wall",
+      "label": "Стены",
+      "sort": 20
+    },
+    {
+      "id": "ceiling",
+      "label": "Потолок",
+      "sort": 30
+    },
+    {
+      "id": "roof",
+      "label": "Крыши",
+      "sort": 40
+    }
+  ],
+  "pieces": [
+    {
+      "id": "foundation_wood_test_3x3",
+      "label": "Деревянный фундамент 3×3",
+      "category": "foundation",
+      "unlocked": true,
+      "thumbnail": "foundation_3x3.png",
+      "dimensionsCm": [
+        300,
+        300,
+        20
+      ],
+      "supportRule": "ground_or_cave_floor",
+      "snap": "grid_3m",
+      "collision": "box",
+      "structuralRoot": true
+    },
+    {
+      "id": "foundation_stone_3x3",
+      "label": "Каменный фундамент 3×3",
+      "category": "foundation",
+      "unlocked": false,
+      "thumbnail": "foundation_stone_locked.png",
+      "unlockHint": "Открывается позже",
+      "dimensionsCm": [
+        300,
+        300,
+        30
+      ]
+    },
+    {
+      "id": "wall_wood_test_3m",
+      "label": "Деревянная стена 3 м",
+      "category": "wall",
+      "unlocked": true,
+      "thumbnail": "wall_3m.png",
+      "dimensionsCm": [
+        300,
+        20,
+        260
+      ],
+      "supportRule": "foundation_edge",
+      "snap": "foundation_edge",
+      "collision": "box"
+    },
+    {
+      "id": "wall_window_3m",
+      "label": "Стена с окном 3 м",
+      "category": "wall",
+      "unlocked": false,
+      "thumbnail": "wall_window_locked.png",
+      "unlockHint": "Открывается позже",
+      "dimensionsCm": [
+        300,
+        20,
+        260
+      ]
+    },
+    {
+      "id": "ceiling_wood_test_3x3",
+      "label": "Деревянный потолок 3×3",
+      "category": "ceiling",
+      "unlocked": true,
+      "thumbnail": "ceiling_3x3.png",
+      "dimensionsCm": [
+        300,
+        300,
+        20
+      ],
+      "supportRule": "two_walls_same_foundation",
+      "snap": "foundation_center_top",
+      "collision": "box"
+    },
+    {
+      "id": "ceiling_reinforced_3x3",
+      "label": "Усиленный потолок 3×3",
+      "category": "ceiling",
+      "unlocked": false,
+      "thumbnail": "ceiling_reinforced_locked.png",
+      "unlockHint": "Открывается позже",
+      "dimensionsCm": [
+        300,
+        300,
+        25
+      ]
+    },
+    {
+      "id": "roof_wood_test_3x3",
+      "label": "Деревянная крыша 3×3",
+      "category": "roof",
+      "unlocked": true,
+      "thumbnail": "roof_3x3.png",
+      "dimensionsCm": [
+        300,
+        300,
+        83
+      ],
+      "supportRule": "ceiling_same_foundation",
+      "snap": "ceiling_center",
+      "collision": "simple_gable"
+    },
+    {
+      "id": "roof_tile_3x3",
+      "label": "Черепичная крыша 3×3",
+      "category": "roof",
+      "unlocked": false,
+      "thumbnail": "roof_tile_locked.png",
+      "unlockHint": "Открывается позже",
+      "dimensionsCm": [
+        300,
+        300,
+        90
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+Name,OreType,RequiredToolTier,BaseWorkUnits,YieldMin,YieldMax,RecoveryMinMinutes,RecoveryMaxMinutes,CharacterXP,Hardness
+ore_copper,copper,0,100,4,7,25,40,8,1.0
+ore_tin,tin,0,110,2,4,35,50,10,1.1
+ore_iron,iron,1,140,5,8,30,45,14,1.4
+ore_lead,lead,1,105,3,5,40,60,11,1.05
+ore_silver,silver,2,150,1,3,55,80,18,1.5
+ore_gold,gold,2,160,1,2,75,110,22,1.6

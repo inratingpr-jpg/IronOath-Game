@@ -1,0 +1,24 @@
+{
+  "version": "V214.5",
+  "sourceScabbardLengthCm": 99.8046875,
+  "targetScabbardOverallLengthCm": 75.0,
+  "sourceLongAxis": "Y",
+  "longAxisScale": 0.75146771,
+  "scalePolicy": "ONLY_LONG_AXIS; preserve width and thickness; source FBX remains untouched",
+  "bladeReference": {
+    "jianOverallLengthCm": 98.61,
+    "tipToSheathMouthCm": 70.4,
+    "targetExtraAllowanceCm": 4.6
+  },
+  "fitRationale": "75 cm gives ~4.6 cm total allowance beyond the measured blade station for mouth/tip hardware; visual mouth/guard clearance must be confirmed in Blender.",
+  "hipSide": "LEFT",
+  "hipSocket": "SCK_Hip_L_Weapon",
+  "requiredVisualQA": [
+    "guard must remain outside mouth",
+    "blade axis centered inside scabbard",
+    "no pelvis/thigh clipping",
+    "walking clearance",
+    "draw path does not cross torso/head"
+  ],
+  "status": "FIT_RECIPE_READY; NOT_EXECUTED_IN_BLENDER"
+}

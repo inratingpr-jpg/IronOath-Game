@@ -1,0 +1,56 @@
+{
+  "version": "V205",
+  "base_finger_system": "V188",
+  "calibration_rule": "Use V188 calibrated anatomical axes; these are normalized channel targets, not raw Euler rotations.",
+  "poses": {
+    "mapEdgeGrip": {
+      "left": {
+        "curl": {
+          "thumb": 0.42,
+          "index": 0.38,
+          "middle": 0.42,
+          "ring": 0.45,
+          "pinky": 0.48
+        },
+        "spread": 0.08,
+        "thumbOpposition": 0.52
+      },
+      "right": {
+        "curl": {
+          "thumb": 0.44,
+          "index": 0.4,
+          "middle": 0.44,
+          "ring": 0.47,
+          "pinky": 0.5
+        },
+        "spread": 0.06,
+        "thumbOpposition": 0.55
+      }
+    },
+    "charcoalPinchLeft": {
+      "left": {
+        "curl": {
+          "thumb": 0.54,
+          "index": 0.5,
+          "middle": 0.34,
+          "ring": 0.28,
+          "pinky": 0.3
+        },
+        "spread": 0.02,
+        "thumbOpposition": 0.68
+      },
+      "right": {
+        "curl": {
+          "thumb": 0.44,
+          "index": 0.4,
+          "middle": 0.44,
+          "ring": 0.47,
+          "pinky": 0.5
+        },
+        "spread": 0.06,
+        "thumbOpposition": 0.55
+      }
+    }
+  },
+  "note": "Map character generator does not bake finger Euler rotations because V188 requires rig-specific visual axis calibration. Runtime layers these poses after arm IK."
+}

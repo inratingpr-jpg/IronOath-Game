@@ -1,0 +1,15 @@
+{
+  "version": "V214.4",
+  "name": "JIAN_SCABBARD_SOURCE_INTEGRATION",
+  "base": "IronOath_v214_3_ACCESS_ROAD_REPROFILE_MASTER.zip",
+  "scope": [
+    "Chinese Jian scabbard source asset",
+    "static geometry/texture QA",
+    "pairing metadata",
+    "non-destructive Blender prep"
+  ],
+  "worldChanges": false,
+  "swordSourceModified": false,
+  "scabbardSourceModified": false,
+  "status": "SOURCE_INTEGRATED_PAIRING_NOT_FINAL"
+}

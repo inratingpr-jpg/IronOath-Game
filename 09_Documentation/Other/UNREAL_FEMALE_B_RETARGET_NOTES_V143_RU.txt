@@ -1,0 +1,29 @@
+IronOath v143 — REAL FEMALE B RETARGET FOUNDATION
+
+What is physically included now:
+- IronOath_Female_Base_B_FIXED_v02.fbx (actual production-candidate female mesh)
+- exact 61-bone hierarchy mapping extracted from that FBX
+- 30 finger bones and twist bones mapped
+- target IK Rig retarget-chain definition for Unreal 5.8
+- first locomotion retarget batch manifest
+- v134 Foot IK binding to foot_l/foot_r + pelvis
+- v108 Hand/Finger binding to hand_l/hand_r + all 30 finger bones
+- 575 legacy animation state IDs and expected clip names preserved 1:1
+
+What is NOT claimed:
+- no .uasset Animation Sequences were generated outside Unreal
+- no real animation clips were invented from JSON names
+- no PIE/Control Rig/IK Retargeter visual pass has been executed in Unreal yet
+- v115/v128 morph targets are still contracts; the FBX currently has no morph targets
+- breast_l/r secondary-motion bones are still pending
+
+UE order:
+1) import fixed FBX as Skeletal Mesh (target path expected by helper script)
+2) run Unreal_5_8/IronOath_Female_B_Create_IKRig_V143.py
+3) select/create source IK Rig (UE5 Manny/Quinn or actual source animation skeleton)
+4) create IK Retargeter source -> Female B
+5) match retarget pose, especially shoulders/wrists/pelvis/feet
+6) retarget FIRST BATCH locomotion
+7) validate foot sliding and body deformation
+8) bind v134 Foot IK, then v108 weapon/grip IK
+9) only after locomotion passes, expand to combat/traversal/ragdoll/swim/etc.

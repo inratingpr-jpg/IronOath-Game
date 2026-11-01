@@ -1,0 +1,9 @@
+{
+  "build": "v212.1B",
+  "base": "v212.1A",
+  "title": "HAND_FINGER_RESTPOSE_FIX_STRICT_STEP02",
+  "activeFemaleB": "01_Character/01_Models/Female_B/GameMesh_v212_1B_HAND_FINGER_FIX/IronOath_Female_B_v212_1B_HAND_FINGER_FIX.fbx",
+  "heightM": 1.76,
+  "fingerPairsEqualized": 15,
+  "status": "PASS_STRUCTURAL_HAND_FINGER_RESTPOSE_FIX; BLENDER_VISUAL_QA_REQUIRED"
+}

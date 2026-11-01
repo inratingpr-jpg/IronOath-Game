@@ -1,0 +1,19 @@
+{
+  "project": "IronOath v212",
+  "part": "PART 4",
+  "version": "V206",
+  "title": "SNOW BIOME PASS",
+  "base": "V205_JUNGLE_PASS",
+  "world_size_m": [
+    16000,
+    9000
+  ],
+  "terrain_grid": [
+    837,
+    471
+  ],
+  "conifers": 1533,
+  "shrubs": 2844,
+  "browser_runtime": "08_WebPreview/webgl_game.js",
+  "created_at_utc": "2026-10-29T12:41:18.967015+00:00"
+}

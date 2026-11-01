@@ -1,0 +1,170 @@
+{
+  "version": "V211_5",
+  "profiles": [
+    {
+      "mine_id": "jungle_copper_mine_01",
+      "ore_type": "copper",
+      "allowed_ore_types": [
+        "copper"
+      ],
+      "forbidden_secondary_ore_types": [
+        "tin",
+        "iron",
+        "silver",
+        "gold"
+      ],
+      "layout": {
+        "entrance": "single hand-cut adit",
+        "initial_adit_length_m": 36,
+        "branching": "1-3 short side workings after main adit",
+        "shaft_policy": "no vertical mega-shafts in first production pass",
+        "support_spacing_m": 3.0,
+        "support_material": "timber"
+      },
+      "gameplay": {
+        "vein_clusters": 18,
+        "respawn": "design hook only; not enabled by this static pass",
+        "player_building": false,
+        "natural_cave_conversion": false
+      },
+      "period_rules": {
+        "explosives": false,
+        "rails": false,
+        "electricity": false,
+        "mechanized_drilling": false
+      }
+    },
+    {
+      "mine_id": "jungle_tin_mine_01",
+      "ore_type": "tin",
+      "allowed_ore_types": [
+        "tin"
+      ],
+      "forbidden_secondary_ore_types": [
+        "copper",
+        "iron",
+        "silver",
+        "gold"
+      ],
+      "layout": {
+        "entrance": "single hand-cut adit",
+        "initial_adit_length_m": 32,
+        "branching": "1-3 short side workings after main adit",
+        "shaft_policy": "no vertical mega-shafts in first production pass",
+        "support_spacing_m": 3.0,
+        "support_material": "timber"
+      },
+      "gameplay": {
+        "vein_clusters": 14,
+        "respawn": "design hook only; not enabled by this static pass",
+        "player_building": false,
+        "natural_cave_conversion": false
+      },
+      "period_rules": {
+        "explosives": false,
+        "rails": false,
+        "electricity": false,
+        "mechanized_drilling": false
+      }
+    },
+    {
+      "mine_id": "ridge_iron_mine_01",
+      "ore_type": "iron",
+      "allowed_ore_types": [
+        "iron"
+      ],
+      "forbidden_secondary_ore_types": [
+        "copper",
+        "tin",
+        "silver",
+        "gold"
+      ],
+      "layout": {
+        "entrance": "single hand-cut adit",
+        "initial_adit_length_m": 48,
+        "branching": "1-3 short side workings after main adit",
+        "shaft_policy": "no vertical mega-shafts in first production pass",
+        "support_spacing_m": 3.0,
+        "support_material": "timber"
+      },
+      "gameplay": {
+        "vein_clusters": 24,
+        "respawn": "design hook only; not enabled by this static pass",
+        "player_building": false,
+        "natural_cave_conversion": false
+      },
+      "period_rules": {
+        "explosives": false,
+        "rails": false,
+        "electricity": false,
+        "mechanized_drilling": false
+      }
+    },
+    {
+      "mine_id": "snow_silver_mine_01",
+      "ore_type": "silver",
+      "allowed_ore_types": [
+        "silver"
+      ],
+      "forbidden_secondary_ore_types": [
+        "copper",
+        "tin",
+        "iron",
+        "gold"
+      ],
+      "layout": {
+        "entrance": "single hand-cut adit",
+        "initial_adit_length_m": 40,
+        "branching": "1-3 short side workings after main adit",
+        "shaft_policy": "no vertical mega-shafts in first production pass",
+        "support_spacing_m": 3.0,
+        "support_material": "timber"
+      },
+      "gameplay": {
+        "vein_clusters": 12,
+        "respawn": "design hook only; not enabled by this static pass",
+        "player_building": false,
+        "natural_cave_conversion": false
+      },
+      "period_rules": {
+        "explosives": false,
+        "rails": false,
+        "electricity": false,
+        "mechanized_drilling": false
+      }
+    },
+    {
+      "mine_id": "desert_gold_mine_01",
+      "ore_type": "gold",
+      "allowed_ore_types": [
+        "gold"
+      ],
+      "forbidden_secondary_ore_types": [
+        "copper",
+        "tin",
+        "iron",
+        "silver"
+      ],
+      "layout": {
+        "entrance": "single hand-cut adit",
+        "initial_adit_length_m": 34,
+        "branching": "1-3 short side workings after main adit",
+        "shaft_policy": "no vertical mega-shafts in first production pass",
+        "support_spacing_m": 3.0,
+        "support_material": "timber"
+      },
+      "gameplay": {
+        "vein_clusters": 8,
+        "respawn": "design hook only; not enabled by this static pass",
+        "player_building": false,
+        "natural_cave_conversion": false
+      },
+      "period_rules": {
+        "explosives": false,
+        "rails": false,
+        "electricity": false,
+        "mechanized_drilling": false
+      }
+    }
+  ]
+}

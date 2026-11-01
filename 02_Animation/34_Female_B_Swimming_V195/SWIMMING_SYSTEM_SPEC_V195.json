@@ -1,0 +1,18 @@
+{
+  "version": "V195",
+  "feature": "Swimming / Diving / Underwater Locomotion",
+  "ue_target": "5.8",
+  "movement_mode": "MOVE_Swimming",
+  "runtime_component": "UIronOathSwimmingComponent",
+  "states": ["Dry", "SurfaceIdle", "SurfaceMove", "DiveTransition", "UnderwaterIdle", "UnderwaterMove", "Ascending", "Descending"],
+  "surface_source": {
+    "fallback": "APhysicsVolume bWaterVolume bounds top",
+    "preferred_for_waterbody_or_waves": "SetExternalWaterSurface(surface_z, true)",
+    "water_plugin_dependency": false
+  },
+  "animgraph_priority": "Death/Ragdoll > Recovery > Swimming > Fall/Landing > Ground Locomotion",
+  "ground_systems_disabled_while_swimming": ["FootIK", "FootLock", "GroundedStartStopPivot", "DirectionalWarp"],
+  "skeleton_topology_changed": false,
+  "scaffold_sequences": 14,
+  "blendspaces": ["BS_FemaleB_Swim_Surface_V195", "BS_FemaleB_Swim_Underwater_V195"]
+}

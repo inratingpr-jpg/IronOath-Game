@@ -1,0 +1,38 @@
+{
+  "project": "IronOath v212",
+  "part": "PART 4 WORLD",
+  "version": "V212",
+  "title": "WORLD_GEOGRAPHY_CORE",
+  "base_world_version": "V211_11",
+  "terrain_source": "V204 Terrain Recovery",
+  "status": "GEOGRAPHY_CORE_QA_PASS; DATA-DRIVEN CARTOGRAPHY READY; UE5 LANDSCAPE IMPORT/FINAL LOCAL SCULPT PENDING",
+  "world_size_m": [
+    16000,
+    9000
+  ],
+  "master_elevation_resolution": [
+    4033,
+    2269
+  ],
+  "partition": [
+    32,
+    18
+  ],
+  "sector_size_m": 500,
+  "sector_count": 576,
+  "knowledge_cell_m": 125,
+  "knowledge_cell_count": 9216,
+  "roads": 43,
+  "resource_mines": 22,
+  "natural_caves": 5,
+  "mountain_pass_targets": 6,
+  "water_polygon_count": 9,
+  "topo_contour_count": 324,
+  "hard_rules": [
+    "single local coordinate system is authoritative",
+    "cartography is derived from geography data, not an independently drawn map",
+    "no random height noise added in V212",
+    "existing roads/mines/caves remain in their established world coordinates",
+    "V212 does not claim final hand-sculpted local terrain"
+  ]
+}

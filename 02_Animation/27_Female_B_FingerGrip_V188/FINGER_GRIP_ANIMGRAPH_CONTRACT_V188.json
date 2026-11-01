@@ -1,0 +1,68 @@
+{
+  "version": "V188",
+  "asset": "ABP_FemaleB",
+  "controlRigSuggested": "CR_FemaleB_Fingers_V188",
+  "contract": "FingerGripLayer",
+  "inputPose": "V187 Hand IK output pose",
+  "outputPose": "V188 finger-adjusted pose",
+  "graph": [
+    {
+      "order": 1,
+      "node": "Control Rig",
+      "sourcePose": "V187 output",
+      "transferInputPose": true,
+      "note": "Run finger rig after arm/hand IK."
+    },
+    {
+      "order": 2,
+      "input": "LeftFingerChannels",
+      "fields": [
+        "ThumbCurl",
+        "IndexCurl",
+        "MiddleCurl",
+        "RingCurl",
+        "PinkyCurl",
+        "Spread",
+        "ThumbOpposition"
+      ]
+    },
+    {
+      "order": 3,
+      "input": "RightFingerChannels",
+      "fields": [
+        "ThumbCurl",
+        "IndexCurl",
+        "MiddleCurl",
+        "RingCurl",
+        "PinkyCurl",
+        "Spread",
+        "ThumbOpposition"
+      ]
+    },
+    {
+      "order": 4,
+      "input": "LeftFingerPoseAlpha",
+      "range": "0..1"
+    },
+    {
+      "order": 5,
+      "input": "RightFingerPoseAlpha",
+      "range": "0..1"
+    },
+    {
+      "order": 6,
+      "solve": "Apply additive LOCAL-space rotations to the 15 finger bones per hand using FINGER_BONE_CALIBRATION_V188.json."
+    },
+    {
+      "order": 7,
+      "rule": "Do not rotate hand_l/hand_r in V188. Wrist ownership stays with V187 Hand IK."
+    }
+  ],
+  "autoBehavior": "If bAutoFingerPoseFromGripMode is true and there is no per-hand manual override, the V187 GripModeRequested selects the finger profile automatically.",
+  "manualBehavior": "SetFingerPose / SetFingerChannels overrides one or both hands until ClearFingerPoseOverride is called.",
+  "safety": [
+    "Do not use Replace rotation on entire hand chains.",
+    "Do not run V188 before Two Bone IK.",
+    "Do not bake grip axes from guessed world coordinates."
+  ]
+}

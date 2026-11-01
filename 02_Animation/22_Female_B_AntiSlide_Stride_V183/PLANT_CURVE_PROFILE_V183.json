@@ -1,0 +1,20 @@
+{
+  "version": "v183",
+  "curves": [
+    "FootPlant_L",
+    "FootPlant_R"
+  ],
+  "proceduralV180Phase": {
+    "rightPlant": "normalized 0.00-0.42 with ramp to 0 near 0.50; wraps back to 1 at 1.00",
+    "leftPlant": "ramps in around 0.43-0.52, remains planted until ~0.92, releases by 1.00"
+  },
+  "idle": {
+    "left": 1,
+    "right": 1
+  },
+  "air_turn_land": {
+    "left": 0,
+    "right": 0
+  },
+  "warning": "Retargeted clips can have a different contact phase. Verify visually and adjust keys if needed."
+}

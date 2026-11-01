@@ -1,0 +1,35 @@
+{
+  "version": "V212.6.2",
+  "pipeline": [
+    "world object/server knowledge",
+    "player/she knowledge gate",
+    "filter enabled",
+    "zoom gate",
+    "render"
+  ],
+  "examples": [
+    {
+      "case": "unknown mine + MINES ON",
+      "render": false
+    },
+    {
+      "case": "charted mine + MINES OFF",
+      "render": false,
+      "knowledge_preserved": true
+    },
+    {
+      "case": "charted mine + MINES ON",
+      "render": true
+    },
+    {
+      "case": "wildlife filter ON with no observation",
+      "render": false
+    },
+    {
+      "case": "received coordinate + SHARED_COORDS ON",
+      "render": true,
+      "live_tracking": false
+    }
+  ],
+  "security": "Client filter state must never request undiscovered POI payloads from server."
+}

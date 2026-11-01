@@ -1,0 +1,13 @@
+state,asset,frames,duration_s,kind,direction_deg,ue_path
+startFwd,A_FemaleB_Start_Fwd,18,0.6,start,0,/Game/IronOath/Characters/Female/Animations/Transitions/A_FemaleB_Start_Fwd
+startBack,A_FemaleB_Start_Back,18,0.6,start,180,/Game/IronOath/Characters/Female/Animations/Transitions/A_FemaleB_Start_Back
+startLeft,A_FemaleB_Start_L,18,0.6,start,-90,/Game/IronOath/Characters/Female/Animations/Transitions/A_FemaleB_Start_L
+startRight,A_FemaleB_Start_R,18,0.6,start,90,/Game/IronOath/Characters/Female/Animations/Transitions/A_FemaleB_Start_R
+stopFwd,A_FemaleB_Stop_Fwd,21,0.7,stop,0,/Game/IronOath/Characters/Female/Animations/Transitions/A_FemaleB_Stop_Fwd
+stopBack,A_FemaleB_Stop_Back,21,0.7,stop,180,/Game/IronOath/Characters/Female/Animations/Transitions/A_FemaleB_Stop_Back
+stopLeft,A_FemaleB_Stop_L,21,0.7,stop,-90,/Game/IronOath/Characters/Female/Animations/Transitions/A_FemaleB_Stop_L
+stopRight,A_FemaleB_Stop_R,21,0.7,stop,90,/Game/IronOath/Characters/Female/Animations/Transitions/A_FemaleB_Stop_R
+pivotLeft135,A_FemaleB_Pivot_L_135,21,0.7,pivot,-135,/Game/IronOath/Characters/Female/Animations/Transitions/A_FemaleB_Pivot_L_135
+pivotRight135,A_FemaleB_Pivot_R_135,21,0.7,pivot,135,/Game/IronOath/Characters/Female/Animations/Transitions/A_FemaleB_Pivot_R_135
+pivotLeft180,A_FemaleB_Pivot_L_180,24,0.8,pivot,-180,/Game/IronOath/Characters/Female/Animations/Transitions/A_FemaleB_Pivot_L_180
+pivotRight180,A_FemaleB_Pivot_R_180,24,0.8,pivot,180,/Game/IronOath/Characters/Female/Animations/Transitions/A_FemaleB_Pivot_R_180

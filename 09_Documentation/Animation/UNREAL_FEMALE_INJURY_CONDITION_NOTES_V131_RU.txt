@@ -1,0 +1,13 @@
+IRONOATH v131 — FEMALE INJURY & CONDITION ANIMATIONS
+
+UE target architecture:
+- Gameplay owns Health/Stamina/Injury values. AnimBP only consumes normalized semantic inputs.
+- Pain flinches, injured arm carriage and heavy breathing: additive slots/masks so locomotion continues.
+- Leg injury / low health / exhaustion: locomotion overrides in the Locomotion sync group.
+- Wounded/critical combat: condition overlay after weapon stance but before IK/correctives.
+- Collapse/kneel/stumble/recovery: FullBody_Condition montages, Root Motion from Montages Only.
+- Death/ragdoll/knockdown remain higher priority than condition animation.
+- Traversal and interaction block condition full-body transitions; additive status may be suppressed while hands/feet are constrained.
+- Do not replicate animation floats every frame. Derive condition pose from replicated gameplay state and replicate discrete pain/collapse events.
+
+Final Animation Sequences/Montages require the production female Skeletal Mesh; v131 is the runtime/state contract and browser logic.

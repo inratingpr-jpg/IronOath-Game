@@ -1,0 +1,5 @@
+После визуального одобрения F7 на ПК сохраните:
+- IronOath_Female_B_v212_1F7.blend
+- IronOath_Female_B_v212_1F7_TARGETED_CLEANUP.fbx
+
+Поместите их в эту папку. Исходный v212.1E не удалять: он остаётся в истории/backup.

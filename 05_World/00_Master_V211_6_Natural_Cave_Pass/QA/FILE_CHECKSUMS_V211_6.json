@@ -1,0 +1,67 @@
+[
+  {
+    "path": "05_World/00_Master_V211_6_Natural_Cave_Pass/Assets/IronOath_V211_6_NATURAL_CAVE_WORLD_PROXIES.glb",
+    "sha256": "c0ce572378c81a60a04de004212ad58d45749d75b67d6b9d355c499d55dd2737",
+    "size": 34800
+  },
+  {
+    "path": "05_World/00_Master_V211_6_Natural_Cave_Pass/Assets/IronOath_V211_6_NATURAL_CAVE_WORLD_PROXIES.obj",
+    "sha256": "b53e158b12d6c2a77bdce42ee9b30c74c8275767d4c3c53e9932910713584263",
+    "size": 149373
+  },
+  {
+    "path": "05_World/00_Master_V211_6_Natural_Cave_Pass/Blender_Prep/CAVE_ENTRANCES_V211_6.csv",
+    "sha256": "f5b95338f4f0aacda93c06b39b00ced9a69ad9314f3d3f32c633dd547a70041c",
+    "size": 1424
+  },
+  {
+    "path": "05_World/00_Master_V211_6_Natural_Cave_Pass/Blender_Prep/CAVE_ENTRANCES_V211_6.json",
+    "sha256": "1757206ace11752faa765063d938fb2beed3b50cbce593a77b5c6e9d9e4bab90",
+    "size": 6924
+  },
+  {
+    "path": "05_World/00_Master_V211_6_Natural_Cave_Pass/Blender_Prep/OPEN_IRONOATH_PART4_V211_6_CAVES_IN_BLENDER.py",
+    "sha256": "6e818713de0c71eee57f547012ca49981f0b10be40b092fb505d4f22773538f2",
+    "size": 1225
+  },
+  {
+    "path": "05_World/00_Master_V211_6_Natural_Cave_Pass/CAVE_TYPE_PROFILES_V211_6.json",
+    "sha256": "4012e7af6a87dfce82d127c0cc90e76096625f18aadc7eb64fcc0dc22f78e74f",
+    "size": 4978
+  },
+  {
+    "path": "05_World/00_Master_V211_6_Natural_Cave_Pass/NATURAL_CAVE_RULES_V211_6.json",
+    "sha256": "bb29f9800afdc30f0966cf85318b168cf169a8a6cbde5384d093a6bbaf42f6b2",
+    "size": 2598
+  },
+  {
+    "path": "05_World/00_Master_V211_6_Natural_Cave_Pass/PART4_WORLD_V211_6_MANIFEST.json",
+    "sha256": "c6027ed240dab1cb64bebaed71adc56e1fe556fdb49ecdc685f2f21756e6a467",
+    "size": 1059
+  },
+  {
+    "path": "05_World/00_Master_V211_6_Natural_Cave_Pass/QA/NATURAL_CAVE_QA_V211_6.json",
+    "sha256": "f73dab3745b37818e1485232602a69568179d355955c8cd361ce6f7ee313dfab",
+    "size": 823
+  },
+  {
+    "path": "05_World/00_Master_V211_6_Natural_Cave_Pass/QA/NO_ROPE_HOTFIX_V211_6_1.json",
+    "sha256": "0666b09ba503b1bb3331a72104ce7afa54d09f65052308ed648eb836ea5c51a7",
+    "size": 484
+  },
+  {
+    "path": "05_World/00_Master_V211_6_Natural_Cave_Pass/QA/VALIDATE_NATURAL_CAVES_V211_6.py",
+    "sha256": "516fdf01c2bcf81df438b3008f6c178983d6c6824af0e7613a7dd684796aa90a",
+    "size": 1377
+  },
+  {
+    "path": "05_World/00_Master_V211_6_Natural_Cave_Pass/README_PART4_V211_6_NATURAL_CAVES_RU.txt",
+    "sha256": "b4250fc46cfd238d8aefc32f0f3f36a1b7d1badd7befcbcb2270a2e5827712bb",
+    "size": 2904
+  },
+  {
+    "path": "05_World/00_Master_V211_6_Natural_Cave_Pass/References/V211_6_NATURAL_CAVES_EXACT_PLACEMENT_OVERLAY.png",
+    "sha256": "53223e31ceb5ad0756385caf6dd0ad87e63ba9263f7163dbd2a22ce930875eaa",
+    "size": 14352
+  }
+]

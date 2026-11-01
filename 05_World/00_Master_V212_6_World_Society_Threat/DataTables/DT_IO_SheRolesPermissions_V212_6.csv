@@ -1,0 +1,7 @@
+﻿role,label_ru,max_assignees,permissions
+HEAD,Глава общины,1,"invite,kick,promote,settlement,shared_map,treasury"
+STEWARD,Управляющий,2,"invite,settlement,npc_jobs,storage"
+CARTOGRAPHER,Картограф,2,"shared_map,copy_map,approve_map_notes"
+GUARD_CAPTAIN,Старший стражи,2,"field_npc,guard_posts,defense_markers"
+QUARTERMASTER,Хранитель запасов,2,"storage,resource_permissions"
+MEMBER,Член общины,10,"personal_map,share_coordinates,contribute_map"

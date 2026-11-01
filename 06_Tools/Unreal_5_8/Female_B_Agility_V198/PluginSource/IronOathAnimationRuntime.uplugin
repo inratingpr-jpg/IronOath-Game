@@ -1,0 +1,18 @@
+{
+  "FileVersion": 3,
+  "Version": 18,
+  "VersionName": "1.17.0",
+  "FriendlyName": "IronOath Animation Runtime",
+  "Description": "IronOath V198 runtime: V197 traversal stack plus sprint-vault classification, server-authoritative crouch slide and dive-roll agility actions with AnimBP bridge for UE5.8.",
+  "Category": "IronOath",
+  "CreatedBy": "IronOath",
+  "CanContainContent": false,
+  "EnabledByDefault": true,
+  "Modules": [
+    {
+      "Name": "IronOathAnimationRuntime",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}

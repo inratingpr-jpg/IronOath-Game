@@ -1,0 +1,23 @@
+{
+  "version": "V212.6.2",
+  "status": "MAP_BINDING_READY_SPAWN_TABLES_NOT_IMPLEMENTED",
+  "map_objects": [
+    "WILDLIFE_TRACK",
+    "WILDLIFE_SIGHTING",
+    "WILDLIFE_HABITAT"
+  ],
+  "forbidden": [
+    "live animal dots",
+    "automatic exact spawn display",
+    "undiscovered habitat reveal"
+  ],
+  "future_binding": [
+    "species_id",
+    "observation_world_xy",
+    "observed_at_server_time",
+    "confidence",
+    "habitat_polygon_id",
+    "knowledge_owner"
+  ],
+  "note_ru": "Конкретные виды/спавны будут добавлены отдельным wildlife-pass. Этот слой уже готов их принимать."
+}

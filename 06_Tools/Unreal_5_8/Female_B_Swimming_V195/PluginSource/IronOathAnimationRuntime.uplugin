@@ -1,0 +1,18 @@
+{
+  "FileVersion": 3,
+  "Version": 15,
+  "VersionName": "1.14.0",
+  "FriendlyName": "IronOath Animation Runtime",
+  "Description": "IronOath V195 runtime: V194 fall system plus replicated swimming/diving state, surface/underwater locomotion bridge and UE5.8 CharacterMovement swimming tuning.",
+  "Category": "IronOath",
+  "CreatedBy": "IronOath",
+  "CanContainContent": false,
+  "EnabledByDefault": true,
+  "Modules": [
+    {
+      "Name": "IronOathAnimationRuntime",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}

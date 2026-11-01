@@ -1,0 +1,23 @@
+{
+  "version": "V203",
+  "base": "V202",
+  "change": "Named Jian 1H combat profile replaces generic oneHand runtime mapping",
+  "newFiles": [
+    "02_Animation/42_Jian_1H_Combat_Profile_V203/IO_UE58_VALIDATE_JIAN1H_V203.py",
+    "02_Animation/42_Jian_1H_Combat_Profile_V203/JIAN_01_COMBAT_BINDING_V203.json",
+    "02_Animation/42_Jian_1H_Combat_Profile_V203/JIAN_1H_ACTIONS_V203.csv",
+    "02_Animation/42_Jian_1H_Combat_Profile_V203/JIAN_1H_ANIMATION_REQUIREMENTS_V203.json",
+    "02_Animation/42_Jian_1H_Combat_Profile_V203/JIAN_1H_BLENDSPACE_PLAN_V203.json",
+    "02_Animation/42_Jian_1H_Combat_Profile_V203/JIAN_1H_COMBAT_PROFILE_V203.json",
+    "02_Animation/42_Jian_1H_Combat_Profile_V203/JIAN_1H_MONTAGE_PLAN_V203.json",
+    "02_Animation/42_Jian_1H_Combat_Profile_V203/JIAN_1H_NOTIFY_WINDOWS_V203.csv",
+    "02_Animation/42_Jian_1H_Combat_Profile_V203/JIAN_1H_QA_V203.json",
+    "02_Animation/42_Jian_1H_Combat_Profile_V203/JIAN_1H_RUNTIME_PATCH_V203.json",
+    "02_Animation/42_Jian_1H_Combat_Profile_V203/JIAN_1H_STATE_REPLACEMENT_MAP_V203.csv",
+    "02_Animation/42_Jian_1H_Combat_Profile_V203/README_JIAN_1H_COMBAT_V203_RU.txt"
+  ],
+  "modifiedFiles": [
+    "04_Equipment_Environment/07_Weapons/Chinese_Jian_01/Runtime/WEAPON_CHINESE_JIAN_01_PROFILE_V2.json"
+  ],
+  "productionClaim": "No animation FBX/UAsset is claimed as authored in this pass."
+}

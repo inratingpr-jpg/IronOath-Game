@@ -1,0 +1,14 @@
+{
+  "build": "v212",
+  "base": "v211",
+  "title": "FEMALE_B_FINAL_CHARACTER_POLISH",
+  "activeFemaleB": "01_Character/01_Models/Female_B/GameMesh_v212_FINAL_CHARACTER_POLISH/IronOath_Female_B_v212_FINAL_CHARACTER_POLISH.fbx",
+  "vertices": 38012,
+  "morphTargets": 87,
+  "shapeKeysIncludingBasis": 88,
+  "bodyPresets": 4,
+  "facePresets": 5,
+  "stage": "PRE_BLENDER",
+  "unreal": "DEFERRED",
+  "status": "PASS_PRE_BLENDER_STRUCTURAL_POLISH"
+}

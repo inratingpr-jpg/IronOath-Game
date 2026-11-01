@@ -1,0 +1,11 @@
+{
+  "part": "PART_3_ANIMATION_UE5",
+  "build": "FIX5",
+  "version": "V184",
+  "engine": "Unreal Engine 5.8",
+  "base": "FIX4/V183",
+  "feature": "Start / Stop / Pivot + Directional Locomotion",
+  "latestPlugin": "IronOathAnimationRuntime 1.3.0",
+  "skeletonTopologyChanged": false,
+  "editorValidationRequired": true
+}

@@ -1,0 +1,15 @@
+﻿biome,zone_id,label_ru,tier,level_min,level_max,risk_basis
+JUNGLE,J1_OUTER_JUNGLE,Внешние джунгли,1,1,6,biome depth + elevation + water distance
+JUNGLE,J2_RIVER_GREEN,Речные джунгли,2,7,12,biome depth + elevation + water distance
+JUNGLE,J3_DENSE_JUNGLE,Густые джунгли,3,13,18,biome depth + elevation + water distance
+JUNGLE,J4_DEEP_JUNGLE,Глубокие джунгли,4,19,25,biome depth + elevation + water distance
+DESERT,D1_OASIS_MARGIN,Оазисы и окраины,1,20,28,biome depth + distance from water + elevation
+DESERT,D2_DRY_WADI,Сухие русла и пески,2,29,36,biome depth + distance from water + elevation
+DESERT,D3_DEEP_DESERT,Глубокая пустыня,3,37,45,biome depth + distance from water + elevation
+SNOW,S1_SNOW_FOOTHILLS,Снежные предгорья,1,32,40,elevation + biome depth
+SNOW,S2_FROZEN_VALLEYS,Замёрзшие долины,2,41,50,elevation + biome depth
+SNOW,S3_HIGH_SNOW,Высокогорные снега,3,51,60,elevation + biome depth
+RIDGE,R1_LOWER_RIDGE,Нижний хребет,1,24,34,elevation + biome depth
+RIDGE,R2_MOUNTAIN_PASSES,Перевалы,2,35,46,elevation + biome depth
+RIDGE,R3_HIGH_RIDGE,Высокий хребет,3,47,58,elevation + biome depth
+RIDGE,R4_SUMMIT_WILDS,Вершины и дикие высоты,4,59,70,elevation + biome depth

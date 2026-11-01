@@ -1,0 +1,17 @@
+{
+  "version": "V212.8.1",
+  "rule": "OASES_ARE_WATER_NODES_NOT_ANIMAL_SPAWN_PILES",
+  "live_map_tracking": false,
+  "movement_logic": [
+    "animals spawn in habitat, not at water marker",
+    "water need creates periodic visit opportunity",
+    "predators may trail prey corridors",
+    "no animal remains permanently at oasis unless species is local resident",
+    "server population caps from future wildlife runtime remain authoritative"
+  ],
+  "oasis_roles": {
+    "desert_oasis_01": "PRIMARY_PERMANENT",
+    "desert_oasis_02": "EASTERN_PERMANENT",
+    "desert_oasis_03": "NORTHERN_MINOR_SPRING"
+  }
+}

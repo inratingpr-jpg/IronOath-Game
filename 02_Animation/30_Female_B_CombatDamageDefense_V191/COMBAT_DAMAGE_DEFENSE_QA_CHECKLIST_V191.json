@@ -1,0 +1,27 @@
+{
+  "compile": [
+    "IronOathAnimationRuntime 1.10.0 compiles in UE5.8",
+    "IronOathCombatDamageComponent visible in Add Component",
+    "IronOathHealthDefenseComponent visible in Add Component",
+    "IronOath Parry Window notify state visible in montage editor"
+  ],
+  "runtime": [
+    "one V190 swing still produces no duplicate damage on same actor",
+    "front parry returns Parried and causes zero health damage",
+    "front block consumes stamina and leaks configured health damage",
+    "block at insufficient stamina returns GuardBroken",
+    "rear attack bypasses block/parry arc",
+    "armor lowers matching damage type",
+    "armor penetration restores part of blocked-by-armor damage",
+    "poise reaches zero and emits OnPoiseBroken",
+    "health reaches zero and bDead replicates",
+    "same target component works on player NPC and animal actor"
+  ],
+  "network": [
+    "test dedicated server or listen server with two clients",
+    "attacker client cannot apply authoritative damage locally",
+    "Health/Stamina/Poise replicate from server",
+    "block request reaches server on player-owned actor",
+    "target owning actor has Replicates enabled"
+  ]
+}

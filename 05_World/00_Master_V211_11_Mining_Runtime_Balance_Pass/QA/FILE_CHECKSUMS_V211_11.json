@@ -1,0 +1,18 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "05_World/00_Master_V211_11_Mining_Runtime_Balance_Pass/DataTables/DT_IO_MineRuntime_V211_11.csv": "a8e981c240f3dff392b8bbf28aea31d971832beeba48099b4ac3a840c33cd59d",
+    "05_World/00_Master_V211_11_Mining_Runtime_Balance_Pass/DataTables/DT_IO_MiningToolTiers_V211_11.csv": "14fd1cd38c7311f97d937ce3623634512c589f7fd6ed6c49106f844dbe48821e",
+    "05_World/00_Master_V211_11_Mining_Runtime_Balance_Pass/DataTables/DT_IO_OreMiningBalance_V211_11.csv": "b490ea5bc9dd538ade4ecd425eacd1529b6d8d73c894815d08a35ef1f6435036",
+    "05_World/00_Master_V211_11_Mining_Runtime_Balance_Pass/MINE_RUNTIME_RESERVES_V211_11.json": "460eb30cd3c6f49498f3383fc6f186c750b8ab479a7460638b475d86a6b4a405",
+    "05_World/00_Master_V211_11_Mining_Runtime_Balance_Pass/MINING_BALANCE_SIMULATION_V211_11.json": "6d058da2843807bd725fe5fa541938159519c1607774baceb4669ade34a95256",
+    "05_World/00_Master_V211_11_Mining_Runtime_Balance_Pass/MINING_RUNTIME_RULES_V211_11.json": "4986fb81450c525273c3569b29851a45237300ea52817920e5aa5a0fde82c160",
+    "05_World/00_Master_V211_11_Mining_Runtime_Balance_Pass/ORE_MINING_BALANCE_V211_11.json": "480578451d67da738e642350ac23838001b2328f9f36fbc6a9bcdb995254b574",
+    "05_World/00_Master_V211_11_Mining_Runtime_Balance_Pass/PART4_WORLD_V211_11_MANIFEST.json": "bfa4bfeb1af1417f568dd304d27c77efb1458c0ae6b6504e9a60646067a4d138",
+    "05_World/00_Master_V211_11_Mining_Runtime_Balance_Pass/QA/MINING_RUNTIME_QA_V211_11.json": "c05bd17ee77f05041ff41a98c54e5cab263c86caf5304c10affecdfc501a3284",
+    "05_World/00_Master_V211_11_Mining_Runtime_Balance_Pass/QA/VALIDATE_MINING_RUNTIME_V211_11.py": "6823edb6f98fb7c624d592cc7119314e00f851a70d43f9dcd878daea0c30ced5",
+    "05_World/00_Master_V211_11_Mining_Runtime_Balance_Pass/README_PART4_V211_11_MINING_RUNTIME_RU.txt": "6f86df085454863be601331ec0827612a91f2c3052265c86c426291683b33797",
+    "05_World/00_Master_V211_11_Mining_Runtime_Balance_Pass/TOOL_MINING_PROFILES_V211_11.json": "3c914c9123536e8c322f7da349dcd3732f4941010cf33766fd201e4089ce2c7d",
+    "05_World/00_Master_V211_11_Mining_Runtime_Balance_Pass/UE5/UE5_8_MINING_RUNTIME_IMPLEMENTATION_V211_11.json": "def6e1127e2c1227aa20eedaaed93c28a30722ee1c1f6b20a9cd4b3a7975f269"
+  }
+}

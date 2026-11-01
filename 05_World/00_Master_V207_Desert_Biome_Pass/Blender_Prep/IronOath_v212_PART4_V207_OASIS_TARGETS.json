@@ -1,0 +1,30 @@
+{
+  "version": "V207",
+  "note": "Dry candidate sites. Water/palms intentionally deferred to V209 Water Final.",
+  "targets": [
+    {
+      "id": "oasis_target_01",
+      "x": 5760,
+      "y": -3000,
+      "z_m": 56.578,
+      "radius_m": 170,
+      "status": "planned_for_V209_water_final"
+    },
+    {
+      "id": "oasis_target_02",
+      "x": 3840,
+      "y": -3360,
+      "z_m": 75.512,
+      "radius_m": 150,
+      "status": "planned_for_V209_water_final"
+    },
+    {
+      "id": "oasis_target_03",
+      "x": 2640,
+      "y": -1680,
+      "z_m": 83.7882,
+      "radius_m": 140,
+      "status": "planned_for_V209_water_final"
+    }
+  ]
+}

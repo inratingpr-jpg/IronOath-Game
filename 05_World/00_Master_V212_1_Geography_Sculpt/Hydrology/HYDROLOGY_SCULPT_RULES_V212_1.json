@@ -1,0 +1,52 @@
+{
+  "lake_components": [
+    {
+      "component": 2,
+      "area_cells": 11258,
+      "bbox_cells": [
+        159,
+        123
+      ],
+      "target_level_m": 328.18
+    },
+    {
+      "component": 3,
+      "area_cells": 149,
+      "bbox_cells": [
+        12,
+        17
+      ],
+      "target_level_m": 352.11
+    },
+    {
+      "component": 4,
+      "area_cells": 99,
+      "bbox_cells": [
+        9,
+        24
+      ],
+      "target_level_m": 295.47
+    },
+    {
+      "component": 5,
+      "area_cells": 3212,
+      "bbox_cells": [
+        111,
+        63
+      ],
+      "target_level_m": 293.75
+    },
+    {
+      "component": 6,
+      "area_cells": 8478,
+      "bbox_cells": [
+        143,
+        116
+      ],
+      "target_level_m": 290.47
+    }
+  ],
+  "river_valley_influence_m": 150,
+  "channel_bed_inset_m": 2.5,
+  "policy": "Existing water XY preserved; terrain shaped around it. No new gameplay river generated."
+}

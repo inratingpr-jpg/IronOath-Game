@@ -1,0 +1,115 @@
+{
+  "version": "v144",
+  "system": "survival-medical-consumables",
+  "baseStateRange": [
+    575,
+    615
+  ],
+  "addedStates": 41,
+  "designGoal": "Soulsmask-style readable survival treatment actions without copying specific assets or animation data.",
+  "families": {
+    "bandage": {
+      "defaultDurationSec": 3.0,
+      "tierReuse": true,
+      "regions": [
+        "arm_l",
+        "arm_r",
+        "leg_l",
+        "leg_r",
+        "torso",
+        "head"
+      ],
+      "movement": "stationary or very slow upper-body overlay when state permits"
+    },
+    "woundCare": {
+      "actions": [
+        "clean",
+        "salve",
+        "poultice",
+        "pressure",
+        "removeEmbeddedObject",
+        "stabilize"
+      ]
+    },
+    "fracture": {
+      "actions": [
+        "splintArm",
+        "splintLeg",
+        "braceSelf"
+      ]
+    },
+    "medicine": {
+      "actions": [
+        "drinkStanding",
+        "drinkCrouch",
+        "drinkSeated",
+        "powderOrPill",
+        "antidote",
+        "quickPotion"
+      ]
+    },
+    "allyCare": {
+      "actions": [
+        "bandageUpper",
+        "bandageLower",
+        "splintArm",
+        "splintLeg",
+        "feedMedicine",
+        "revive"
+      ]
+    },
+    "casualtyTransport": {
+      "actions": [
+        "drag",
+        "shoulderCarry"
+      ]
+    }
+  },
+  "itemToAnimationPolicy": {
+    "simple_premium_refined_bandages": "reuse matching bandage region montage; item data changes healing, not skeleton motion",
+    "healing_tisane_antidote_tonics": "reuse medicine drink family with prop/material variations",
+    "splints_or_gypsum_bandage": "reuse fracture/splint family",
+    "salves_creams_poultices": "reuse topical application family"
+  },
+  "timing": {
+    "standardBandageSec": 3.0,
+    "quickBandageSec": 1.6,
+    "medicineDrinkSec": [
+      1.35,
+      2.4
+    ],
+    "splintSec": [
+      4.2,
+      5.2
+    ],
+    "reviveTotalApproxSec": 4.1
+  },
+  "interruptRules": {
+    "alwaysCancel": [
+      "death",
+      "ragdoll",
+      "knockdown",
+      "mount",
+      "swim",
+      "traversal",
+      "dodge",
+      "sprint",
+      "jump"
+    ],
+    "combatInput": "attack/block cancels self-care before commit marker; quickPotion can commit earlier",
+    "damage": "heavy hit cancels; light hit behavior is tunable and should not silently complete if montage is visually cancelled",
+    "movement": "upper-body self-care may allow slow walk only for designated states; full-body medical locks locomotion"
+  },
+  "commitModel": {
+    "rule": "server applies item consumption/heal only at named montage commit notify, never at button press",
+    "bandageCommit": "near final wrap/secure phase",
+    "drinkCommit": "after swallow",
+    "reviveCommit": "finish section"
+  },
+  "network": {
+    "authority": "server authoritative item consumption and healing; animation replicated as action state",
+    "prediction": "local montage may start immediately, reconcile if server rejects item use"
+  },
+  "priority": "Death > Ragdoll > Recovery > Knockdown > Mount > Traversal > Combat FullBody > Medical FullBody > Interaction/Social > Medical UpperBody > Condition UpperBody > Context > Base Locomotion",
+  "truth": "Defines states, slots, timings and arbitration only. No Animation Sequence or Montage assets are claimed generated."
+}

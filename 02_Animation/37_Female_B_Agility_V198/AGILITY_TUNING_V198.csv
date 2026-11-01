@@ -1,0 +1,14 @@
+parameter,value,unit,note
+SprintVaultMinSpeed,480,cm/s,V197 traversal extension
+SprintVaultMaxHeight,110,cm,low obstacle only
+SprintVaultDuration,0.44,s,procedural scaffold
+SlideMinStartSpeed,360,cm/s,ground only
+SlideMaxDuration,0.92,s,max hold
+SlideInitialSpeedFloor,520,cm/s,minimum initial slide speed
+SlideMaxSpeed,760,cm/s,clamp
+SlideDeceleration,390,cm/s^2,server velocity decay
+SlideExitSpeed,180,cm/s,auto finish
+DiveRollMinStartSpeed,220,cm/s,ground only
+DiveRollDuration,0.74,s,action duration
+DiveRollSpeed,600,cm/s,initial speed
+DiveRollCooldown,0.35,s,anti-spam

@@ -1,0 +1,42 @@
+{
+  "slot": "FullBodyClimb",
+  "blendspace": "/Game/IronOath/Characters/Female/Animations/ClimbingV196/BS_FemaleB_Ladder_V196",
+  "state_priority": [
+    "Death/Ragdoll",
+    "RagdollRecovery",
+    "Climbing",
+    "Swimming",
+    "FallLanding",
+    "GroundLocomotion"
+  ],
+  "anim_variables": [
+    "bIsClimbing",
+    "ClimbState",
+    "ClimbAxis",
+    "ClimbSpeed",
+    "ClimbProgress01",
+    "ClimbPhase01",
+    "ClimbingLayerAlpha",
+    "ClimbIKAlpha",
+    "LeftClimbHandTargetCS",
+    "RightClimbHandTargetCS",
+    "LeftClimbFootTargetCS",
+    "RightClimbFootTargetCS"
+  ],
+  "graph_order": [
+    "Locomotion base",
+    "Climbing full-body branch",
+    "Ladder limb IK",
+    "Finger EdgeGrip"
+  ],
+  "transition_montages": [
+    "AM_FemaleB_Ladder_EnterBottom_V196",
+    "AM_FemaleB_Ladder_ExitBottom_V196",
+    "AM_FemaleB_Ladder_EnterTop_V196",
+    "AM_FemaleB_Ladder_ExitTop_V196"
+  ],
+  "motion_warp_targets": {
+    "top": "LadderTop",
+    "bottom": "LadderBottom"
+  }
+}

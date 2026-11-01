@@ -1,0 +1,8 @@
+mode,two_hand,left_ik_default,right_ik_default,primary_socket,secondary_socket
+Knife,False,0.0,0.0,Grip_R,
+Sword,False,0.0,0.0,Grip_R,
+Axe,True,1.0,0.0,Grip_R,Grip_L
+Pickaxe,True,1.0,0.0,Grip_R,Grip_L
+Spear,True,1.0,0.0,Grip_R,Grip_L
+CustomOneHand,False,0.0,0.0,Grip_R,
+CustomTwoHand,True,1.0,0.0,Grip_R,Grip_L

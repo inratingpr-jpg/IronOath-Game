@@ -1,0 +1,7 @@
+Behavior,AppliesTo,RequiredState,FailureBehavior
+FollowMother,Juvenile|Subadult,mother_alive_and_near,seek_family_cover
+ProtectYoung,Adult|Elder,young_nearby,defend_or_flee_as_group
+OrphanSurvival,Juvenile|Subadult,mother_dead,remain_in_population_and_gain_risk
+FamilyRegroup,Juvenile|Subadult,separated_from_family,call_and_rejoin
+DisperseOnMaturity,Subadult,adult_threshold_reached,leave_family_without_despawn
+AnchorBirth,Adult|Elder,season_and_gestation_complete,create_juvenile_identity

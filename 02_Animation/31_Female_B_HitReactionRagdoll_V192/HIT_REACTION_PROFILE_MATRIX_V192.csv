@@ -1,0 +1,16 @@
+reaction,direction,asset,default_use
+LightHit,Front,A_FemaleB_HitReact_Front_Light_V192,minor damage/block leak
+LightHit,Back,A_FemaleB_HitReact_Back_Light_V192,minor damage
+LightHit,Left,A_FemaleB_HitReact_Left_Light_V192,minor damage
+LightHit,Right,A_FemaleB_HitReact_Right_Light_V192,minor damage
+HeavyHit,Front,A_FemaleB_HitReact_Front_Heavy_V192,heavy damage
+HeavyHit,Back,A_FemaleB_HitReact_Back_Heavy_V192,heavy damage
+HeavyHit,Left,A_FemaleB_HitReact_Left_Heavy_V192,heavy damage
+HeavyHit,Right,A_FemaleB_HitReact_Right_Heavy_V192,heavy damage
+GuardBreak,Any,A_FemaleB_GuardBreak_V192,guard broken
+PoiseBreak,Any,A_FemaleB_PoiseBreak_V192,poise reaches zero
+ParriedStagger,Any,A_FemaleB_ParriedStagger_V192,attacker was parried
+Death,Front,A_FemaleB_Death_Front_V192,fatal hit then ragdoll
+Death,Back,A_FemaleB_Death_Back_V192,fatal hit then ragdoll
+Death,Left,A_FemaleB_Death_Left_V192,fatal hit then ragdoll
+Death,Right,A_FemaleB_Death_Right_V192,fatal hit then ragdoll

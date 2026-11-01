@@ -1,0 +1,25 @@
+IronOath v134 — Female Foot Placement / Slope / Stairs
+
+Цель: процедурный контакт стоп с землёй без размножения locomotion-клипов.
+
+Unreal порядок:
+1. Base locomotion / combat / contextual animation.
+2. Natural motion / weapon overlays.
+3. Proportional Control Rig.
+4. V134 Foot Placement: traces under foot_l/foot_r, pelvis translation, sole pitch/roll.
+5. Hand IK + finger grips.
+6. Pose Driver correctives.
+7. Cloth/Groom secondary physics.
+
+Ключевые ограничения:
+- pelvis: -18..+8 см;
+- foot effector: -30..+34 см;
+- foot pitch: ±28°; roll: ±22°;
+- anti-pop: pelvis <= 0.65 м/с, foot <= 0.95 м/с;
+- IK постепенно ослабляется на уклоне 38–52°;
+- sprint 0.62 веса, combat 0.88, crouch 0.90;
+- IK выключается в воздухе, плавании, traversal, interaction, ragdoll/knockdown, full-body condition.
+
+Foot lock использует LeftPlant/RightPlant sync markers. Per-foot transforms НЕ реплицировать: клиенты рассчитывают IK локально по реплицированному положению персонажа и геометрии.
+
+Важно: в архиве всё ещё нет production female Skeletal Mesh. Поэтому оси foot_l/foot_r, виртуальные Control Rig controls CTRL_FootIK_L/CTRL_FootIK_R и trace offsets являются контрактом и требуют финальной калибровки после импорта настоящей 3D-модели.

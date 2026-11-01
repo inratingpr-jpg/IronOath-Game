@@ -1,0 +1,54 @@
+{
+  "version": "V212.8.1",
+  "count": 3,
+  "oases": [
+    {
+      "poi_id": "desert_oasis_01",
+      "type": "OASIS",
+      "role": "PRIMARY_PERMANENT",
+      "world_xy": [
+        4112.33,
+        -2143.51
+      ],
+      "world_z_water": 108.52,
+      "coordinate_snapshot": "S25-14/C1-2",
+      "map_icon": "OASIS_WATER",
+      "base_chart_water_visible": true,
+      "poi_name_discovery_optional": true,
+      "permanent_water": true,
+      "seasonal_expansion": false
+    },
+    {
+      "poi_id": "desert_oasis_02",
+      "type": "OASIS",
+      "role": "EASTERN_PERMANENT",
+      "world_xy": [
+        6968.25,
+        -3281.75
+      ],
+      "world_z_water": 143.45,
+      "coordinate_snapshot": "S30-16/C4-3",
+      "map_icon": "OASIS_WATER",
+      "base_chart_water_visible": true,
+      "poi_name_discovery_optional": true,
+      "permanent_water": true,
+      "seasonal_expansion": false
+    },
+    {
+      "poi_id": "desert_oasis_03",
+      "type": "OASIS",
+      "role": "NORTHERN_MINOR_SPRING",
+      "world_xy": [
+        2857.14,
+        -428.57
+      ],
+      "world_z_water": 204.15,
+      "coordinate_snapshot": "S22-10/C3-4",
+      "map_icon": "OASIS_WATER",
+      "base_chart_water_visible": true,
+      "poi_name_discovery_optional": true,
+      "permanent_water": true,
+      "seasonal_expansion": true
+    }
+  ]
+}

@@ -1,0 +1,4748 @@
+{
+  "version": "v140",
+  "base": "v139",
+  "system": "final-animation-state-cleanup-registry",
+  "stateCountBefore": 575,
+  "stateCountAfter": 575,
+  "removedStates": 0,
+  "renumberedStates": 0,
+  "stableIds": true,
+  "ownerRanges": {
+    "baseLocomotion": [
+      0,
+      73
+    ],
+    "combat": [
+      74,
+      162
+    ],
+    "traversal": [
+      163,
+      195
+    ],
+    "interaction": [
+      196,
+      250
+    ],
+    "condition": [
+      251,
+      292
+    ],
+    "contextualIdle": [
+      293,
+      338
+    ],
+    "combatPolish": [
+      339,
+      393
+    ],
+    "ragdollRecovery": [
+      394,
+      417
+    ],
+    "swimmingPolish": [
+      418,
+      449
+    ],
+    "socialNpc": [
+      450,
+      489
+    ],
+    "mountVehicle": [
+      490,
+      536
+    ],
+    "deathFinish": [
+      537,
+      574
+    ]
+  },
+  "priority": {
+    "debugTest": 999,
+    "deathFinish": 110,
+    "deathRagdoll": 109,
+    "physicalRagdoll": 104,
+    "ragdollRecovery": 96,
+    "knockdown": 90,
+    "mountVehicle": 88,
+    "traversal": 80,
+    "socialNpc": 79,
+    "interaction": 78,
+    "conditionFullBody": 76,
+    "combatFullBody": 70,
+    "baseOneShot": 62,
+    "swimming": 60,
+    "conditionMobility": 35,
+    "contextualIdle": 20,
+    "baseLocomotion": 10
+  },
+  "slots": [
+    "Base_Locomotion",
+    "Base_Swim",
+    "FullBody_Combat",
+    "FullBody_Condition",
+    "FullBody_Death",
+    "FullBody_Interaction",
+    "FullBody_MountVehicle",
+    "FullBody_RagdollRecovery",
+    "FullBody_SocialSync",
+    "FullBody_SwimTransition",
+    "FullBody_Traversal",
+    "Physics_Ragdoll",
+    "UpperBody_Combat",
+    "UpperBody_CombatPolish",
+    "UpperBody_Condition",
+    "UpperBody_Context",
+    "UpperBody_Interaction",
+    "UpperBody_MountedCombat",
+    "UpperBody_Social"
+  ],
+  "network": {
+    "preserveStateIds": true,
+    "doNotRenumber": true,
+    "serverAuthoritativeOwners": [
+      "combat",
+      "traversal",
+      "interaction",
+      "ragdollRecovery",
+      "mountVehicle",
+      "deathFinish"
+    ],
+    "hybridOwners": [
+      "condition",
+      "swimmingPolish",
+      "socialNpc"
+    ],
+    "clientCosmeticOwners": [
+      "contextualIdle",
+      "combatPolish",
+      "baseLocomotion"
+    ]
+  },
+  "legacyFallbacks": {
+    "swimExitWater": "height-aware v136 shore exit fallback only",
+    "deathFront": "v139 deathImpactFront fallback only",
+    "deathBack": "v139 deathImpactBack fallback only",
+    "ragdollRecover": "v135 advanced ragdoll recovery fallback only",
+    "balanceWalk": "v129 balanceWalkForward fallback only",
+    "stumble": "v131 conditionStumble fallback only",
+    "recoverBalance": "v129/v131 recovery fallback only"
+  },
+  "stateMeta": {
+    "idle": {
+      "id": 0,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "walk": {
+      "id": 1,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "run": {
+      "id": 2,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "sprint": {
+      "id": 3,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "jumpRise": {
+      "id": 4,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "fall": {
+      "id": 5,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "landSoft": {
+      "id": 6,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "landHard": {
+      "id": 7,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "swimIdle": {
+      "id": 8,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "swimMove": {
+      "id": 9,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "crouchIdle": {
+      "id": 10,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "crouchWalk": {
+      "id": 11,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "turnLeft": {
+      "id": 12,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "turnRight": {
+      "id": 13,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "climb": {
+      "id": 14,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "sit": {
+      "id": 15,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "interact": {
+      "id": 16,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "walkBack": {
+      "id": 17,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "strafeLeft": {
+      "id": 18,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "strafeRight": {
+      "id": 19,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "runBack": {
+      "id": 20,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "wadeWalk": {
+      "id": 21,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "swimDive": {
+      "id": 22,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "swimUnderwater": {
+      "id": 23,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "sitDown": {
+      "id": 24,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "standUp": {
+      "id": 25,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "kneelDown": {
+      "id": 26,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "kneelIdle": {
+      "id": 27,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "riseFromKneel": {
+      "id": 28,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "ledgeHang": {
+      "id": 29,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "mantle": {
+      "id": 30,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "vault": {
+      "id": 31,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "rollForward": {
+      "id": 32,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "pickupLow": {
+      "id": 33,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "pickupHigh": {
+      "id": 34,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "carryIdle": {
+      "id": 35,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "carryWalk": {
+      "id": 36,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "pushPull": {
+      "id": 37,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "idleWeightShift": {
+      "id": 38,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "idleLookAround": {
+      "id": 39,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "idleShoulderEase": {
+      "id": 40,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "idleHandsHips": {
+      "id": 41,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "hairAdjust": {
+      "id": 42,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "clothingAdjust": {
+      "id": 43,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "coldShiver": {
+      "id": 44,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "tiredBreath": {
+      "id": 45,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "seatedLegShift": {
+      "id": 46,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "walkDiagLeft": {
+      "id": 47,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "walkDiagRight": {
+      "id": 48,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "walkDiagBackLeft": {
+      "id": 49,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "walkDiagBackRight": {
+      "id": 50,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "runStrafeLeft": {
+      "id": 51,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "runStrafeRight": {
+      "id": 52,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "runDiagLeft": {
+      "id": 53,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "runDiagRight": {
+      "id": 54,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "runDiagBackLeft": {
+      "id": 55,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "runDiagBackRight": {
+      "id": 56,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "locomotionStart": {
+      "id": 57,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "locomotionStop": {
+      "id": 58,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "pivotLeft": {
+      "id": 59,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "pivotRight": {
+      "id": 60,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "crouchBack": {
+      "id": 61,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "crouchStrafeLeft": {
+      "id": 62,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "crouchStrafeRight": {
+      "id": 63,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "crouchDiagLeft": {
+      "id": 64,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "crouchDiagRight": {
+      "id": 65,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "swimBack": {
+      "id": 66,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "swimStrafeLeft": {
+      "id": 67,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "swimStrafeRight": {
+      "id": 68,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "swimSurface": {
+      "id": 69,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "swimExitWater": {
+      "id": 70,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": true
+    },
+    "balanceWalk": {
+      "id": 71,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": true
+    },
+    "stumble": {
+      "id": 72,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": true
+    },
+    "recoverBalance": {
+      "id": 73,
+      "owner": "baseLocomotion",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": true
+    },
+    "combatIdleUnarmed": {
+      "id": 74,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "combatIdleOneHand": {
+      "id": 75,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "combatIdleSwordShield": {
+      "id": 76,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "combatIdleTwoHand": {
+      "id": 77,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "combatIdleSpear": {
+      "id": 78,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "combatIdleBow": {
+      "id": 79,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "equipOneHand": {
+      "id": 80,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "unequipOneHand": {
+      "id": 81,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "equipShield": {
+      "id": 82,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "unequipShield": {
+      "id": 83,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "equipTwoHand": {
+      "id": 84,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "unequipTwoHand": {
+      "id": 85,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "equipSpear": {
+      "id": 86,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "unequipSpear": {
+      "id": 87,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "equipBow": {
+      "id": 88,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "unequipBow": {
+      "id": 89,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "unarmedJab1": {
+      "id": 90,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "unarmedJab2": {
+      "id": 91,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "unarmedCross": {
+      "id": 92,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "unarmedKick": {
+      "id": 93,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "unarmedGuard": {
+      "id": 94,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "oneHandLight1": {
+      "id": 95,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "oneHandLight2": {
+      "id": 96,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "oneHandLight3": {
+      "id": 97,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "oneHandHeavy": {
+      "id": 98,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "shieldBlockEnter": {
+      "id": 99,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "shieldBlockHold": {
+      "id": 100,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "shieldBlockExit": {
+      "id": 101,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "shieldBash": {
+      "id": 102,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "parry": {
+      "id": 103,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "twoHandLight1": {
+      "id": 104,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "twoHandLight2": {
+      "id": 105,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "twoHandLight3": {
+      "id": 106,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "twoHandHeavy": {
+      "id": 107,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "spearThrust1": {
+      "id": 108,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "spearThrust2": {
+      "id": 109,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "spearSweep": {
+      "id": 110,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "spearHeavy": {
+      "id": 111,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "bowDraw": {
+      "id": 112,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "bowAim": {
+      "id": 113,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "bowRelease": {
+      "id": 114,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "dodgeForward": {
+      "id": 115,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "dodgeBack": {
+      "id": 116,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "dodgeLeft": {
+      "id": 117,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "dodgeRight": {
+      "id": 118,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "hitFront": {
+      "id": 119,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "hitBack": {
+      "id": 120,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "hitLeft": {
+      "id": 121,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "hitRight": {
+      "id": 122,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "hitHeavy": {
+      "id": 123,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "stagger": {
+      "id": 124,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "knockdownFront": {
+      "id": 125,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "knockdownBack": {
+      "id": 126,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "getUpFront": {
+      "id": 127,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "getUpBack": {
+      "id": 128,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "deathFront": {
+      "id": 129,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": true
+    },
+    "deathBack": {
+      "id": 130,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": true
+    },
+    "ragdollEnter": {
+      "id": 131,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "ragdollRecover": {
+      "id": 132,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": true
+    },
+    "guardBreak": {
+      "id": 133,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "exhaustedCombat": {
+      "id": 134,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "combatTurn180": {
+      "id": 135,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "combatTurn45Left": {
+      "id": 136,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "combatTurn45Right": {
+      "id": 137,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "combatTurn90Left": {
+      "id": 138,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "combatTurn90Right": {
+      "id": 139,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "combatTurn135Left": {
+      "id": 140,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "combatTurn135Right": {
+      "id": 141,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "combatTurn180Left": {
+      "id": 142,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "combatTurn180Right": {
+      "id": 143,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "lockOnEnter": {
+      "id": 144,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "lockOnExit": {
+      "id": 145,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "blockHitLight": {
+      "id": 146,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "blockHitHeavy": {
+      "id": 147,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "parrySuccess": {
+      "id": 148,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "guardBreakRecover": {
+      "id": 149,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "bowAimEnter": {
+      "id": 150,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "bowAimExit": {
+      "id": 151,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "combatLunge1H": {
+      "id": 152,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "combatLunge2H": {
+      "id": 153,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "combatLungeSpear": {
+      "id": 154,
+      "owner": "combat",
+      "slot": "FullBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "combatMoveUnarmed": {
+      "id": 155,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "combatMoveOneHand": {
+      "id": 156,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "combatMoveSwordShield": {
+      "id": 157,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "combatMoveTwoHand": {
+      "id": 158,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "combatMoveSpear": {
+      "id": 159,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "combatMoveBow": {
+      "id": 160,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "shieldBlockMove": {
+      "id": 161,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "bowAimMove": {
+      "id": 162,
+      "owner": "combat",
+      "slot": "UpperBody_Combat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "stepOverLow": {
+      "id": 163,
+      "owner": "traversal",
+      "slot": "FullBody_Traversal",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "stepOverHigh": {
+      "id": 164,
+      "owner": "traversal",
+      "slot": "FullBody_Traversal",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "vaultLow": {
+      "id": 165,
+      "owner": "traversal",
+      "slot": "FullBody_Traversal",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "vaultHigh": {
+      "id": 166,
+      "owner": "traversal",
+      "slot": "FullBody_Traversal",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "mantleLow": {
+      "id": 167,
+      "owner": "traversal",
+      "slot": "FullBody_Traversal",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "mantleHigh": {
+      "id": 168,
+      "owner": "traversal",
+      "slot": "FullBody_Traversal",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "ledgeGrab": {
+      "id": 169,
+      "owner": "traversal",
+      "slot": "FullBody_Traversal",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "ledgeHangIdle": {
+      "id": 170,
+      "owner": "traversal",
+      "slot": "FullBody_Traversal",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "ledgeShimmyLeft": {
+      "id": 171,
+      "owner": "traversal",
+      "slot": "FullBody_Traversal",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "ledgeShimmyRight": {
+      "id": 172,
+      "owner": "traversal",
+      "slot": "FullBody_Traversal",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "ledgeClimbLow": {
+      "id": 173,
+      "owner": "traversal",
+      "slot": "FullBody_Traversal",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "ledgeClimbHigh": {
+      "id": 174,
+      "owner": "traversal",
+      "slot": "FullBody_Traversal",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "ledgeDrop": {
+      "id": 175,
+      "owner": "traversal",
+      "slot": "FullBody_Traversal",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "ladderMountBottom": {
+      "id": 176,
+      "owner": "traversal",
+      "slot": "FullBody_Traversal",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "ladderMountTop": {
+      "id": 177,
+      "owner": "traversal",
+      "slot": "FullBody_Traversal",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "ladderIdle": {
+      "id": 178,
+      "owner": "traversal",
+      "slot": "FullBody_Traversal",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "ladderClimbUp": {
+      "id": 179,
+      "owner": "traversal",
+      "slot": "FullBody_Traversal",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "ladderClimbDown": {
+      "id": 180,
+      "owner": "traversal",
+      "slot": "FullBody_Traversal",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "ladderDismountTop": {
+      "id": 181,
+      "owner": "traversal",
+      "slot": "FullBody_Traversal",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "ladderDismountBottom": {
+      "id": 182,
+      "owner": "traversal",
+      "slot": "FullBody_Traversal",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "balanceEnter": {
+      "id": 183,
+      "owner": "traversal",
+      "slot": "FullBody_Traversal",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "balanceIdle": {
+      "id": 184,
+      "owner": "traversal",
+      "slot": "FullBody_Traversal",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "balanceWalkForward": {
+      "id": 185,
+      "owner": "traversal",
+      "slot": "FullBody_Traversal",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "balanceWalkBack": {
+      "id": 186,
+      "owner": "traversal",
+      "slot": "FullBody_Traversal",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "balanceTurn": {
+      "id": 187,
+      "owner": "traversal",
+      "slot": "FullBody_Traversal",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "balanceRecoverLeft": {
+      "id": 188,
+      "owner": "traversal",
+      "slot": "FullBody_Traversal",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "balanceRecoverRight": {
+      "id": 189,
+      "owner": "traversal",
+      "slot": "FullBody_Traversal",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "balanceExit": {
+      "id": 190,
+      "owner": "traversal",
+      "slot": "FullBody_Traversal",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "obstacleDuck": {
+      "id": 191,
+      "owner": "traversal",
+      "slot": "FullBody_Traversal",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "slideUnder": {
+      "id": 192,
+      "owner": "traversal",
+      "slot": "FullBody_Traversal",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "narrowSqueeze": {
+      "id": 193,
+      "owner": "traversal",
+      "slot": "FullBody_Traversal",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "traversalLandSoft": {
+      "id": 194,
+      "owner": "traversal",
+      "slot": "FullBody_Traversal",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "traversalLandHard": {
+      "id": 195,
+      "owner": "traversal",
+      "slot": "FullBody_Traversal",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "doorOpenPush": {
+      "id": 196,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "doorOpenPull": {
+      "id": 197,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "doorClosePush": {
+      "id": 198,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "doorClosePull": {
+      "id": 199,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "chestOpenLow": {
+      "id": 200,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "chestOpenHigh": {
+      "id": 201,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "chestLootLow": {
+      "id": 202,
+      "owner": "interaction",
+      "slot": "UpperBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "chestLootHigh": {
+      "id": 203,
+      "owner": "interaction",
+      "slot": "UpperBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "chestCloseLow": {
+      "id": 204,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "leverPullDown": {
+      "id": 205,
+      "owner": "interaction",
+      "slot": "UpperBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "leverPushUp": {
+      "id": 206,
+      "owner": "interaction",
+      "slot": "UpperBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "buttonPress": {
+      "id": 207,
+      "owner": "interaction",
+      "slot": "UpperBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "crankStart": {
+      "id": 208,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "crankLoop": {
+      "id": 209,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "crankEnd": {
+      "id": 210,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "pickupGroundOneHand": {
+      "id": 211,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "pickupGroundTwoHand": {
+      "id": 212,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "pickupTableOneHand": {
+      "id": 213,
+      "owner": "interaction",
+      "slot": "UpperBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "pickupTableTwoHand": {
+      "id": 214,
+      "owner": "interaction",
+      "slot": "UpperBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "putDownGround": {
+      "id": 215,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "putDownTable": {
+      "id": 216,
+      "owner": "interaction",
+      "slot": "UpperBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "gatherHerb": {
+      "id": 217,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "gatherBush": {
+      "id": 218,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "mineSwing": {
+      "id": 219,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "mineLoop": {
+      "id": 220,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "chopSwing": {
+      "id": 221,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "chopLoop": {
+      "id": 222,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "skinKneelEnter": {
+      "id": 223,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "skinKneelLoop": {
+      "id": 224,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "skinKneelExit": {
+      "id": 225,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "sitChairEnter": {
+      "id": 226,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "sitChairIdle": {
+      "id": 227,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "sitChairExit": {
+      "id": 228,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "sitBenchEnter": {
+      "id": 229,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "sitBenchIdle": {
+      "id": 230,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "sitBenchExit": {
+      "id": 231,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "carrySmallIdle": {
+      "id": 232,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "carrySmallWalk": {
+      "id": 233,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "carryMediumIdle": {
+      "id": 234,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "carryMediumWalk": {
+      "id": 235,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "carryHeavyIdle": {
+      "id": 236,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "carryHeavyWalk": {
+      "id": 237,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "pushObjectEnter": {
+      "id": 238,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "pushObjectLoop": {
+      "id": 239,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "pushObjectExit": {
+      "id": 240,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "pullObjectEnter": {
+      "id": 241,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "pullObjectLoop": {
+      "id": 242,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "pullObjectExit": {
+      "id": 243,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "handInteractLeft": {
+      "id": 244,
+      "owner": "interaction",
+      "slot": "UpperBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "handInteractRight": {
+      "id": 245,
+      "owner": "interaction",
+      "slot": "UpperBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "examineItem": {
+      "id": 246,
+      "owner": "interaction",
+      "slot": "UpperBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "drink": {
+      "id": 247,
+      "owner": "interaction",
+      "slot": "UpperBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "eat": {
+      "id": 248,
+      "owner": "interaction",
+      "slot": "UpperBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "placeItem": {
+      "id": 249,
+      "owner": "interaction",
+      "slot": "UpperBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "interactionRecover": {
+      "id": 250,
+      "owner": "interaction",
+      "slot": "FullBody_Interaction",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "conditionIdleMild": {
+      "id": 251,
+      "owner": "condition",
+      "slot": "UpperBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "conditionIdleSevere": {
+      "id": 252,
+      "owner": "condition",
+      "slot": "UpperBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "limpWalkLeft": {
+      "id": 253,
+      "owner": "condition",
+      "slot": "UpperBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "limpWalkRight": {
+      "id": 254,
+      "owner": "condition",
+      "slot": "UpperBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "limpRunLeft": {
+      "id": 255,
+      "owner": "condition",
+      "slot": "UpperBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "limpRunRight": {
+      "id": 256,
+      "owner": "condition",
+      "slot": "UpperBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "injuredArmIdleLeft": {
+      "id": 257,
+      "owner": "condition",
+      "slot": "UpperBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "injuredArmIdleRight": {
+      "id": 258,
+      "owner": "condition",
+      "slot": "UpperBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "injuredArmWalkLeft": {
+      "id": 259,
+      "owner": "condition",
+      "slot": "UpperBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "injuredArmWalkRight": {
+      "id": 260,
+      "owner": "condition",
+      "slot": "UpperBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "lowHealthIdle": {
+      "id": 261,
+      "owner": "condition",
+      "slot": "UpperBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "lowHealthWalk": {
+      "id": 262,
+      "owner": "condition",
+      "slot": "UpperBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "lowHealthRun": {
+      "id": 263,
+      "owner": "condition",
+      "slot": "UpperBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "exhaustedIdle": {
+      "id": 264,
+      "owner": "condition",
+      "slot": "UpperBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "exhaustedWalk": {
+      "id": 265,
+      "owner": "condition",
+      "slot": "UpperBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "exhaustedRun": {
+      "id": 266,
+      "owner": "condition",
+      "slot": "UpperBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "heavyBreathingStand": {
+      "id": 267,
+      "owner": "condition",
+      "slot": "UpperBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "heavyBreathingCrouch": {
+      "id": 268,
+      "owner": "condition",
+      "slot": "UpperBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "painFlinchFront": {
+      "id": 269,
+      "owner": "condition",
+      "slot": "UpperBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "painFlinchBack": {
+      "id": 270,
+      "owner": "condition",
+      "slot": "UpperBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "painFlinchLeft": {
+      "id": 271,
+      "owner": "condition",
+      "slot": "UpperBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "painFlinchRight": {
+      "id": 272,
+      "owner": "condition",
+      "slot": "UpperBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "painTorso": {
+      "id": 273,
+      "owner": "condition",
+      "slot": "UpperBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "painArmLeft": {
+      "id": 274,
+      "owner": "condition",
+      "slot": "UpperBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "painArmRight": {
+      "id": 275,
+      "owner": "condition",
+      "slot": "UpperBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "painLegLeft": {
+      "id": 276,
+      "owner": "condition",
+      "slot": "UpperBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "painLegRight": {
+      "id": 277,
+      "owner": "condition",
+      "slot": "UpperBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "conditionStumble": {
+      "id": 278,
+      "owner": "condition",
+      "slot": "FullBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "conditionStumbleRecover": {
+      "id": 279,
+      "owner": "condition",
+      "slot": "FullBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "exhaustedKneelEnter": {
+      "id": 280,
+      "owner": "condition",
+      "slot": "FullBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "exhaustedKneelLoop": {
+      "id": 281,
+      "owner": "condition",
+      "slot": "FullBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "exhaustedKneelExit": {
+      "id": 282,
+      "owner": "condition",
+      "slot": "FullBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "exhaustedCollapse": {
+      "id": 283,
+      "owner": "condition",
+      "slot": "FullBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "exhaustedGroundIdle": {
+      "id": 284,
+      "owner": "condition",
+      "slot": "FullBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "exhaustedRise": {
+      "id": 285,
+      "owner": "condition",
+      "slot": "FullBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "dizzyIdle": {
+      "id": 286,
+      "owner": "condition",
+      "slot": "UpperBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "dizzyStep": {
+      "id": 287,
+      "owner": "condition",
+      "slot": "UpperBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "dizzyRecover": {
+      "id": 288,
+      "owner": "condition",
+      "slot": "UpperBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "woundedCombatIdle": {
+      "id": 289,
+      "owner": "condition",
+      "slot": "UpperBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "woundedCombatMove": {
+      "id": 290,
+      "owner": "condition",
+      "slot": "UpperBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "criticalCombatIdle": {
+      "id": 291,
+      "owner": "condition",
+      "slot": "UpperBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "criticalCombatMove": {
+      "id": 292,
+      "owner": "condition",
+      "slot": "UpperBody_Condition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "coldIdleMild": {
+      "id": 293,
+      "owner": "contextualIdle",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "coldIdleSevere": {
+      "id": 294,
+      "owner": "contextualIdle",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "coldShiverBurst": {
+      "id": 295,
+      "owner": "contextualIdle",
+      "slot": "UpperBody_Context",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "rubArmsCold": {
+      "id": 296,
+      "owner": "contextualIdle",
+      "slot": "UpperBody_Context",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "warmHandsBreath": {
+      "id": 297,
+      "owner": "contextualIdle",
+      "slot": "UpperBody_Context",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "stompFeetCold": {
+      "id": 298,
+      "owner": "contextualIdle",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "snowBrushShoulders": {
+      "id": 299,
+      "owner": "contextualIdle",
+      "slot": "UpperBody_Context",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "heatIdleMild": {
+      "id": 300,
+      "owner": "contextualIdle",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "heatIdleSevere": {
+      "id": 301,
+      "owner": "contextualIdle",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "wipeBrowHeat": {
+      "id": 302,
+      "owner": "contextualIdle",
+      "slot": "UpperBody_Context",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "fanFaceHeat": {
+      "id": 303,
+      "owner": "contextualIdle",
+      "slot": "UpperBody_Context",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "shadeEyesSun": {
+      "id": 304,
+      "owner": "contextualIdle",
+      "slot": "UpperBody_Context",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "dustBrushHeat": {
+      "id": 305,
+      "owner": "contextualIdle",
+      "slot": "UpperBody_Context",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "windBraceMild": {
+      "id": 306,
+      "owner": "contextualIdle",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "windBraceStrong": {
+      "id": 307,
+      "owner": "contextualIdle",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "windHairProtect": {
+      "id": 308,
+      "owner": "contextualIdle",
+      "slot": "UpperBody_Context",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "rainShieldFace": {
+      "id": 309,
+      "owner": "contextualIdle",
+      "slot": "UpperBody_Context",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "wetIdleMild": {
+      "id": 310,
+      "owner": "contextualIdle",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "wetIdleHeavy": {
+      "id": 311,
+      "owner": "contextualIdle",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "shakeWaterHands": {
+      "id": 312,
+      "owner": "contextualIdle",
+      "slot": "UpperBody_Context",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "wipeFaceWater": {
+      "id": 313,
+      "owner": "contextualIdle",
+      "slot": "UpperBody_Context",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "wringSleeveLeft": {
+      "id": 314,
+      "owner": "contextualIdle",
+      "slot": "UpperBody_Context",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "wringSleeveRight": {
+      "id": 315,
+      "owner": "contextualIdle",
+      "slot": "UpperBody_Context",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "clothingAdjustTop": {
+      "id": 316,
+      "owner": "contextualIdle",
+      "slot": "UpperBody_Context",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "clothingAdjustWaist": {
+      "id": 317,
+      "owner": "contextualIdle",
+      "slot": "UpperBody_Context",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "clothingAdjustBoot": {
+      "id": 318,
+      "owner": "contextualIdle",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "hairSweepLeft": {
+      "id": 319,
+      "owner": "contextualIdle",
+      "slot": "UpperBody_Context",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "hairSweepRight": {
+      "id": 320,
+      "owner": "contextualIdle",
+      "slot": "UpperBody_Context",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "hairRetie": {
+      "id": 321,
+      "owner": "contextualIdle",
+      "slot": "UpperBody_Context",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "hairCheck": {
+      "id": 322,
+      "owner": "contextualIdle",
+      "slot": "UpperBody_Context",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "idleWeightShiftAltA": {
+      "id": 323,
+      "owner": "contextualIdle",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "idleWeightShiftAltB": {
+      "id": 324,
+      "owner": "contextualIdle",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "idleLookNear": {
+      "id": 325,
+      "owner": "contextualIdle",
+      "slot": "UpperBody_Context",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "idleLookFar": {
+      "id": 326,
+      "owner": "contextualIdle",
+      "slot": "UpperBody_Context",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "idleScanHorizon": {
+      "id": 327,
+      "owner": "contextualIdle",
+      "slot": "UpperBody_Context",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "idleStretchShoulders": {
+      "id": 328,
+      "owner": "contextualIdle",
+      "slot": "UpperBody_Context",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "idleStretchBack": {
+      "id": 329,
+      "owner": "contextualIdle",
+      "slot": "Base_Locomotion",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "idleCrackNeck": {
+      "id": 330,
+      "owner": "contextualIdle",
+      "slot": "UpperBody_Context",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "idleCrossArms": {
+      "id": 331,
+      "owner": "contextualIdle",
+      "slot": "UpperBody_Context",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "idleRelaxArms": {
+      "id": 332,
+      "owner": "contextualIdle",
+      "slot": "UpperBody_Context",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "weaponInspect1H": {
+      "id": 333,
+      "owner": "contextualIdle",
+      "slot": "UpperBody_Context",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "weaponInspect2H": {
+      "id": 334,
+      "owner": "contextualIdle",
+      "slot": "UpperBody_Context",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "weaponInspectSpear": {
+      "id": 335,
+      "owner": "contextualIdle",
+      "slot": "UpperBody_Context",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "weaponInspectBow": {
+      "id": 336,
+      "owner": "contextualIdle",
+      "slot": "UpperBody_Context",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "weaponCheckShield": {
+      "id": 337,
+      "owner": "contextualIdle",
+      "slot": "UpperBody_Context",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "weaponWipeBlade": {
+      "id": 338,
+      "owner": "contextualIdle",
+      "slot": "UpperBody_Context",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "combat1HStanceAlert": {
+      "id": 339,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "combat1HStanceGuarded": {
+      "id": 340,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "combat1HMoveForward": {
+      "id": 341,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "combat1HMoveBack": {
+      "id": 342,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "combat1HMoveLeft": {
+      "id": 343,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "combat1HMoveRight": {
+      "id": 344,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "combat1HAnticipation": {
+      "id": 345,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "combat1HRecovery": {
+      "id": 346,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "combat1HTurnLeft": {
+      "id": 347,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "combat1HTurnRight": {
+      "id": 348,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "combat1HRecoil": {
+      "id": 349,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "shieldStanceGuarded": {
+      "id": 350,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "shieldStanceTight": {
+      "id": 351,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "shieldMoveForward": {
+      "id": 352,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "shieldMoveBack": {
+      "id": 353,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "shieldMoveLeft": {
+      "id": 354,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "shieldMoveRight": {
+      "id": 355,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "shieldAnticipation": {
+      "id": 356,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "shieldRecovery": {
+      "id": 357,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "shieldTurnLeft": {
+      "id": 358,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "shieldTurnRight": {
+      "id": 359,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "shieldRecoil": {
+      "id": 360,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "twoHandStanceLow": {
+      "id": 361,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "twoHandStanceHigh": {
+      "id": 362,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "twoHandMoveForward": {
+      "id": 363,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "twoHandMoveBack": {
+      "id": 364,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "twoHandMoveLeft": {
+      "id": 365,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "twoHandMoveRight": {
+      "id": 366,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "twoHandAnticipation": {
+      "id": 367,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "twoHandRecovery": {
+      "id": 368,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "twoHandTurnLeft": {
+      "id": 369,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "twoHandTurnRight": {
+      "id": 370,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "twoHandDrag": {
+      "id": 371,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "spearStanceForward": {
+      "id": 372,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "spearStanceWide": {
+      "id": 373,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "spearMoveForward": {
+      "id": 374,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "spearMoveBack": {
+      "id": 375,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "spearMoveLeft": {
+      "id": 376,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "spearMoveRight": {
+      "id": 377,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "spearAnticipation": {
+      "id": 378,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "spearRecovery": {
+      "id": 379,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "spearTurnLeft": {
+      "id": 380,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "spearTurnRight": {
+      "id": 381,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "spearRecoil": {
+      "id": 382,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "bowStanceLow": {
+      "id": 383,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "bowStanceReady": {
+      "id": 384,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "bowMoveForward": {
+      "id": 385,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "bowMoveBack": {
+      "id": 386,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "bowMoveLeft": {
+      "id": 387,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "bowMoveRight": {
+      "id": 388,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "bowAnticipation": {
+      "id": 389,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "bowRecovery": {
+      "id": 390,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "bowTurnLeft": {
+      "id": 391,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "bowTurnRight": {
+      "id": 392,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "bowRecoil": {
+      "id": 393,
+      "owner": "combatPolish",
+      "slot": "UpperBody_CombatPolish",
+      "authority": "client-derived/cosmetic",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "ragdollSettleBack": {
+      "id": 394,
+      "owner": "ragdollRecovery",
+      "slot": "FullBody_RagdollRecovery",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "ragdollSettleFront": {
+      "id": 395,
+      "owner": "ragdollRecovery",
+      "slot": "FullBody_RagdollRecovery",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "ragdollSettleLeft": {
+      "id": 396,
+      "owner": "ragdollRecovery",
+      "slot": "FullBody_RagdollRecovery",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "ragdollSettleRight": {
+      "id": 397,
+      "owner": "ragdollRecovery",
+      "slot": "FullBody_RagdollRecovery",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "ragdollGetUpBackAdvanced": {
+      "id": 398,
+      "owner": "ragdollRecovery",
+      "slot": "FullBody_RagdollRecovery",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "ragdollGetUpFrontAdvanced": {
+      "id": 399,
+      "owner": "ragdollRecovery",
+      "slot": "FullBody_RagdollRecovery",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "ragdollGetUpLeftAdvanced": {
+      "id": 400,
+      "owner": "ragdollRecovery",
+      "slot": "FullBody_RagdollRecovery",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "ragdollGetUpRightAdvanced": {
+      "id": 401,
+      "owner": "ragdollRecovery",
+      "slot": "FullBody_RagdollRecovery",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "ragdollGetUpBackSlopeUp": {
+      "id": 402,
+      "owner": "ragdollRecovery",
+      "slot": "FullBody_RagdollRecovery",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "ragdollGetUpBackSlopeDown": {
+      "id": 403,
+      "owner": "ragdollRecovery",
+      "slot": "FullBody_RagdollRecovery",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "ragdollGetUpFrontSlopeUp": {
+      "id": 404,
+      "owner": "ragdollRecovery",
+      "slot": "FullBody_RagdollRecovery",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "ragdollGetUpFrontSlopeDown": {
+      "id": 405,
+      "owner": "ragdollRecovery",
+      "slot": "FullBody_RagdollRecovery",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "ragdollGetUpLeftSlope": {
+      "id": 406,
+      "owner": "ragdollRecovery",
+      "slot": "FullBody_RagdollRecovery",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "ragdollGetUpRightSlope": {
+      "id": 407,
+      "owner": "ragdollRecovery",
+      "slot": "FullBody_RagdollRecovery",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "ragdollWallRecoverFront": {
+      "id": 408,
+      "owner": "ragdollRecovery",
+      "slot": "FullBody_RagdollRecovery",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "ragdollWallRecoverBack": {
+      "id": 409,
+      "owner": "ragdollRecovery",
+      "slot": "FullBody_RagdollRecovery",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "ragdollWallRecoverLeft": {
+      "id": 410,
+      "owner": "ragdollRecovery",
+      "slot": "FullBody_RagdollRecovery",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "ragdollWallRecoverRight": {
+      "id": 411,
+      "owner": "ragdollRecovery",
+      "slot": "FullBody_RagdollRecovery",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "ragdollRollBackToLeft": {
+      "id": 412,
+      "owner": "ragdollRecovery",
+      "slot": "FullBody_RagdollRecovery",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "ragdollRollBackToRight": {
+      "id": 413,
+      "owner": "ragdollRecovery",
+      "slot": "FullBody_RagdollRecovery",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "ragdollRollFrontToLeft": {
+      "id": 414,
+      "owner": "ragdollRecovery",
+      "slot": "FullBody_RagdollRecovery",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "ragdollRollFrontToRight": {
+      "id": 415,
+      "owner": "ragdollRecovery",
+      "slot": "FullBody_RagdollRecovery",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "ragdollBraceKneel": {
+      "id": 416,
+      "owner": "ragdollRecovery",
+      "slot": "FullBody_RagdollRecovery",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "ragdollStandFromKneel": {
+      "id": 417,
+      "owner": "ragdollRecovery",
+      "slot": "FullBody_RagdollRecovery",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "swimTreadWater": {
+      "id": 418,
+      "owner": "swimmingPolish",
+      "slot": "Base_Swim",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "swimSurfaceFast": {
+      "id": 419,
+      "owner": "swimmingPolish",
+      "slot": "Base_Swim",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "swimSurfaceTurnLeft": {
+      "id": 420,
+      "owner": "swimmingPolish",
+      "slot": "Base_Swim",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "swimSurfaceTurnRight": {
+      "id": 421,
+      "owner": "swimmingPolish",
+      "slot": "Base_Swim",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "swimDiveEntryPolish": {
+      "id": 422,
+      "owner": "swimmingPolish",
+      "slot": "Base_Swim",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "swimSubmergeTransition": {
+      "id": 423,
+      "owner": "swimmingPolish",
+      "slot": "Base_Swim",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "swimUnderwaterIdle": {
+      "id": 424,
+      "owner": "swimmingPolish",
+      "slot": "Base_Swim",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "swimUnderwaterForward": {
+      "id": 425,
+      "owner": "swimmingPolish",
+      "slot": "Base_Swim",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "swimUnderwaterBack": {
+      "id": 426,
+      "owner": "swimmingPolish",
+      "slot": "Base_Swim",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "swimUnderwaterLeft": {
+      "id": 427,
+      "owner": "swimmingPolish",
+      "slot": "Base_Swim",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "swimUnderwaterRight": {
+      "id": 428,
+      "owner": "swimmingPolish",
+      "slot": "Base_Swim",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "swimUnderwaterAscend": {
+      "id": 429,
+      "owner": "swimmingPolish",
+      "slot": "Base_Swim",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "swimUnderwaterDescend": {
+      "id": 430,
+      "owner": "swimmingPolish",
+      "slot": "Base_Swim",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "swimUnderwaterTurnLeft": {
+      "id": 431,
+      "owner": "swimmingPolish",
+      "slot": "Base_Swim",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "swimUnderwaterTurnRight": {
+      "id": 432,
+      "owner": "swimmingPolish",
+      "slot": "Base_Swim",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "swimUnderwaterFast": {
+      "id": 433,
+      "owner": "swimmingPolish",
+      "slot": "Base_Swim",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "swimEmergeTransition": {
+      "id": 434,
+      "owner": "swimmingPolish",
+      "slot": "Base_Swim",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "swimSurfaceRecoverBreath": {
+      "id": 435,
+      "owner": "swimmingPolish",
+      "slot": "Base_Swim",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "swimSurfaceExhaustedIdle": {
+      "id": 436,
+      "owner": "swimmingPolish",
+      "slot": "Base_Swim",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "swimSurfaceExhaustedMove": {
+      "id": 437,
+      "owner": "swimmingPolish",
+      "slot": "Base_Swim",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "swimUnderwaterExhaustedIdle": {
+      "id": 438,
+      "owner": "swimmingPolish",
+      "slot": "Base_Swim",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "swimUnderwaterExhaustedMove": {
+      "id": 439,
+      "owner": "swimmingPolish",
+      "slot": "Base_Swim",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "swimCurrentBrace": {
+      "id": 440,
+      "owner": "swimmingPolish",
+      "slot": "Base_Swim",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "swimCurrentDriftLeft": {
+      "id": 441,
+      "owner": "swimmingPolish",
+      "slot": "Base_Swim",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "swimCurrentDriftRight": {
+      "id": 442,
+      "owner": "swimmingPolish",
+      "slot": "Base_Swim",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "swimExitShoreLow": {
+      "id": 443,
+      "owner": "swimmingPolish",
+      "slot": "FullBody_SwimTransition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "swimExitShoreMedium": {
+      "id": 444,
+      "owner": "swimmingPolish",
+      "slot": "FullBody_SwimTransition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "swimExitShoreHigh": {
+      "id": 445,
+      "owner": "swimmingPolish",
+      "slot": "FullBody_SwimTransition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "swimExitLedgeGrab": {
+      "id": 446,
+      "owner": "swimmingPolish",
+      "slot": "FullBody_SwimTransition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "swimExitLedgeClimb": {
+      "id": 447,
+      "owner": "swimmingPolish",
+      "slot": "FullBody_SwimTransition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "swimEnterWaterStep": {
+      "id": 448,
+      "owner": "swimmingPolish",
+      "slot": "FullBody_SwimTransition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "swimEnterWaterDrop": {
+      "id": 449,
+      "owner": "swimmingPolish",
+      "slot": "FullBody_SwimTransition",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "socialTalkNeutralLoop": {
+      "id": 450,
+      "owner": "socialNpc",
+      "slot": "Base_Locomotion",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "socialTalkFriendlyLoop": {
+      "id": 451,
+      "owner": "socialNpc",
+      "slot": "Base_Locomotion",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "socialTalkSeriousLoop": {
+      "id": 452,
+      "owner": "socialNpc",
+      "slot": "Base_Locomotion",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "socialListenNeutralLoop": {
+      "id": 453,
+      "owner": "socialNpc",
+      "slot": "Base_Locomotion",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "socialListenInterestedLoop": {
+      "id": 454,
+      "owner": "socialNpc",
+      "slot": "Base_Locomotion",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "socialListenConcernedLoop": {
+      "id": 455,
+      "owner": "socialNpc",
+      "slot": "Base_Locomotion",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "socialGestureOpenPalm": {
+      "id": 456,
+      "owner": "socialNpc",
+      "slot": "UpperBody_Social",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "socialGestureExplainLeft": {
+      "id": 457,
+      "owner": "socialNpc",
+      "slot": "UpperBody_Social",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "socialGestureExplainRight": {
+      "id": 458,
+      "owner": "socialNpc",
+      "slot": "UpperBody_Social",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "socialGesturePointSelf": {
+      "id": 459,
+      "owner": "socialNpc",
+      "slot": "UpperBody_Social",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "socialGestureNod": {
+      "id": 460,
+      "owner": "socialNpc",
+      "slot": "UpperBody_Social",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "socialGestureShakeHead": {
+      "id": 461,
+      "owner": "socialNpc",
+      "slot": "UpperBody_Social",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "socialGestureShrug": {
+      "id": 462,
+      "owner": "socialNpc",
+      "slot": "UpperBody_Social",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "socialGestureAgree": {
+      "id": 463,
+      "owner": "socialNpc",
+      "slot": "UpperBody_Social",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "socialGestureDisagree": {
+      "id": 464,
+      "owner": "socialNpc",
+      "slot": "UpperBody_Social",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "socialWaveNear": {
+      "id": 465,
+      "owner": "socialNpc",
+      "slot": "UpperBody_Social",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "socialWaveFar": {
+      "id": 466,
+      "owner": "socialNpc",
+      "slot": "UpperBody_Social",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "socialSaluteCasual": {
+      "id": 467,
+      "owner": "socialNpc",
+      "slot": "UpperBody_Social",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "socialBowRespect": {
+      "id": 468,
+      "owner": "socialNpc",
+      "slot": "UpperBody_Social",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "socialPointForward": {
+      "id": 469,
+      "owner": "socialNpc",
+      "slot": "UpperBody_Social",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "socialPointLeft": {
+      "id": 470,
+      "owner": "socialNpc",
+      "slot": "UpperBody_Social",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "socialPointRight": {
+      "id": 471,
+      "owner": "socialNpc",
+      "slot": "UpperBody_Social",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "socialPointBehind": {
+      "id": 472,
+      "owner": "socialNpc",
+      "slot": "UpperBody_Social",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "socialHandshakeEnter": {
+      "id": 473,
+      "owner": "socialNpc",
+      "slot": "FullBody_SocialSync",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "socialHandshakeLoop": {
+      "id": 474,
+      "owner": "socialNpc",
+      "slot": "FullBody_SocialSync",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "socialHandshakeExit": {
+      "id": 475,
+      "owner": "socialNpc",
+      "slot": "FullBody_SocialSync",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "socialOfferItem": {
+      "id": 476,
+      "owner": "socialNpc",
+      "slot": "FullBody_SocialSync",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "socialReceiveItem": {
+      "id": 477,
+      "owner": "socialNpc",
+      "slot": "FullBody_SocialSync",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "socialShowItem": {
+      "id": 478,
+      "owner": "socialNpc",
+      "slot": "UpperBody_Social",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "socialInspectSharedItem": {
+      "id": 479,
+      "owner": "socialNpc",
+      "slot": "UpperBody_Social",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "socialSitTalkLoop": {
+      "id": 480,
+      "owner": "socialNpc",
+      "slot": "Base_Locomotion",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "socialSitListenLoop": {
+      "id": 481,
+      "owner": "socialNpc",
+      "slot": "Base_Locomotion",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "socialSitGesture": {
+      "id": 482,
+      "owner": "socialNpc",
+      "slot": "UpperBody_Social",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "socialSitNod": {
+      "id": 483,
+      "owner": "socialNpc",
+      "slot": "UpperBody_Social",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "socialSitShift": {
+      "id": 484,
+      "owner": "socialNpc",
+      "slot": "UpperBody_Social",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "socialComfortShoulder": {
+      "id": 485,
+      "owner": "socialNpc",
+      "slot": "FullBody_SocialSync",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "socialSupportHugEnter": {
+      "id": 486,
+      "owner": "socialNpc",
+      "slot": "FullBody_SocialSync",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "socialSupportHugLoop": {
+      "id": 487,
+      "owner": "socialNpc",
+      "slot": "FullBody_SocialSync",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "socialSupportHugExit": {
+      "id": 488,
+      "owner": "socialNpc",
+      "slot": "FullBody_SocialSync",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "socialConversationEnd": {
+      "id": 489,
+      "owner": "socialNpc",
+      "slot": "UpperBody_Social",
+      "authority": "hybrid/gameplay-derived",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "mountFromLeft": {
+      "id": 490,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "mountFromRight": {
+      "id": 491,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "dismountLeft": {
+      "id": 492,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "dismountRight": {
+      "id": 493,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "mountedIdle": {
+      "id": 494,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "mountedWalk": {
+      "id": 495,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "mountedTrot": {
+      "id": 496,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "mountedCanter": {
+      "id": 497,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "mountedGallop": {
+      "id": 498,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "mountedStart": {
+      "id": 499,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "mountedStop": {
+      "id": 500,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "mountedTurnLeft": {
+      "id": 501,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "mountedTurnRight": {
+      "id": 502,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "mountedLeanLeft": {
+      "id": 503,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "mountedLeanRight": {
+      "id": 504,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "mountedUphill": {
+      "id": 505,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "mountedDownhill": {
+      "id": 506,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "mountedJumpStart": {
+      "id": 507,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "mountedJumpAir": {
+      "id": 508,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "mountedJumpLand": {
+      "id": 509,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "mountedRearBrace": {
+      "id": 510,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "mountedSpookLeft": {
+      "id": 511,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "mountedSpookRight": {
+      "id": 512,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "mountedHitFront": {
+      "id": 513,
+      "owner": "mountVehicle",
+      "slot": "UpperBody_MountedCombat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "mountedHitLeft": {
+      "id": 514,
+      "owner": "mountVehicle",
+      "slot": "UpperBody_MountedCombat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "mountedHitRight": {
+      "id": 515,
+      "owner": "mountVehicle",
+      "slot": "UpperBody_MountedCombat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "mountedHeavyHit": {
+      "id": 516,
+      "owner": "mountVehicle",
+      "slot": "UpperBody_MountedCombat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "mountedRecover": {
+      "id": 517,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "mountedOneHandStrike": {
+      "id": 518,
+      "owner": "mountVehicle",
+      "slot": "UpperBody_MountedCombat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "mountedBlock": {
+      "id": 519,
+      "owner": "mountVehicle",
+      "slot": "UpperBody_MountedCombat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "mountedBowAim": {
+      "id": 520,
+      "owner": "mountVehicle",
+      "slot": "UpperBody_MountedCombat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "mountedBowDraw": {
+      "id": 521,
+      "owner": "mountVehicle",
+      "slot": "UpperBody_MountedCombat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "mountedBowRelease": {
+      "id": 522,
+      "owner": "mountVehicle",
+      "slot": "UpperBody_MountedCombat",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "vehicleEnterLeft": {
+      "id": 523,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "vehicleEnterRight": {
+      "id": 524,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "vehicleExitLeft": {
+      "id": 525,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "vehicleExitRight": {
+      "id": 526,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "vehicleSeatIdle": {
+      "id": 527,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "vehicleAccelerateLean": {
+      "id": 528,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "vehicleBrakeLean": {
+      "id": 529,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "vehicleTurnLeftLean": {
+      "id": 530,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "vehicleTurnRightLean": {
+      "id": 531,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "vehicleImpactFront": {
+      "id": 532,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "vehicleImpactLeft": {
+      "id": 533,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "vehicleImpactRight": {
+      "id": 534,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "vehicleImpactHeavy": {
+      "id": 535,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "vehicleRecover": {
+      "id": 536,
+      "owner": "mountVehicle",
+      "slot": "FullBody_MountVehicle",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "deathImpactFront": {
+      "id": 537,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "deathImpactBack": {
+      "id": 538,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "deathImpactLeft": {
+      "id": 539,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "deathImpactRight": {
+      "id": 540,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "deathCollapseForward": {
+      "id": 541,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "deathCollapseBackward": {
+      "id": 542,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "deathCollapseKnees": {
+      "id": 543,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "deathCollapseSideLeft": {
+      "id": 544,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "deathCollapseSideRight": {
+      "id": 545,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "deathWeapon1HFront": {
+      "id": 546,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "deathWeapon1HBack": {
+      "id": 547,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "deathWeaponShieldFront": {
+      "id": 548,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "deathWeaponShieldBack": {
+      "id": 549,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "deathWeapon2HFront": {
+      "id": 550,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "deathWeapon2HBack": {
+      "id": 551,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "deathWeaponSpearFront": {
+      "id": 552,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "deathWeaponSpearBack": {
+      "id": 553,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "deathWeaponBowFront": {
+      "id": 554,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "deathWeaponBowBack": {
+      "id": 555,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "deathFallLowImpact": {
+      "id": 556,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "deathFallMediumImpact": {
+      "id": 557,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "deathFallHighImpact": {
+      "id": 558,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "deathFallExtremeRagdoll": {
+      "id": 559,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "deathDrownSurfaceStruggle": {
+      "id": 560,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "deathDrownSurfaceSubmerge": {
+      "id": 561,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "deathDrownUnderwater": {
+      "id": 562,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "deathDrownSink": {
+      "id": 563,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "deathDrownFloat": {
+      "id": 564,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "none",
+      "deprecatedFallback": false
+    },
+    "deathMountedFront": {
+      "id": 565,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "deathMountedBack": {
+      "id": 566,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "deathMountedLeft": {
+      "id": 567,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "deathMountedRight": {
+      "id": 568,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "deathVehicleImpactFatal": {
+      "id": 569,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "deathVehicleEjectLeft": {
+      "id": 570,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "deathVehicleEjectRight": {
+      "id": 571,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "finishReactionFront": {
+      "id": 572,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "finishReactionBack": {
+      "id": 573,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    },
+    "finishReactionSide": {
+      "id": 574,
+      "owner": "deathFinish",
+      "slot": "FullBody_Death",
+      "authority": "server-authoritative",
+      "rootMotionOwner": "montage",
+      "deprecatedFallback": false
+    }
+  },
+  "auditFindings": {
+    "duplicateStateNames": 0,
+    "duplicateClips": 0,
+    "exactDuplicateContracts": 0,
+    "fixedConflicts": [
+      "death/finish now wins primary arbitration over active mount/vehicle state until ragdoll handoff",
+      "condition mobility can no longer override mount/vehicle primary state",
+      "condition/context mobility no longer overrides committed base one-shots or full-body combat states",
+      "natural motion forced to zero during death/physical ragdoll",
+      "manual root-motion list replaced by state-derived root-motion registry"
+    ],
+    "rootMotionRegistry": "derived from state.rootMotion; no stale manual names",
+    "stateDeletionPolicy": "no state removed because stable IDs/network compatibility are more important than cosmetic count reduction"
+  },
+  "productionNote": "v140 is runtime/state-contract cleanup. Final Animation Sequence/Montage assets, slot graph behavior and replicated montage testing still require the production Skeletal Mesh in Unreal."
+}

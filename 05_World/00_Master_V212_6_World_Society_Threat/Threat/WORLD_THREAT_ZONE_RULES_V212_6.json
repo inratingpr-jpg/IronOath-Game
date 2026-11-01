@@ -1,0 +1,147 @@
+{
+  "version": "V212.6",
+  "max_player_level": 70,
+  "grid_resolution_m": 125,
+  "sector_resolution_m": 500,
+  "subzone_count": 14,
+  "principles": [
+    "No enemy auto-scaling to player level.",
+    "World zone has its own level range.",
+    "Rare elites may exceed local range.",
+    "Threat boundaries derive from authoritative biome/elevation/water geography."
+  ],
+  "subzones": [
+    {
+      "biome": "JUNGLE",
+      "zone_id": "J1_OUTER_JUNGLE",
+      "label_ru": "Внешние джунгли",
+      "tier": 1,
+      "level_min": 1,
+      "level_max": 6,
+      "risk_basis": "biome depth + elevation + water distance"
+    },
+    {
+      "biome": "JUNGLE",
+      "zone_id": "J2_RIVER_GREEN",
+      "label_ru": "Речные джунгли",
+      "tier": 2,
+      "level_min": 7,
+      "level_max": 12,
+      "risk_basis": "biome depth + elevation + water distance"
+    },
+    {
+      "biome": "JUNGLE",
+      "zone_id": "J3_DENSE_JUNGLE",
+      "label_ru": "Густые джунгли",
+      "tier": 3,
+      "level_min": 13,
+      "level_max": 18,
+      "risk_basis": "biome depth + elevation + water distance"
+    },
+    {
+      "biome": "JUNGLE",
+      "zone_id": "J4_DEEP_JUNGLE",
+      "label_ru": "Глубокие джунгли",
+      "tier": 4,
+      "level_min": 19,
+      "level_max": 25,
+      "risk_basis": "biome depth + elevation + water distance"
+    },
+    {
+      "biome": "DESERT",
+      "zone_id": "D1_OASIS_MARGIN",
+      "label_ru": "Оазисы и окраины",
+      "tier": 1,
+      "level_min": 20,
+      "level_max": 28,
+      "risk_basis": "biome depth + distance from water + elevation"
+    },
+    {
+      "biome": "DESERT",
+      "zone_id": "D2_DRY_WADI",
+      "label_ru": "Сухие русла и пески",
+      "tier": 2,
+      "level_min": 29,
+      "level_max": 36,
+      "risk_basis": "biome depth + distance from water + elevation"
+    },
+    {
+      "biome": "DESERT",
+      "zone_id": "D3_DEEP_DESERT",
+      "label_ru": "Глубокая пустыня",
+      "tier": 3,
+      "level_min": 37,
+      "level_max": 45,
+      "risk_basis": "biome depth + distance from water + elevation"
+    },
+    {
+      "biome": "SNOW",
+      "zone_id": "S1_SNOW_FOOTHILLS",
+      "label_ru": "Снежные предгорья",
+      "tier": 1,
+      "level_min": 32,
+      "level_max": 40,
+      "risk_basis": "elevation + biome depth"
+    },
+    {
+      "biome": "SNOW",
+      "zone_id": "S2_FROZEN_VALLEYS",
+      "label_ru": "Замёрзшие долины",
+      "tier": 2,
+      "level_min": 41,
+      "level_max": 50,
+      "risk_basis": "elevation + biome depth"
+    },
+    {
+      "biome": "SNOW",
+      "zone_id": "S3_HIGH_SNOW",
+      "label_ru": "Высокогорные снега",
+      "tier": 3,
+      "level_min": 51,
+      "level_max": 60,
+      "risk_basis": "elevation + biome depth"
+    },
+    {
+      "biome": "RIDGE",
+      "zone_id": "R1_LOWER_RIDGE",
+      "label_ru": "Нижний хребет",
+      "tier": 1,
+      "level_min": 24,
+      "level_max": 34,
+      "risk_basis": "elevation + biome depth"
+    },
+    {
+      "biome": "RIDGE",
+      "zone_id": "R2_MOUNTAIN_PASSES",
+      "label_ru": "Перевалы",
+      "tier": 2,
+      "level_min": 35,
+      "level_max": 46,
+      "risk_basis": "elevation + biome depth"
+    },
+    {
+      "biome": "RIDGE",
+      "zone_id": "R3_HIGH_RIDGE",
+      "label_ru": "Высокий хребет",
+      "tier": 3,
+      "level_min": 47,
+      "level_max": 58,
+      "risk_basis": "elevation + biome depth"
+    },
+    {
+      "biome": "RIDGE",
+      "zone_id": "R4_SUMMIT_WILDS",
+      "label_ru": "Вершины и дикие высоты",
+      "tier": 4,
+      "level_min": 59,
+      "level_max": 70,
+      "risk_basis": "elevation + biome depth"
+    }
+  ],
+  "future_binding": {
+    "wildlife": "Spawn table reads biome+subzone+level range",
+    "hostile_npc": "Same zone contract; camps may have local overrides",
+    "weather": "May read elevation/biome tier later",
+    "resources": "Resource tier can use zone but canonical mine ore rules remain authoritative"
+  }
+}

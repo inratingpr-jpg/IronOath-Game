@@ -1,0 +1,35 @@
+{
+  "format": "IronOath Terrain Rescue V212.8.2",
+  "world_bounds_m": {
+    "xmin": -8000.0,
+    "xmax": 8000.0,
+    "ymin": -4500.0,
+    "ymax": 4500.0
+  },
+  "grid": [
+    4033,
+    2269
+  ],
+  "pixel_spacing_m": [
+    3.9682539682539684,
+    3.9682539682539684
+  ],
+  "raster_orientation": "row0=south; columns west_to_east",
+  "cartography_orientation": "north-up via vertical flip",
+  "authoritative_elevation": "Terrain_Master/IronOath_V212_8_2_REBUILT_ELEVATION_4033x2269_F32.raw",
+  "height_encoding_u16": {
+    "min_m": -10.0,
+    "max_m": 1630.0
+  },
+  "source_policy": "REBUILT_FROM_APPROVED_GEOGRAPHY_CONSTRAINTS_NOT_LEGACY_HEIGHTFIELD",
+  "preserved_xy": [
+    "biomes",
+    "roads",
+    "rivers/water footprint",
+    "22 mines",
+    "5 caves",
+    "6 mountain passes",
+    "3 oases"
+  ],
+  "legacy_heightfield_used_as_shape_source": false
+}

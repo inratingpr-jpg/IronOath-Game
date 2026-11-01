@@ -1,0 +1,393 @@
+{
+  "project": "IronOath",
+  "version": "V213.8_PREBLENDER",
+  "base_archive": "IronOath_v213_7_FINAL_CANDIDATE_MASTER.zip",
+  "base_archive_sha256": "b136cb3f906c92689c066cfc4bc108cc595d25342b223a009017247c91f67b1a",
+  "world": {
+    "terrain_authority": "V212.9.1_TRANSITION_FIXED",
+    "roads_authority": "V212.9.2",
+    "map_size_km": [
+      16,
+      9
+    ],
+    "world_bounds_m": {
+      "xmin": -8000.0,
+      "xmax": 8000.0,
+      "ymin": -4500.0,
+      "ymax": 4500.0
+    },
+    "road_count": 43,
+    "road_qa_status": "PASS_43_OF_43",
+    "poi_height_validation": {
+      "count": 27,
+      "max_abs_error_m": 0.024267,
+      "mean_error_m": -0.012262,
+      "status": "PASS"
+    }
+  },
+  "vegetation": {
+    "sets": {
+      "jungle_trees": {
+        "count_before": 18085,
+        "count_after": 18085,
+        "water_removed": 0,
+        "z_delta_m": {
+          "min": -755.5564,
+          "max": 981.545,
+          "mean": -85.089,
+          "median": -138.0087,
+          "max_abs": 981.545
+        },
+        "slope_deg": {
+          "min": 0.0,
+          "max": 60.481,
+          "mean": 12.373
+        }
+      },
+      "jungle_understory": {
+        "count_before": 32339,
+        "count_after": 32339,
+        "water_removed": 0,
+        "z_delta_m": {
+          "min": -755.6799,
+          "max": 979.3497,
+          "mean": -77.8923,
+          "median": -132.9932,
+          "max_abs": 979.3497
+        },
+        "slope_deg": {
+          "min": 0.0,
+          "max": 61.121,
+          "mean": 12.579
+        }
+      },
+      "snow_conifers": {
+        "count_before": 1533,
+        "count_after": 1533,
+        "water_removed": 0,
+        "z_delta_m": {
+          "min": -452.2672,
+          "max": 740.7248,
+          "mean": 188.2252,
+          "median": 205.3054,
+          "max_abs": 740.7248
+        },
+        "slope_deg": {
+          "min": 0.219,
+          "max": 63.679,
+          "mean": 13.884
+        }
+      },
+      "snow_shrubs": {
+        "count_before": 2844,
+        "count_after": 2844,
+        "water_removed": 0,
+        "z_delta_m": {
+          "min": -471.1295,
+          "max": 691.1947,
+          "mean": 191.2612,
+          "median": 209.9643,
+          "max_abs": 691.1947
+        },
+        "slope_deg": {
+          "min": 0.205,
+          "max": 50.831,
+          "mean": 13.645
+        }
+      },
+      "desert_cactus": {
+        "count_before": 1935,
+        "count_after": 1926,
+        "water_removed": 9,
+        "z_delta_m": {
+          "min": -302.2809,
+          "max": 192.5921,
+          "mean": -51.6732,
+          "median": -50.1006,
+          "max_abs": 302.2809
+        },
+        "slope_deg": {
+          "min": 0.112,
+          "max": 81.756,
+          "mean": 6.788
+        }
+      },
+      "desert_scrub": {
+        "count_before": 3373,
+        "count_after": 3364,
+        "water_removed": 9,
+        "z_delta_m": {
+          "min": -316.9459,
+          "max": 203.9788,
+          "mean": -52.79,
+          "median": -49.5684,
+          "max_abs": 316.9459
+        },
+        "slope_deg": {
+          "min": 0.078,
+          "max": 75.577,
+          "mean": 7.327
+        }
+      }
+    },
+    "water_exclusion": {
+      "jungle_trees": {
+        "before": 18085,
+        "removed_in_water": 0,
+        "after": 18085
+      },
+      "jungle_understory": {
+        "before": 32339,
+        "removed_in_water": 0,
+        "after": 32339
+      },
+      "snow_conifers": {
+        "before": 1533,
+        "removed_in_water": 0,
+        "after": 1533
+      },
+      "snow_shrubs": {
+        "before": 2844,
+        "removed_in_water": 0,
+        "after": 2844
+      },
+      "desert_cactus": {
+        "before": 1935,
+        "removed_in_water": 9,
+        "after": 1926
+      },
+      "desert_scrub": {
+        "before": 3373,
+        "removed_in_water": 9,
+        "after": 3364
+      }
+    },
+    "water_authority": "05_World/00_Master_V212_8_1_Desert_Oasis_Network/Cartography/Rasters/WATER_V212_8_1_WITH_3_OASES_4096x2304.png",
+    "water_orientation_validation": "PASS; north-up matched all 3 oasis vector centers",
+    "oasis_network": {
+      "before": 477,
+      "after": 404,
+      "removed_non_aquatic_in_permanent_water": 73,
+      "aquatic_species_allowed_in_water": [
+        "phragmites",
+        "typha"
+      ],
+      "z_delta_m": {
+        "min": -104.1809,
+        "max": 0.3634,
+        "mean": -27.8414,
+        "median": -0.9055,
+        "max_abs": 104.1809
+      }
+    }
+  },
+  "poi": {
+    "mine_count": 22,
+    "cave_count": 5,
+    "nearest_road_metadata_changes": 22,
+    "nearest_road_change_details": [
+      {
+        "id": "jungle_copper_mine_01",
+        "old_road": "road_03",
+        "new_road": "road_03",
+        "old_distance_m": 215.2,
+        "new_distance_m": 262.5
+      },
+      {
+        "id": "jungle_copper_mine_02",
+        "old_road": "road_05",
+        "new_road": "road_05",
+        "old_distance_m": 408.7,
+        "new_distance_m": 496.2
+      },
+      {
+        "id": "jungle_copper_mine_04",
+        "old_road": "road_11",
+        "new_road": "road_11",
+        "old_distance_m": 416.1,
+        "new_distance_m": 547.3
+      },
+      {
+        "id": "jungle_copper_mine_05",
+        "old_road": "road_04",
+        "new_road": "road_04",
+        "old_distance_m": 1108.4,
+        "new_distance_m": 1373.0
+      },
+      {
+        "id": "jungle_copper_mine_06",
+        "old_road": "road_03",
+        "new_road": "road_03",
+        "old_distance_m": 1117.6,
+        "new_distance_m": 1217.9
+      },
+      {
+        "id": "jungle_tin_mine_01",
+        "old_road": "road_08",
+        "new_road": "road_09",
+        "old_distance_m": 214.1,
+        "new_distance_m": 207.3
+      },
+      {
+        "id": "jungle_tin_mine_04",
+        "old_road": "road_03",
+        "new_road": "road_03",
+        "old_distance_m": 1136.0,
+        "new_distance_m": 1315.7
+      },
+      {
+        "id": "ridge_iron_mine_01",
+        "old_road": "road_07",
+        "new_road": "road_07",
+        "old_distance_m": 217.5,
+        "new_distance_m": 239.2
+      },
+      {
+        "id": "ridge_iron_mine_02",
+        "old_road": "road_06",
+        "new_road": "road_06",
+        "old_distance_m": 387.5,
+        "new_distance_m": 112.3
+      },
+      {
+        "id": "ridge_iron_mine_04",
+        "old_road": "road_15",
+        "new_road": "road_15",
+        "old_distance_m": 440.3,
+        "new_distance_m": 441.8
+      },
+      {
+        "id": "snow_silver_mine_01",
+        "old_road": "road_26",
+        "new_road": "road_26",
+        "old_distance_m": 204.9,
+        "new_distance_m": 208.7
+      },
+      {
+        "id": "snow_silver_mine_03",
+        "old_road": "road_06",
+        "new_road": "road_06",
+        "old_distance_m": 1104.9,
+        "new_distance_m": 1680.0
+      },
+      {
+        "id": "snow_lead_mine_01",
+        "old_road": "road_16",
+        "new_road": "road_16",
+        "old_distance_m": 430.2,
+        "new_distance_m": 353.8
+      },
+      {
+        "id": "snow_lead_mine_02",
+        "old_road": "road_06",
+        "new_road": "road_06",
+        "old_distance_m": 783.0,
+        "new_distance_m": 701.0
+      },
+      {
+        "id": "desert_gold_mine_01",
+        "old_road": "road_10",
+        "new_road": "road_10",
+        "old_distance_m": 216.1,
+        "new_distance_m": 169.1
+      },
+      {
+        "id": "desert_gold_mine_02",
+        "old_road": "road_02",
+        "new_road": "road_02",
+        "old_distance_m": 416.9,
+        "new_distance_m": 408.7
+      },
+      {
+        "id": "desert_gold_mine_03",
+        "old_road": "road_01",
+        "new_road": "road_01",
+        "old_distance_m": 625.7,
+        "new_distance_m": 934.0
+      },
+      {
+        "id": "ridge_shelter_cave_01",
+        "old_road": "road_20",
+        "new_road": "road_20",
+        "old_distance_m": 157.0,
+        "new_distance_m": 174.9
+      },
+      {
+        "id": "ridge_predator_den_02",
+        "old_road": "road_15",
+        "new_road": "road_35",
+        "old_distance_m": 156.2,
+        "new_distance_m": 122.1
+      },
+      {
+        "id": "ridge_fissure_cave_03",
+        "old_road": "road_10",
+        "new_road": "road_10",
+        "old_distance_m": 159.3,
+        "new_distance_m": 201.2
+      },
+      {
+        "id": "ridge_spring_cave_04",
+        "old_road": "road_25",
+        "new_road": "road_25",
+        "old_distance_m": 164.9,
+        "new_distance_m": 104.4
+      },
+      {
+        "id": "ridge_collapsed_cave_05",
+        "old_road": "road_23",
+        "new_road": "road_29",
+        "old_distance_m": 165.5,
+        "new_distance_m": 176.8
+      }
+    ],
+    "mine_ore_counts": {
+      "copper": 6,
+      "gold": 3,
+      "iron": 4,
+      "lead": 2,
+      "silver": 3,
+      "tin": 4
+    },
+    "bronze_ore_count": 0,
+    "one_mine_one_primary_ore": true,
+    "natural_caves_separate": true,
+    "rope_required_caves": 0
+  },
+  "blender": {
+    "loader": "06_Tools/Blender/IronOath_World_V213_8/OPEN_IRONOATH_WORLD_V213_8_PREBLENDER.py",
+    "loader_python_syntax": "PASS",
+    "terrain_preview_grid": [
+      505,
+      285
+    ],
+    "terrain_preview_full_resolution_authority": [
+      4033,
+      2269
+    ],
+    "full_resolution_heightmap_preserved": true
+  },
+  "known_blockers": [
+    {
+      "id": "UE5_RECTANGULAR_RUNTIME_MIGRATION",
+      "status": "DEFERRED",
+      "detail": "World assets are 16x9 km, but V213.7 explicitly defers UE runtime map conversion. No HalfExtent-only patch was applied."
+    },
+    {
+      "id": "FEMALE_B_F7_FINAL_EXPORT",
+      "status": "OPEN",
+      "detail": "PART2 F3-F7 scripts/QA exist, but final approved .blend/.fbx after F7 is not present."
+    },
+    {
+      "id": "UE5_COMPILE_PIE",
+      "status": "NOT_RUN",
+      "detail": "UE5.8 UBT compile and Editor PIE were not executed in this environment."
+    },
+    {
+      "id": "MINE_ORE_CANON_REVIEW",
+      "status": "REVIEW_BEFORE_FINAL_ART_LOCK",
+      "detail": "Legacy active mine set contains ore types ['copper', 'gold', 'iron', 'lead', 'silver', 'tin']; lead remains present in source canon and was preserved rather than silently renamed."
+    }
+  ],
+  "ue5_compile_pie": "NOT_RUN"
+}

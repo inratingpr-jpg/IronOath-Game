@@ -1,0 +1,41 @@
+{
+  "version": "V190",
+  "chains": {
+    "Knife": {
+      "light_chain": [
+        "KnifeLight1",
+        "KnifeLight2"
+      ],
+      "heavy": "KnifeHeavy"
+    },
+    "Sword": {
+      "light_chain": [
+        "SwordLight1",
+        "SwordLight2"
+      ],
+      "heavy": "SwordHeavy"
+    },
+    "Axe": {
+      "light_chain": [
+        "AxeLight"
+      ],
+      "heavy": "AxeHeavy",
+      "tool": "AxeChopWood"
+    },
+    "Pickaxe": {
+      "light_chain": [
+        "PickaxeCombat"
+      ],
+      "heavy": "PickaxeCombat",
+      "tool": "PickaxeMine"
+    },
+    "Spear": {
+      "light_chain": [
+        "SpearThrust1",
+        "SpearThrust2",
+        "SpearSweep"
+      ],
+      "heavy": "SpearHeavyThrust"
+    }
+  }
+}

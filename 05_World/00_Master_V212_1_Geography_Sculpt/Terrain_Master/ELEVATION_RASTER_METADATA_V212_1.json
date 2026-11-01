@@ -1,0 +1,39 @@
+{
+  "format": "IronOath Geography Sculpt V212.1",
+  "world_bounds_m": {
+    "xmin": -8000.0,
+    "xmax": 8000.0,
+    "ymin": -4500.0,
+    "ymax": 4500.0
+  },
+  "grid": [
+    4033,
+    2269
+  ],
+  "pixel_spacing_m": [
+    3.9682539682539684,
+    3.9682539682539684
+  ],
+  "raster_orientation": "row0=south; columns west_to_east",
+  "cartography_orientation": "north-up via vertical flip",
+  "base": "V212_WORLD_GEOGRAPHY_CORE",
+  "authoritative_elevation": "Terrain_Master/IronOath_V212_1_SCULPTED_ELEVATION_4033x2269_F32.raw",
+  "rules": [
+    "NO_RANDOM_NOISE",
+    "MACRO_XY_PRESERVED",
+    "EXISTING_WATER_XY_PRESERVED",
+    "MINE_CAVE_XY_PRESERVED",
+    "ROAD_XY_PRESERVED_IN_THIS_PASS",
+    "PASS_XY_PRESERVED"
+  ],
+  "operations": [
+    "multiscale_artifact_cleanup",
+    "biome_specific_relief_retention",
+    "water_valley_shaping",
+    "small_water_component_leveling",
+    "mountain_pass_saddle_shaping",
+    "poi_landing_repin",
+    "road_vertical_profile_cleanup",
+    "drainage_diagnostic"
+  ]
+}

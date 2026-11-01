@@ -1,0 +1,43 @@
+{
+  "version": "V193",
+  "fix": 14,
+  "ue_target": "5.8",
+  "feature": "Knockdown / Ragdoll Recovery / Pose Snapshot / Directional Get-Up",
+  "runtime_plugin": "IronOathAnimationRuntime 1.12.0",
+  "skeleton_topology_changed": false,
+  "states": [
+    "Animated",
+    "KnockdownRagdoll",
+    "RecoverySnapshot",
+    "GetUp",
+    "Locomotion",
+    "DeathRagdoll"
+  ],
+  "priority": [
+    "DeathRagdoll > KnockdownRecovery",
+    "GetUp blocks locomotion input until completion"
+  ],
+  "orientation_detection": {
+    "method": "torso plane from pelvis->spine_03 and clavicle_l->clavicle_r",
+    "back": "torso front normal dot world up >= 0.45",
+    "front": "torso front normal dot world up <= -0.45",
+    "side": "shoulder height sign selects left/right",
+    "calibration": "torso normal sign captured before entering ragdoll against actor forward"
+  },
+  "recovery": {
+    "min_ragdoll_seconds": 0.85,
+    "settle_speed_cm_s": 42.0,
+    "settle_hold_seconds": 0.32,
+    "max_wait_seconds": 4.0,
+    "ground_trace_cm": 180.0,
+    "snapshot_name": "IronOathRagdollPose",
+    "slot": "FullBodyRecovery",
+    "capsule_alignment": "pelvis X/Y + ground Z + capsule half-height + clearance",
+    "midair_recovery_forbidden": true
+  },
+  "network": {
+    "authority": "server",
+    "recovery_rpc": "reliable multicast",
+    "damage_authority_unchanged": true
+  }
+}

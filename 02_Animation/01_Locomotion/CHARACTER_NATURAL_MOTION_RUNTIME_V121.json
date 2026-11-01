@@ -1,0 +1,426 @@
+{
+  "version": "v121",
+  "system": "IronOath female natural motion + locomotion runtime",
+  "base": "v120",
+  "genderTarget": "female",
+  "sharedSkeletonCompatible": true,
+  "stateCount": 47,
+  "states": [
+    {
+      "name": "idle",
+      "id": 0,
+      "loop": true,
+      "clip": "A_Female_Idle"
+    },
+    {
+      "name": "walk",
+      "id": 1,
+      "loop": true,
+      "clip": "A_Female_Walk"
+    },
+    {
+      "name": "run",
+      "id": 2,
+      "loop": true,
+      "clip": "A_Female_Run"
+    },
+    {
+      "name": "sprint",
+      "id": 3,
+      "loop": true,
+      "clip": "A_Female_Sprint"
+    },
+    {
+      "name": "jumpRise",
+      "id": 4,
+      "loop": false,
+      "clip": "A_Female_Jump_Start"
+    },
+    {
+      "name": "fall",
+      "id": 5,
+      "loop": true,
+      "clip": "A_Female_Fall_Loop"
+    },
+    {
+      "name": "landSoft",
+      "id": 6,
+      "loop": false,
+      "clip": "A_Female_Land_Soft",
+      "duration": 0.3
+    },
+    {
+      "name": "landHard",
+      "id": 7,
+      "loop": false,
+      "clip": "A_Female_Land_Hard",
+      "duration": 0.48
+    },
+    {
+      "name": "swimIdle",
+      "id": 8,
+      "loop": true,
+      "clip": "A_Female_Swim_Idle"
+    },
+    {
+      "name": "swimMove",
+      "id": 9,
+      "loop": true,
+      "clip": "A_Female_Swim_Forward"
+    },
+    {
+      "name": "crouchIdle",
+      "id": 10,
+      "loop": true,
+      "clip": "A_Female_Crouch_Idle"
+    },
+    {
+      "name": "crouchWalk",
+      "id": 11,
+      "loop": true,
+      "clip": "A_Female_Crouch_Walk"
+    },
+    {
+      "name": "turnLeft",
+      "id": 12,
+      "loop": false,
+      "clip": "A_Female_Turn_L_90"
+    },
+    {
+      "name": "turnRight",
+      "id": 13,
+      "loop": false,
+      "clip": "A_Female_Turn_R_90"
+    },
+    {
+      "name": "climb",
+      "id": 14,
+      "loop": true,
+      "clip": "A_Female_Climb_Loop",
+      "rootMotion": true
+    },
+    {
+      "name": "sit",
+      "id": 15,
+      "loop": true,
+      "clip": "A_Female_Sit_Idle",
+      "rootMotion": true
+    },
+    {
+      "name": "interact",
+      "id": 16,
+      "loop": false,
+      "clip": "A_Female_Interact",
+      "duration": 0.46,
+      "upperBodyMontage": true
+    },
+    {
+      "name": "walkBack",
+      "id": 17,
+      "loop": true,
+      "clip": "A_Female_Walk_Back"
+    },
+    {
+      "name": "strafeLeft",
+      "id": 18,
+      "loop": true,
+      "clip": "A_Female_Strafe_L"
+    },
+    {
+      "name": "strafeRight",
+      "id": 19,
+      "loop": true,
+      "clip": "A_Female_Strafe_R"
+    },
+    {
+      "name": "runBack",
+      "id": 20,
+      "loop": true,
+      "clip": "A_Female_Run_Back"
+    },
+    {
+      "name": "wadeWalk",
+      "id": 21,
+      "loop": true,
+      "clip": "A_Female_Wade_Walk"
+    },
+    {
+      "name": "swimDive",
+      "id": 22,
+      "loop": false,
+      "clip": "A_Female_Swim_Dive",
+      "duration": 0.55
+    },
+    {
+      "name": "swimUnderwater",
+      "id": 23,
+      "loop": true,
+      "clip": "A_Female_Swim_Underwater"
+    },
+    {
+      "name": "sitDown",
+      "id": 24,
+      "loop": false,
+      "clip": "A_Female_Sit_Down",
+      "duration": 0.85,
+      "rootMotion": true
+    },
+    {
+      "name": "standUp",
+      "id": 25,
+      "loop": false,
+      "clip": "A_Female_Stand_From_Sit",
+      "duration": 0.82,
+      "rootMotion": true
+    },
+    {
+      "name": "kneelDown",
+      "id": 26,
+      "loop": false,
+      "clip": "A_Female_Kneel_Down",
+      "duration": 0.78,
+      "rootMotion": true
+    },
+    {
+      "name": "kneelIdle",
+      "id": 27,
+      "loop": true,
+      "clip": "A_Female_Kneel_Idle"
+    },
+    {
+      "name": "riseFromKneel",
+      "id": 28,
+      "loop": false,
+      "clip": "A_Female_Rise_From_Kneel",
+      "duration": 0.78,
+      "rootMotion": true
+    },
+    {
+      "name": "ledgeHang",
+      "id": 29,
+      "loop": true,
+      "clip": "A_Female_Ledge_Hang"
+    },
+    {
+      "name": "mantle",
+      "id": 30,
+      "loop": false,
+      "clip": "A_Female_Mantle",
+      "duration": 0.92,
+      "rootMotion": true
+    },
+    {
+      "name": "vault",
+      "id": 31,
+      "loop": false,
+      "clip": "A_Female_Vault",
+      "duration": 0.66,
+      "rootMotion": true
+    },
+    {
+      "name": "rollForward",
+      "id": 32,
+      "loop": false,
+      "clip": "A_Female_Roll_Forward",
+      "duration": 0.74,
+      "rootMotion": true
+    },
+    {
+      "name": "pickupLow",
+      "id": 33,
+      "loop": false,
+      "clip": "A_Female_Pickup_Low",
+      "duration": 0.85,
+      "rootMotion": true
+    },
+    {
+      "name": "pickupHigh",
+      "id": 34,
+      "loop": false,
+      "clip": "A_Female_Pickup_High",
+      "duration": 0.68,
+      "upperBodyMontage": true
+    },
+    {
+      "name": "carryIdle",
+      "id": 35,
+      "loop": true,
+      "clip": "A_Female_Carry_Idle"
+    },
+    {
+      "name": "carryWalk",
+      "id": 36,
+      "loop": true,
+      "clip": "A_Female_Carry_Walk"
+    },
+    {
+      "name": "pushPull",
+      "id": 37,
+      "loop": true,
+      "clip": "A_Female_Push_Pull",
+      "rootMotion": true
+    },
+    {
+      "name": "idleWeightShift",
+      "id": 38,
+      "loop": false,
+      "clip": "A_Female_Idle_WeightShift",
+      "duration": 1.75
+    },
+    {
+      "name": "idleLookAround",
+      "id": 39,
+      "loop": false,
+      "clip": "A_Female_Idle_LookAround",
+      "duration": 2.1
+    },
+    {
+      "name": "idleShoulderEase",
+      "id": 40,
+      "loop": false,
+      "clip": "A_Female_Idle_ShoulderEase",
+      "duration": 1.35
+    },
+    {
+      "name": "idleHandsHips",
+      "id": 41,
+      "loop": false,
+      "clip": "A_Female_Idle_HandsHips",
+      "duration": 1.8
+    },
+    {
+      "name": "hairAdjust",
+      "id": 42,
+      "loop": false,
+      "clip": "A_Female_Idle_HairAdjust",
+      "duration": 1.35,
+      "upperBodyMontage": true
+    },
+    {
+      "name": "clothingAdjust",
+      "id": 43,
+      "loop": false,
+      "clip": "A_Female_Idle_ClothingAdjust",
+      "duration": 1.1,
+      "upperBodyMontage": true
+    },
+    {
+      "name": "coldShiver",
+      "id": 44,
+      "loop": true,
+      "clip": "A_Female_Cold_Shiver"
+    },
+    {
+      "name": "tiredBreath",
+      "id": 45,
+      "loop": true,
+      "clip": "A_Female_Tired_Breath"
+    },
+    {
+      "name": "seatedLegShift",
+      "id": 46,
+      "loop": false,
+      "clip": "A_Female_Seated_LegShift",
+      "duration": 1.6
+    }
+  ],
+  "directionalLocomotion": {
+    "forward": [
+      "walk",
+      "run",
+      "sprint"
+    ],
+    "backward": [
+      "walkBack",
+      "runBack"
+    ],
+    "lateral": [
+      "strafeLeft",
+      "strafeRight"
+    ],
+    "wade": "wadeWalk"
+  },
+  "water": {
+    "surface": [
+      "swimIdle",
+      "swimMove",
+      "swimDive"
+    ],
+    "underwater": "swimUnderwater",
+    "wade": "wadeWalk"
+  },
+  "contextActions": [
+    "sitDown",
+    "sit",
+    "standUp",
+    "kneelDown",
+    "kneelIdle",
+    "riseFromKneel",
+    "ledgeHang",
+    "mantle",
+    "vault",
+    "rollForward",
+    "pickupLow",
+    "pickupHigh",
+    "carryIdle",
+    "carryWalk",
+    "pushPull"
+  ],
+  "naturalIdle": [
+    "idleWeightShift",
+    "idleLookAround",
+    "idleShoulderEase",
+    "idleHandsHips",
+    "hairAdjust",
+    "clothingAdjust",
+    "coldShiver",
+    "tiredBreath",
+    "seatedLegShift"
+  ],
+  "naturalMotionProfile": {
+    "intent": "subtle body-aware female natural motion, not exaggerated/stereotyped",
+    "walk": {
+      "pelvisSwayDeg": 2.4,
+      "pelvisVerticalM": 0.013,
+      "shoulderCounterDeg": 1.8,
+      "armCarriage": 0.92,
+      "stepWidthScale": 0.96
+    },
+    "run": {
+      "pelvisSwayDeg": 1.7,
+      "pelvisVerticalM": 0.018,
+      "shoulderCounterDeg": 1.5,
+      "armCarriage": 0.96,
+      "stepWidthScale": 0.98
+    },
+    "sprint": {
+      "pelvisSwayDeg": 1.0,
+      "pelvisVerticalM": 0.022,
+      "shoulderCounterDeg": 1.1,
+      "armCarriage": 1.0,
+      "stepWidthScale": 1.0
+    },
+    "autoIdleVariants": [
+      "idleWeightShift",
+      "idleLookAround",
+      "idleShoulderEase",
+      "idleHandsHips",
+      "hairAdjust",
+      "clothingAdjust"
+    ],
+    "combatMultiplier": 0.28
+  },
+  "ordering": [
+    "base animation",
+    "female natural additive",
+    "proportional Control Rig",
+    "foot/hand IK",
+    "PoseDriver corrective morphs",
+    "cloth/hair secondary physics"
+  ],
+  "notes": [
+    "Female motion is subtle and anatomy-aware; no exaggerated hip sway.",
+    "Combat/weapon IK may suppress the additive layer.",
+    "Appearance presets never store runtime animation state."
+  ]
+}

@@ -1,0 +1,321 @@
+{
+  "version": "v137",
+  "base": "v136",
+  "system": "female social / NPC dialogue + synchronized partner interactions",
+  "stateRange": [
+    450,
+    489
+  ],
+  "stateCount": 40,
+  "totalAnimationStates": 490,
+  "layers": {
+    "standingConversation": [
+      "socialTalkNeutralLoop",
+      "socialTalkFriendlyLoop",
+      "socialTalkSeriousLoop",
+      "socialListenNeutralLoop",
+      "socialListenInterestedLoop",
+      "socialListenConcernedLoop"
+    ],
+    "gestures": [
+      "socialGestureOpenPalm",
+      "socialGestureExplainLeft",
+      "socialGestureExplainRight",
+      "socialGesturePointSelf",
+      "socialGestureNod",
+      "socialGestureShakeHead",
+      "socialGestureShrug",
+      "socialGestureAgree",
+      "socialGestureDisagree"
+    ],
+    "greetings": [
+      "socialWaveNear",
+      "socialWaveFar",
+      "socialSaluteCasual",
+      "socialBowRespect"
+    ],
+    "direction": [
+      "socialPointForward",
+      "socialPointLeft",
+      "socialPointRight",
+      "socialPointBehind"
+    ],
+    "synchronized": [
+      "socialHandshakeEnter",
+      "socialHandshakeLoop",
+      "socialHandshakeExit",
+      "socialOfferItem",
+      "socialReceiveItem",
+      "socialComfortShoulder",
+      "socialSupportHugEnter",
+      "socialSupportHugLoop",
+      "socialSupportHugExit"
+    ],
+    "seated": [
+      "socialSitTalkLoop",
+      "socialSitListenLoop",
+      "socialSitGesture",
+      "socialSitNod",
+      "socialSitShift"
+    ]
+  },
+  "actions": {
+    "talkNeutral": {
+      "state": "socialTalkNeutralLoop",
+      "mode": "loop",
+      "facial": "neutral"
+    },
+    "talkFriendly": {
+      "state": "socialTalkFriendlyLoop",
+      "mode": "loop",
+      "facial": "friendly"
+    },
+    "talkSerious": {
+      "state": "socialTalkSeriousLoop",
+      "mode": "loop",
+      "facial": "focused"
+    },
+    "listenNeutral": {
+      "state": "socialListenNeutralLoop",
+      "mode": "loop",
+      "facial": "neutral"
+    },
+    "listenInterested": {
+      "state": "socialListenInterestedLoop",
+      "mode": "loop",
+      "facial": "friendly"
+    },
+    "listenConcerned": {
+      "state": "socialListenConcernedLoop",
+      "mode": "loop",
+      "facial": "sad"
+    },
+    "openPalm": {
+      "state": "socialGestureOpenPalm",
+      "mode": "oneshot"
+    },
+    "explainLeft": {
+      "state": "socialGestureExplainLeft",
+      "mode": "oneshot"
+    },
+    "explainRight": {
+      "state": "socialGestureExplainRight",
+      "mode": "oneshot"
+    },
+    "pointSelf": {
+      "state": "socialGesturePointSelf",
+      "mode": "oneshot"
+    },
+    "nod": {
+      "state": "socialGestureNod",
+      "mode": "oneshot"
+    },
+    "shakeHead": {
+      "state": "socialGestureShakeHead",
+      "mode": "oneshot"
+    },
+    "shrug": {
+      "state": "socialGestureShrug",
+      "mode": "oneshot"
+    },
+    "agree": {
+      "state": "socialGestureAgree",
+      "mode": "oneshot"
+    },
+    "disagree": {
+      "state": "socialGestureDisagree",
+      "mode": "oneshot"
+    },
+    "waveNear": {
+      "state": "socialWaveNear",
+      "mode": "oneshot"
+    },
+    "waveFar": {
+      "state": "socialWaveFar",
+      "mode": "oneshot"
+    },
+    "saluteCasual": {
+      "state": "socialSaluteCasual",
+      "mode": "oneshot"
+    },
+    "bowRespect": {
+      "state": "socialBowRespect",
+      "mode": "oneshot"
+    },
+    "pointForward": {
+      "state": "socialPointForward",
+      "mode": "oneshot"
+    },
+    "pointLeft": {
+      "state": "socialPointLeft",
+      "mode": "oneshot"
+    },
+    "pointRight": {
+      "state": "socialPointRight",
+      "mode": "oneshot"
+    },
+    "pointBehind": {
+      "state": "socialPointBehind",
+      "mode": "oneshot"
+    },
+    "handshake": {
+      "sequence": [
+        "socialHandshakeEnter",
+        "socialHandshakeLoop",
+        "socialHandshakeExit"
+      ],
+      "mode": "syncedHold",
+      "roles": [
+        "initiator",
+        "receiver"
+      ],
+      "anchor": "SocialAnchor"
+    },
+    "offerItem": {
+      "state": "socialOfferItem",
+      "mode": "syncedOneShot",
+      "role": "giver",
+      "anchor": "SocialAnchor",
+      "itemTarget": "SocialItem"
+    },
+    "receiveItem": {
+      "state": "socialReceiveItem",
+      "mode": "syncedOneShot",
+      "role": "receiver",
+      "anchor": "SocialAnchor",
+      "itemTarget": "SocialItem"
+    },
+    "showItem": {
+      "state": "socialShowItem",
+      "mode": "oneshot",
+      "itemTarget": "SocialItem"
+    },
+    "inspectSharedItem": {
+      "state": "socialInspectSharedItem",
+      "mode": "loop",
+      "itemTarget": "SocialItem"
+    },
+    "sitTalk": {
+      "state": "socialSitTalkLoop",
+      "mode": "seatedLoop"
+    },
+    "sitListen": {
+      "state": "socialSitListenLoop",
+      "mode": "seatedLoop"
+    },
+    "sitGesture": {
+      "state": "socialSitGesture",
+      "mode": "seatedOneShot"
+    },
+    "sitNod": {
+      "state": "socialSitNod",
+      "mode": "seatedOneShot"
+    },
+    "sitShift": {
+      "state": "socialSitShift",
+      "mode": "seatedOneShot"
+    },
+    "comfortShoulder": {
+      "state": "socialComfortShoulder",
+      "mode": "syncedOneShot",
+      "anchor": "SocialAnchor"
+    },
+    "supportHug": {
+      "sequence": [
+        "socialSupportHugEnter",
+        "socialSupportHugLoop",
+        "socialSupportHugExit"
+      ],
+      "mode": "syncedHold",
+      "roles": [
+        "initiator",
+        "receiver"
+      ],
+      "anchor": "SocialAnchor"
+    },
+    "endConversation": {
+      "state": "socialConversationEnd",
+      "mode": "oneshot"
+    }
+  },
+  "eligibility": {
+    "standing": {
+      "grounded": true,
+      "waterMode": "dry",
+      "maxSpeedMps": 0.35,
+      "combat": false,
+      "traversal": false,
+      "interaction": false,
+      "ragdoll": false,
+      "conditionFullBody": false
+    },
+    "seated": {
+      "requiresInteractionState": [
+        "sitChairIdle",
+        "sitBenchIdle"
+      ],
+      "combat": false,
+      "ragdoll": false
+    },
+    "synced": {
+      "grounded": true,
+      "waterMode": "dry",
+      "maxSpeedMps": 0.18,
+      "requiresPartner": true,
+      "requiresAnchor": true,
+      "combat": false,
+      "traversal": false,
+      "interaction": false,
+      "ragdoll": false
+    }
+  },
+  "anchors": [
+    "SocialAnchor",
+    "SocialPartner",
+    "SocialItem"
+  ],
+  "lookAtPartner": {
+    "useFacialHeadEyeAimV128": true,
+    "yawLimitDeg": 70,
+    "pitchLimitDeg": 35,
+    "fallback": "torso orient / no neck overtwist"
+  },
+  "facialSuggestions": {
+    "talkFriendly": "friendly",
+    "talkSerious": "focused",
+    "listenConcerned": "sad",
+    "comfortShoulder": "friendly",
+    "supportHug": "friendly"
+  },
+  "network": {
+    "serverAuthoritativeSyncedScenes": true,
+    "replicate": [
+      "social action id",
+      "partner actor id",
+      "role",
+      "anchor transform",
+      "sequence phase",
+      "authoritative start time"
+    ],
+    "clientDerived": [
+      "micro head motion",
+      "blink",
+      "subtle listen nod variation"
+    ],
+    "doNotReplicate": [
+      "per-bone transforms",
+      "per-frame hand IK transforms"
+    ]
+  },
+  "motionWarpTargets": [
+    "SocialAnchor",
+    "SocialPartner"
+  ],
+  "handIKTargets": [
+    "SocialPartnerHand",
+    "SocialItem"
+  ],
+  "skeletonTopologyChanged": false,
+  "requiresProductionSkeletalMeshForFinalClips": true,
+  "productionNote": "Contracts/runtime are ready. Final partner distance, hand contact, seated offsets and sync montage markers require production player/NPC meshes in Unreal."
+}

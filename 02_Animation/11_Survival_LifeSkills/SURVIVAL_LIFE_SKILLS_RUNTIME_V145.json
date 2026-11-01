@@ -1,0 +1,142 @@
+{
+  "version": "v145",
+  "system": "survival-life-skills",
+  "baseStateRange": [
+    616,
+    698
+  ],
+  "addedStates": 83,
+  "designGoal": "Close survival/MMORPG interaction coverage before Unreal integration using original reusable animation families.",
+  "referenceSynthesis": {
+    "Soulsmask": "medical/workstation/tribe-job breadth informs coverage only",
+    "ARK": "harvest/craft/build/cook/tame breadth informs coverage only",
+    "Valheim": "rest/sleep/cooking/fishing/farming breadth informs coverage only",
+    "OnceHuman": "crafting/building/base/bed/consumable breadth informs coverage only",
+    "SCUM": "medical/equipment-care/grounded survival breadth informs coverage only"
+  },
+  "copyrightFirewall": {
+    "copyAssets": false,
+    "copyKeyframes": false,
+    "copyMotionCapture": false,
+    "copyPoseSequences": false,
+    "copyTimings": false,
+    "copyUI": false,
+    "copyNames": false,
+    "allowed": "genre-level functional requirements and independently authored state architecture",
+    "implementationRule": "Final motion must be authored/licensed independently for IronOath; reference games are never animation source files."
+  },
+  "families": {
+    "restSleep": [
+      "restGroundEnter",
+      "restGroundLoop",
+      "restGroundExit",
+      "bedLieDown",
+      "bedSleepLoop",
+      "bedWakeUp",
+      "bedrollLieDown",
+      "bedrollWakeUp"
+    ],
+    "fireCooking": [
+      "fireIgniteKneel",
+      "fireAddFuel",
+      "fireTend",
+      "roastSkewerEnter",
+      "roastSkewerLoop",
+      "roastSkewerExit",
+      "cookPotStir",
+      "cookPotTaste",
+      "cookPotPour",
+      "serveBowl"
+    ],
+    "buildingRepair": [
+      "buildHammerLow",
+      "buildHammerMid",
+      "buildHammerHigh",
+      "buildHammerOverhead",
+      "buildBraceHold",
+      "repairHammerLow",
+      "repairHammerHigh",
+      "reinforceStructure",
+      "dismantleStructure",
+      "inspectStructure"
+    ],
+    "workstationCraft": [
+      "workbenchEnter",
+      "workbenchLoop",
+      "workbenchExit",
+      "anvilHammer",
+      "forgeBellows",
+      "forgeTongs",
+      "grindstoneSharpen",
+      "handSew",
+      "loomWork",
+      "mortarPestle",
+      "alchemyMix",
+      "alchemyPour",
+      "sawBench",
+      "carveWood",
+      "leatherPunch",
+      "leatherStitch",
+      "workstationInspect"
+    ],
+    "agricultureWater": [
+      "shovelDig",
+      "hoeTill",
+      "plantSeed",
+      "waterCrop",
+      "sickleReap",
+      "harvestCrop",
+      "pickTreeFruit",
+      "fillWaterContainer",
+      "drinkFromSource",
+      "washAtSource"
+    ],
+    "fishing": [
+      "fishingCast",
+      "fishingWait",
+      "fishingHookSet",
+      "fishingReel",
+      "fishingFight",
+      "fishingLand",
+      "fishingCollect"
+    ],
+    "butchery": [
+      "carcassInspect",
+      "carcassGutEnter",
+      "carcassGutLoop",
+      "carcassGutExit",
+      "butcherCut",
+      "butcherChop",
+      "collectCarcassYield"
+    ],
+    "equipmentCare": [
+      "bladeSharpen",
+      "weaponOil",
+      "bowStringMaintain",
+      "toolRepair",
+      "clothingMend",
+      "armorPatchLeather",
+      "armorRepairMetal"
+    ],
+    "animalCare": [
+      "animalFeed",
+      "animalPet",
+      "animalBrush",
+      "animalLeadAttach",
+      "animalLeadLoop",
+      "animalLeadDetach",
+      "animalCalm"
+    ]
+  },
+  "reusePolicy": "One original family can serve many item tiers/material variants through props, not duplicated clips per item.",
+  "commitAndAuthority": {
+    "rule": "World/resource/item changes are server authoritative and commit on gameplay notify, not on button press.",
+    "building": "resource spend and construction progress use server commit markers",
+    "farming": "seed/water/harvest changes commit at contact marker",
+    "fishing": "catch inventory commit after verified land/collect phase",
+    "crafting": "workstation output is recipe-system authoritative; loop animation is presentation only",
+    "sleep": "sleep/rest state is server validated; animation is presentation and occupancy lock"
+  },
+  "priority": "Death > Ragdoll > Recovery > Knockdown > Mount > Traversal > Combat FullBody > Medical FullBody > Survival Life FullBody > Interaction/Social > Medical UpperBody > Survival Life UpperBody > Condition > Context > Base Locomotion",
+  "truth": "Defines animation-state contracts only. It does not claim actual animation clips or Unreal assets exist."
+}

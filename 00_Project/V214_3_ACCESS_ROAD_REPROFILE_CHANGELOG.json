@@ -1,0 +1,39 @@
+{
+  "fixed_access_connectors": [
+    "settlement_jungle_02",
+    "settlement_snow_02",
+    "boss_ridge_final_citadel_01",
+    "fort_snow_01",
+    "fort_snow_02",
+    "jungle_copper_mine_01",
+    "jungle_copper_mine_04",
+    "jungle_copper_mine_05",
+    "ridge_iron_mine_01",
+    "ridge_iron_mine_02",
+    "ridge_iron_mine_03",
+    "snow_silver_mine_02",
+    "snow_silver_mine_04",
+    "snow_silver_mine_05",
+    "jungle_copper_deep_lode_07",
+    "ridge_iron_deep_lode_03",
+    "snow_silver_deep_lode_04",
+    "snow_silver_deep_lode_05"
+  ],
+  "bridge_required_sites": [
+    "settlement_jungle_02",
+    "boss_ridge_final_citadel_01",
+    "jungle_copper_mine_05"
+  ],
+  "main_road_reclassifications": {
+    "road_35": {
+      "from": "cart_road",
+      "to": "mountain_road",
+      "reason": "15.15deg max grade; remove wagon expectation"
+    },
+    "road_41": {
+      "from": "cart_road",
+      "to": "mountain_road",
+      "reason": "16.24deg max grade; remove wagon expectation"
+    }
+  }
+}

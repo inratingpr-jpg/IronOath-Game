@@ -1,0 +1,58 @@
+{
+  "version": "v208",
+  "base_projects": [
+    "IronOath_v182_HairCleanup_Project.zip",
+    "IronOath_v207_PROJECT182_LEGACY_PERSISTENCE_SERVER_RULES_CLEAN.zip"
+  ],
+  "merge_result": {
+    "identical_shared_files": 436,
+    "haircleanup_unique_files_added": 31,
+    "legacy_unique_files_added": 54,
+    "conflicting_common_files": 0,
+    "policy": "union merge; identical common files kept once"
+  },
+  "haircleanup_review": {
+    "surface_repair": {
+      "vertices": 38012,
+      "polygons": 37759,
+      "moved_vertices": 12054,
+      "max_offset_m": 0.0018,
+      "topology_preserved": true,
+      "weights_preserved": true
+    },
+    "face_repair": {
+      "modified_vertices": 547,
+      "max_displacement_m": 0.00022,
+      "topology_unchanged": true,
+      "weights_unchanged": true,
+      "reversible_shape_key": "Face_Surface_Polish"
+    },
+    "hair_cleanup": {
+      "removed_components": 19,
+      "removed_vertices": 569,
+      "remaining_vertices": 37443,
+      "shape_keys": [
+        "Basis",
+        "Face_Surface_Polish"
+      ],
+      "hair_physics": false,
+      "intersection_repair": "NOT_COMPLETED"
+    },
+    "important": "GameMesh_v11_HAIR_CLEANUP is retained as a VISUAL CANDIDATE only and is NOT promoted over the production morph pipeline because it does not contain the 88-shape-key production set."
+  },
+  "legacy_persistence": {
+    "path": "01_Character/17_Legacy_System",
+    "persistence_version": 207,
+    "source_integration_qa": "41/41 PASS",
+    "persistence_qa": "30/30 PASS"
+  },
+  "clean_packaging": {
+    "removed_redundant_intermediate_binaries": [
+      "GameMesh_v09_SURFACE_REPAIR .blend/.fbx + previews",
+      "GameMesh_v10_FACE_REPAIR .blend/.fbx + previews"
+    ],
+    "reason": "Final GameMesh_v11_HAIR_CLEANUP is cumulative (surface + face + hair cleanup); QA/BUILD_RECORD/README for intermediate stages retained.",
+    "final_haircleanup_binary_preserved": true,
+    "legacy_branch_preserved": true
+  }
+}

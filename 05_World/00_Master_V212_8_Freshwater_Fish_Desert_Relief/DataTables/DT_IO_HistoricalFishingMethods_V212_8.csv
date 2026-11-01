@@ -1,0 +1,6 @@
+﻿method_id,label_ru,skill_min,bait,target_mode,note
+handline_hook,Леска/шнур с крючком,1,natural_bait,single_fish,basic survival method
+simple_rod,Простое удилище,3,worm/insect/dough/small_fish,single_fish,wood/bamboo rod analogue
+basket_trap,Плетёная ловушка,8,bait_optional,passive_small_fish,reed/bamboo basket trap
+cast_or_drag_net,Ручная сеть/невод,14,none,school_capture,requires open bank/shallow water; server cap
+fish_spear,Острога,12,none,visual_shallow_fish,only shallow clear water; skill-based

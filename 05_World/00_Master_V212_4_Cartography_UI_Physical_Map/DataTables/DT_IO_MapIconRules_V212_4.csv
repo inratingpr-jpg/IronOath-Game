@@ -1,0 +1,8 @@
+icon,base_chart,memory_overlay,ink_map,discovery_required,shareable,svg
+mountain_pass,1,0,1,0,1,UI/Icons/IO_MapIcon_mountain_pass.svg
+mine,0,1,1,1,1,UI/Icons/IO_MapIcon_mine.svg
+cave,0,1,1,1,1,UI/Icons/IO_MapIcon_cave.svg
+danger,0,0,1,0,1,UI/Icons/IO_MapIcon_danger.svg
+meeting,0,0,1,0,1,UI/Icons/IO_MapIcon_meeting.svg
+note,0,0,1,0,1,UI/Icons/IO_MapIcon_note.svg
+personal_pin,0,0,1,0,1,UI/Icons/IO_MapIcon_charcoal_pin.svg

@@ -1,0 +1,28 @@
+{
+  "old_tree_count_v204_runtime": 12367,
+  "old_understory_count_v204_runtime": 21180,
+  "new_tree_count_v205_runtime": 18087,
+  "new_understory_count_v205_runtime": 32350,
+  "tree_increase_abs": 5720,
+  "understory_increase_abs": 11170,
+  "tree_increase_pct": 46.25,
+  "understory_increase_pct": 52.74,
+  "tree_settings": {
+    "step": 50,
+    "seed": 9137,
+    "max_slope_deg": 36,
+    "keep_hv_leq": 0.9,
+    "water_clearance_m": 28,
+    "trail_buffer_m": 7
+  },
+  "understory_settings": {
+    "step": 37,
+    "seed": 18221,
+    "max_slope_deg": 45,
+    "keep_hv_leq": 0.85,
+    "water_clearance_m": 9,
+    "trail_buffer_m": 5
+  },
+  "water_exclusion": "enabled",
+  "trail_buffer_preserved": "enabled"
+}

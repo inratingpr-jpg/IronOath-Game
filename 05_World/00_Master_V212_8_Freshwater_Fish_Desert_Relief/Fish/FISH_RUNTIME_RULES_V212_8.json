@@ -1,0 +1,21 @@
+{
+  "version": "V212.8",
+  "fish_species_count": 17,
+  "water_habitat_count": 8,
+  "server_target_players": 20,
+  "principles": [
+    "NO_LIVE_FISH_RADAR",
+    "NO_PLAYER_LEVEL_SCALING",
+    "FISH_SCHOOLS_SERVER_AUTHORITY",
+    "HABITAT_DEPTH_FLOW_TEMPERATURE_GATES",
+    "SPAWNING_AREAS_PERSISTENT",
+    "OVERFISHING_LOCAL_DEPLETION",
+    "RECOVERY_BY_REPRODUCTION_NOT_INSTANT_RESPAWN",
+    "NO_MODERN_FISHING_GEAR"
+  ],
+  "map_behavior": {
+    "fish_filter_shows": "known fishing spots / observed activity / charted habitat notes",
+    "fish_filter_never_shows": "live fish actor positions"
+  },
+  "asset_status": "3D_FISH_MODELS_RIGS_SWIM_ANIMATIONS_PENDING"
+}

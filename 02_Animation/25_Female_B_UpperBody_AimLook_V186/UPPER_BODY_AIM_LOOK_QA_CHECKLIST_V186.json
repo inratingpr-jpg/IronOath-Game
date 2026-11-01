@@ -1,0 +1,16 @@
+{
+  "version": "V186",
+  "checks": [
+    "Female B skeleton contains spine_01/spine_02/spine_03/neck_01/head.",
+    "Nine Aim pose UAnimSequence assets exist and report Mesh Space additive.",
+    "AO_FemaleB_UpperBody_V186 is an AimOffsetBlendSpace with 9 valid samples.",
+    "AimOffset axes are Yaw -90..90 and Pitch -60..60.",
+    "ABP parent class is UIronOathFemaleBAnimInstance after runtime plugin compilation.",
+    "Layered Blend Per Bone starts at spine_01 and Mesh Space Rotation Blend is enabled.",
+    "Idle camera can look left/right/up/down without pelvis or feet rotating.",
+    "Walk/run retain V185 8-way lower-body motion while upper body follows camera within moving clamp.",
+    "Sprint yaw is visibly limited and start/stop/pivot do not twist the torso excessively.",
+    "Setting bAimModeRequested=true fades from passive head-look to Aim Offset without a snap.",
+    "V182 Foot IK and V183 Anti-Slide remain unchanged in PIE."
+  ]
+}

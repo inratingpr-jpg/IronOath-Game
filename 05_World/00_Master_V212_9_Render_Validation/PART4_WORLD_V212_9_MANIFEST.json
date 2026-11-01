@@ -1,0 +1,8 @@
+{
+  "part": "PART4_WORLD",
+  "current_version": "V212.9",
+  "title": "RENDER_VALIDATION",
+  "base": "V212.8.3",
+  "status": "FAIL_VISUAL_TERRAIN_TRANSITIONS; NO_TERRAIN_MUTATION",
+  "canonical_path": "05_World/00_Master_V212_9_Render_Validation"
+}

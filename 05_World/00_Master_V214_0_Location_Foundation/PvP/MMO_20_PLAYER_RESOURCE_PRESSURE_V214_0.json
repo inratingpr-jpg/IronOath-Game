@@ -1,0 +1,28 @@
+{
+  "version": "V214.0",
+  "target_concurrent_players": 20,
+  "illustrative_grouping": "5 groups x 4 players (not hard-coded)",
+  "resource_poi_counts": {
+    "ordinary_mines": 22,
+    "deep_lodes": 28,
+    "rich_strategic_lodes": 10,
+    "total_metal_resource_poi": 50
+  },
+  "deep_lodes_per_player": 1.4,
+  "rich_lodes_per_player": 0.5,
+  "ore_distribution": {
+    "copper": 8,
+    "tin": 5,
+    "iron": 6,
+    "silver": 5,
+    "gold": 4
+  },
+  "rich_distribution": {
+    "copper": 2,
+    "tin": 2,
+    "iron": 2,
+    "silver": 2,
+    "gold": 2
+  },
+  "design_note": "Total resource availability remains broad; strongest long-term extraction sites are contestable."
+}

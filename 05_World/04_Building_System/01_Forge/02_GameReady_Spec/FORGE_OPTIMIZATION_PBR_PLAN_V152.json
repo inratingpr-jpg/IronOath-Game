@@ -1,0 +1,29 @@
+{
+  "sourceTriangles": 1853187,
+  "recommendedTriangleBudgets": {
+    "LOD0_max": 120000,
+    "LOD1_max": 60000,
+    "LOD2_max": 30000,
+    "LOD3_max": 12000,
+    "HLOD_or_far_max": 4000
+  },
+  "rules": [
+    "Retopologize/decimate from source; do not ship source mesh as a placeable building",
+    "Preserve silhouette, doorway, chimney, forge hearth and large structural beams",
+    "Bake source detail to game-ready UVs after topology is final",
+    "Generate lightmap UV separately if static/baked lighting path uses it",
+    "Author pivots after final scale is frozen"
+  ],
+  "pbrRequired": [
+    "BaseColor",
+    "Normal",
+    "Roughness",
+    "AO"
+  ],
+  "optionalPbr": [
+    "Metallic where actual metal surfaces exist",
+    "Emissive mask for coal/firebed if used"
+  ],
+  "sourceBaseColor4K": true,
+  "sourceNormalAvailable": false
+}

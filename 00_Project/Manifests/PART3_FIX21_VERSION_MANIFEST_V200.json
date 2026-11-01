@@ -1,0 +1,24 @@
+{
+  "project": "IronOath",
+  "part": "PART_3_ANIMATION_UE5",
+  "fix": "FIX21",
+  "version": "V200",
+  "runtime_version": "1.19.0",
+  "base": "V199/FIX20",
+  "features": [
+    "inner/outer ledge corners",
+    "left/right corner turn",
+    "ledge-to-ledge transfer",
+    "side/up/down target search",
+    "capsule arc validation",
+    "safe falling on interrupted transfer",
+    "9 scaffold sequences",
+    "9 montages",
+    "AnimInstance V200 bridge"
+  ],
+  "skeleton_changed": false,
+  "ue": "5.8",
+  "status": "source prepared; UE compile and PIE required",
+  "static_qa": "PASS",
+  "ue_editor_compile": "required"
+}

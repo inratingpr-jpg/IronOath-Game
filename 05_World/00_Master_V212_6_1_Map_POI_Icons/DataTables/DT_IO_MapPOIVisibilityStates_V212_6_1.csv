@@ -1,0 +1,6 @@
+﻿state,label_ru,render_layer,visual_modifier,rule
+HIDDEN,Неизвестно,NO_RENDER,none,not discovered; must not leak position
+DISCOVERED_MEMORY,Обнаружено,MEMORY_OVERLAY,charcoal_65pct,owner memory only; not permanently inked
+CHARTED_PERSONAL,Нанесено лично,INK_MAP,charcoal_full,persistent on this physical map
+SHE_SHARED,Передано общине,INK_MAP,vermilion_ring,visible on synchronized She map copies
+DIRECT_SHARED_COPY,Переданная копия,INK_MAP,indigo_corner_mark,recipient copy only; does not reveal nearby cells

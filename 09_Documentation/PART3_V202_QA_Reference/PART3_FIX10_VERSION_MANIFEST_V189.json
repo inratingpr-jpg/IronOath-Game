@@ -1,0 +1,10 @@
+{
+  "fix": "FIX10",
+  "version": "V189",
+  "runtime": "1.8.0",
+  "base": "FIX9/V188",
+  "files_before_index": 30,
+  "sequences_planned": 15,
+  "montages_planned": 15,
+  "notify_types": 3
+}

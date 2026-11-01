@@ -1,0 +1,25 @@
+{
+  "version": "V198",
+  "slot": "FullBodyAgility",
+  "traversal_slot": "FullBodyTraversal",
+  "anim_instance_variables": [
+    "bAgilityActive",
+    "bSprintVaultActive",
+    "AgilityAction",
+    "AgilityState",
+    "AgilityProgress01",
+    "AgilityLayerAlpha",
+    "AgilityActionSpeed"
+  ],
+  "rules": [
+    "Death/Ragdoll overrides all",
+    "Traversal/SprintVault overrides Agility",
+    "Agility overrides climbing/swimming/ground while active",
+    "suppress Foot IK, Hand IK, Aim and Combat during Slide/DiveRoll"
+  ],
+  "assets": {
+    "SprintVault": "A_FemaleB_Agility_SprintVault_V198",
+    "Slide": "A_FemaleB_Agility_Slide_V198",
+    "DiveRoll": "A_FemaleB_Agility_DiveRoll_V198"
+  }
+}

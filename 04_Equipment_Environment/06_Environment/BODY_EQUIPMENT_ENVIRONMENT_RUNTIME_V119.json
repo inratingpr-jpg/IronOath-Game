@@ -1,0 +1,106 @@
+{
+  "version": "v119",
+  "base": "v118-hair-environment",
+  "runtimeOnly": true,
+  "sharedWorldMoisture": true,
+  "stateMachine": [
+    "dry",
+    "rain-wet",
+    "snow-damp",
+    "soaked",
+    "underwater",
+    "dripping",
+    "damp",
+    "drying"
+  ],
+  "sources": {
+    "rain": "gradual",
+    "water": "submersion depth",
+    "snow": "surface load then melt",
+    "wind": "accelerates drying"
+  },
+  "materials": {
+    "skin": {
+      "absorption": "fast surface film",
+      "drying": "fast",
+      "wetEffects": [
+        "slightly darker",
+        "lower roughness",
+        "stronger specular",
+        "surface runoff"
+      ]
+    },
+    "cloth": {
+      "absorption": "high",
+      "drying": "slow",
+      "wetEffects": [
+        "darker color",
+        "mass +20% at saturation",
+        "damping +34%",
+        "cling to body",
+        "runoff/drips"
+      ]
+    },
+    "leather": {
+      "absorption": "medium",
+      "drying": "medium",
+      "wetEffects": [
+        "darker",
+        "higher specular",
+        "small mass/damping increase"
+      ]
+    },
+    "metal": {
+      "absorption": "none; surface film only",
+      "drying": "fast",
+      "wetEffects": [
+        "water film",
+        "specular highlight",
+        "runoff"
+      ]
+    },
+    "fur": {
+      "absorption": "very high",
+      "drying": "very slow",
+      "wetEffects": [
+        "heavy",
+        "clumped",
+        "strong damping"
+      ]
+    }
+  },
+  "waterExit": {
+    "preserveWetness": true,
+    "startDripping": true,
+    "dripAmountFromSaturation": true,
+    "rainCanMaintainDrips": true
+  },
+  "biomeDrying": {
+    "desertMultiplier": 1.75,
+    "temperateMultiplier": 1.0,
+    "snowMultiplier": 0.48,
+    "windAcceleration": true
+  },
+  "preview": {
+    "skinMaterialWetness": true,
+    "clothDarkening": true,
+    "leatherDarkening": true,
+    "wetHighlights": true,
+    "clothCling": true,
+    "screenSpaceDripParticles": 28
+  },
+  "unreal": {
+    "component": "CharacterWetnessComponent",
+    "dynamicMaterials": true,
+    "niagara": [
+      "NS_Character_Drips",
+      "NS_Cloth_Runoff"
+    ],
+    "chaosClothRuntimeScaling": [
+      "WetMassMultiplier",
+      "WetDampingMultiplier",
+      "WetClingAmount"
+    ],
+    "saveRule": "do not bake transient wetness into appearance preset; world save may persist current environment state"
+  }
+}

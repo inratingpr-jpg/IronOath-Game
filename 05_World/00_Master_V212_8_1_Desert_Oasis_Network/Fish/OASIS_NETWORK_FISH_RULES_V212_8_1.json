@@ -1,0 +1,45 @@
+{
+  "version": "V212.8.1",
+  "oasis_count": 3,
+  "rules": [
+    {
+      "oasis_id": "desert_oasis_01",
+      "default_natural_large_fish_population": false,
+      "natural_candidate_if_hydrologic_connectivity_confirmed": [
+        "yarkand_loach"
+      ],
+      "future_human_stocking": [
+        "common_carp",
+        "crucian_carp"
+      ],
+      "no_magic_respawn": true,
+      "server_persistent_population": true,
+      "note_ru": "Изолированный оазис не получает крупную рыбу автоматически; заселение людьми требует переноса живой рыбы и подходящего качества воды."
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "default_natural_large_fish_population": false,
+      "natural_candidate_if_hydrologic_connectivity_confirmed": [
+        "yarkand_loach"
+      ],
+      "future_human_stocking": [
+        "common_carp",
+        "crucian_carp"
+      ],
+      "no_magic_respawn": true,
+      "server_persistent_population": true,
+      "note_ru": "Изолированный оазис не получает крупную рыбу автоматически; заселение людьми требует переноса живой рыбы и подходящего качества воды."
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "default_natural_large_fish_population": false,
+      "natural_candidate_if_hydrologic_connectivity_confirmed": [],
+      "future_human_stocking": [
+        "crucian_carp"
+      ],
+      "no_magic_respawn": true,
+      "server_persistent_population": true,
+      "note_ru": "Изолированный оазис не получает крупную рыбу автоматически; заселение людьми требует переноса живой рыбы и подходящего качества воды."
+    }
+  ]
+}

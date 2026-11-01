@@ -1,0 +1,9 @@
+﻿habitat_id,label_ru,depth_min_m,depth_max_m,flow,biome_affinity,fish_pool
+WARM_LARGE_RIVER,Тёплая большая река,0.4,8.0,SLOW_TO_MODERATE,JUNGLE/LOWLAND,common_carp;grass_carp;silver_carp;bighead_carp;black_carp;mandarin_fish;yellow_catfish;southern_catfish
+WARM_SLOW_RIVER,Тёплая медленная река/заводь,0.2,4.0,SLOW,JUNGLE,common_carp;crucian_carp;mandarin_fish;northern_snakehead;yellow_catfish;weather_loach;swamp_eel
+VEGETATED_LAKE,Заросшее озеро,0.3,10.0,STILL,JUNGLE/LOWLAND,common_carp;crucian_carp;grass_carp;silver_carp;bighead_carp;mandarin_fish;northern_snakehead;yellow_catfish
+RIDGE_STREAM,Прохладный горный поток,0.15,2.5,FAST,RIDGE,sichuan_snowtrout;scaly_osman;yarkand_loach
+SNOW_MELTWATER,Холодная талая река/озеро,0.2,5.0,FAST_COLD,SNOW/RIDGE,sichuan_snowtrout;scaly_osman;yarkand_loach
+ARID_RIVER,Пустынная река/постоянный проток,0.25,4.0,SEASONAL_MODERATE,DESERT,tarim_schizothoracin;bighead_schizothoracin;scaly_osman;yarkand_loach
+ISOLATED_SPRING_OASIS,Изолированный родниковый оазис,0.1,2.8,STILL_SPRING,DESERT,NONE_NATURAL_LARGE_FISH;OPTIONAL_YARKAND_LOACH_IF_SUBSURFACE_CONNECTIVITY;STOCKABLE_COMMON_CARP;STOCKABLE_CRUCIAN_CARP
+MARSH_SHALLOW,Болото/мелководье,0.05,1.2,STILL,JUNGLE/LOWLAND,crucian_carp;weather_loach;swamp_eel;northern_snakehead

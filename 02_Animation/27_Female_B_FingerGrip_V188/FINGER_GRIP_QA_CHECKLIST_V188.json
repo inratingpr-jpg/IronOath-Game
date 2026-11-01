@@ -1,0 +1,20 @@
+{
+  "version": "V188",
+  "checks": [
+    "All 30 finger bones exist on Female B.",
+    "IronOathAnimationRuntime reports VersionName 1.7.0 after compile.",
+    "Unarmed resolves relaxed/relaxed and hands are not rigidly straight.",
+    "Knife resolves relaxed/knife1H.",
+    "Sword resolves relaxed/sword1H.",
+    "Axe resolves twoHandSupport/axe1H.",
+    "Pickaxe resolves pickaxeSupport/pickaxePrimary.",
+    "Spear resolves spearSupport/spearPrimary.",
+    "Fist manual override closes all five fingers without changing wrist/arm IK.",
+    "PointIndex manual override keeps index extended while other fingers curl.",
+    "Clearing override returns to automatic V187 grip mapping.",
+    "No finger penetrates the palm after local-axis calibration.",
+    "Left/right spread is mirrored correctly.",
+    "V187 Grip_L tracking remains stable while fingers are applied after arm IK.",
+    "V186 Aim Offset and V182/V183 leg systems are unchanged."
+  ]
+}

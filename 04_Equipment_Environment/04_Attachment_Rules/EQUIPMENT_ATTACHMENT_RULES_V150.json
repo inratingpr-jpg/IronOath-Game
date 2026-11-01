@@ -1,0 +1,83 @@
+{
+  "version": "v150",
+  "system": "IronOath.EquipmentAttachmentRules",
+  "slotGroups": {
+    "RightHand": [
+      "SCK_Hand_R_Primary"
+    ],
+    "LeftHand": [
+      "SCK_Hand_L_Primary"
+    ],
+    "BackLarge": [
+      "SCK_Back_Weapon_Main",
+      "SCK_Back_Weapon_Secondary"
+    ],
+    "BackSpecial": [
+      "SCK_Back_Bow",
+      "SCK_Back_Quiver",
+      "SCK_Back_Shield"
+    ],
+    "Hips": [
+      "SCK_Hip_R_Weapon",
+      "SCK_Hip_L_Weapon"
+    ],
+    "Belt": [
+      "SCK_Belt_R_Tool",
+      "SCK_Belt_L_Tool",
+      "SCK_Belt_Front_Item",
+      "SCK_Belt_Back_Item"
+    ]
+  },
+  "conflicts": [
+    {
+      "when": "two-hand active item",
+      "reserve": [
+        "RightHand",
+        "LeftHand"
+      ],
+      "exception": "animation-specific temporary hand release"
+    },
+    {
+      "when": "bow active",
+      "reserve": [
+        "LeftHand"
+      ],
+      "procedural": [
+        "RightHand string/arrow contact"
+      ]
+    },
+    {
+      "when": "shield active",
+      "reserve": [
+        "LeftHand"
+      ]
+    },
+    {
+      "when": "carry_box active",
+      "reserve": [
+        "RightHand",
+        "LeftHand"
+      ],
+      "block": [
+        "combat weapon draw",
+        "ladder climb",
+        "swim",
+        "vault"
+      ]
+    },
+    {
+      "when": "heavy shoulder carry",
+      "block": [
+        "ladder climb",
+        "swim",
+        "sprint",
+        "mounted state"
+      ]
+    }
+  ],
+  "backVisualCollisionPolicy": [
+    "Resolve overlapping bow/quiver/shield/large-weapon visuals by priority profile or visibility suppression.",
+    "Do not move authoritative storage slot merely to hide clipping."
+  ],
+  "futureClothingPolicy": "Socket system is independent of clothing. Clothing collision/visibility masks will be authored later."
+}

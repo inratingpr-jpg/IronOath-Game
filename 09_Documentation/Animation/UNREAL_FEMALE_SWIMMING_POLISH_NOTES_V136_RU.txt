@@ -1,0 +1,11 @@
+IRONOATH v136 — SWIMMING POLISH / UE CONTRACT
+
+1. Слои: surface / underwater / underwaterVertical / underwaterTurn / transition / exhausted / current / shoreExit / waterEntry.
+2. Underwater: отдельные F/B/L/R + Ascend/Descend + turn-in-place + fast.
+3. Exhaustion — только анимационный профиль; gameplay stamina остаётся внешней авторитетной системой.
+4. Water current — анимация brace/drift использует внешнюю скорость/силу течения; сама v136 не задаёт физику течения.
+5. Shore exit классификация по высоте: low <= 0.45 m, medium <= 0.90 m, high <= 1.35 m, ledge <= 1.75 m.
+6. Motion Warping targets: SwimExitAnchor / SwimExitTop / SwimExitLand.
+7. Network: server-authoritative dive/surface/shore exit/water entry; stroke phase/bob — cosmetic client-side.
+8. Скелет v115 не изменён.
+9. Финальный ретаргет, placement рук на берег, buoyancy и collision validation — только после импорта production Skeletal Mesh.

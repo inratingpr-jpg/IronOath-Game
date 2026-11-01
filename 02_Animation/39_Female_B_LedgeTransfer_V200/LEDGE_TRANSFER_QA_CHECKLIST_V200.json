@@ -1,0 +1,13 @@
+{
+  "checks": [
+    "corner turn never changes skeleton",
+    "corner target requires valid wall/top/hang capsule",
+    "transfer target within horizontal/vertical reach",
+    "transfer arc capsule samples clear",
+    "server owns state transition",
+    "blocked swept movement drops safely",
+    "death/ragdoll overrides transition",
+    "V199 climb/drop/shimmy remain available",
+    "fall damage resumes after failed transfer/drop"
+  ]
+}

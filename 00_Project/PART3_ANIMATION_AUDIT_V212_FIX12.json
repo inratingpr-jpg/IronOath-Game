@@ -1,0 +1,19 @@
+{
+  "fix": "FIX12",
+  "version": "V191",
+  "checks": {
+    "new_cpp_headers_present": true,
+    "new_cpp_sources_present": true,
+    "python_syntax": "passed",
+    "json_valid": "passed",
+    "zip_integrity": "passed",
+    "ue_compile": "not executable outside Unreal build environment",
+    "skeleton_topology_changed": false
+  },
+  "notes": [
+    "damage is not executed by AnimNotify",
+    "V190 per-swing actor dedupe remains upstream",
+    "armor balance is intentionally configurable",
+    "owner Actor must replicate for replicated component properties to reach clients"
+  ]
+}

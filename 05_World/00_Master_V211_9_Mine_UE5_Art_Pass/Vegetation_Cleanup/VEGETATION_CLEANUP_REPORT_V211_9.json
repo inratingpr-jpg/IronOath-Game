@@ -1,0 +1,66 @@
+{
+  "version": "V211_9",
+  "clearance_rule": "remove if within 24m radial OR approach corridor local X -24..10m and |Y|<=8m",
+  "sets": [
+    {
+      "set": "jungle_trees",
+      "biome": "jungle",
+      "source": "05_World/00_Master_V205_Jungle_Pass/Blender_Prep/IronOath_v212_PART4_V205_JUNGLE_TREES_INSTANCES.csv",
+      "output": "05_World/00_Master_V211_9_Mine_UE5_Art_Pass/Vegetation_Cleanup/IronOath_v212_PART4_V205_JUNGLE_TREES_INSTANCES_V211_9_CLEANED.csv",
+      "before": 18087,
+      "removed": 2,
+      "after": 18085,
+      "removed_percent": 0.0111
+    },
+    {
+      "set": "jungle_understory",
+      "biome": "jungle",
+      "source": "05_World/00_Master_V205_Jungle_Pass/Blender_Prep/IronOath_v212_PART4_V205_JUNGLE_UNDERSTORY_INSTANCES.csv",
+      "output": "05_World/00_Master_V211_9_Mine_UE5_Art_Pass/Vegetation_Cleanup/IronOath_v212_PART4_V205_JUNGLE_UNDERSTORY_INSTANCES_V211_9_CLEANED.csv",
+      "before": 32350,
+      "removed": 11,
+      "after": 32339,
+      "removed_percent": 0.034
+    },
+    {
+      "set": "snow_conifers",
+      "biome": "snow",
+      "source": "05_World/00_Master_V206_Snow_Biome_Pass/Blender_Prep/IronOath_v212_PART4_V206_SNOW_CONIFERS_INSTANCES.csv",
+      "output": "05_World/00_Master_V211_9_Mine_UE5_Art_Pass/Vegetation_Cleanup/IronOath_v212_PART4_V206_SNOW_CONIFERS_INSTANCES_V211_9_CLEANED.csv",
+      "before": 1533,
+      "removed": 0,
+      "after": 1533,
+      "removed_percent": 0.0
+    },
+    {
+      "set": "snow_shrubs",
+      "biome": "snow",
+      "source": "05_World/00_Master_V206_Snow_Biome_Pass/Blender_Prep/IronOath_v212_PART4_V206_SNOW_SHRUBS_INSTANCES.csv",
+      "output": "05_World/00_Master_V211_9_Mine_UE5_Art_Pass/Vegetation_Cleanup/IronOath_v212_PART4_V206_SNOW_SHRUBS_INSTANCES_V211_9_CLEANED.csv",
+      "before": 2844,
+      "removed": 0,
+      "after": 2844,
+      "removed_percent": 0.0
+    },
+    {
+      "set": "desert_cactus",
+      "biome": "desert",
+      "source": "05_World/00_Master_V207_Desert_Biome_Pass/Blender_Prep/IronOath_v212_PART4_V207_DESERT_CACTUS_INSTANCES.csv",
+      "output": "05_World/00_Master_V211_9_Mine_UE5_Art_Pass/Vegetation_Cleanup/IronOath_v212_PART4_V207_DESERT_CACTUS_INSTANCES_V211_9_CLEANED.csv",
+      "before": 1937,
+      "removed": 2,
+      "after": 1935,
+      "removed_percent": 0.1033
+    },
+    {
+      "set": "desert_scrub",
+      "biome": "desert",
+      "source": "05_World/00_Master_V207_Desert_Biome_Pass/Blender_Prep/IronOath_v212_PART4_V207_DESERT_SCRUB_INSTANCES.csv",
+      "output": "05_World/00_Master_V211_9_Mine_UE5_Art_Pass/Vegetation_Cleanup/IronOath_v212_PART4_V207_DESERT_SCRUB_INSTANCES_V211_9_CLEANED.csv",
+      "before": 3373,
+      "removed": 0,
+      "after": 3373,
+      "removed_percent": 0.0
+    }
+  ]
+}

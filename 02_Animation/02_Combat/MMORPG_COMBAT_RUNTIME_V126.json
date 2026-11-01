@@ -1,0 +1,169 @@
+{
+  "version": "v126",
+  "base": "v125_FEMALE_COMBAT_ANIMATION_SYSTEM_CLEAN",
+  "designTarget": "MMORPG scalable/network-ready female combat animation runtime",
+  "stateRange": [
+    74,
+    162
+  ],
+  "combatStateCount": 89,
+  "totalStateCount": 163,
+  "architecture": {
+    "masterAnimBP": "ABP_IronOath_Female",
+    "weaponLayers": "Linked Anim Layers per weapon family",
+    "baseLocomotion": "shared 8-way locomotion",
+    "slots": [
+      "UpperBody_Combat",
+      "FullBody_Combat",
+      "HitReact_Additive"
+    ],
+    "aimOffset": "AO_Female_Combat",
+    "syncGroups": {
+      "Locomotion": [
+        "LeftPlant",
+        "RightPlant"
+      ],
+      "Combat": "montage sections + notifies"
+    }
+  },
+  "profiles": {
+    "unarmed": {
+      "linkedLayer": "ABP_Female_Combat_Unarmed",
+      "stance": "combatIdleUnarmed",
+      "moveOverlay": "combatMoveUnarmed",
+      "orientation": "orientToMovement"
+    },
+    "oneHand": {
+      "linkedLayer": "ABP_Female_Combat_1H",
+      "stance": "combatIdleOneHand",
+      "moveOverlay": "combatMoveOneHand",
+      "orientation": "strafeWhenLocked"
+    },
+    "swordShield": {
+      "linkedLayer": "ABP_Female_Combat_SwordShield",
+      "stance": "combatIdleSwordShield",
+      "moveOverlay": "combatMoveSwordShield",
+      "blockMoveOverlay": "shieldBlockMove",
+      "orientation": "strafe"
+    },
+    "twoHand": {
+      "linkedLayer": "ABP_Female_Combat_2H",
+      "stance": "combatIdleTwoHand",
+      "moveOverlay": "combatMoveTwoHand",
+      "orientation": "strafeWhenLocked"
+    },
+    "spear": {
+      "linkedLayer": "ABP_Female_Combat_Spear",
+      "stance": "combatIdleSpear",
+      "moveOverlay": "combatMoveSpear",
+      "orientation": "strafe"
+    },
+    "bow": {
+      "linkedLayer": "ABP_Female_Combat_Bow",
+      "stance": "combatIdleBow",
+      "moveOverlay": "combatMoveBow",
+      "aimMoveOverlay": "bowAimMove",
+      "orientation": "strafe"
+    }
+  },
+  "locomotion": {
+    "orientationWarping": true,
+    "distanceMatching": true,
+    "inertialization": true,
+    "turnInPlaceDeg": [
+      45,
+      90,
+      135,
+      180
+    ],
+    "weaponMoveOverlays": true,
+    "lockOnStrafe": true,
+    "notes": "Do not duplicate the full locomotion graph per weapon; the linked layer can override only weapon-specific assets/pose corrections."
+  },
+  "targeting": {
+    "lockOn": true,
+    "aimYawDeg": [
+      -100,
+      100
+    ],
+    "aimPitchDeg": [
+      -65,
+      75
+    ],
+    "motionWarpTarget": "CombatTarget",
+    "maxWarpTranslationM": 0.85,
+    "maxWarpYawDeg": 38,
+    "dynamicTargetMovement": "Root Motion Source or Gameplay Ability movement, not SetLocation"
+  },
+  "actions": {
+    "inputBufferSeconds": 0.18,
+    "comboWindows": "normalized per action",
+    "cancelWindows": [
+      "dodge",
+      "parry",
+      "block"
+    ],
+    "priorityOrder": [
+      "death",
+      "ragdoll",
+      "knockdown",
+      "guardBreak/stagger",
+      "heavyHit",
+      "dodge",
+      "parry",
+      "heavyAttack",
+      "lightAttack",
+      "equip/utility"
+    ],
+    "phases": [
+      "startup",
+      "active",
+      "recovery"
+    ],
+    "gameplayNotifies": [
+      "AttackCommit",
+      "HitWindowStart",
+      "HitWindowEnd",
+      "ComboOpen",
+      "ComboClose",
+      "ParryOpen",
+      "ParryClose",
+      "StaminaCommit",
+      "FootPlant",
+      "WeaponTrailOn",
+      "WeaponTrailOff"
+    ]
+  },
+  "reactions": {
+    "lightHits": "partial/additive upper-body; keep locomotion",
+    "heavyHits": "full-body",
+    "blockHits": [
+      "blockHitLight",
+      "blockHitHeavy"
+    ],
+    "parrySuccess": "parrySuccess",
+    "guardBreakRecover": "guardBreakRecover"
+  },
+  "network": {
+    "serverAuthoritative": true,
+    "rootMotionMode": "Root Motion from Montages Only",
+    "replicate": [
+      "ability/action id",
+      "montage section",
+      "target/warp data when authoritative"
+    ],
+    "rootMotionSourceForDynamicMoves": true,
+    "rootMotionFromEverything": false,
+    "notes": "Montage root motion can replicate; trigger gameplay/montage consistently on network peers. Dynamic target-dependent displacement should use network-aware Root Motion Sources/ability movement."
+  },
+  "fixedV125Issues": [
+    "attack spam no longer immediately replaces current attack",
+    "combo resets to first strike after chain end",
+    "light hit reactions no longer stop feet",
+    "per-weapon movement overlay/linked layer contract added",
+    "turn-in-place coverage expanded from only 180 to 45/90/135/180 both directions",
+    "lock-on/aim/orientation warping contract added",
+    "action priority protects death/knockdown from low-priority attacks",
+    "network root-motion policy made explicit"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "active_registry": "CHARACTER_ANIMATION_RUNTIME_V202_PRODUCTION.json",
+  "base_registry": "CHARACTER_ANIMATION_RUNTIME_V201_HISTORICAL.json",
+  "legacy_registry_active": false,
+  "production_policy": "../41_Final_Production_QA_V202/FINAL_PRODUCTION_POLICY_V202.json",
+  "production_qa_csv": "FEMALE_B_ANIMATION_PRODUCTION_QA_V202.csv",
+  "rule": "REPLACE/REMOVE are not production-approved."
+}

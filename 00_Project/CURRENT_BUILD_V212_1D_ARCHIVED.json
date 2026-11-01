@@ -1,0 +1,22 @@
+{
+  "build": "v212.1D",
+  "base": "v212.1C",
+  "status": "ACTIVE_PREBLENDER_STRICT_STEP04_BOUNDARY_SEAM_QA",
+  "activeFemaleB": "01_Character/01_Models/Female_B/GameMesh_v212_1D_SEAM_QA/IronOath_Female_B_v212_1D_SEAM_QA.fbx",
+  "vertices": 38012,
+  "bones": 61,
+  "morphTargets": 87,
+  "heightM": 1.76,
+  "boundaryEdges": 471,
+  "mainBoundaryEdges": 77,
+  "smallBoundaryEdges": 394,
+  "mainLoops": 11,
+  "mainConfirmedTechLoops": 9,
+  "mainProbableTechLoops": 1,
+  "mainReviewLoops": 1,
+  "mainReviewLoopEdges": 6,
+  "geometryChangedFromV212_1C": false,
+  "fbxSha256": "39a11fc1f098d8e346bdab7b3f636728235f029c1c541c3406b93d1037600f6e",
+  "animationFolderPreserved": true,
+  "next": "Blender visual confirm main loop 6, then strict step 5 face close-up"
+}

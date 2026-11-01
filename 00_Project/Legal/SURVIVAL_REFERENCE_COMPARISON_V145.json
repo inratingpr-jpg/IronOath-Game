@@ -1,0 +1,66 @@
+{
+  "version": "v145",
+  "purpose": "genre coverage audit, not asset replication",
+  "references": [
+    {
+      "game": "Soulsmask",
+      "patterns": [
+        "bandage/medicine breadth",
+        "workstation roles",
+        "building/repair breadth"
+      ],
+      "copiedContent": "none"
+    },
+    {
+      "game": "ARK / Survival Ascended",
+      "patterns": [
+        "harvesting",
+        "crafting",
+        "building",
+        "cooking",
+        "animal interaction"
+      ],
+      "copiedContent": "none"
+    },
+    {
+      "game": "Valheim",
+      "patterns": [
+        "rest/sleep",
+        "food/cooking",
+        "fishing",
+        "woodcutting/mining/farming"
+      ],
+      "copiedContent": "none"
+    },
+    {
+      "game": "Once Human",
+      "patterns": [
+        "gathering/crafting/managing/building",
+        "base workbenches",
+        "bed/rest"
+      ],
+      "copiedContent": "none"
+    },
+    {
+      "game": "SCUM",
+      "patterns": [
+        "wound care",
+        "medical item categories",
+        "equipment maintenance realism"
+      ],
+      "copiedContent": "none"
+    }
+  ],
+  "IronOathOriginalFamilies": [
+    "agricultureWater",
+    "animalCare",
+    "buildingRepair",
+    "butchery",
+    "equipmentCare",
+    "fireCooking",
+    "fishing",
+    "restSleep",
+    "workstationCraft"
+  ],
+  "legalDesignRule": "Do not reproduce distinctive animation choreography, exact pose sequences, proprietary timing, audiovisual assets, UI or source data from reference titles."
+}

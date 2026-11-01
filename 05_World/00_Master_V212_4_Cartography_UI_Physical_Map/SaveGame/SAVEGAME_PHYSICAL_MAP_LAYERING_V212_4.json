@@ -1,0 +1,13 @@
+{
+  "version": "V212.4",
+  "extends": "V212.3",
+  "fields": {
+    "memory_traversed_bits": "existing V212.3 traversed knowledge; owner-only memory source",
+    "memory_surveyed_bits": "existing V212.3 surveyed knowledge; owner-only memory source",
+    "ink_charted_bits": "cells physically copied/updated onto this map item",
+    "ink_known_poi_ids": "POIs actually written/drawn onto this physical chart",
+    "ink_personal_marks": "persistent marks on this specific map item",
+    "map_item_id": "allows multiple physical maps with different ink knowledge later"
+  },
+  "rule": "Memory may exceed what is physically inked on the current map. Sharing/copying transfers ink data, not private memory by default."
+}

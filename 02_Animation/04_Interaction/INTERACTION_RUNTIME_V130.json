@@ -1,0 +1,91 @@
+{
+  "version": "v130",
+  "system": "female contextual interaction animation runtime",
+  "base": "v129 traversal + v128 facial + v126 MMO combat",
+  "stateRange": [
+    196,
+    250
+  ],
+  "stateCount": 55,
+  "actionCount": 33,
+  "motionWarpTargets": [
+    "InteractionAnchor",
+    "InteractionHandle",
+    "InteractionLeftHand",
+    "InteractionRightHand",
+    "InteractionItem"
+  ],
+  "itemSockets": {
+    "right": "item_r",
+    "left": "item_l",
+    "both": "carry_center",
+    "back": "carry_back"
+  },
+  "interactionGroups": {
+    "doors": [
+      "doorOpenPush",
+      "doorOpenPull",
+      "doorClosePush",
+      "doorClosePull"
+    ],
+    "containers": [
+      "chestLow",
+      "chestHigh",
+      "chestClose"
+    ],
+    "mechanisms": [
+      "leverDown",
+      "leverUp",
+      "button",
+      "crank"
+    ],
+    "pickupPlace": [
+      "pickupGround1H",
+      "pickupGround2H",
+      "pickupTable1H",
+      "pickupTable2H",
+      "place"
+    ],
+    "resources": [
+      "gatherHerb",
+      "gatherBush",
+      "mine",
+      "chop",
+      "skin"
+    ],
+    "seating": [
+      "sitChair",
+      "sitBench"
+    ],
+    "carry": [
+      "carrySmall",
+      "carryMedium",
+      "carryHeavy"
+    ],
+    "worldPhysics": [
+      "pushObject",
+      "pullObject"
+    ],
+    "misc": [
+      "handLeft",
+      "handRight",
+      "examine",
+      "drink",
+      "eat"
+    ]
+  },
+  "network": {
+    "authority": "server validates target/range/action",
+    "replicate": [
+      "targetId",
+      "action",
+      "state/section",
+      "startTime",
+      "itemAttachState"
+    ],
+    "doNotReplicateEveryFrame": [
+      "handIKTarget raw floats unless dynamic target requires it"
+    ]
+  },
+  "productionNote": "Runtime/state/IK/motion-warp contract, not final UE animation assets."
+}

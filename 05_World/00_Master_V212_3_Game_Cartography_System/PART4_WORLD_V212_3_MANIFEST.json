@@ -1,0 +1,26 @@
+{
+  "part": "PART4",
+  "version": "V212.3",
+  "title": "GAME_CARTOGRAPHY_SYSTEM",
+  "base_world": "V212.2_ROAD_RIVER_GEOGRAPHY",
+  "status": "PASS_RUNTIME_DATA_SCAFFOLD",
+  "world_size_m": [
+    16000,
+    9000
+  ],
+  "knowledge_grid": [
+    128,
+    72
+  ],
+  "knowledge_cell_m": 125,
+  "knowledge_cell_count": 9216,
+  "road_count": 43,
+  "river_centerline_segments": 39,
+  "resource_mines": 22,
+  "natural_caves": 5,
+  "public_mountain_passes": 6,
+  "authoritative_terrain": "../00_Master_V212_2_Road_River_Geography/Terrain_Master/IronOath_V212_2_ROAD_INTEGRATED_ELEVATION_4033x2269_F32.raw",
+  "authoritative_roads": "../00_Master_V212_2_Road_River_Geography/Roads/ROADS_FINAL_LOCAL_M_V212_2.geojson",
+  "runtime_rules": "Cartography/CARTOGRAPHY_RUNTIME_RULES_V212_3.json",
+  "qa": "QA/GAME_CARTOGRAPHY_QA_V212_3.json"
+}

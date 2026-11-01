@@ -1,0 +1,19 @@
+{
+  "version": "V212.6",
+  "per_player": {
+    "home_hearth_entity_id": "optional",
+    "manual_markers_max": 64,
+    "received_coordinate_snapshots_max": 64,
+    "known_cells": "reuse V212.3 bitsets",
+    "community_id": "optional",
+    "active_follower_npc_id": "optional"
+  },
+  "per_community": {
+    "member_ids_max": 10,
+    "resident_npc_ids_max": 20,
+    "field_npc_ids_max": 6,
+    "shared_map_knowledge": "bitsets + discovered POI set + ink annotations",
+    "community_hearth_entity_id": "required at SHE tier"
+  },
+  "dynamic_marker_storage": "Campfire marker derives from authoritative structure actor; do not duplicate as permanent map data unless it is a user note."
+}

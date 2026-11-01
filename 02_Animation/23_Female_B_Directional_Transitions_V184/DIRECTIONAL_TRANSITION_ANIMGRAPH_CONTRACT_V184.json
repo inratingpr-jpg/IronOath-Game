@@ -1,0 +1,47 @@
+{
+  "version": "v184",
+  "target": "ABP_FemaleB LocomotionSM",
+  "recommendedPriority": [
+    "Jump/Fall/Land",
+    "Pivot",
+    "Start",
+    "Stop",
+    "Crouch",
+    "Sprint/Grounded"
+  ],
+  "states": {
+    "StartDirectional": {
+      "enter": "bIsStarting && !bIsInAir",
+      "player": "BS_FemaleB_Start_Directional",
+      "axis": "DesiredDirection",
+      "exit": "!bIsStarting || Speed >= StartExitSpeed"
+    },
+    "StopDirectional": {
+      "enter": "bIsStopping && !bIsInAir",
+      "fallbackPlayer": "BS_FemaleB_Stop_Directional",
+      "axis": "Direction",
+      "advanced": "Choose cardinal stop SequenceEvaluator and feed StopDistancePredicted into Distance Match To Target using DistanceToStop curve.",
+      "exit": "Speed <= MoveThreshold || bHasMovementInput"
+    },
+    "PivotDirectional": {
+      "enter": "bIsPivoting && !bIsInAir",
+      "player": "BS_FemaleB_Pivot_Directional",
+      "axis": "PivotAngle",
+      "exit": "!bIsPivoting || Speed < MoveThreshold"
+    },
+    "Grounded": "existing V181/V183 locomotion path"
+  },
+  "footLock": "V184 runtime releases V183 Foot Lock while bIsPivoting. Starts/stops keep lock available from FootPlant curves.",
+  "playRate": "Dedicated Start/Stop/Pivot transitions should play at 1.0. V184 runtime drives LocomotionPlayRate back toward 1.0 while transition flags are active.",
+  "orientationWarping": "Optional after transition validation. UE5.8 Orientation Warping can use DesiredDirection/Direction to fill directional gaps, but current IronOath skeleton remains unchanged in this build.",
+  "qa": [
+    "no transition state while airborne",
+    "no pivot below PivotMinSpeed",
+    "pivot 180 flag only at >=155 degrees by default",
+    "stop cancels immediately when input returns",
+    "no foot-lock pin during pivot",
+    "no visible repeated start retrigger during continuous movement"
+  ],
+  "distanceMatchingPrerequisite": "Enable UE5.8 Animation Locomotion Library plugin and restart the editor before using Distance Match To Target.",
+  "distanceCurveCalibration": "V184 transitions are in-place; DistanceToStop is an authored starting curve, not extracted from root motion. Calibrate it against project braking in PIE."
+}

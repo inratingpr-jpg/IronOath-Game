@@ -1,0 +1,12 @@
+parameter,value,unit
+ForwardReach,92,cm
+HangWallOffset,56,cm
+HangCenterBelowTop,74,cm
+ShimmySpeed,76,cm_s
+MaxGrabDownSpeed,1050,cm_s
+MaxGrabUpSpeed,220,cm_s
+MaxTopSlopeDegrees,25,deg
+GrabSeconds,0.22,s
+ClimbUpSeconds,0.92,s
+HandSpacing,36,cm
+FootBraceDrop,112,cm

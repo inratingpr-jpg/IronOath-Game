@@ -1,0 +1,11 @@
+{
+  "version": "V214.1",
+  "rules": {
+    "direct_existing_road_m": 80,
+    "short_access_track_max_m": 250,
+    "longer_access": "cart_or_military_corridor",
+    "geometry_note": "Straight center-to-road lines are reserved corridors only. Final road spline must be terrain-conformed before Blender/UE implementation."
+  },
+  "record_count": 51,
+  "connector_geometry_count": 45
+}

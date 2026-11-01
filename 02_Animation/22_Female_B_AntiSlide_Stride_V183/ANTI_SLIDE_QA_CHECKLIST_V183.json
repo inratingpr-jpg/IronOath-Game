@@ -1,0 +1,26 @@
+{
+  "version": "v183",
+  "static": [
+    "plugin header exposes all V183 outputs",
+    "plugin uplugin version 1.2.0",
+    "Python scripts compile",
+    "all JSON parses"
+  ],
+  "ueEditor": [
+    "run 00_PRECHECK",
+    "run 01_ADD_FOOT_PLANT_CURVES",
+    "wire LocomotionPlayRate and lock offsets",
+    "run 02_VALIDATE",
+    "compile ABP_FemaleB",
+    "PIE at 170/380/600/150 cm/s"
+  ],
+  "passCriteria": {
+    "nominalFootDriftCmMax": 3.0,
+    "lockCorrectionHardLimitCm": 22.0,
+    "playRateRange": [
+      0.72,
+      1.3
+    ],
+    "noSkeletonTopologyChange": true
+  }
+}

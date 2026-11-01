@@ -1,0 +1,79 @@
+{
+  "version": "JIAN_GRIP_V2",
+  "asset": "SM_IO_Chinese_Jian_01",
+  "sourceParentRotationDeg": [
+    -90.0000025,
+    0,
+    0
+  ],
+  "sourceUnits": "meter",
+  "importUnits": "centimeter",
+  "partIdentification": {
+    "tripo_part_0": "blade",
+    "tripo_part_2": "primary usable grip body",
+    "tripo_part_3": "guard",
+    "tripo_part_4": "pommel/decor zone",
+    "note": "Grip_R is intentionally derived only from part_2 bounds; guard/pommel/tassel/decor cannot bias the hand anchor."
+  },
+  "markers": {
+    "Grip_R": {
+      "source_m": [
+        -0.02176249215,
+        -0.008681295450000001,
+        0.84240722655
+      ],
+      "expected_import_local_cm": [
+        -2.1762,
+        84.2407,
+        0.8681
+      ]
+    },
+    "Trace_Base": {
+      "source_m": [
+        -0.02071810145,
+        -0.008319138050000001,
+        0.68
+      ],
+      "expected_import_local_cm": [
+        -2.0718,
+        68.0,
+        0.8319
+      ]
+    },
+    "Trace_Tip": {
+      "source_m": [
+        -0.02071810145,
+        -0.008319138050000001,
+        0.008
+      ],
+      "expected_import_local_cm": [
+        -2.0718,
+        0.8,
+        0.8319
+      ]
+    },
+    "Sheath_Mouth_DEFERRED": {
+      "source_m": [
+        -0.02071810145,
+        -0.008319138050000001,
+        0.704
+      ],
+      "expected_import_local_cm": [
+        -2.0718,
+        70.4,
+        0.8319
+      ]
+    }
+  },
+  "gripAxisPolicy": {
+    "weaponLongAxisImported": "Y",
+    "bladeDirectionFromGripImported": "-Y",
+    "markerForwardAxis": "local +X should point from grip toward blade tip",
+    "provisionalGripMarkerRotationDeg_UE": [
+      0,
+      -90,
+      0
+    ],
+    "important": "This item-space marker basis is deterministic. Female B hand_r socket orientation still requires one visual calibration on the actual character mesh."
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "version": "v212.1M",
+  "base": "v212.1L",
+  "title": "SKIN_BODY_MATERIAL_POLISH_SAFE",
+  "fbxPolicy": "geometry/morphs unchanged; only roughness/metallic texture string bindings patched",
+  "albedo": "unchanged byte-for-byte",
+  "normal": "unchanged byte-for-byte; optional 512 micro-normal shipped separately",
+  "roughness": {
+    "skinBefore": {
+      "pixels": 7978225,
+      "mean": 0.3339466154575348,
+      "median": 0.33725491166114807,
+      "p10": 0.29411765933036804,
+      "p90": 0.3764705955982208
+    },
+    "skinAfter": {
+      "pixels": 7978225,
+      "mean": 0.4683211147785187,
+      "median": 0.47058823704719543,
+      "p10": 0.4431372582912445,
+      "p90": 0.4941176474094391
+    },
+    "lipsBefore": {
+      "pixels": 22913,
+      "mean": 0.30753156542778015,
+      "median": 0.3137255012989044,
+      "p10": 0.250980406999588,
+      "p90": 0.3529411852359772
+    },
+    "lipsAfter": {
+      "pixels": 22913,
+      "mean": 0.35443055629730225,
+      "median": 0.35686275362968445,
+      "p10": 0.3294117748737335,
+      "p90": 0.37254902720451355
+    }
+  },
+  "metallic": {
+    "skinBefore": {
+      "pixels": 7978225,
+      "mean": 0.021107522770762444,
+      "median": 0.019607843831181526,
+      "p10": 0.0117647061124444,
+      "p90": 0.027450980618596077
+    },
+    "skinAfter": {
+      "pixels": 7978225,
+      "mean": 0.0,
+      "median": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    }
+  },
+  "nonSkinPreservation": {
+    "roughnessPixelsChanged": 0,
+    "metallicPixelsChanged": 0
+  },
+  "textureBindingPatches": [
+    {
+      "node": "Texture",
+      "name": "roughness_texture",
+      "property": "FileName",
+      "old": "tripo_convert_4e868213-779b-4a00-8901-fd0e3f2cd8c6.fbm/IronOath_Female_Base_B_roughness.JPEG",
+      "new": "tripo_convert_4e868213-779b-4a00-8901-fd0e3f2cd8c6.fbm/IronOath_Female_Base_B_roughness_v212_1M.png"
+    },
+    {
+      "node": "Texture",
+      "name": "roughness_texture",
+      "property": "RelativeFilename",
+      "old": "tripo_convert_4e868213-779b-4a00-8901-fd0e3f2cd8c6.fbm/IronOath_Female_Base_B_roughness.JPEG",
+      "new": "tripo_convert_4e868213-779b-4a00-8901-fd0e3f2cd8c6.fbm/IronOath_Female_Base_B_roughness_v212_1M.png"
+    },
+    {
+      "node": "Texture",
+      "name": "metallic_texture",
+      "property": "FileName",
+      "old": "tripo_convert_4e868213-779b-4a00-8901-fd0e3f2cd8c6.fbm/IronOath_Female_Base_B_metallic.JPEG",
+      "new": "tripo_convert_4e868213-779b-4a00-8901-fd0e3f2cd8c6.fbm/IronOath_Female_Base_B_metallic_v212_1M.png"
+    },
+    {
+      "node": "Texture",
+      "name": "metallic_texture",
+      "property": "RelativeFilename",
+      "old": "tripo_convert_4e868213-779b-4a00-8901-fd0e3f2cd8c6.fbm/IronOath_Female_Base_B_metallic.JPEG",
+      "new": "tripo_convert_4e868213-779b-4a00-8901-fd0e3f2cd8c6.fbm/IronOath_Female_Base_B_metallic_v212_1M.png"
+    },
+    {
+      "node": "Video",
+      "name": "ironoath_female_base_b_roughness",
+      "property": "Filename",
+      "old": "tripo_convert_4e868213-779b-4a00-8901-fd0e3f2cd8c6.fbm/IronOath_Female_Base_B_roughness.JPEG",
+      "new": "tripo_convert_4e868213-779b-4a00-8901-fd0e3f2cd8c6.fbm/IronOath_Female_Base_B_roughness_v212_1M.png"
+    },
+    {
+      "node": "Video",
+      "name": "ironoath_female_base_b_roughness",
+      "property": "RelativeFilename",
+      "old": "tripo_convert_4e868213-779b-4a00-8901-fd0e3f2cd8c6.fbm/IronOath_Female_Base_B_roughness.JPEG",
+      "new": "tripo_convert_4e868213-779b-4a00-8901-fd0e3f2cd8c6.fbm/IronOath_Female_Base_B_roughness_v212_1M.png"
+    },
+    {
+      "node": "Video",
+      "name": "ironoath_female_base_b_metallic",
+      "property": "Filename",
+      "old": "tripo_convert_4e868213-779b-4a00-8901-fd0e3f2cd8c6.fbm/IronOath_Female_Base_B_metallic.JPEG",
+      "new": "tripo_convert_4e868213-779b-4a00-8901-fd0e3f2cd8c6.fbm/IronOath_Female_Base_B_metallic_v212_1M.png"
+    },
+    {
+      "node": "Video",
+      "name": "ironoath_female_base_b_metallic",
+      "property": "RelativeFilename",
+      "old": "tripo_convert_4e868213-779b-4a00-8901-fd0e3f2cd8c6.fbm/IronOath_Female_Base_B_metallic.JPEG",
+      "new": "tripo_convert_4e868213-779b-4a00-8901-fd0e3f2cd8c6.fbm/IronOath_Female_Base_B_metallic_v212_1M.png"
+    }
+  ],
+  "invariants": {
+    "vertices": 38012,
+    "morphTargets": 87,
+    "geometryArraysUnchanged": true,
+    "shapeDeltaArraysUnchanged": true,
+    "topologyChanged": false,
+    "vertexOrderChanged": false,
+    "skinWeightsChanged": false,
+    "albedoShaEqual": true,
+    "normalShaEqual": true
+  }
+}

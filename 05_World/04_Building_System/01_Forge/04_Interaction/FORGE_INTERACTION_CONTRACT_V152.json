@@ -1,0 +1,60 @@
+{
+  "interactionSockets": [
+    {
+      "id": "Forge.Use",
+      "purpose": "primary forging interaction",
+      "status": "CALIBRATION_REQUIRED"
+    },
+    {
+      "id": "Forge.Fuel",
+      "purpose": "add/remove fuel",
+      "status": "CALIBRATION_REQUIRED"
+    },
+    {
+      "id": "Forge.SmeltInput",
+      "purpose": "ore/input",
+      "status": "CALIBRATION_REQUIRED"
+    },
+    {
+      "id": "Forge.Output",
+      "purpose": "collect result",
+      "status": "CALIBRATION_REQUIRED"
+    },
+    {
+      "id": "Forge.Repair",
+      "purpose": "building repair",
+      "status": "CALIBRATION_REQUIRED"
+    },
+    {
+      "id": "Forge.FireVFX",
+      "purpose": "fire/embers origin",
+      "status": "CALIBRATION_REQUIRED"
+    },
+    {
+      "id": "Forge.SmokeVFX",
+      "purpose": "chimney smoke origin",
+      "status": "CALIBRATION_REQUIRED"
+    },
+    {
+      "id": "Forge.Audio",
+      "purpose": "loop/impact audio origin",
+      "status": "CALIBRATION_REQUIRED"
+    }
+  ],
+  "animationLinks": {
+    "existingFamilies": [
+      "workbench",
+      "blacksmith",
+      "anvil",
+      "bellows",
+      "tongs",
+      "grindstone"
+    ],
+    "newAnimationStatesRequired": 0
+  },
+  "multiplayer": {
+    "serverAuthoritativeUse": true,
+    "exclusiveWorkstationSlot": "DESIGN_PENDING",
+    "queueSupport": "DESIGN_PENDING"
+  }
+}

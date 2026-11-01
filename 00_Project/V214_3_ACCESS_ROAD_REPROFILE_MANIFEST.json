@@ -1,0 +1,17 @@
+{
+  "project": "IronOath",
+  "version": "V214.3_ACCESS_ROAD_REPROFILE",
+  "base_master": "V214.2_ROAD_WORLD_INTEREST_MASTER",
+  "changes": [
+    "18 flagged access connectors reprofiled",
+    "grade caps 18/13.5/14 deg by access class",
+    "max cut/fill <=5m",
+    "3 bridge/causeway requirements reserved",
+    "road_35 and road_41 reclassified to mountain_road"
+  ],
+  "not_done": [
+    "UE5.8 compile/PIE",
+    "3D bridge structures",
+    "Blender road mesh/material pass"
+  ]
+}

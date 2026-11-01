@@ -1,0 +1,26 @@
+{
+  "project": "IronOath v212",
+  "part": "PART 4",
+  "module": "WORLD / MAP / BIOMES",
+  "version": "V205",
+  "title": "JUNGLE PASS",
+  "base_version": "V204_TERRAIN_RECOVERY",
+  "source_runtime": "08_WebPreview",
+  "world_size_m": [
+    16000,
+    9000
+  ],
+  "terrain_grid": [
+    837,
+    471
+  ],
+  "created_at_utc": "2026-10-29T12:34:20.307998Z",
+  "browser_runtime_patched": "08_WebPreview/webgl_game.js",
+  "outputs": [
+    "Blender_Prep/IronOath_v212_PART4_V205_JUNGLE_TREES_INSTANCES.csv",
+    "Blender_Prep/IronOath_v212_PART4_V205_JUNGLE_UNDERSTORY_INSTANCES.csv",
+    "Blender_Prep/IronOath_v212_PART4_V205_JUNGLE_TREES_POINTS.obj",
+    "Blender_Prep/IronOath_v212_PART4_V205_JUNGLE_UNDERSTORY_POINTS.obj",
+    "Blender_Prep/OPEN_IRONOATH_PART4_V205_JUNGLE_IN_BLENDER.py"
+  ]
+}

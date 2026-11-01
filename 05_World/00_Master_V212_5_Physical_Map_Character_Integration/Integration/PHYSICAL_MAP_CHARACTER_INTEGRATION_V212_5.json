@@ -1,0 +1,7 @@
+{
+  "map_system": "V212.4 physical map",
+  "character_animation": "PART3 V205 Female B physical-map blockout generator",
+  "actions": ["Equip","Unfold","Hold Idle","Inspect","Annotate","Fold","Unequip"],
+  "jian_interlock": "Jian absent from map preview; hand_r cannot hold Jian and map simultaneously",
+  "ue5_uassets_generated": false
+}

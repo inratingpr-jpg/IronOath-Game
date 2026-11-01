@@ -1,0 +1,17 @@
+{
+  "authority": "server validates corner and transfer targets and owns procedural transition movement",
+  "client_requests": [
+    "TryCornerTurn reliable",
+    "TryLedgeTransfer reliable"
+  ],
+  "replicated": [
+    "CornerDirectionSign",
+    "bCornerOuter",
+    "TransferInput",
+    "TransferTargetTopWS",
+    "LedgeState",
+    "LedgeProgress01"
+  ],
+  "failure": "blocked/interrupted transfer transitions to MOVE_Falling; no teleport-to-target on failure",
+  "invulnerability": false
+}

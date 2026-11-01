@@ -1,0 +1,17 @@
+{
+  "orbit360": true,
+  "yawRangeDeg": [
+    -180,
+    180
+  ],
+  "pitchRangeDeg": [
+    -22,
+    19
+  ],
+  "bodyDistanceCm": 310,
+  "faceDistanceCm": 92,
+  "wheelZoom": true,
+  "collision": false,
+  "input": "LMB drag + wheel",
+  "reset": "double click / R"
+}

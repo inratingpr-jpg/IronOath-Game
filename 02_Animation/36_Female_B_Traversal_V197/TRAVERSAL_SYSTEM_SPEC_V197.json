@@ -1,0 +1,46 @@
+{
+  "version": "V197",
+  "ue": "5.8",
+  "runtime": "1.16.0",
+  "component": "UIronOathTraversalComponent",
+  "types": {
+    "LowVault": {
+      "max_height_cm": 95,
+      "requires_speed_cm_s": 170,
+      "max_depth_cm": 100
+    },
+    "HighVault": {
+      "max_height_cm": 135,
+      "requires_speed_cm_s": 170,
+      "max_depth_cm": 100
+    },
+    "MantleLow": {
+      "max_height_cm": 150
+    },
+    "MantleHigh": {
+      "max_height_cm": 190
+    },
+    "ClimbOver": {
+      "max_height_cm": 225,
+      "max_depth_cm": 85
+    }
+  },
+  "detection_pipeline": [
+    "front sphere sweep",
+    "downward top trace",
+    "top slope validation",
+    "depth stepping",
+    "landing ground trace",
+    "capsule clearance overlap"
+  ],
+  "priority": [
+    "Death/Ragdoll",
+    "RagdollRecovery",
+    "Traversal",
+    "Climbing",
+    "Swimming",
+    "FallLanding",
+    "GroundLocomotion"
+  ],
+  "skeleton_changed": false
+}

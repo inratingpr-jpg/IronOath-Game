@@ -1,0 +1,219 @@
+{
+  "version": "v128",
+  "sourceVersion": "v127",
+  "system": "FEMALE_FACIAL_HEAD_EYE_AIM",
+  "productionStatus": "CONTRACT_READY_FINAL_MESH_MORPHS_PENDING",
+  "skeletonTopologyChanged": false,
+  "bonePolicy": {
+    "existingBonesOnly": [
+      "head",
+      "neck_01"
+    ],
+    "newBonesAdded": [],
+    "eyeMotion": "morph-target based; no eye bones required",
+    "jawMotion": "morph-target based; no jaw bone required",
+    "reason": "v115 body skeleton remains frozen; facial system must not force body retarget"
+  },
+  "dynamicMorphChannelCount": 52,
+  "dynamicMorphChannels": {
+    "eyeBlinkLeft": "FaceAnim_eye_Blink_L",
+    "eyeLookDownLeft": "FaceAnim_eye_Look_Down_L",
+    "eyeLookInLeft": "FaceAnim_eye_Look_In_L",
+    "eyeLookOutLeft": "FaceAnim_eye_Look_Out_L",
+    "eyeLookUpLeft": "FaceAnim_eye_Look_Up_L",
+    "eyeSquintLeft": "FaceAnim_eye_Squint_L",
+    "eyeWideLeft": "FaceAnim_eye_Wide_L",
+    "eyeBlinkRight": "FaceAnim_eye_Blink_R",
+    "eyeLookDownRight": "FaceAnim_eye_Look_Down_R",
+    "eyeLookInRight": "FaceAnim_eye_Look_In_R",
+    "eyeLookOutRight": "FaceAnim_eye_Look_Out_R",
+    "eyeLookUpRight": "FaceAnim_eye_Look_Up_R",
+    "eyeSquintRight": "FaceAnim_eye_Squint_R",
+    "eyeWideRight": "FaceAnim_eye_Wide_R",
+    "jawForward": "FaceAnim_jaw_Forward",
+    "jawLeft": "FaceAnim_jaw_L",
+    "jawRight": "FaceAnim_jaw_R",
+    "jawOpen": "FaceAnim_jaw_Open",
+    "mouthClose": "FaceAnim_mouth_Close",
+    "mouthFunnel": "FaceAnim_mouth_Funnel",
+    "mouthPucker": "FaceAnim_mouth_Pucker",
+    "mouthLeft": "FaceAnim_mouth_L",
+    "mouthRight": "FaceAnim_mouth_R",
+    "mouthSmileLeft": "FaceAnim_mouth_Smile_L",
+    "mouthSmileRight": "FaceAnim_mouth_Smile_R",
+    "mouthFrownLeft": "FaceAnim_mouth_Frown_L",
+    "mouthFrownRight": "FaceAnim_mouth_Frown_R",
+    "mouthDimpleLeft": "FaceAnim_mouth_Dimple_L",
+    "mouthDimpleRight": "FaceAnim_mouth_Dimple_R",
+    "mouthStretchLeft": "FaceAnim_mouth_Stretch_L",
+    "mouthStretchRight": "FaceAnim_mouth_Stretch_R",
+    "mouthRollLower": "FaceAnim_mouth_Roll_Lower",
+    "mouthRollUpper": "FaceAnim_mouth_Roll_Upper",
+    "mouthShrugLower": "FaceAnim_mouth_Shrug_Lower",
+    "mouthShrugUpper": "FaceAnim_mouth_Shrug_Upper",
+    "mouthPressLeft": "FaceAnim_mouth_Press_L",
+    "mouthPressRight": "FaceAnim_mouth_Press_R",
+    "mouthLowerDownLeft": "FaceAnim_mouth_Lower_Down_L",
+    "mouthLowerDownRight": "FaceAnim_mouth_Lower_Down_R",
+    "mouthUpperUpLeft": "FaceAnim_mouth_Upper_Up_L",
+    "mouthUpperUpRight": "FaceAnim_mouth_Upper_Up_R",
+    "browDownLeft": "FaceAnim_brow_Down_L",
+    "browDownRight": "FaceAnim_brow_Down_R",
+    "browInnerUp": "FaceAnim_brow_Inner_Up",
+    "browOuterUpLeft": "FaceAnim_brow_Outer_Up_L",
+    "browOuterUpRight": "FaceAnim_brow_Outer_Up_R",
+    "cheekPuff": "FaceAnim_cheek_Puff",
+    "cheekSquintLeft": "FaceAnim_cheek_Squint_L",
+    "cheekSquintRight": "FaceAnim_cheek_Squint_R",
+    "noseSneerLeft": "FaceAnim_nose_Sneer_L",
+    "noseSneerRight": "FaceAnim_nose_Sneer_R",
+    "tongueOut": "FaceAnim_tongue_Out"
+  },
+  "staticCreatorFaceMorphs": "retained from v114/v127 and kept separate from animation morphs",
+  "aim": {
+    "inputYawDeg": [
+      -110,
+      110
+    ],
+    "inputPitchDeg": [
+      -70,
+      75
+    ],
+    "eyes": {
+      "yawDeg": [
+        -35,
+        35
+      ],
+      "pitchDeg": [
+        -25,
+        20
+      ],
+      "weight": 0.5,
+      "halfLifeS": 0.055
+    },
+    "head": {
+      "yawDeg": [
+        -55,
+        55
+      ],
+      "pitchDeg": [
+        -35,
+        30
+      ],
+      "weight": 0.32,
+      "halfLifeS": 0.1
+    },
+    "neck": {
+      "yawDeg": [
+        -30,
+        30
+      ],
+      "pitchDeg": [
+        -20,
+        20
+      ],
+      "weight": 0.18,
+      "halfLifeS": 0.13
+    },
+    "bodyTurnRequestYawDeg": 70,
+    "deadZoneDeg": 1.5,
+    "combatSource": "characterCombatRuntime.aimYaw/aimPitch when lockOn or bow aim is active",
+    "socialSource": "explicit look target / conversation target",
+    "idleSource": "subtle procedural gaze only"
+  },
+  "blink": {
+    "minIntervalS": 2.6,
+    "maxIntervalS": 5.4,
+    "closeS": 0.065,
+    "openS": 0.08,
+    "doubleBlinkChance": 0.08,
+    "combatIntervalMultiplier": 1.25,
+    "underwaterIntervalMultiplier": 1.55
+  },
+  "saccades": {
+    "enabled": true,
+    "idleAmplitudeDeg": 2.2,
+    "talkingAmplitudeDeg": 1.2,
+    "intervalS": [
+      0.55,
+      1.9
+    ],
+    "disabledDuring": [
+      "death",
+      "ragdoll"
+    ]
+  },
+  "expressionPresets": [
+    "neutral",
+    "happy",
+    "friendly",
+    "sad",
+    "angry",
+    "fear",
+    "surprise",
+    "disgust",
+    "pain",
+    "tired",
+    "focused"
+  ],
+  "lipSync": {
+    "visemeSet": [
+      "sil",
+      "PP",
+      "FF",
+      "TH",
+      "DD",
+      "kk",
+      "CH",
+      "SS",
+      "nn",
+      "RR",
+      "aa",
+      "E",
+      "ih",
+      "oh",
+      "ou"
+    ],
+    "visemeCount": 15,
+    "voiceAmplitudeAddsJawOpen": true,
+    "coarticulationBlendS": 0.07,
+    "releaseBlendS": 0.09,
+    "emotionRemainsAdditive": true,
+    "maxMouthChannel": 1.0
+  },
+  "talkingIdle": {
+    "headNodDeg": 2.2,
+    "headYawDriftDeg": 2.8,
+    "browMicroWeight": 0.08,
+    "gazeContactWeight": 0.82
+  },
+  "layerOrder": [
+    "static creator face morphs",
+    "base animation / combat",
+    "head + neck aim",
+    "dynamic facial morphs / blink / gaze",
+    "emotion additive",
+    "lip sync / viseme",
+    "pose-driver correctives",
+    "cloth/hair secondary physics"
+  ],
+  "network": {
+    "replicate": "semantic state, not 52 floats every frame",
+    "replicatedFields": [
+      "emotion",
+      "emotionIntensity",
+      "talking",
+      "viseme",
+      "visemeWeight",
+      "lookMode",
+      "targetYaw",
+      "targetPitch"
+    ],
+    "localFields": [
+      "blinkPhase",
+      "microSaccade",
+      "proceduralTalkingNoise"
+    ],
+    "note": "voice/audio-driven viseme generation may be local from replicated voice stream"
+  }
+}

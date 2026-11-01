@@ -1,0 +1,454 @@
+{
+  "version": "V202",
+  "blockerCount": 63,
+  "removeCount": 14,
+  "replaceCount": 49,
+  "blockers": [
+    {
+      "id": 75,
+      "name": "combatIdleOneHand",
+      "clip": "A_Female_Combat_Idle_1H",
+      "status": "REPLACE",
+      "reason": "Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography."
+    },
+    {
+      "id": 77,
+      "name": "combatIdleTwoHand",
+      "clip": "A_Female_Combat_Idle_2H",
+      "status": "REPLACE",
+      "reason": "Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography."
+    },
+    {
+      "id": 80,
+      "name": "equipOneHand",
+      "clip": "A_Female_Equip_1H",
+      "status": "REPLACE",
+      "reason": "Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography."
+    },
+    {
+      "id": 81,
+      "name": "unequipOneHand",
+      "clip": "A_Female_Unequip_1H",
+      "status": "REPLACE",
+      "reason": "Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography."
+    },
+    {
+      "id": 84,
+      "name": "equipTwoHand",
+      "clip": "A_Female_Equip_2H",
+      "status": "REPLACE",
+      "reason": "Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography."
+    },
+    {
+      "id": 85,
+      "name": "unequipTwoHand",
+      "clip": "A_Female_Unequip_2H",
+      "status": "REPLACE",
+      "reason": "Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography."
+    },
+    {
+      "id": 95,
+      "name": "oneHandLight1",
+      "clip": "A_Female_1H_Light_01",
+      "status": "REPLACE",
+      "reason": "Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography."
+    },
+    {
+      "id": 96,
+      "name": "oneHandLight2",
+      "clip": "A_Female_1H_Light_02",
+      "status": "REPLACE",
+      "reason": "Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography."
+    },
+    {
+      "id": 97,
+      "name": "oneHandLight3",
+      "clip": "A_Female_1H_Light_03",
+      "status": "REPLACE",
+      "reason": "Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography."
+    },
+    {
+      "id": 98,
+      "name": "oneHandHeavy",
+      "clip": "A_Female_1H_Heavy",
+      "status": "REPLACE",
+      "reason": "Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography."
+    },
+    {
+      "id": 104,
+      "name": "twoHandLight1",
+      "clip": "A_Female_2H_Light_01",
+      "status": "REPLACE",
+      "reason": "Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography."
+    },
+    {
+      "id": 105,
+      "name": "twoHandLight2",
+      "clip": "A_Female_2H_Light_02",
+      "status": "REPLACE",
+      "reason": "Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography."
+    },
+    {
+      "id": 106,
+      "name": "twoHandLight3",
+      "clip": "A_Female_2H_Light_03",
+      "status": "REPLACE",
+      "reason": "Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography."
+    },
+    {
+      "id": 107,
+      "name": "twoHandHeavy",
+      "clip": "A_Female_2H_Heavy",
+      "status": "REPLACE",
+      "reason": "Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography."
+    },
+    {
+      "id": 152,
+      "name": "combatLunge1H",
+      "clip": "A_Female_1H_Lunge",
+      "status": "REPLACE",
+      "reason": "Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography."
+    },
+    {
+      "id": 153,
+      "name": "combatLunge2H",
+      "clip": "A_Female_2H_Lunge",
+      "status": "REPLACE",
+      "reason": "Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography."
+    },
+    {
+      "id": 156,
+      "name": "combatMoveOneHand",
+      "clip": "A_Female_Combat_MoveOverlay_1H",
+      "status": "REPLACE",
+      "reason": "Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography."
+    },
+    {
+      "id": 158,
+      "name": "combatMoveTwoHand",
+      "clip": "A_Female_Combat_MoveOverlay_2H",
+      "status": "REPLACE",
+      "reason": "Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography."
+    },
+    {
+      "id": 333,
+      "name": "weaponInspect1H",
+      "clip": "A_Female_Context_Weapon_Inspect_1H",
+      "status": "REPLACE",
+      "reason": "Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography."
+    },
+    {
+      "id": 334,
+      "name": "weaponInspect2H",
+      "clip": "A_Female_Context_Weapon_Inspect_2H",
+      "status": "REPLACE",
+      "reason": "Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography."
+    },
+    {
+      "id": 339,
+      "name": "combat1HStanceAlert",
+      "clip": "A_Female_CombatPolish_1H_Stance_A",
+      "status": "REPLACE",
+      "reason": "Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography."
+    },
+    {
+      "id": 340,
+      "name": "combat1HStanceGuarded",
+      "clip": "A_Female_CombatPolish_1H_Stance_B",
+      "status": "REPLACE",
+      "reason": "Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography."
+    },
+    {
+      "id": 341,
+      "name": "combat1HMoveForward",
+      "clip": "A_Female_CombatPolish_1H_Move_F",
+      "status": "REPLACE",
+      "reason": "Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography."
+    },
+    {
+      "id": 342,
+      "name": "combat1HMoveBack",
+      "clip": "A_Female_CombatPolish_1H_Move_B",
+      "status": "REPLACE",
+      "reason": "Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography."
+    },
+    {
+      "id": 343,
+      "name": "combat1HMoveLeft",
+      "clip": "A_Female_CombatPolish_1H_Move_L",
+      "status": "REPLACE",
+      "reason": "Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography."
+    },
+    {
+      "id": 344,
+      "name": "combat1HMoveRight",
+      "clip": "A_Female_CombatPolish_1H_Move_R",
+      "status": "REPLACE",
+      "reason": "Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography."
+    },
+    {
+      "id": 345,
+      "name": "combat1HAnticipation",
+      "clip": "A_Female_CombatPolish_1H_Anticipation",
+      "status": "REPLACE",
+      "reason": "Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography."
+    },
+    {
+      "id": 346,
+      "name": "combat1HRecovery",
+      "clip": "A_Female_CombatPolish_1H_Recovery",
+      "status": "REPLACE",
+      "reason": "Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography."
+    },
+    {
+      "id": 347,
+      "name": "combat1HTurnLeft",
+      "clip": "A_Female_CombatPolish_1H_Turn_L",
+      "status": "REPLACE",
+      "reason": "Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography."
+    },
+    {
+      "id": 348,
+      "name": "combat1HTurnRight",
+      "clip": "A_Female_CombatPolish_1H_Turn_R",
+      "status": "REPLACE",
+      "reason": "Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography."
+    },
+    {
+      "id": 349,
+      "name": "combat1HRecoil",
+      "clip": "A_Female_CombatPolish_1H_Recoil",
+      "status": "REPLACE",
+      "reason": "Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography."
+    },
+    {
+      "id": 361,
+      "name": "twoHandStanceLow",
+      "clip": "A_Female_CombatPolish_2H_Stance_A",
+      "status": "REPLACE",
+      "reason": "Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography."
+    },
+    {
+      "id": 362,
+      "name": "twoHandStanceHigh",
+      "clip": "A_Female_CombatPolish_2H_Stance_B",
+      "status": "REPLACE",
+      "reason": "Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography."
+    },
+    {
+      "id": 363,
+      "name": "twoHandMoveForward",
+      "clip": "A_Female_CombatPolish_2H_Move_F",
+      "status": "REPLACE",
+      "reason": "Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography."
+    },
+    {
+      "id": 364,
+      "name": "twoHandMoveBack",
+      "clip": "A_Female_CombatPolish_2H_Move_B",
+      "status": "REPLACE",
+      "reason": "Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography."
+    },
+    {
+      "id": 365,
+      "name": "twoHandMoveLeft",
+      "clip": "A_Female_CombatPolish_2H_Move_L",
+      "status": "REPLACE",
+      "reason": "Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography."
+    },
+    {
+      "id": 366,
+      "name": "twoHandMoveRight",
+      "clip": "A_Female_CombatPolish_2H_Move_R",
+      "status": "REPLACE",
+      "reason": "Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography."
+    },
+    {
+      "id": 367,
+      "name": "twoHandAnticipation",
+      "clip": "A_Female_CombatPolish_2H_Anticipation",
+      "status": "REPLACE",
+      "reason": "Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography."
+    },
+    {
+      "id": 368,
+      "name": "twoHandRecovery",
+      "clip": "A_Female_CombatPolish_2H_Recovery",
+      "status": "REPLACE",
+      "reason": "Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography."
+    },
+    {
+      "id": 369,
+      "name": "twoHandTurnLeft",
+      "clip": "A_Female_CombatPolish_2H_Turn_L",
+      "status": "REPLACE",
+      "reason": "Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography."
+    },
+    {
+      "id": 370,
+      "name": "twoHandTurnRight",
+      "clip": "A_Female_CombatPolish_2H_Turn_R",
+      "status": "REPLACE",
+      "reason": "Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography."
+    },
+    {
+      "id": 371,
+      "name": "twoHandDrag",
+      "clip": "A_Female_CombatPolish_2H_Drag",
+      "status": "REPLACE",
+      "reason": "Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography."
+    },
+    {
+      "id": 546,
+      "name": "deathWeapon1HFront",
+      "clip": "A_Female_Death_Weapon_1H_Front",
+      "status": "REPLACE",
+      "reason": "Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography."
+    },
+    {
+      "id": 547,
+      "name": "deathWeapon1HBack",
+      "clip": "A_Female_Death_Weapon_1H_Back",
+      "status": "REPLACE",
+      "reason": "Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography."
+    },
+    {
+      "id": 550,
+      "name": "deathWeapon2HFront",
+      "clip": "A_Female_Death_Weapon_2H_Front",
+      "status": "REPLACE",
+      "reason": "Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography."
+    },
+    {
+      "id": 551,
+      "name": "deathWeapon2HBack",
+      "clip": "A_Female_Death_Weapon_2H_Back",
+      "status": "REPLACE",
+      "reason": "Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography."
+    },
+    {
+      "id": 789,
+      "name": "portcullisCrankStart",
+      "clip": "A_Female_Siege_Portcullis_Crank_Start",
+      "status": "REMOVE",
+      "reason": "Architecture-specific western-coded gate action is not approved for the XII-century China baseline. Keep archived only until a historically sourced Chinese gate mechanism exists."
+    },
+    {
+      "id": 790,
+      "name": "portcullisCrankLoop",
+      "clip": "A_Female_Siege_Portcullis_Crank_Loop",
+      "status": "REMOVE",
+      "reason": "Architecture-specific western-coded gate action is not approved for the XII-century China baseline. Keep archived only until a historically sourced Chinese gate mechanism exists."
+    },
+    {
+      "id": 791,
+      "name": "portcullisCrankEnd",
+      "clip": "A_Female_Siege_Portcullis_Crank_End",
+      "status": "REMOVE",
+      "reason": "Architecture-specific western-coded gate action is not approved for the XII-century China baseline. Keep archived only until a historically sourced Chinese gate mechanism exists."
+    },
+    {
+      "id": 792,
+      "name": "drawbridgeWinchStart",
+      "clip": "A_Female_Siege_Drawbridge_Winch_Start",
+      "status": "REMOVE",
+      "reason": "Architecture-specific western-coded gate action is not approved for the XII-century China baseline. Keep archived only until a historically sourced Chinese gate mechanism exists."
+    },
+    {
+      "id": 793,
+      "name": "drawbridgeWinchLoop",
+      "clip": "A_Female_Siege_Drawbridge_Winch_Loop",
+      "status": "REMOVE",
+      "reason": "Architecture-specific western-coded gate action is not approved for the XII-century China baseline. Keep archived only until a historically sourced Chinese gate mechanism exists."
+    },
+    {
+      "id": 794,
+      "name": "drawbridgeWinchEnd",
+      "clip": "A_Female_Siege_Drawbridge_Winch_End",
+      "status": "REMOVE",
+      "reason": "Architecture-specific western-coded gate action is not approved for the XII-century China baseline. Keep archived only until a historically sourced Chinese gate mechanism exists."
+    },
+    {
+      "id": 853,
+      "name": "stealthWallPressEnter",
+      "clip": "A_Female_Stealth_WallPress_Enter",
+      "status": "REMOVE",
+      "reason": "Modern stealth-game wall-press choreography. Use crouch/peek/prone/cover instead."
+    },
+    {
+      "id": 854,
+      "name": "stealthWallPressIdle",
+      "clip": "A_Female_Stealth_WallPress_Idle",
+      "status": "REMOVE",
+      "reason": "Modern stealth-game wall-press choreography. Use crouch/peek/prone/cover instead."
+    },
+    {
+      "id": 855,
+      "name": "stealthWallPressExit",
+      "clip": "A_Female_Stealth_WallPress_Exit",
+      "status": "REMOVE",
+      "reason": "Modern stealth-game wall-press choreography. Use crouch/peek/prone/cover instead."
+    },
+    {
+      "id": 869,
+      "name": "nonlethalTakedownRear",
+      "clip": "A_Female_Takedown_Nonlethal_Rear",
+      "status": "REMOVE",
+      "reason": "Modern cinematic takedown choreography. Use grapple, stun, restraint or subdue states."
+    },
+    {
+      "id": 870,
+      "name": "nonlethalTakedownFront",
+      "clip": "A_Female_Takedown_Nonlethal_Front",
+      "status": "REMOVE",
+      "reason": "Modern cinematic takedown choreography. Use grapple, stun, restraint or subdue states."
+    },
+    {
+      "id": 893,
+      "name": "lutePlayStandLoop",
+      "clip": "A_Female_Instrument_Lute_Stand_Loop",
+      "status": "REPLACE",
+      "reason": "Replace asset with Song-period pipa posture and fingering; pipa is upright/finger-plucked by this period."
+    },
+    {
+      "id": 894,
+      "name": "lutePlaySeatedLoop",
+      "clip": "A_Female_Instrument_Lute_Seated_Loop",
+      "status": "REPLACE",
+      "reason": "Replace asset with Song-period pipa posture and fingering; pipa is upright/finger-plucked by this period."
+    },
+    {
+      "id": 920,
+      "name": "surrenderHandsUpEnter",
+      "clip": "A_Female_Surrender_HandsUp_Enter",
+      "status": "REMOVE",
+      "reason": "Modern-coded hands-up surrender pose. Use kneeling/submission states."
+    },
+    {
+      "id": 921,
+      "name": "surrenderHandsUpLoop",
+      "clip": "A_Female_Surrender_HandsUp_Loop",
+      "status": "REMOVE",
+      "reason": "Modern-coded hands-up surrender pose. Use kneeling/submission states."
+    },
+    {
+      "id": 922,
+      "name": "surrenderHandsUpExit",
+      "clip": "A_Female_Surrender_HandsUp_Exit",
+      "status": "REMOVE",
+      "reason": "Modern-coded hands-up surrender pose. Use kneeling/submission states."
+    },
+    {
+      "id": 926,
+      "name": "guildSaluteFormal",
+      "clip": "A_Female_Guild_Salute_Formal",
+      "status": "REPLACE",
+      "reason": "Replace generic guild salute with gongshou/chashou etiquette appropriate to Song/Jin China."
+    }
+  ],
+  "globalBlockers": [
+    "UE5.8 C++ compile has not been executed in this environment.",
+    "PIE visual deformation/cloth/weapon collision review has not been executed.",
+    "Scaffold/generated animation clips are not equivalent to final mocap/hand-authored production animation."
+  ]
+}

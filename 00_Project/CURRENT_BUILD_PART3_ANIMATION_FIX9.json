@@ -1,0 +1,14 @@
+{
+  "part": "PART_3_ANIMATION_UE5",
+  "build": "FIX9",
+  "version": "V188",
+  "engine": "Unreal Engine 5.8",
+  "base": "FIX8/V187",
+  "feature": "30-bone Finger Grip System + 28 profiles + automatic V187 equipment mapping + manual gestures",
+  "latestPlugin": "IronOathAnimationRuntime 1.7.0",
+  "skeletonTopologyChanged": false,
+  "generatedUAssets": 0,
+  "editorValidationRequired": true,
+  "canonicalSource": "HAND_POSE_LIBRARY_V150.json",
+  "runtimePoseCount": 28
+}

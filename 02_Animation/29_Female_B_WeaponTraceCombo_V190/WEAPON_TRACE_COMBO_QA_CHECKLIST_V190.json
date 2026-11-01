@@ -1,0 +1,16 @@
+{
+  "runtime": "1.9.0",
+  "checks": [
+    "Plugin compiles with IronOathWeaponTraceComponent and IronOathCombatComboComponent.",
+    "V189 HitWindow notify automatically calls Begin/EndWeaponTrace when component is present.",
+    "Trace source has Trace_Base and Trace_Tip sockets.",
+    "Swing serial increments once per BeginWeaponTrace.",
+    "Same Actor generates at most one hit event per swing.",
+    "Trace disabled outside bHitWindowOpen.",
+    "bAuthorityOnly=true prevents client-side authoritative hit emission.",
+    "Light chain buffers during Windup and consumes only inside ComboWindow.",
+    "Heavy input selects heavy action for current weapon mode.",
+    "No ApplyDamage call exists in runtime source.",
+    "V182-V189 animation systems remain present."
+  ]
+}

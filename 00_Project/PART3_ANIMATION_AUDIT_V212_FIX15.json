@@ -1,0 +1,10 @@
+{
+  "status": "STATIC_QA_READY",
+  "fix": 15,
+  "version": "V194-ANIMATION",
+  "added_component": "UIronOathFallDamageComponent",
+  "health_extension": "ApplyEnvironmentalDamage",
+  "lethal_policy": "server force-kill + immediate Death Ragdoll",
+  "requires_editor_compile": true,
+  "requires_pie": true
+}

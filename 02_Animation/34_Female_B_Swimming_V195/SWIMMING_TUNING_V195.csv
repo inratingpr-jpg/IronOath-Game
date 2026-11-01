@@ -1,0 +1,10 @@
+Parameter,Default,Unit,Notes
+SurfaceSwimSpeed,260,cm/s,Surface locomotion
+UnderwaterSwimSpeed,320,cm/s,Submerged locomotion
+FastSwimSpeed,420,cm/s,Optional fast swim
+SwimmingBrakingDeceleration,180,cm/s2,CharacterMovement braking
+SurfaceBuoyancy,1.05,ratio,Slight surface lift
+UnderwaterBuoyancy,1.00,ratio,Neutral underwater
+UnderwaterEnterHeadDepth,22,cm,Hysteresis enter threshold
+SurfaceReturnHeadDepth,8,cm,Hysteresis exit threshold
+DiveAutoInputScale,0.55,normalized,Downward input while dive requested

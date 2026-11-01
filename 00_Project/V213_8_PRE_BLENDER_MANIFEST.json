@@ -1,0 +1,46 @@
+{
+  "project": "IronOath",
+  "version": "V213.8",
+  "label": "PRE_BLENDER_MASTER",
+  "base": "V213.7_FINAL_CANDIDATE_MASTER",
+  "scope": [
+    "Synchronize CURRENT world pointers to V212.9.1 terrain + V212.9.2 roads",
+    "Repin legacy vegetation Z/slope to final transition-fixed terrain",
+    "Repin 22 mines + 5 natural caves Z/slope and nearest-road metadata",
+    "Create efficient Blender previsualization loader for 16x9 km world",
+    "Preserve gameplay/runtime/plugin systems unchanged",
+    "Remove non-aquatic vegetation from permanent-water mask before Blender handoff"
+  ],
+  "unchanged_runtime": true,
+  "ue5_compile_pie": "NOT_RUN",
+  "final_f7_character_exported": false,
+  "notes": [
+    "No partial map-size conversion performed in UE runtime source.",
+    "Full-resolution heightmap remains V212.9.1 authority; V212.9.2 changes roads only.",
+    "Vegetation XY/variant/size retained; only terrain-derived Z and slope are updated.",
+    "Natural caves remain separate from mines; no rope traversal; no raw Bronze ore."
+  ],
+  "known_blockers": [
+    {
+      "id": "UE5_RECTANGULAR_RUNTIME_MIGRATION",
+      "status": "DEFERRED",
+      "detail": "World assets are 16x9 km, but V213.7 explicitly defers UE runtime map conversion. No HalfExtent-only patch was applied."
+    },
+    {
+      "id": "FEMALE_B_F7_FINAL_EXPORT",
+      "status": "OPEN",
+      "detail": "PART2 F3-F7 scripts/QA exist, but final approved .blend/.fbx after F7 is not present."
+    },
+    {
+      "id": "UE5_COMPILE_PIE",
+      "status": "NOT_RUN",
+      "detail": "UE5.8 UBT compile and Editor PIE were not executed in this environment."
+    },
+    {
+      "id": "MINE_ORE_CANON_REVIEW",
+      "status": "REVIEW_BEFORE_FINAL_ART_LOCK",
+      "detail": "Legacy active mine set contains ore types ['copper', 'gold', 'iron', 'lead', 'silver', 'tin']; lead remains present in source canon and was preserved rather than silently renamed."
+    }
+  ],
+  "changed_file_count": 23
+}

@@ -1,0 +1,27 @@
+{
+  "road_segments": 43,
+  "road_control_points": 183,
+  "road_extent_m": {
+    "x": [
+      -5580,
+      6790
+    ],
+    "y": [
+      -4480,
+      3440
+    ]
+  },
+  "inside_world_bounds": true,
+  "world_bounds_m": {
+    "x": [
+      -8000,
+      8000
+    ],
+    "y": [
+      -4500,
+      4500
+    ]
+  },
+  "old_10km_collider_used": false,
+  "terrain_relief_status": "BLOCKED_MISSING_CANONICAL_SOURCE"
+}

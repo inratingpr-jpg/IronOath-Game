@@ -1,0 +1,26 @@
+{
+  "build": "IronOath_v212_FULL_V212_9_1",
+  "part3": "V205 map interaction on V204 Jian animation base",
+  "part4": "V212.9.1 transition relief fix",
+  "rebuild_reason": "Recreated as a persistent downloadable attachment after temporary-container reset.",
+  "base_full": "PART3 V204 + PART4 V211.11",
+  "world_overlay_chain": [
+    "V212",
+    "V212.1",
+    "V212.2",
+    "V212.3",
+    "V212.4",
+    "V212.5 integration contract",
+    "V212.6",
+    "V212.6.1",
+    "V212.6.2",
+    "V212.7",
+    "V212.8",
+    "V212.8.1",
+    "V212.8.2",
+    "V212.8.3",
+    "V212.9",
+    "V212.9.1"
+  ],
+  "status": "FULL_REBUILT_FROM_PERSISTED_CANONICAL_ARCHIVES"
+}

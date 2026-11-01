@@ -1,0 +1,36 @@
+{
+  "version": "V212.6",
+  "world_bounds_m": [
+    -8000,
+    8000,
+    -4500,
+    4500
+  ],
+  "sector_grid": [
+    32,
+    18
+  ],
+  "sector_size_m": 500,
+  "cell_grid_per_sector": [
+    4,
+    4
+  ],
+  "cell_size_m": 125,
+  "format": "SXX-YY/CX-Y",
+  "example": "S18-07/C3-2",
+  "accuracy_m": 125,
+  "live_tracking": false,
+  "share_flow": [
+    "Player creates position snapshot",
+    "Server converts current world XY to 125m cell reference",
+    "Snapshot stores timestamp and optional note",
+    "Snapshot may be sent to any chosen player, clan membership not required",
+    "Recipient may add received coordinate as map marker"
+  ],
+  "privacy": [
+    "No exact centimeter coordinates shown in UI",
+    "No continuous player dot",
+    "Snapshot does not move when sender moves",
+    "Recipient does not gain surrounding map knowledge automatically"
+  ]
+}

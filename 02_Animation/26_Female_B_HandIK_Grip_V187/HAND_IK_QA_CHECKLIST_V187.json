@@ -1,0 +1,17 @@
+{
+  "version": "V187",
+  "checks": [
+    "Female B contains upperarm_l/lowerarm_l/hand_l and upperarm_r/lowerarm_r/hand_r.",
+    "IronOathAnimationRuntime reports VersionName 1.6.0 after compile.",
+    "Knife/Sword leave LeftHandIKAlpha near zero.",
+    "Axe/Pickaxe/Spear blend LeftHandIKAlpha toward 1 while bHandIKRequested is true.",
+    "RightHandIKAlpha remains zero by default for right-hand-attached items.",
+    "Moving Grip_L socket causes the left hand to follow without changing pelvis/feet.",
+    "Left elbow does not flip when LeftElbowPoleCS is positioned forward/outward.",
+    "Sprint reduces but does not abruptly drop two-hand grip.",
+    "TriggerUpperBodyRecoil produces a short decaying torso impulse and hands remain attached after IK solve.",
+    "TriggerToolImpact produces a short impact impulse suitable for axe/pickaxe action.",
+    "V186 Aim Offset still works before hand IK.",
+    "V182 Foot IK / V183 Anti-Slide / V185 8-way locomotion remain unchanged."
+  ]
+}

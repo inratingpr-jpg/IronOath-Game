@@ -1,0 +1,25 @@
+{
+  "version": "V211_5",
+  "mine_count": 5,
+  "one_mine_one_ore": true,
+  "canonical_ore_coverage": [
+    "copper",
+    "gold",
+    "iron",
+    "silver",
+    "tin"
+  ],
+  "water_clearance_min_m": 642.0,
+  "road_distance_min_m": 204.9,
+  "slope_range_deg": [
+    19.7,
+    20.1
+  ],
+  "issues": [],
+  "status": "PASS",
+  "limitations": [
+    "V209 WATER FINAL and V210 ROAD FINAL archives were not available in the accessible Library; coordinates were validated against V208/V204 canonical geometry.",
+    "Mine tunnel GLB/OBJ is a placement/proportion proxy, not final sculpted cave art.",
+    "Terrain heightfield is not boolean-cut; final UE5/Blender entrance integration still requires local cave mouth mesh/visibility masking."
+  ]
+}

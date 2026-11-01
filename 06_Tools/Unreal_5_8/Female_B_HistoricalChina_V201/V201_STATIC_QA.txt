@@ -1,0 +1,37 @@
+V201 STATIC QA
+==============
+plugin_version=1.20.0
+active_registry=V201_HISTORICAL_CHINA
+rope_inventory_removed=PASS
+rope_vine_traversal_removed=PASS
+EdgeGrip_replaces_RopeGrip=PASS
+modern_slide_disabled=PASS
+dive_roll_command_disabled=PASS
+sprint_vault_disabled=PASS
+rock_grab_not_guaranteed=PASS
+rock_transfer_not_guaranteed=PASS
+ledge_stamina_regen_suppressed=PASS
+hang_stamina_drain=PASS
+failed_transfer_to_MOVE_Falling=PASS
+max_transfer_horizontal=155cm
+max_transfer_up=65cm
+max_transfer_down=100cm
+large_cliff_lethal_gate=1800cm + 1800cm/s
+UE58_compile_required=YES
+PIE_multiplayer_required=YES
+
+Baseline server-side chances at Stamina=100%, GripSkill=.55, ExternalCondition=1:
+Grab 0cm/s down ~73.6%
+Grab 350cm/s down ~58.1%
+Grab 700cm/s down ~42.6%
+Grab 850cm/s down ~35.9%
+Transfer 80cm flat ~51.8%
+Transfer 120cm flat ~44.5%
+Transfer 150cm flat ~37.9%
+Transfer 120cm +50cm up ~30.5%
+
+These are intentionally survival-biased and exposed for later balancing.
+
+FINAL_SOURCE_QA=PASS
+PYTHON_SYNTAX=PASS
+JSON_VALIDATION=PASS

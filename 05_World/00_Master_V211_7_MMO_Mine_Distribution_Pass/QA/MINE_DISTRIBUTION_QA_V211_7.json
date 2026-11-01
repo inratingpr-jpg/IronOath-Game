@@ -1,0 +1,32 @@
+{
+  "version": "V211_7",
+  "status": "PASS",
+  "issues": [],
+  "mine_count": 22,
+  "target_players": 20,
+  "counts": {
+    "copper": 6,
+    "tin": 4,
+    "iron": 4,
+    "silver": 3,
+    "lead": 2,
+    "gold": 3
+  },
+  "minimum_pairwise_mine_spacing_m": 1112.6,
+  "minimum_pair": [
+    "snow_silver_mine_03",
+    "snow_lead_mine_02"
+  ],
+  "minimum_water_clearance_m": 341.0,
+  "minimum_road_distance_m": 204.9,
+  "minimum_cave_clearance_m": 492.4,
+  "minimum_world_edge_clearance_m": 651.1,
+  "surface_metal_ore_nodes_total": 0,
+  "one_mine_one_ore": true,
+  "no_rope": true,
+  "limitations": [
+    "Placement validated against accessible V208/V204 terrain, exact-water mask and road centerlines.",
+    "V209/V210 standalone archives remain unavailable; no data was fabricated for them.",
+    "GLB/OBJ are placement proxies; final sculpted entrances and terrain visibility cuts remain a later art/UE5 pass."
+  ]
+}

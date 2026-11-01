@@ -1,0 +1,53 @@
+{
+  "version": "V212.6",
+  "system_name": "She / 社",
+  "ui_label_ru": "Община",
+  "historical_design_basis": "Song-era local voluntary community inspiration; gameplay system is original and is not a simulation of a state baojia administration.",
+  "max_players": 10,
+  "max_resident_npcs": 20,
+  "follower_per_player": 1,
+  "max_community_field_npcs": 6,
+  "tiers": [
+    {
+      "tier": "HEARTH",
+      "label_ru": "Очаг",
+      "player_cap": 2,
+      "npc_resident_cap": 2,
+      "requirements": "home_hearth + shelter"
+    },
+    {
+      "tier": "COURTYARD",
+      "label_ru": "Двор",
+      "player_cap": 4,
+      "npc_resident_cap": 6,
+      "requirements": "4 beds + food storage + enclosed yard"
+    },
+    {
+      "tier": "SETTLEMENT",
+      "label_ru": "Поселение",
+      "player_cap": 6,
+      "npc_resident_cap": 12,
+      "requirements": "workshop + food reserve + guard post + 8 beds"
+    },
+    {
+      "tier": "SHE",
+      "label_ru": "Община She / 社",
+      "player_cap": 10,
+      "npc_resident_cap": 20,
+      "requirements": "community hall + cartography table + food reserve + 12 beds + defense"
+    }
+  ],
+  "membership": {
+    "invite_requires_permission": true,
+    "accept_required": true,
+    "player_can_leave": true,
+    "kick_requires_role": "HEAD",
+    "no_forced_membership": true
+  },
+  "field_rules": [
+    "Resident NPC cap is population, not army size.",
+    "Each player can actively accompany at most 1 recruited NPC.",
+    "Community can deploy at most 6 NPCs outside settlement as one organized field contingent."
+  ],
+  "map_relationship": "Community has shared knowledge ledger at cartography table; no magical global live sync."
+}

@@ -1,0 +1,167 @@
+{
+  "version": "V211_6_1",
+  "profiles": [
+    {
+      "cave_id": "ridge_shelter_cave_01",
+      "type": "dry_rock_shelter",
+      "type_ru": "сухая пещера-убежище",
+      "natural_cave": true,
+      "resource_mine": false,
+      "metal_ore_nodes_allowed": false,
+      "allowed_metal_ores": [],
+      "geometry": {
+        "depth_m": 34,
+        "chambers": 1,
+        "entrance_width_m": 3.4,
+        "entrance_height_m": 2.6
+      },
+      "gameplay": {
+        "risk": "low",
+        "initial_state": "wild",
+        "buildable_after_stabilization": true,
+        "settlement_capable": true,
+        "max_safe_occupants": 4,
+        "incidental_resources": [
+          "loose stone",
+          "dry wood debris hook"
+        ]
+      },
+      "special": "dry ledge and broad first chamber; best early emergency refuge",
+      "hazards": [
+        "smoke buildup if fire used without airflow check"
+      ]
+    },
+    {
+      "cave_id": "ridge_predator_den_02",
+      "type": "predator_den",
+      "type_ru": "логово горного хищника",
+      "natural_cave": true,
+      "resource_mine": false,
+      "metal_ore_nodes_allowed": false,
+      "allowed_metal_ores": [],
+      "geometry": {
+        "depth_m": 58,
+        "chambers": 2,
+        "entrance_width_m": 2.3,
+        "entrance_height_m": 1.9
+      },
+      "gameplay": {
+        "risk": "high",
+        "initial_state": "occupied",
+        "buildable_after_stabilization": false,
+        "settlement_capable": false,
+        "max_safe_occupants": 2,
+        "incidental_resources": [
+          "bones",
+          "hide/remains only through wildlife gameplay"
+        ]
+      },
+      "special": "wildlife den; occupant species is selected by wildlife system, not hard-coded here",
+      "hazards": [
+        "hostile wildlife",
+        "tight blind chamber",
+        "poor retreat space"
+      ]
+    },
+    {
+      "cave_id": "ridge_fissure_cave_03",
+      "type": "deep_fissure",
+      "type_ru": "глубокая трещинная пещера",
+      "natural_cave": true,
+      "resource_mine": false,
+      "metal_ore_nodes_allowed": false,
+      "allowed_metal_ores": [],
+      "geometry": {
+        "depth_m": 112,
+        "chambers": 3,
+        "entrance_width_m": 1.6,
+        "entrance_height_m": 3.8
+      },
+      "gameplay": {
+        "risk": "very_high",
+        "initial_state": "wild",
+        "buildable_after_stabilization": false,
+        "settlement_capable": false,
+        "max_safe_occupants": 1,
+        "incidental_resources": [
+          "loose stone",
+          "bat guano hook"
+        ],
+        "requires_rope": false,
+        "traversal": "walk/crouch over natural ledges and sloped rock; no rope mechanic"
+      },
+      "special": "natural stepped fissure descent using sloped scree, rock shelves and narrow ledges; exploration cave, not a mine",
+      "hazards": [
+        "fall",
+        "unstable scree",
+        "narrow squeeze",
+        "darkness"
+      ]
+    },
+    {
+      "cave_id": "ridge_spring_cave_04",
+      "type": "underground_spring",
+      "type_ru": "влажная пещера с подземным источником",
+      "natural_cave": true,
+      "resource_mine": false,
+      "metal_ore_nodes_allowed": false,
+      "allowed_metal_ores": [],
+      "geometry": {
+        "depth_m": 76,
+        "chambers": 2,
+        "entrance_width_m": 3.0,
+        "entrance_height_m": 2.4
+      },
+      "gameplay": {
+        "risk": "medium",
+        "initial_state": "wild",
+        "buildable_after_stabilization": false,
+        "settlement_capable": false,
+        "max_safe_occupants": 3,
+        "incidental_resources": [
+          "fresh water",
+          "clay hook",
+          "fungi hook"
+        ]
+      },
+      "special": "fresh-water source and wet lower chamber; no foundations in wet zone",
+      "hazards": [
+        "slippery rock",
+        "cold water",
+        "local flooding after heavy rain hook"
+      ]
+    },
+    {
+      "cave_id": "ridge_collapsed_cave_05",
+      "type": "collapsed_multi_chamber",
+      "type_ru": "обвальная многокамерная пещера",
+      "natural_cave": true,
+      "resource_mine": false,
+      "metal_ore_nodes_allowed": false,
+      "allowed_metal_ores": [],
+      "geometry": {
+        "depth_m": 88,
+        "chambers": 3,
+        "entrance_width_m": 3.2,
+        "entrance_height_m": 2.7
+      },
+      "gameplay": {
+        "risk": "high",
+        "initial_state": "wild",
+        "buildable_after_stabilization": true,
+        "settlement_capable": true,
+        "max_safe_occupants": 8,
+        "incidental_resources": [
+          "loose stone",
+          "timber salvage hook only if player installed supports"
+        ]
+      },
+      "special": "blocked branch can be cleared only with period-appropriate hand tools; no explosives",
+      "hazards": [
+        "unstable ceiling",
+        "rockfall",
+        "blocked exit risk"
+      ]
+    }
+  ]
+}

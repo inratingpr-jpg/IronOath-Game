@@ -1,0 +1,18 @@
+{
+  "FileVersion": 3,
+  "Version": 6,
+  "VersionName": "1.5.0",
+  "FriendlyName": "IronOath Animation Runtime",
+  "Description": "Female B locomotion, ground IK, anti-slide, directional transitions, V185 8-way locomotion and V186 upper-body Aim Offset/camera-look runtime for IronOath UE5.8.",
+  "Category": "IronOath",
+  "CreatedBy": "IronOath",
+  "CanContainContent": false,
+  "EnabledByDefault": true,
+  "Modules": [
+    {
+      "Name": "IronOathAnimationRuntime",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}

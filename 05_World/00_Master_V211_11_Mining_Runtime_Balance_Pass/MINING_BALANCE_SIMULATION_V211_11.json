@@ -1,0 +1,58 @@
+{
+  "version": "V211_11",
+  "target_players": 20,
+  "world_area_km2": 144,
+  "active_workfaces_total": 101,
+  "active_workfaces_per_player_if_even": 5.05,
+  "ore_summary": {
+    "copper": {
+      "mines": 6,
+      "clusters": 95,
+      "active": 29,
+      "full_active_cycle_yield_min": 116,
+      "full_active_cycle_yield_max": 203,
+      "approx_raw_chunks_per_hour_at_full_clear": 294.5
+    },
+    "tin": {
+      "mines": 4,
+      "clusters": 44,
+      "active": 18,
+      "full_active_cycle_yield_min": 36,
+      "full_active_cycle_yield_max": 72,
+      "approx_raw_chunks_per_hour_at_full_clear": 76.2
+    },
+    "iron": {
+      "mines": 4,
+      "clusters": 81,
+      "active": 18,
+      "full_active_cycle_yield_min": 90,
+      "full_active_cycle_yield_max": 144,
+      "approx_raw_chunks_per_hour_at_full_clear": 187.2
+    },
+    "silver": {
+      "mines": 3,
+      "clusters": 25,
+      "active": 13,
+      "full_active_cycle_yield_min": 13,
+      "full_active_cycle_yield_max": 39,
+      "approx_raw_chunks_per_hour_at_full_clear": 23.1
+    },
+    "lead": {
+      "mines": 2,
+      "clusters": 22,
+      "active": 10,
+      "full_active_cycle_yield_min": 30,
+      "full_active_cycle_yield_max": 50,
+      "approx_raw_chunks_per_hour_at_full_clear": 48.0
+    },
+    "gold": {
+      "mines": 3,
+      "clusters": 16,
+      "active": 13,
+      "full_active_cycle_yield_min": 13,
+      "full_active_cycle_yield_max": 26,
+      "approx_raw_chunks_per_hour_at_full_clear": 12.6
+    }
+  },
+  "design_note": "The throughput numbers are an upper-bound full-clear model, not a promise of actual player income; travel, competition, stamina, tools and carrying capacity lower realized output."
+}

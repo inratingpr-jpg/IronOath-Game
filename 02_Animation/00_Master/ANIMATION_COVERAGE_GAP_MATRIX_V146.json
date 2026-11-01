@@ -1,0 +1,36 @@
+{
+  "alreadyCoveredAndNotDuplicated": [
+    "bow aim/draw/release core",
+    "shield",
+    "handshake/hug/item handoff",
+    "ladder traversal",
+    "generic carry/push/pull",
+    "mount riding",
+    "medical/revive",
+    "fishing",
+    "building/repair",
+    "smithing/weaving/leather craft"
+  ],
+  "addedNow": [
+    "crossbow",
+    "bowHandling",
+    "throwables",
+    "portableLight",
+    "restraintCaptive",
+    "cooperative",
+    "boatRowing",
+    "siegeGate",
+    "extendedCraft",
+    "npcLogistics"
+  ],
+  "deferredUntilWorldSystems": [
+    "full sailing physics",
+    "ship combat stations beyond generic operator hooks",
+    "vehicle-specific seats",
+    "unique guild/faction ceremonial emotes",
+    "real paired root-motion clips"
+  ],
+  "notNeeded": [
+    "heavy two-hand cargo while climbing ladders"
+  ]
+}

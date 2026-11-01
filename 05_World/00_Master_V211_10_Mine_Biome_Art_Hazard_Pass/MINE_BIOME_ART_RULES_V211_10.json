@@ -1,0 +1,44 @@
+{
+  "project": "IronOath v212",
+  "version": "V211_10",
+  "base": "V211_9",
+  "mine_count": 22,
+  "natural_cave_count": 5,
+  "ore_counts": {
+    "copper": 6,
+    "tin": 4,
+    "iron": 4,
+    "silver": 3,
+    "lead": 2,
+    "gold": 3
+  },
+  "hard_rules": {
+    "one_mine_one_ore": true,
+    "surface_metal_ore_gathering": false,
+    "secondary_metal_ore_extraction": false,
+    "bronze_ore_exists": false,
+    "bronze_recipe": "copper + tin",
+    "natural_caves_separate": true,
+    "rope_gameplay": false,
+    "mandatory_vertical_shaft": false,
+    "rails": false,
+    "mine_carts": false,
+    "explosives": false,
+    "electric_mine_lighting": false,
+    "fantasy_ore_active": false
+  },
+  "art_only_hazards": true,
+  "active_ores": [
+    "copper",
+    "tin",
+    "iron",
+    "silver",
+    "lead",
+    "gold"
+  ],
+  "inactive_legacy_ore_assets": [
+    "titanium",
+    "mithril",
+    "star"
+  ]
+}

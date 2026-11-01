@@ -1,0 +1,106 @@
+{
+  "version": "V190",
+  "runtime": "1.9.0",
+  "target": "UE 5.8",
+  "base": "V189 CombatTools",
+  "skeleton_policy": "No skeleton topology changes",
+  "weapon_trace": {
+    "method": "UWorld::SweepMultiByChannel with sphere samples along Trace_Base -> Trace_Tip",
+    "authority_default": true,
+    "duplicate_policy": "One actor can be emitted only once per swing serial",
+    "source": "USceneComponent with Trace_Base and Trace_Tip sockets; explicit SetWeaponSource preferred, AutoFind available",
+    "profiles": {
+      "Knife": {
+        "radius_cm": 3.0,
+        "samples": 4,
+        "base_socket": "Trace_Base",
+        "tip_socket": "Trace_Tip",
+        "recommended_hitstop_light": 0.03,
+        "recommended_hitstop_heavy": 0.05
+      },
+      "Sword": {
+        "radius_cm": 4.5,
+        "samples": 5,
+        "base_socket": "Trace_Base",
+        "tip_socket": "Trace_Tip",
+        "recommended_hitstop_light": 0.035,
+        "recommended_hitstop_heavy": 0.06
+      },
+      "Axe": {
+        "radius_cm": 6.0,
+        "samples": 5,
+        "base_socket": "Trace_Base",
+        "tip_socket": "Trace_Tip",
+        "recommended_hitstop_light": 0.045,
+        "recommended_hitstop_heavy": 0.08
+      },
+      "Pickaxe": {
+        "radius_cm": 5.0,
+        "samples": 5,
+        "base_socket": "Trace_Base",
+        "tip_socket": "Trace_Tip",
+        "recommended_hitstop_light": 0.045,
+        "recommended_hitstop_heavy": 0.075
+      },
+      "Spear": {
+        "radius_cm": 3.5,
+        "samples": 6,
+        "base_socket": "Trace_Base",
+        "tip_socket": "Trace_Tip",
+        "recommended_hitstop_light": 0.035,
+        "recommended_hitstop_heavy": 0.065
+      }
+    }
+  },
+  "combo_controller": {
+    "input_buffer_seconds": 0.7,
+    "light_heavy_requests": "RequestLightAttack / RequestHeavyAttack",
+    "tool_request": "RequestToolAction",
+    "chains": {
+      "Knife": {
+        "light_chain": [
+          "KnifeLight1",
+          "KnifeLight2"
+        ],
+        "heavy": "KnifeHeavy"
+      },
+      "Sword": {
+        "light_chain": [
+          "SwordLight1",
+          "SwordLight2"
+        ],
+        "heavy": "SwordHeavy"
+      },
+      "Axe": {
+        "light_chain": [
+          "AxeLight"
+        ],
+        "heavy": "AxeHeavy",
+        "tool": "AxeChopWood"
+      },
+      "Pickaxe": {
+        "light_chain": [
+          "PickaxeCombat"
+        ],
+        "heavy": "PickaxeCombat",
+        "tool": "PickaxeMine"
+      },
+      "Spear": {
+        "light_chain": [
+          "SpearThrust1",
+          "SpearThrust2",
+          "SpearSweep"
+        ],
+        "heavy": "SpearHeavyThrust"
+      }
+    },
+    "montages": "Auto-loads V189 montage paths when available; editable ActionMontages map can override."
+  },
+  "network_contract": [
+    "Weapon trace defaults to authority/server only.",
+    "Dedicated server must dispatch/tick combat animation notifies, or gameplay may call BeginWeaponTrace/EndWeaponTrace directly from authoritative combat timing.",
+    "No ApplyDamage is called by animation or trace component.",
+    "OnWeaponTraceHit is the authoritative hook for gameplay damage/resistance/team logic.",
+    "Montage/combo presentation replication belongs to Character/gameplay networking layer."
+  ]
+}

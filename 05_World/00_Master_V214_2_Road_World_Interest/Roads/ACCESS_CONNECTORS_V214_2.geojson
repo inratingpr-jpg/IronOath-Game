@@ -1,0 +1,2917 @@
+{
+  "type": "FeatureCollection",
+  "name": "ACCESS_CONNECTORS_V214_2",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "settlement_jungle_01",
+        "site_type": "settlement",
+        "biome": "jungle",
+        "nearest_road": "road_04",
+        "access_class": "SHORT_ACCESS_TRACK",
+        "roadbed_width_m": 2.0,
+        "route_length_m": 173.1,
+        "max_segment_grade_deg": 7.31,
+        "water_sample_hits": 0,
+        "route_status": "TERRAIN_AWARE_CANDIDATE_V214_2",
+        "version": "V214.2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -2937.5,
+            1187.5,
+            138.0
+          ],
+          [
+            -2911.52,
+            1241.67,
+            137.14
+          ],
+          [
+            -2914.77,
+            1295.83,
+            134.94
+          ],
+          [
+            -2937.5,
+            1350.0,
+            127.41
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "settlement_jungle_02",
+        "site_type": "settlement",
+        "biome": "jungle",
+        "nearest_road": "road_05",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "roadbed_width_m": 3.2,
+        "route_length_m": 401.5,
+        "max_segment_grade_deg": 26.28,
+        "water_sample_hits": 2,
+        "route_status": "REPROFILE_REVIEW_REQUIRED",
+        "version": "V214.2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -3562.5,
+            -2187.5,
+            83.79
+          ],
+          [
+            -3489.52,
+            -2264.2,
+            79.72
+          ],
+          [
+            -3506.25,
+            -2368.75,
+            66.74
+          ],
+          [
+            -3478.12,
+            -2459.38,
+            86.06
+          ],
+          [
+            -3450.0,
+            -2550.0,
+            132.91
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "settlement_desert_01",
+        "site_type": "settlement",
+        "biome": "desert",
+        "nearest_road": "road_18",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "roadbed_width_m": 3.2,
+        "route_length_m": 566.6,
+        "max_segment_grade_deg": 4.83,
+        "water_sample_hits": 0,
+        "route_status": "TERRAIN_AWARE_CANDIDATE_V214_2",
+        "version": "V214.2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            2812.5,
+            -687.5,
+            156.25
+          ],
+          [
+            2728.44,
+            -606.18,
+            155.74
+          ],
+          [
+            2640.26,
+            -535.32,
+            162.58
+          ],
+          [
+            2529.38,
+            -522.25,
+            168.11
+          ],
+          [
+            2426.71,
+            -488.27,
+            174.03
+          ],
+          [
+            2310.0,
+            -490.0,
+            183.89
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "settlement_desert_02",
+        "site_type": "settlement",
+        "biome": "desert",
+        "nearest_road": "road_13",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "roadbed_width_m": 3.2,
+        "route_length_m": 375.1,
+        "max_segment_grade_deg": 4.06,
+        "water_sample_hits": 0,
+        "route_status": "TERRAIN_AWARE_CANDIDATE_V214_2",
+        "version": "V214.2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7062.5,
+            -3562.5,
+            45.81
+          ],
+          [
+            6970.18,
+            -3594.12,
+            49.15
+          ],
+          [
+            6921.95,
+            -3676.31,
+            51.53
+          ],
+          [
+            6863.32,
+            -3746.59,
+            54.15
+          ],
+          [
+            6790.0,
+            -3800.0,
+            60.59
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "settlement_snow_01",
+        "site_type": "settlement",
+        "biome": "snow",
+        "nearest_road": "road_34",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "roadbed_width_m": 3.2,
+        "route_length_m": 714.8,
+        "max_segment_grade_deg": 13.88,
+        "water_sample_hits": 0,
+        "route_status": "TERRAIN_CONFORMED_V214_2",
+        "version": "V214.2",
+        "routing_slope_limit_deg": 16
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            2812.5,
+            1687.5,
+            629.4
+          ],
+          [
+            2804.62,
+            1624.62,
+            622.34
+          ],
+          [
+            2764.62,
+            1544.62,
+            605.94
+          ],
+          [
+            2724.62,
+            1464.62,
+            589.45
+          ],
+          [
+            2724.62,
+            1384.62,
+            571.81
+          ],
+          [
+            2724.62,
+            1304.62,
+            556.35
+          ],
+          [
+            2684.62,
+            1224.62,
+            534.26
+          ],
+          [
+            2604.62,
+            1224.62,
+            515.41
+          ],
+          [
+            2524.62,
+            1224.62,
+            505.76
+          ],
+          [
+            2480.0,
+            1180.0,
+            493.28
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "settlement_snow_02",
+        "site_type": "settlement",
+        "biome": "snow",
+        "nearest_road": "road_01",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "roadbed_width_m": 3.2,
+        "route_length_m": 2668.8,
+        "max_segment_grade_deg": 25.78,
+        "water_sample_hits": 0,
+        "route_status": "SWITCHBACK_REVIEW_REQUIRED",
+        "version": "V214.2",
+        "routing_slope_limit_deg": 16
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5937.5,
+            1312.5,
+            587.91
+          ],
+          [
+            5940.0,
+            1240.0,
+            587.64
+          ],
+          [
+            5940.0,
+            1160.0,
+            582.79
+          ],
+          [
+            5860.0,
+            1080.0,
+            564.79
+          ],
+          [
+            5860.0,
+            1000.0,
+            543.58
+          ],
+          [
+            5860.0,
+            920.0,
+            527.74
+          ],
+          [
+            5860.0,
+            840.0,
+            512.29
+          ],
+          [
+            5780.0,
+            760.0,
+            491.91
+          ],
+          [
+            5700.0,
+            680.0,
+            461.85
+          ],
+          [
+            5780.0,
+            640.0,
+            446.27
+          ],
+          [
+            5780.0,
+            600.0,
+            428.57
+          ],
+          [
+            5780.0,
+            560.0,
+            409.26
+          ],
+          [
+            5700.0,
+            560.0,
+            402.62
+          ],
+          [
+            5620.0,
+            560.0,
+            398.91
+          ],
+          [
+            5540.0,
+            560.0,
+            392.61
+          ],
+          [
+            5460.0,
+            560.0,
+            382.95
+          ],
+          [
+            5380.0,
+            560.0,
+            376.19
+          ],
+          [
+            5300.0,
+            560.0,
+            374.07
+          ],
+          [
+            5220.0,
+            560.0,
+            375.12
+          ],
+          [
+            5140.0,
+            560.0,
+            375.3
+          ],
+          [
+            5060.0,
+            560.0,
+            374.9
+          ],
+          [
+            4980.0,
+            560.0,
+            376.83
+          ],
+          [
+            4900.0,
+            560.0,
+            377.62
+          ],
+          [
+            4820.0,
+            560.0,
+            379.3
+          ],
+          [
+            4740.0,
+            560.0,
+            378.14
+          ],
+          [
+            4660.0,
+            560.0,
+            377.83
+          ],
+          [
+            4580.0,
+            560.0,
+            378.96
+          ],
+          [
+            4500.0,
+            560.0,
+            376.65
+          ],
+          [
+            4420.0,
+            560.0,
+            375.94
+          ],
+          [
+            4340.0,
+            520.0,
+            362.6
+          ],
+          [
+            4340.0,
+            480.0,
+            346.38
+          ],
+          [
+            4260.0,
+            400.0,
+            318.81
+          ],
+          [
+            4260.0,
+            320.0,
+            288.53
+          ],
+          [
+            4200.0,
+            260.0,
+            269.13
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "boss_jungle_palace_01",
+        "site_type": "boss_complex",
+        "biome": "jungle",
+        "nearest_road": "road_32",
+        "access_class": "MILITARY_ACCESS_CORRIDOR",
+        "roadbed_width_m": 4.2,
+        "route_length_m": 794.4,
+        "max_segment_grade_deg": 11.09,
+        "water_sample_hits": 0,
+        "route_status": "TERRAIN_AWARE_CANDIDATE_V214_2",
+        "version": "V214.2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5562.5,
+            -687.5,
+            139.53
+          ],
+          [
+            -5600.13,
+            -567.38,
+            146.19
+          ],
+          [
+            -5594.7,
+            -459.58,
+            143.74
+          ],
+          [
+            -5522.16,
+            -370.99,
+            152.6
+          ],
+          [
+            -5431.35,
+            -287.63,
+            151.49
+          ],
+          [
+            -5389.81,
+            -190.17,
+            135.15
+          ],
+          [
+            -5353.38,
+            -91.25,
+            114.49
+          ],
+          [
+            -5360.0,
+            20.0,
+            107.29
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "boss_desert_palace_01",
+        "site_type": "boss_complex",
+        "biome": "desert",
+        "nearest_road": "road_01",
+        "access_class": "MILITARY_ACCESS_CORRIDOR",
+        "roadbed_width_m": 4.2,
+        "route_length_m": 437.2,
+        "max_segment_grade_deg": 4.6,
+        "water_sample_hits": 0,
+        "route_status": "TERRAIN_AWARE_CANDIDATE_V214_2",
+        "version": "V214.2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            3812.5,
+            -1812.5,
+            102.69
+          ],
+          [
+            3780.45,
+            -1703.3,
+            104.4
+          ],
+          [
+            3726.56,
+            -1615.94,
+            103.56
+          ],
+          [
+            3647.94,
+            -1553.31,
+            107.14
+          ],
+          [
+            3530.0,
+            -1530.0,
+            116.81
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "boss_snow_fortress_01",
+        "site_type": "boss_complex",
+        "biome": "snow",
+        "nearest_road": "road_06",
+        "access_class": "MILITARY_ACCESS_CORRIDOR",
+        "roadbed_width_m": 4.2,
+        "route_length_m": 762.9,
+        "max_segment_grade_deg": 10.34,
+        "water_sample_hits": 0,
+        "route_status": "TERRAIN_AWARE_CANDIDATE_V214_2",
+        "version": "V214.2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1687.5,
+            3062.5,
+            750.4
+          ],
+          [
+            1627.08,
+            2958.69,
+            751.05
+          ],
+          [
+            1566.66,
+            2854.88,
+            749.0
+          ],
+          [
+            1549.58,
+            2731.31,
+            749.56
+          ],
+          [
+            1557.53,
+            2596.33,
+            758.13
+          ],
+          [
+            1511.3,
+            2486.05,
+            765.42
+          ],
+          [
+            1390.0,
+            2410.0,
+            791.54
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "boss_ridge_final_citadel_01",
+        "site_type": "boss_complex",
+        "biome": "ridge",
+        "nearest_road": "road_21",
+        "access_class": "MILITARY_ACCESS_CORRIDOR",
+        "roadbed_width_m": 5.8,
+        "route_length_m": 661.9,
+        "max_segment_grade_deg": 43.54,
+        "water_sample_hits": 1,
+        "route_status": "REPROFILE_REVIEW_REQUIRED",
+        "version": "V214.2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -62.5,
+            2562.5,
+            1453.56
+          ],
+          [
+            -119.95,
+            2470.56,
+            1441.27
+          ],
+          [
+            -222.52,
+            2429.75,
+            1374.29
+          ],
+          [
+            -293.83,
+            2353.51,
+            1315.28
+          ],
+          [
+            -374.17,
+            2287.5,
+            1216.47
+          ],
+          [
+            -415.99,
+            2177.84,
+            1147.11
+          ],
+          [
+            -530.0,
+            2150.0,
+            1054.39
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "fort_jungle_02",
+        "site_type": "fort",
+        "biome": "jungle",
+        "nearest_road": "road_09",
+        "access_class": "SHORT_ACCESS_TRACK",
+        "roadbed_width_m": 2.0,
+        "route_length_m": 103.2,
+        "max_segment_grade_deg": 4.18,
+        "water_sample_hits": 0,
+        "route_status": "TERRAIN_AWARE_CANDIDATE_V214_2",
+        "version": "V214.2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -3937.5,
+            562.5,
+            64.07
+          ],
+          [
+            -3973.57,
+            566.43,
+            63.72
+          ],
+          [
+            -3995.87,
+            584.13,
+            62.87
+          ],
+          [
+            -3997.5,
+            622.5,
+            60.06
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "fort_snow_01",
+        "site_type": "fort",
+        "biome": "snow",
+        "nearest_road": "road_22",
+        "access_class": "MILITARY_ACCESS_CORRIDOR",
+        "roadbed_width_m": 4.2,
+        "route_length_m": 623.1,
+        "max_segment_grade_deg": 20.13,
+        "water_sample_hits": 0,
+        "route_status": "SWITCHBACK_REVIEW_REQUIRED",
+        "version": "V214.2",
+        "routing_slope_limit_deg": 18
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1937.5,
+            2062.5,
+            729.71
+          ],
+          [
+            1861.6,
+            2001.6,
+            747.86
+          ],
+          [
+            1781.6,
+            1961.6,
+            772.28
+          ],
+          [
+            1701.6,
+            1921.6,
+            793.89
+          ],
+          [
+            1621.6,
+            1881.6,
+            818.78
+          ],
+          [
+            1541.6,
+            1881.6,
+            848.11
+          ],
+          [
+            1461.6,
+            1961.6,
+            875.36
+          ],
+          [
+            1480.0,
+            1900.0,
+            876.6
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "fort_snow_02",
+        "site_type": "fort",
+        "biome": "snow",
+        "nearest_road": "road_31",
+        "access_class": "MILITARY_ACCESS_CORRIDOR",
+        "roadbed_width_m": 4.2,
+        "route_length_m": 1139.6,
+        "max_segment_grade_deg": 28.41,
+        "water_sample_hits": 0,
+        "route_status": "SWITCHBACK_REVIEW_REQUIRED",
+        "version": "V214.2",
+        "routing_slope_limit_deg": 18
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4062.5,
+            1562.5,
+            757.7
+          ],
+          [
+            3993.21,
+            1493.21,
+            749.95
+          ],
+          [
+            3953.21,
+            1413.21,
+            731.52
+          ],
+          [
+            3913.21,
+            1333.21,
+            706.2
+          ],
+          [
+            3953.21,
+            1253.21,
+            684.0
+          ],
+          [
+            3873.21,
+            1173.21,
+            655.0
+          ],
+          [
+            3793.21,
+            1093.21,
+            626.62
+          ],
+          [
+            3873.21,
+            1013.21,
+            594.94
+          ],
+          [
+            3873.21,
+            973.21,
+            574.55
+          ],
+          [
+            3873.21,
+            933.21,
+            552.92
+          ],
+          [
+            3873.21,
+            893.21,
+            531.9
+          ],
+          [
+            3873.21,
+            853.21,
+            511.42
+          ],
+          [
+            3873.21,
+            813.21,
+            491.99
+          ],
+          [
+            3793.21,
+            813.21,
+            480.06
+          ],
+          [
+            3793.21,
+            773.21,
+            461.7
+          ],
+          [
+            3713.21,
+            773.21,
+            450.06
+          ],
+          [
+            3680.0,
+            780.0,
+            448.75
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "fort_ridge_02",
+        "site_type": "fort",
+        "biome": "ridge",
+        "nearest_road": "road_07",
+        "access_class": "SHORT_ACCESS_TRACK",
+        "roadbed_width_m": 2.0,
+        "route_length_m": 124.9,
+        "max_segment_grade_deg": 6.44,
+        "water_sample_hits": 0,
+        "route_status": "TERRAIN_AWARE_CANDIDATE_V214_2",
+        "version": "V214.2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            187.5,
+            -1187.5,
+            1234.93
+          ],
+          [
+            207.94,
+            -1223.63,
+            1235.07
+          ],
+          [
+            228.39,
+            -1259.75,
+            1236.03
+          ],
+          [
+            240.0,
+            -1300.0,
+            1240.75
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "jungle_copper_mine_01",
+        "site_type": "mine",
+        "biome": "jungle",
+        "nearest_road": "road_03",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "roadbed_width_m": 3.2,
+        "route_length_m": 275.6,
+        "max_segment_grade_deg": 27.87,
+        "water_sample_hits": 0,
+        "route_status": "REPROFILE_REVIEW_REQUIRED",
+        "version": "V214.2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1990.4,
+            2680.9,
+            275.95
+          ],
+          [
+            -1942.58,
+            2604.95,
+            323.41
+          ],
+          [
+            -1852.57,
+            2571.2,
+            373.32
+          ],
+          [
+            -1804.75,
+            2495.25,
+            401.92
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "jungle_copper_mine_02",
+        "site_type": "mine",
+        "biome": "jungle",
+        "nearest_road": "road_05",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "roadbed_width_m": 3.2,
+        "route_length_m": 564.0,
+        "max_segment_grade_deg": 12.02,
+        "water_sample_hits": 0,
+        "route_status": "TERRAIN_AWARE_CANDIDATE_V214_2",
+        "version": "V214.2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -3177.0,
+            -3236.2,
+            258.21
+          ],
+          [
+            -3166.68,
+            -3136.96,
+            260.36
+          ],
+          [
+            -3115.06,
+            -3037.72,
+            262.79
+          ],
+          [
+            -3058.57,
+            -2938.48,
+            254.37
+          ],
+          [
+            -3084.67,
+            -2839.24,
+            246.96
+          ],
+          [
+            -3177.0,
+            -2740.0,
+            218.09
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "jungle_copper_mine_03",
+        "site_type": "mine",
+        "biome": "jungle",
+        "nearest_road": "road_12",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "roadbed_width_m": 3.2,
+        "route_length_m": 1186.2,
+        "max_segment_grade_deg": 12.96,
+        "water_sample_hits": 0,
+        "route_status": "TERRAIN_AWARE_CANDIDATE_V214_2",
+        "version": "V214.2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -6698.6,
+            1321.3,
+            98.39
+          ],
+          [
+            -6588.1,
+            1293.63,
+            94.88
+          ],
+          [
+            -6481.82,
+            1242.46,
+            94.75
+          ],
+          [
+            -6362.87,
+            1261.72,
+            92.41
+          ],
+          [
+            -6248.97,
+            1252.92,
+            107.73
+          ],
+          [
+            -6149.52,
+            1163.87,
+            128.6
+          ],
+          [
+            -6034.52,
+            1161.18,
+            140.77
+          ],
+          [
+            -5922.93,
+            1139.55,
+            125.94
+          ],
+          [
+            -5814.13,
+            1102.4,
+            99.48
+          ],
+          [
+            -5691.57,
+            1141.77,
+            98.94
+          ],
+          [
+            -5580.0,
+            1120.0,
+            108.65
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "jungle_copper_mine_04",
+        "site_type": "mine",
+        "biome": "jungle",
+        "nearest_road": "road_11",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "roadbed_width_m": 3.2,
+        "route_length_m": 605.8,
+        "max_segment_grade_deg": 28.28,
+        "water_sample_hits": 0,
+        "route_status": "REPROFILE_REVIEW_REQUIRED",
+        "version": "V214.2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -880.4,
+            -3810.6,
+            801.31
+          ],
+          [
+            -792.08,
+            -3892.9,
+            799.25
+          ],
+          [
+            -701.27,
+            -3967.53,
+            805.97
+          ],
+          [
+            -605.07,
+            -4025.62,
+            826.59
+          ],
+          [
+            -492.08,
+            -4032.13,
+            877.32
+          ],
+          [
+            -360.0,
+            -3980.0,
+            953.7
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "jungle_copper_mine_05",
+        "site_type": "mine",
+        "biome": "jungle",
+        "nearest_road": "road_04",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "roadbed_width_m": 3.2,
+        "route_length_m": 1565.5,
+        "max_segment_grade_deg": 21.18,
+        "water_sample_hits": 1,
+        "route_status": "REPROFILE_REVIEW_REQUIRED",
+        "version": "V214.2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1492.8,
+            248.9,
+            524.57
+          ],
+          [
+            -1521.81,
+            371.21,
+            533.05
+          ],
+          [
+            -1511.8,
+            507.83,
+            529.1
+          ],
+          [
+            -1482.73,
+            651.43,
+            513.96
+          ],
+          [
+            -1582.82,
+            747.68,
+            460.16
+          ],
+          [
+            -1775.68,
+            809.91,
+            387.29
+          ],
+          [
+            -1792.06,
+            936.85,
+            353.62
+          ],
+          [
+            -1735.91,
+            1090.39,
+            320.12
+          ],
+          [
+            -1836.56,
+            1186.43,
+            266.77
+          ],
+          [
+            -1851.02,
+            1314.07,
+            264.43
+          ],
+          [
+            -1886.42,
+            1434.04,
+            245.56
+          ],
+          [
+            -1965.47,
+            1538.0,
+            210.2
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "jungle_copper_mine_06",
+        "site_type": "mine",
+        "biome": "jungle",
+        "nearest_road": "road_03",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "roadbed_width_m": 3.2,
+        "route_length_m": 1317.6,
+        "max_segment_grade_deg": 8.48,
+        "water_sample_hits": 0,
+        "route_status": "TERRAIN_AWARE_CANDIDATE_V214_2",
+        "version": "V214.2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -3980.9,
+            3427.7,
+            210.97
+          ],
+          [
+            -3924.45,
+            3332.45,
+            211.19
+          ],
+          [
+            -3894.83,
+            3221.32,
+            212.88
+          ],
+          [
+            -3908.24,
+            3084.67,
+            200.45
+          ],
+          [
+            -3914.85,
+            2952.06,
+            192.29
+          ],
+          [
+            -3858.8,
+            2856.58,
+            190.68
+          ],
+          [
+            -3768.17,
+            2781.59,
+            194.61
+          ],
+          [
+            -3664.82,
+            2714.14,
+            176.21
+          ],
+          [
+            -3550.13,
+            2653.41,
+            180.86
+          ],
+          [
+            -3490.07,
+            2560.31,
+            191.23
+          ],
+          [
+            -3449.5,
+            2455.66,
+            200.86
+          ],
+          [
+            -3360.0,
+            2380.0,
+            216.01
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "jungle_tin_mine_01",
+        "site_type": "mine",
+        "biome": "jungle",
+        "nearest_road": "road_09",
+        "access_class": "SHORT_ACCESS_TRACK",
+        "roadbed_width_m": 2.0,
+        "route_length_m": 215.1,
+        "max_segment_grade_deg": 11.7,
+        "water_sample_hits": 0,
+        "route_status": "TERRAIN_AWARE_CANDIDATE_V214_2",
+        "version": "V214.2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4593.3,
+            593.6,
+            76.23
+          ],
+          [
+            -4535.8,
+            548.61,
+            79.83
+          ],
+          [
+            -4517.77,
+            477.87,
+            91.7
+          ],
+          [
+            -4480.0,
+            420.0,
+            106.01
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "jungle_tin_mine_02",
+        "site_type": "mine",
+        "biome": "jungle",
+        "nearest_road": "road_24",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "roadbed_width_m": 3.2,
+        "route_length_m": 613.0,
+        "max_segment_grade_deg": 5.63,
+        "water_sample_hits": 0,
+        "route_status": "TERRAIN_AWARE_CANDIDATE_V214_2",
+        "version": "V214.2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -842.1,
+            -1819.1,
+            719.43
+          ],
+          [
+            -797.63,
+            -1912.6,
+            711.61
+          ],
+          [
+            -759.62,
+            -2007.43,
+            711.54
+          ],
+          [
+            -732.81,
+            -2104.58,
+            714.46
+          ],
+          [
+            -718.92,
+            -2204.4,
+            724.4
+          ],
+          [
+            -716.23,
+            -2306.53,
+            733.17
+          ],
+          [
+            -720.0,
+            -2410.0,
+            742.92
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "jungle_tin_mine_03",
+        "site_type": "mine",
+        "biome": "jungle",
+        "nearest_road": "road_05",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "roadbed_width_m": 3.2,
+        "route_length_m": 1207.8,
+        "max_segment_grade_deg": 12.35,
+        "water_sample_hits": 0,
+        "route_status": "TERRAIN_AWARE_CANDIDATE_V214_2",
+        "version": "V214.2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4555.0,
+            -2853.2,
+            53.13
+          ],
+          [
+            -4442.36,
+            -2830.67,
+            48.36
+          ],
+          [
+            -4317.95,
+            -2851.06,
+            51.62
+          ],
+          [
+            -4211.65,
+            -2805.41,
+            76.54
+          ],
+          [
+            -4117.99,
+            -2713.72,
+            99.44
+          ],
+          [
+            -3991.05,
+            -2743.33,
+            97.77
+          ],
+          [
+            -3871.22,
+            -2747.01,
+            107.1
+          ],
+          [
+            -3770.01,
+            -2682.82,
+            97.24
+          ],
+          [
+            -3666.03,
+            -2628.76,
+            90.34
+          ],
+          [
+            -3562.86,
+            -2571.72,
+            107.75
+          ],
+          [
+            -3450.0,
+            -2550.0,
+            132.91
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "jungle_tin_mine_04",
+        "site_type": "mine",
+        "biome": "jungle",
+        "nearest_road": "road_03",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "roadbed_width_m": 3.2,
+        "route_length_m": 1408.9,
+        "max_segment_grade_deg": 8.43,
+        "water_sample_hits": 0,
+        "route_status": "TERRAIN_AWARE_CANDIDATE_V214_2",
+        "version": "V214.2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -2756.0,
+            3695.7,
+            214.38
+          ],
+          [
+            -2757.26,
+            3576.09,
+            224.39
+          ],
+          [
+            -2680.85,
+            3456.48,
+            206.53
+          ],
+          [
+            -2638.9,
+            3336.87,
+            202.33
+          ],
+          [
+            -2661.19,
+            3217.26,
+            203.66
+          ],
+          [
+            -2717.38,
+            3097.65,
+            201.46
+          ],
+          [
+            -2807.13,
+            2978.05,
+            204.47
+          ],
+          [
+            -2844.65,
+            2858.44,
+            209.22
+          ],
+          [
+            -2815.82,
+            2738.83,
+            200.93
+          ],
+          [
+            -2785.11,
+            2619.22,
+            216.26
+          ],
+          [
+            -2747.31,
+            2499.61,
+            221.41
+          ],
+          [
+            -2756.0,
+            2380.0,
+            203.63
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "ridge_iron_mine_01",
+        "site_type": "mine",
+        "biome": "ridge",
+        "nearest_road": "road_07",
+        "access_class": "SHORT_ACCESS_TRACK",
+        "roadbed_width_m": 2.0,
+        "route_length_m": 335.2,
+        "max_segment_grade_deg": 27.41,
+        "water_sample_hits": 0,
+        "route_status": "SWITCHBACK_REVIEW_REQUIRED",
+        "version": "V214.2",
+        "routing_slope_limit_deg": 24
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1014.4,
+            -1129.8,
+            771.54
+          ],
+          [
+            978.63,
+            -1031.17,
+            792.29
+          ],
+          [
+            978.63,
+            -951.17,
+            791.16
+          ],
+          [
+            978.63,
+            -871.17,
+            804.1
+          ],
+          [
+            920.0,
+            -910.0,
+            840.57
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "ridge_iron_mine_02",
+        "site_type": "mine",
+        "biome": "ridge",
+        "nearest_road": "road_06",
+        "access_class": "SHORT_ACCESS_TRACK",
+        "roadbed_width_m": 2.0,
+        "route_length_m": 115.1,
+        "max_segment_grade_deg": 33.92,
+        "water_sample_hits": 0,
+        "route_status": "SWITCHBACK_REVIEW_REQUIRED",
+        "version": "V214.2",
+        "routing_slope_limit_deg": 24
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            153.1,
+            3772.3,
+            1303.49
+          ],
+          [
+            143.1,
+            3730.0,
+            1332.72
+          ],
+          [
+            143.1,
+            3690.0,
+            1357.51
+          ],
+          [
+            153.1,
+            3660.0,
+            1370.5
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "ridge_iron_mine_03",
+        "site_type": "mine",
+        "biome": "ridge",
+        "nearest_road": "road_29",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "roadbed_width_m": 3.2,
+        "route_length_m": 851.2,
+        "max_segment_grade_deg": 28.69,
+        "water_sample_hits": 0,
+        "route_status": "SWITCHBACK_REVIEW_REQUIRED",
+        "version": "V214.2",
+        "routing_slope_limit_deg": 16
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            995.2,
+            -3848.9,
+            649.86
+          ],
+          [
+            969.58,
+            -3834.52,
+            654.66
+          ],
+          [
+            889.58,
+            -3794.52,
+            668.79
+          ],
+          [
+            849.58,
+            -3794.52,
+            686.46
+          ],
+          [
+            809.58,
+            -3794.52,
+            705.75
+          ],
+          [
+            769.58,
+            -3794.52,
+            727.09
+          ],
+          [
+            689.58,
+            -3714.52,
+            754.95
+          ],
+          [
+            689.58,
+            -3794.52,
+            775.47
+          ],
+          [
+            649.58,
+            -3794.52,
+            797.36
+          ],
+          [
+            609.58,
+            -3794.52,
+            817.87
+          ],
+          [
+            609.58,
+            -3874.52,
+            834.56
+          ],
+          [
+            649.58,
+            -3954.52,
+            841.13
+          ],
+          [
+            729.58,
+            -4034.52,
+            854.68
+          ],
+          [
+            772.05,
+            -4072.05,
+            856.4
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "ridge_iron_mine_04",
+        "site_type": "mine",
+        "biome": "ridge",
+        "nearest_road": "road_15",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "roadbed_width_m": 3.2,
+        "route_length_m": 542.9,
+        "max_segment_grade_deg": 13.34,
+        "water_sample_hits": 0,
+        "route_status": "TERRAIN_CONFORMED_V214_2",
+        "version": "V214.2",
+        "routing_slope_limit_deg": 16
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            153.1,
+            1206.4,
+            1299.06
+          ],
+          [
+            169.67,
+            1302.97,
+            1315.86
+          ],
+          [
+            169.67,
+            1382.97,
+            1333.54
+          ],
+          [
+            169.67,
+            1462.97,
+            1352.51
+          ],
+          [
+            169.67,
+            1542.97,
+            1356.77
+          ],
+          [
+            249.67,
+            1622.97,
+            1369.5
+          ],
+          [
+            340.0,
+            1606.7,
+            1379.33
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "snow_silver_mine_01",
+        "site_type": "mine",
+        "biome": "snow",
+        "nearest_road": "road_26",
+        "access_class": "SHORT_ACCESS_TRACK",
+        "roadbed_width_m": 2.0,
+        "route_length_m": 208.7,
+        "max_segment_grade_deg": 4.82,
+        "water_sample_hits": 0,
+        "route_status": "TERRAIN_AWARE_CANDIDATE_V214_2",
+        "version": "V214.2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            2009.6,
+            1608.5,
+            712.57
+          ],
+          [
+            1979.73,
+            1545.67,
+            712.47
+          ],
+          [
+            1949.87,
+            1482.83,
+            710.99
+          ],
+          [
+            1920.0,
+            1420.0,
+            705.13
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "snow_silver_mine_02",
+        "site_type": "mine",
+        "biome": "snow",
+        "nearest_road": "road_01",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "roadbed_width_m": 3.2,
+        "route_length_m": 1060.9,
+        "max_segment_grade_deg": 27.43,
+        "water_sample_hits": 0,
+        "route_status": "REPROFILE_REVIEW_REQUIRED",
+        "version": "V214.2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4784.7,
+            1053.2,
+            700.58
+          ],
+          [
+            4644.48,
+            1031.42,
+            676.19
+          ],
+          [
+            4512.77,
+            1000.71,
+            661.5
+          ],
+          [
+            4396.78,
+            953.52,
+            630.39
+          ],
+          [
+            4301.33,
+            884.78,
+            575.44
+          ],
+          [
+            4228.1,
+            792.72,
+            514.39
+          ],
+          [
+            4204.47,
+            648.64,
+            439.83
+          ],
+          [
+            4196.55,
+            488.08,
+            358.57
+          ],
+          [
+            4110.0,
+            410.0,
+            323.19
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "snow_silver_mine_03",
+        "site_type": "mine",
+        "biome": "snow",
+        "nearest_road": "road_06",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "roadbed_width_m": 3.2,
+        "route_length_m": 1727.7,
+        "max_segment_grade_deg": 13.58,
+        "water_sample_hits": 0,
+        "route_status": "TERRAIN_AWARE_CANDIDATE_V214_2",
+        "version": "V214.2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            2373.2,
+            3772.3,
+            887.62
+          ],
+          [
+            2234.58,
+            3683.99,
+            871.67
+          ],
+          [
+            2167.35,
+            3544.16,
+            834.2
+          ],
+          [
+            2148.35,
+            3369.51,
+            792.77
+          ],
+          [
+            2049.38,
+            3252.59,
+            764.88
+          ],
+          [
+            1926.29,
+            3153.07,
+            750.57
+          ],
+          [
+            1836.91,
+            3029.23,
+            736.11
+          ],
+          [
+            1747.53,
+            2905.38,
+            734.23
+          ],
+          [
+            1658.15,
+            2781.54,
+            733.88
+          ],
+          [
+            1581.33,
+            2648.62,
+            750.79
+          ],
+          [
+            1504.51,
+            2515.71,
+            766.82
+          ],
+          [
+            1390.0,
+            2410.0,
+            791.54
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "snow_silver_mine_04",
+        "site_type": "mine",
+        "biome": "snow",
+        "nearest_road": "road_16",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "roadbed_width_m": 3.2,
+        "route_length_m": 371.4,
+        "max_segment_grade_deg": 24.65,
+        "water_sample_hits": 0,
+        "route_status": "REPROFILE_REVIEW_REQUIRED",
+        "version": "V214.2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            3406.7,
+            1283.0,
+            628.16
+          ],
+          [
+            3403.79,
+            1162.1,
+            595.47
+          ],
+          [
+            3322.91,
+            1060.9,
+            537.56
+          ],
+          [
+            3320.0,
+            940.0,
+            482.07
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "snow_silver_mine_05",
+        "site_type": "mine",
+        "biome": "snow",
+        "nearest_road": "road_06",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "roadbed_width_m": 3.2,
+        "route_length_m": 776.1,
+        "max_segment_grade_deg": 24.39,
+        "water_sample_hits": 0,
+        "route_status": "REPROFILE_REVIEW_REQUIRED",
+        "version": "V214.2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1263.2,
+            3848.9,
+            952.74
+          ],
+          [
+            1222.94,
+            3698.7,
+            962.9
+          ],
+          [
+            1106.39,
+            3662.89,
+            1005.43
+          ],
+          [
+            963.42,
+            3666.71,
+            1044.05
+          ],
+          [
+            881.48,
+            3579.01,
+            1075.11
+          ],
+          [
+            773.11,
+            3530.95,
+            1128.52
+          ],
+          [
+            680.0,
+            3460.0,
+            1181.61
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "desert_gold_mine_01",
+        "site_type": "mine",
+        "biome": "desert",
+        "nearest_road": "road_10",
+        "access_class": "SHORT_ACCESS_TRACK",
+        "roadbed_width_m": 2.0,
+        "route_length_m": 179.3,
+        "max_segment_grade_deg": 4.42,
+        "water_sample_hits": 0,
+        "route_status": "TERRAIN_AWARE_CANDIDATE_V214_2",
+        "version": "V214.2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            2430.6,
+            -2661.7,
+            164.44
+          ],
+          [
+            2468.81,
+            -2614.44,
+            165.42
+          ],
+          [
+            2488.38,
+            -2561.49,
+            167.19
+          ],
+          [
+            2480.0,
+            -2500.0,
+            171.98
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "desert_gold_mine_02",
+        "site_type": "mine",
+        "biome": "desert",
+        "nearest_road": "road_02",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "roadbed_width_m": 3.2,
+        "route_length_m": 432.0,
+        "max_segment_grade_deg": 5.06,
+        "water_sample_hits": 0,
+        "route_status": "TERRAIN_AWARE_CANDIDATE_V214_2",
+        "version": "V214.2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5550.2,
+            -3657.4,
+            52.85
+          ],
+          [
+            5523.84,
+            -3756.51,
+            52.79
+          ],
+          [
+            5472.58,
+            -3851.29,
+            53.91
+          ],
+          [
+            5438.92,
+            -3949.13,
+            59.05
+          ],
+          [
+            5480.0,
+            -4060.0,
+            69.51
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "desert_gold_mine_03",
+        "site_type": "mine",
+        "biome": "desert",
+        "nearest_road": "road_01",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "roadbed_width_m": 3.2,
+        "route_length_m": 966.4,
+        "max_segment_grade_deg": 4.3,
+        "water_sample_hits": 0,
+        "route_status": "TERRAIN_AWARE_CANDIDATE_V214_2",
+        "version": "V214.2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5052.6,
+            -1014.9,
+            116.08
+          ],
+          [
+            4943.89,
+            -971.25,
+            112.5
+          ],
+          [
+            4842.65,
+            -903.31,
+            110.05
+          ],
+          [
+            4743.79,
+            -827.68,
+            108.31
+          ],
+          [
+            4637.44,
+            -776.32,
+            108.84
+          ],
+          [
+            4520.64,
+            -758.95,
+            109.0
+          ],
+          [
+            4394.8,
+            -770.89,
+            108.83
+          ],
+          [
+            4271.34,
+            -775.13,
+            110.94
+          ],
+          [
+            4160.0,
+            -740.0,
+            119.71
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "jungle_copper_deep_lode_04",
+        "site_type": "rich_lode",
+        "biome": "jungle",
+        "nearest_road": "road_08",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "roadbed_width_m": 3.2,
+        "route_length_m": 541.5,
+        "max_segment_grade_deg": 5.6,
+        "water_sample_hits": 0,
+        "route_status": "TERRAIN_AWARE_CANDIDATE_V214_2",
+        "version": "V214.2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -6062.5,
+            937.5,
+            121.78
+          ],
+          [
+            -5957.13,
+            947.18,
+            124.87
+          ],
+          [
+            -5850.71,
+            953.94,
+            119.43
+          ],
+          [
+            -5753.16,
+            985.51,
+            109.38
+          ],
+          [
+            -5679.89,
+            1084.98,
+            97.66
+          ],
+          [
+            -5580.0,
+            1110.0,
+            107.37
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "jungle_copper_deep_lode_07",
+        "site_type": "rich_lode",
+        "biome": "jungle",
+        "nearest_road": "road_25",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "roadbed_width_m": 3.2,
+        "route_length_m": 1395.3,
+        "max_segment_grade_deg": 35.75,
+        "water_sample_hits": 0,
+        "route_status": "SWITCHBACK_REVIEW_REQUIRED",
+        "version": "V214.2",
+        "routing_slope_limit_deg": 20
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1437.5,
+            3562.5,
+            379.12
+          ],
+          [
+            -1340.03,
+            3477.47,
+            415.64
+          ],
+          [
+            -1300.03,
+            3397.47,
+            438.58
+          ],
+          [
+            -1220.03,
+            3477.47,
+            473.2
+          ],
+          [
+            -1140.03,
+            3477.47,
+            510.69
+          ],
+          [
+            -1140.03,
+            3397.47,
+            524.81
+          ],
+          [
+            -1140.03,
+            3317.47,
+            535.44
+          ],
+          [
+            -1140.03,
+            3237.47,
+            547.79
+          ],
+          [
+            -1100.03,
+            3237.47,
+            574.0
+          ],
+          [
+            -1060.03,
+            3237.47,
+            600.19
+          ],
+          [
+            -980.03,
+            3237.47,
+            621.07
+          ],
+          [
+            -1020.03,
+            3157.47,
+            644.33
+          ],
+          [
+            -980.03,
+            3157.47,
+            673.12
+          ],
+          [
+            -980.03,
+            3077.47,
+            692.05
+          ],
+          [
+            -900.03,
+            3157.47,
+            720.42
+          ],
+          [
+            -900.03,
+            3117.47,
+            743.02
+          ],
+          [
+            -900.03,
+            3037.47,
+            764.1
+          ],
+          [
+            -900.03,
+            2957.47,
+            783.67
+          ],
+          [
+            -920.0,
+            2900.0,
+            778.75
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "jungle_tin_deep_lode_02",
+        "site_type": "rich_lode",
+        "biome": "jungle",
+        "nearest_road": "road_09",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "roadbed_width_m": 3.2,
+        "route_length_m": 620.0,
+        "max_segment_grade_deg": 5.57,
+        "water_sample_hits": 0,
+        "route_status": "TERRAIN_AWARE_CANDIDATE_V214_2",
+        "version": "V214.2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4187.5,
+            -187.5,
+            102.66
+          ],
+          [
+            -4151.5,
+            -85.47,
+            105.17
+          ],
+          [
+            -4142.07,
+            16.02,
+            97.47
+          ],
+          [
+            -4144.15,
+            117.27,
+            95.42
+          ],
+          [
+            -4152.88,
+            218.38,
+            94.57
+          ],
+          [
+            -4173.12,
+            319.26,
+            95.98
+          ],
+          [
+            -4200.0,
+            420.0,
+            85.82
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "jungle_tin_deep_lode_03",
+        "site_type": "rich_lode",
+        "biome": "jungle",
+        "nearest_road": "road_12",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "roadbed_width_m": 3.2,
+        "route_length_m": 525.9,
+        "max_segment_grade_deg": 7.03,
+        "water_sample_hits": 0,
+        "route_status": "TERRAIN_AWARE_CANDIDATE_V214_2",
+        "version": "V214.2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4562.5,
+            1937.5,
+            111.49
+          ],
+          [
+            -4506.0,
+            1850.0,
+            109.96
+          ],
+          [
+            -4449.5,
+            1762.5,
+            115.96
+          ],
+          [
+            -4404.25,
+            1667.74,
+            116.44
+          ],
+          [
+            -4359.0,
+            1572.97,
+            114.93
+          ],
+          [
+            -4280.0,
+            1500.0,
+            101.65
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "ridge_iron_deep_lode_03",
+        "site_type": "rich_lode",
+        "biome": "ridge",
+        "nearest_road": "road_15",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "roadbed_width_m": 3.2,
+        "route_length_m": 479.7,
+        "max_segment_grade_deg": 34.0,
+        "water_sample_hits": 0,
+        "route_status": "SWITCHBACK_REVIEW_REQUIRED",
+        "version": "V214.2",
+        "routing_slope_limit_deg": 20
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            687.5,
+            1187.5,
+            1428.41
+          ],
+          [
+            698.19,
+            1278.19,
+            1428.85
+          ],
+          [
+            698.19,
+            1358.19,
+            1419.64
+          ],
+          [
+            698.19,
+            1438.19,
+            1395.4
+          ],
+          [
+            698.19,
+            1518.19,
+            1370.31
+          ],
+          [
+            738.19,
+            1518.19,
+            1343.33
+          ],
+          [
+            738.19,
+            1598.19,
+            1318.86
+          ],
+          [
+            760.0,
+            1580.0,
+            1309.01
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "snow_silver_deep_lode_04",
+        "site_type": "rich_lode",
+        "biome": "snow",
+        "nearest_road": "road_31",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "roadbed_width_m": 3.2,
+        "route_length_m": 1995.7,
+        "max_segment_grade_deg": 30.57,
+        "water_sample_hits": 0,
+        "route_status": "SWITCHBACK_REVIEW_REQUIRED",
+        "version": "V214.2",
+        "routing_slope_limit_deg": 16
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4687.5,
+            1687.5,
+            770.92
+          ],
+          [
+            4620.0,
+            1680.0,
+            776.71
+          ],
+          [
+            4540.0,
+            1640.0,
+            780.83
+          ],
+          [
+            4460.0,
+            1560.0,
+            780.83
+          ],
+          [
+            4380.0,
+            1480.0,
+            776.4
+          ],
+          [
+            4300.0,
+            1400.0,
+            760.64
+          ],
+          [
+            4300.0,
+            1320.0,
+            748.41
+          ],
+          [
+            4260.0,
+            1240.0,
+            729.39
+          ],
+          [
+            4260.0,
+            1160.0,
+            706.03
+          ],
+          [
+            4340.0,
+            1080.0,
+            684.67
+          ],
+          [
+            4340.0,
+            1040.0,
+            667.4
+          ],
+          [
+            4340.0,
+            1000.0,
+            648.43
+          ],
+          [
+            4260.0,
+            1000.0,
+            636.76
+          ],
+          [
+            4180.0,
+            1000.0,
+            623.81
+          ],
+          [
+            4180.0,
+            960.0,
+            600.78
+          ],
+          [
+            4180.0,
+            920.0,
+            577.15
+          ],
+          [
+            4100.0,
+            920.0,
+            563.88
+          ],
+          [
+            4100.0,
+            880.0,
+            542.7
+          ],
+          [
+            4100.0,
+            840.0,
+            522.84
+          ],
+          [
+            4020.0,
+            840.0,
+            516.47
+          ],
+          [
+            3940.0,
+            840.0,
+            513.85
+          ],
+          [
+            3860.0,
+            840.0,
+            502.9
+          ],
+          [
+            3860.0,
+            800.0,
+            483.47
+          ],
+          [
+            3860.0,
+            760.0,
+            465.99
+          ],
+          [
+            3780.0,
+            760.0,
+            453.86
+          ],
+          [
+            3780.0,
+            720.0,
+            436.7
+          ],
+          [
+            3780.0,
+            680.0,
+            419.66
+          ],
+          [
+            3860.0,
+            600.0,
+            393.89
+          ],
+          [
+            3920.0,
+            580.0,
+            390.02
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "snow_silver_deep_lode_05",
+        "site_type": "rich_lode",
+        "biome": "snow",
+        "nearest_road": "road_06",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "roadbed_width_m": 3.2,
+        "route_length_m": 1385.1,
+        "max_segment_grade_deg": 25.86,
+        "water_sample_hits": 0,
+        "route_status": "REPROFILE_REVIEW_REQUIRED",
+        "version": "V214.2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1812.5,
+            4062.5,
+            857.04
+          ],
+          [
+            1708.96,
+            4008.84,
+            870.95
+          ],
+          [
+            1641.89,
+            3886.61,
+            884.18
+          ],
+          [
+            1564.51,
+            3783.76,
+            878.27
+          ],
+          [
+            1476.14,
+            3701.57,
+            875.27
+          ],
+          [
+            1340.92,
+            3707.45,
+            922.19
+          ],
+          [
+            1186.83,
+            3748.8,
+            977.58
+          ],
+          [
+            1081.97,
+            3697.6,
+            1012.54
+          ],
+          [
+            981.41,
+            3638.33,
+            1046.18
+          ],
+          [
+            887.04,
+            3567.42,
+            1074.81
+          ],
+          [
+            782.36,
+            3515.88,
+            1125.08
+          ],
+          [
+            680.0,
+            3460.0,
+            1181.61
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "desert_gold_deep_lode_02",
+        "site_type": "rich_lode",
+        "biome": "desert",
+        "nearest_road": "road_01",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "roadbed_width_m": 3.2,
+        "route_length_m": 545.0,
+        "max_segment_grade_deg": 9.98,
+        "water_sample_hits": 0,
+        "route_status": "TERRAIN_AWARE_CANDIDATE_V214_2",
+        "version": "V214.2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4687.5,
+            187.5,
+            233.96
+          ],
+          [
+            4585.12,
+            169.18,
+            233.59
+          ],
+          [
+            4481.01,
+            139.24,
+            232.91
+          ],
+          [
+            4379.2,
+            124.79,
+            236.45
+          ],
+          [
+            4285.52,
+            164.93,
+            246.63
+          ],
+          [
+            4200.0,
+            260.0,
+            269.13
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "desert_gold_deep_lode_03",
+        "site_type": "rich_lode",
+        "biome": "desert",
+        "nearest_road": "road_02",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "roadbed_width_m": 3.2,
+        "route_length_m": 472.0,
+        "max_segment_grade_deg": 6.55,
+        "water_sample_hits": 0,
+        "route_status": "TERRAIN_AWARE_CANDIDATE_V214_2",
+        "version": "V214.2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4312.5,
+            -4062.5,
+            65.44
+          ],
+          [
+            4271.8,
+            -3938.89,
+            64.1
+          ],
+          [
+            4280.91,
+            -3831.05,
+            58.85
+          ],
+          [
+            4360.45,
+            -3745.52,
+            45.42
+          ],
+          [
+            4440.0,
+            -3660.0,
+            32.13
+          ]
+        ]
+      }
+    }
+  ]
+}

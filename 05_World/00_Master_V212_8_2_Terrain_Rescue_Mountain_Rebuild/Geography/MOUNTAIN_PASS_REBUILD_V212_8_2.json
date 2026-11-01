@@ -1,0 +1,53 @@
+{
+  "version": "V212.8.2",
+  "passes": [
+    {
+      "road": "road_11",
+      "x": -500.0,
+      "y": -4058.6,
+      "legacy_target_z": 242.67,
+      "rebuilt_natural_z": 1004.4,
+      "terrain_sculpted_for_pass": false
+    },
+    {
+      "road": "road_25",
+      "x": -890.0,
+      "y": 2840.0,
+      "legacy_target_z": 239.33,
+      "rebuilt_natural_z": 1019.6,
+      "terrain_sculpted_for_pass": false
+    },
+    {
+      "road": "road_30",
+      "x": -237.3,
+      "y": -3183.6,
+      "legacy_target_z": 248.32,
+      "rebuilt_natural_z": 1224.6,
+      "terrain_sculpted_for_pass": false
+    },
+    {
+      "road": "road_07",
+      "x": 107.3,
+      "y": -2296.4,
+      "legacy_target_z": 388.96,
+      "rebuilt_natural_z": 1371.6,
+      "terrain_sculpted_for_pass": false
+    },
+    {
+      "road": "road_40",
+      "x": 1050.0,
+      "y": -708.0,
+      "legacy_target_z": 629.0,
+      "rebuilt_natural_z": 899.7,
+      "terrain_sculpted_for_pass": false
+    },
+    {
+      "road": "road_15",
+      "x": 340.0,
+      "y": 1606.7,
+      "legacy_target_z": 204.51,
+      "rebuilt_natural_z": 1493.5,
+      "terrain_sculpted_for_pass": false
+    }
+  ]
+}

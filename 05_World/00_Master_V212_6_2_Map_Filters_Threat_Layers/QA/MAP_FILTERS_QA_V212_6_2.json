@@ -1,0 +1,20 @@
+{
+  "version": "V212.6.2",
+  "status": "PASS",
+  "filter_count": 17,
+  "threat_band_count": 7,
+  "threat_range": [
+    1,
+    70
+  ],
+  "knowledge_gate_before_filter": true,
+  "unknown_mines_caves_stay_hidden": true,
+  "wildlife_live_radar": false,
+  "enemy_live_radar": false,
+  "filter_toggle_deletes_knowledge": false,
+  "future_spawn_tables_present": false,
+  "notes": [
+    "Filters are presentation state; knowledge remains authoritative.",
+    "Wildlife/enemy layers accept future observation data only."
+  ]
+}

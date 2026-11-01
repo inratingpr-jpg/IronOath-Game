@@ -1,0 +1,138 @@
+{
+  "assetId": "Building.Foundation.Test.3x3",
+  "build": "v155",
+  "purpose": "technical structural-physics and snapping test proxy",
+  "dimensionsCm": {
+    "x": 300,
+    "y": 300,
+    "z": 20
+  },
+  "pivotPolicy": "GROUND_CENTER_BOTTOM_Z0",
+  "grid": {
+    "cellCm": 300,
+    "rotationStepDegrees": 90
+  },
+  "placement": {
+    "requiresGroundSupport": true,
+    "allowSlope": true,
+    "maxSlopeDegrees": 12,
+    "serverAuthoritativePlacement": true,
+    "overlapValidation": true,
+    "groundTracePointsCm": [
+      [
+        -135,
+        -135,
+        0
+      ],
+      [
+        135,
+        -135,
+        0
+      ],
+      [
+        -135,
+        135,
+        0
+      ],
+      [
+        135,
+        135,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "minimumGroundHits": 3,
+    "maxGroundHeightDeltaCm": 35
+  },
+  "snapPoints": [
+    {
+      "id": "Snap.NW",
+      "locationCm": [
+        -150,
+        150,
+        20
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "Snap.N",
+      "locationCm": [
+        0,
+        150,
+        20
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "Snap.NE",
+      "locationCm": [
+        150,
+        150,
+        20
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "Snap.E",
+      "locationCm": [
+        150,
+        0,
+        20
+      ],
+      "yaw": -90
+    },
+    {
+      "id": "Snap.SE",
+      "locationCm": [
+        150,
+        -150,
+        20
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "Snap.S",
+      "locationCm": [
+        0,
+        -150,
+        20
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "Snap.SW",
+      "locationCm": [
+        -150,
+        -150,
+        20
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "Snap.W",
+      "locationCm": [
+        -150,
+        0,
+        20
+      ],
+      "yaw": 90
+    },
+    {
+      "id": "Snap.CenterTop",
+      "locationCm": [
+        0,
+        0,
+        20
+      ],
+      "yaw": 0
+    }
+  ],
+  "notes": [
+    "Use this proxy before the detailed Chinese wooden visual asset.",
+    "Do not use complex-as-simple for production physics."
+  ]
+}

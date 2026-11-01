@@ -1,0 +1,113 @@
+{
+  "version": "V212.6",
+  "status": "RECRUITMENT_CONCEPT_RUNTIME_SCHEMA",
+  "resident_cap": 20,
+  "recruit_requirements": [
+    "free_bed",
+    "food_reserve",
+    "settlement_safety",
+    "reputation",
+    "required_workplace_if_specialist"
+  ],
+  "recruit_flow": [
+    "meet NPC",
+    "build reputation / fulfill need",
+    "offer settlement",
+    "validate bed+food+safety+workplace",
+    "NPC joins resident roster",
+    "assign home/work/job"
+  ],
+  "desertion_hooks": [
+    "chronic_food_shortage",
+    "no_bed",
+    "unsafe_settlement",
+    "hostile_reputation"
+  ],
+  "professions": [
+    {
+      "id": "FARMER",
+      "label_ru": "Земледелец",
+      "function": "food",
+      "workplace": "field_or_farm"
+    },
+    {
+      "id": "HUNTER",
+      "label_ru": "Охотник",
+      "function": "meat_hides",
+      "workplace": "hunting_post"
+    },
+    {
+      "id": "FISHER",
+      "label_ru": "Рыбак",
+      "function": "fish",
+      "workplace": "water_access"
+    },
+    {
+      "id": "WOODCUTTER",
+      "label_ru": "Лесоруб",
+      "function": "wood",
+      "workplace": "woodlot"
+    },
+    {
+      "id": "MINER",
+      "label_ru": "Шахтёр",
+      "function": "ore_support",
+      "workplace": "mine_access"
+    },
+    {
+      "id": "BLACKSMITH",
+      "label_ru": "Кузнец",
+      "function": "metal_tools",
+      "workplace": "forge"
+    },
+    {
+      "id": "CARPENTER",
+      "label_ru": "Плотник",
+      "function": "construction",
+      "workplace": "carpenter_bench"
+    },
+    {
+      "id": "HERBALIST",
+      "label_ru": "Травник",
+      "function": "herbs",
+      "workplace": "herb_dryer"
+    },
+    {
+      "id": "HEALER",
+      "label_ru": "Лекарь",
+      "function": "healing",
+      "workplace": "healer_space"
+    },
+    {
+      "id": "COOK",
+      "label_ru": "Повар",
+      "function": "meals",
+      "workplace": "cookhouse"
+    },
+    {
+      "id": "GUARD",
+      "label_ru": "Стражник",
+      "function": "defense",
+      "workplace": "guard_post"
+    },
+    {
+      "id": "SCOUT",
+      "label_ru": "Разведчик",
+      "function": "recon",
+      "workplace": "watch_post"
+    },
+    {
+      "id": "CARTOGRAPHER",
+      "label_ru": "Картограф",
+      "function": "map_copying",
+      "workplace": "cartography_table"
+    },
+    {
+      "id": "TRADER",
+      "label_ru": "Торговец",
+      "function": "exchange",
+      "workplace": "market_stall"
+    }
+  ],
+  "combat": "Only GUARD/SCOUT or explicitly combat-capable NPCs may enter field contingent; generic workers do not become free soldiers."
+}

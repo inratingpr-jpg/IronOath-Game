@@ -1,0 +1,37 @@
+{
+  "version": "V212.3",
+  "grid_cell_m": 125,
+  "grid": [
+    128,
+    72
+  ],
+  "states": {
+    "UNKNOWN": {
+      "value": 0,
+      "meaning": "Player has no reliable local detail. Base chart may still show macro geography."
+    },
+    "TRAVERSED": {
+      "value": 1,
+      "meaning": "Player physically crossed this 125 m cell; local terrain memory can be shown."
+    },
+    "SURVEYED": {
+      "value": 2,
+      "meaning": "Cell was deliberately mapped from a nearby vantage/landmark; local paths and contour detail may appear."
+    },
+    "CHARTED": {
+      "value": 3,
+      "meaning": "Reliable cartographic detail acquired from a cartographer, map sheet or completed survey."
+    },
+    "SHARED": {
+      "value": 4,
+      "meaning": "Charted knowledge imported from an approved guild/party cartography source."
+    }
+  },
+  "rules": [
+    "Entering a cell promotes UNKNOWN to TRAVERSED.",
+    "Survey actions may promote TRAVERSED to SURVEYED; never downgrade knowledge.",
+    "Cartographer/map-sheet data may promote cells to CHARTED without visiting them.",
+    "Shared guild knowledge is stored separately so provenance can be retained.",
+    "Knowledge controls rendered detail; it does not alter world geography."
+  ]
+}

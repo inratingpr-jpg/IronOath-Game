@@ -1,0 +1,48 @@
+{
+  "package": "IronOath PART 2 Character QA integration-ready",
+  "base_archive": "IronOath_v212_PART_2_CHARACTER_QA.rar",
+  "latest_patch": "v212.1F7",
+  "patches": [
+    {
+      "folder": "01_Character/21_FaceEyesMaterialPolish_V212_1F3",
+      "source_patch": "IronOath_v212_1F3_SAFE_POLISH.zip",
+      "files": [
+        "01_Character/21_FaceEyesMaterialPolish_V212_1F3/README_RU.txt",
+        "01_Character/21_FaceEyesMaterialPolish_V212_1F3/RUN_THIS_IO_FEMALE_B_V212_1F3_SAFE_POLISH.py"
+      ]
+    },
+    {
+      "folder": "01_Character/22_FaceEyesCorrectivePolish_V212_1F4",
+      "source_patch": "IronOath_v212_1F4_CORRECTIVE_POLISH.zip",
+      "files": [
+        "01_Character/22_FaceEyesCorrectivePolish_V212_1F4/README_RU.txt",
+        "01_Character/22_FaceEyesCorrectivePolish_V212_1F4/RUN_THIS_IO_FEMALE_B_V212_1F4_CORRECTIVE_POLISH.py"
+      ]
+    },
+    {
+      "folder": "01_Character/23_FaceCloseupPolish_V212_1F5",
+      "source_patch": "IronOath_v212_1F5_FACE_CLOSEUP_POLISH.zip",
+      "files": [
+        "01_Character/23_FaceCloseupPolish_V212_1F5/README_RU.txt",
+        "01_Character/23_FaceCloseupPolish_V212_1F5/RUN_THIS_IO_FEMALE_B_V212_1F5_FACE_CLOSEUP_POLISH.py"
+      ]
+    },
+    {
+      "folder": "01_Character/24_LocalFaceStructuralCleanup_V212_1F6",
+      "source_patch": "IronOath_v212_1F6_LOCAL_FACE_STRUCTURAL_CLEANUP.zip",
+      "files": [
+        "01_Character/24_LocalFaceStructuralCleanup_V212_1F6/README_RU.txt",
+        "01_Character/24_LocalFaceStructuralCleanup_V212_1F6/RUN_THIS_IO_FEMALE_B_V212_1F6_LOCAL_FACE_STRUCTURAL_CLEANUP.py"
+      ]
+    },
+    {
+      "folder": "01_Character/25_TargetedGeometryCleanup_V212_1F7",
+      "source_patch": "IronOath_v212_1F7_TARGETED_GEOMETRY_CLEANUP.zip",
+      "files": [
+        "01_Character/25_TargetedGeometryCleanup_V212_1F7/README_RU.txt",
+        "01_Character/25_TargetedGeometryCleanup_V212_1F7/RUN_THIS_IO_FEMALE_B_V212_1F7_TARGETED_GEOMETRY_CLEANUP.py"
+      ]
+    }
+  ],
+  "important": "This overlay does not contain the user-local Blender scene with applied F3-F7. Final .blend/.fbx must be saved/exported from Blender after F7 visual approval."
+}

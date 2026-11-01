@@ -1,0 +1,12 @@
+{
+  "build": "v212.1A",
+  "base": "v212.1",
+  "title": "SCALE176_STRICT_ORDER_QA",
+  "activeFemaleB": "01_Character/01_Models/Female_B/GameMesh_v212_1A_SCALE176/IronOath_Female_B_v212_1A_SCALE176.fbx",
+  "height_m": 1.76,
+  "vertices": 38012,
+  "morphTargets": 87,
+  "bones": 61,
+  "strictOrderProgress": "STEP01_DONE; STEP02_04_AUDITED; STEP05_NOT_STARTED",
+  "status": "PREBLENDER_MAIN"
+}

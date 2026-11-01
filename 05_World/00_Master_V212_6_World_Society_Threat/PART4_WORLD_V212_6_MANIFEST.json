@@ -1,0 +1,30 @@
+{
+  "version": "V212.6",
+  "title": "WORLD_SOCIETY_CARTOGRAPHY_THREAT_ZONES",
+  "base": "V212.5_PHYSICAL_MAP_CHARACTER_INTEGRATION",
+  "part3_dependency": "V205 Female B Physical Map",
+  "world_size_m": [
+    16000,
+    9000
+  ],
+  "geo_sectors": [
+    32,
+    18
+  ],
+  "sector_size_m": 500,
+  "knowledge_grid": [
+    128,
+    72
+  ],
+  "cell_size_m": 125,
+  "max_level": 70,
+  "threat_subzones": 14,
+  "community": {
+    "system": "She / 社",
+    "player_cap": 10,
+    "resident_npc_cap": 20,
+    "field_npc_cap": 6,
+    "follower_per_player": 1
+  },
+  "status": "DATA_RUNTIME_QA_PASS; UE5_UASSETS_NPC_AI_WILDLIFE_SPAWN_NOT_YET_IMPLEMENTED"
+}

@@ -1,0 +1,3 @@
+IronOath v147 copyright firewall
+
+Only abstract genre functionality may be referenced. Prohibited for production: copying/ripping third-party animation clips, mocap, keyframes, exact pose sequences, timings, audio, UI, names, textures, meshes, rigs, code, or other protected assets. All final IronOath motion/audio assets must be original, commissioned, public-domain where applicable, or separately licensed with suitable game distribution rights.

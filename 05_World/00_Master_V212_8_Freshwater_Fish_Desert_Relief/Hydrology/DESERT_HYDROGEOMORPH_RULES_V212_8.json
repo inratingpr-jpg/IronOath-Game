@@ -1,0 +1,65 @@
+{
+  "version": "V212.8",
+  "oasis_id": "desert_oasis_01",
+  "rules": [
+    "WADIS_ARE_EPHEMERAL_NOT_PERMANENT_WATER",
+    "NO_BLUE_WATER_RENDER_UNLESS_RAIN_EVENT_ACTIVE",
+    "OASIS_PERMANENT_WATER_FROM_V212_7_PRESERVED",
+    "ROAD_AND_MINE_PROTECTION_MASKS_APPLIED",
+    "NO_RANDOM_TERRAIN_NOISE"
+  ],
+  "wadi_count": 3,
+  "wadis": [
+    {
+      "channel_id": "wadi_oasis_ne",
+      "source_xy": [
+        4880.71,
+        -913.84
+      ],
+      "mouth_xy": [
+        4250.11,
+        -1973.9
+      ],
+      "length_m": 1233.4,
+      "width_m": 34,
+      "max_carve_m": 2.6,
+      "source_z_m": 220.6,
+      "mouth_target_z_m": 110.32,
+      "status": "EPHEMERAL_DRY_WADI"
+    },
+    {
+      "channel_id": "wadi_oasis_n",
+      "source_xy": [
+        4155.95,
+        -894.27
+      ],
+      "mouth_xy": [
+        4121.4,
+        -1943.63
+      ],
+      "length_m": 1049.9,
+      "width_m": 28,
+      "max_carve_m": 2.2,
+      "source_z_m": 176.66,
+      "mouth_target_z_m": 110.32,
+      "status": "EPHEMERAL_DRY_WADI"
+    },
+    {
+      "channel_id": "wadi_oasis_nw",
+      "source_xy": [
+        3487.03,
+        -1142.81
+      ],
+      "mouth_xy": [
+        3974.55,
+        -1973.9
+      ],
+      "length_m": 963.5,
+      "width_m": 24,
+      "max_carve_m": 1.8,
+      "source_z_m": 169.65,
+      "mouth_target_z_m": 110.32,
+      "status": "EPHEMERAL_DRY_WADI"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "checks": [
+    "cannot grab while dead/ragdoll/swimming/ladder/traversal/agility",
+    "cannot grab wall without walkable top",
+    "cannot hang with blocked capsule",
+    "shimmy stops at missing ledge",
+    "climb-up requires clear standing capsule",
+    "drop restores falling",
+    "death/ragdoll overrides ledge",
+    "combat blocked while ledge active",
+    "fall accumulator reset on successful grab"
+  ]
+}

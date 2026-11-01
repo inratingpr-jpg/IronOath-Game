@@ -1,0 +1,17 @@
+{
+  "version": "V205",
+  "units": "meters",
+  "checkpoints": {
+    "hold_mid": 88,
+    "inspect_close": 132,
+    "annotate_mid": 158
+  },
+  "thresholds": {
+    "right_hand_target_error_max": 0.05,
+    "left_hand_target_error_max": 0.06,
+    "map_center_to_spine03_min": 0.2,
+    "map_top_to_head_min": 0.1,
+    "central_paper_to_character_surface_min": 0.055
+  },
+  "interpretation": "Hand-to-paper contact is expected at edge grips; central paper samples are used for body penetration QA."
+}

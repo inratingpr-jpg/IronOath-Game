@@ -1,0 +1,20 @@
+{
+  "project": "IronOath v212",
+  "merge": "PART3 V202 + PART4 V211_5 MINE RESOURCE CANON REBUILD",
+  "source_merge": "IronOath_v212_WORKING_MERGE_PART3_V202_PLUS_PART4_V208.zip",
+  "part3": "V202 FINAL ANIMATION QA base (unchanged by this pass)",
+  "part4_current": "V211_5 MINE RESOURCE CANON PASS on V208 terrain base",
+  "mine_rule": "1 mine = 1 ore; no mixed mines",
+  "mines": [
+    "jungle_copper_mine_01",
+    "jungle_tin_mine_01",
+    "ridge_iron_mine_01",
+    "snow_silver_mine_01",
+    "desert_gold_mine_01"
+  ],
+  "known_missing_merge_layers": [
+    "V209 WATER FINAL archive not available",
+    "V210 ROAD FINAL archive not available"
+  ],
+  "status": "MINE_CANON_STATIC_PASS; BLENDER_REVIEW_READY; UE5_NOT_YET_VALIDATED"
+}

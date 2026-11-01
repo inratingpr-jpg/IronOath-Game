@@ -1,0 +1,83 @@
+{
+  "version": "V214.5",
+  "system": "IronOath.JianDrawSheath",
+  "historicalStyle": "12th-century China grounded survival; compact functional movement; no spinning/flourish",
+  "sockets": {
+    "scabbardParent": "SCK_Hip_L_Weapon",
+    "weaponStoredParent": "SCK_Hip_L_Weapon",
+    "weaponActiveParent": "SCK_Hand_R_Primary",
+    "storedWeaponRelativeTransform": "CALIBRATE_FROM_BLENDER_PAIRING",
+    "scabbardRelativeTransform": "CALIBRATE_FROM_BLENDER_PAIRING"
+  },
+  "runtime": {
+    "component": "UIronOathWeaponEquipComponent",
+    "notify": "UAnimNotify_IronOathWeaponAttach",
+    "weaponTag": "IronOathJianWeapon",
+    "scabbardTag": "IronOathJianScabbard",
+    "weaponTraceWhileStored": false,
+    "weaponTraceAfterDraw": "combat montage controls hit windows; attachment alone does not begin damage trace"
+  },
+  "networkPolicy": {
+    "intent": "server-authoritative gameplay state; attachment notify mirrors visual state per montage instance",
+    "note": "V214.5 source added but dedicated-server compile/replication PIE not run in this environment"
+  },
+  "clipPolicy": [
+    {
+      "state": "equipJian",
+      "clip_target": "A_Female_Jian1H_Draw",
+      "role": "draw",
+      "duration_s": 0.78,
+      "slot": "FullBody_Combat",
+      "root_motion": "NO",
+      "weapon_start": "STORED_LEFT_HIP",
+      "weapon_end": "RIGHT_HAND",
+      "attach_notify_t": 0.27,
+      "combat_ready_t": 0.84,
+      "status": "GENERATOR_READY_BLENDER_NOT_RUN",
+      "notes": "Controlled one-hand draw from left hip; left hand stabilizes scabbard; no flourish."
+    },
+    {
+      "state": "unequipJian",
+      "clip_target": "A_Female_Jian1H_Sheath",
+      "role": "sheath",
+      "duration_s": 0.88,
+      "slot": "FullBody_Combat",
+      "root_motion": "NO",
+      "weapon_start": "RIGHT_HAND",
+      "weapon_end": "STORED_LEFT_HIP",
+      "attach_notify_t": 0.8,
+      "combat_ready_t": "",
+      "status": "GENERATOR_READY_BLENDER_NOT_RUN",
+      "notes": "Tip aligns to mouth before insertion; left hand stabilizes scabbard; no blind reverse-swing."
+    },
+    {
+      "state": "equipJianFast",
+      "clip_target": "A_Female_Jian1H_Draw_Fast",
+      "role": "draw_fast",
+      "duration_s": 0.48,
+      "slot": "FullBody_Combat",
+      "root_motion": "NO",
+      "weapon_start": "STORED_LEFT_HIP",
+      "weapon_end": "RIGHT_HAND",
+      "attach_notify_t": 0.2,
+      "combat_ready_t": 0.79,
+      "status": "GENERATOR_READY_BLENDER_NOT_RUN",
+      "notes": "Emergency combat draw; compact, historically grounded, no spin."
+    },
+    {
+      "state": "unequipJianFast",
+      "clip_target": "A_Female_Jian1H_Sheath_Fast",
+      "role": "sheath_fast",
+      "duration_s": 0.58,
+      "slot": "FullBody_Combat",
+      "root_motion": "NO",
+      "weapon_start": "RIGHT_HAND",
+      "weapon_end": "STORED_LEFT_HIP",
+      "attach_notify_t": 0.78,
+      "combat_ready_t": "",
+      "status": "GENERATOR_READY_BLENDER_NOT_RUN",
+      "notes": "Fast but controlled return to scabbard; no throw/catch animation."
+    }
+  ],
+  "status": "SOURCE_AND_GENERATOR_FOUNDATION_READY; BLENDER_OUTPUT_NOT_GENERATED; UE5_COMPILE_NOT_RUN"
+}

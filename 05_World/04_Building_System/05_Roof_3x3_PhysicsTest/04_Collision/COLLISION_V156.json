@@ -1,0 +1,7 @@
+{
+  "collisionType": "SIMPLE_CONVEX_OR_NDOP",
+  "walkableTop": false,
+  "blocksPlayer": true,
+  "simulatesPhysics": false,
+  "structuralChild": true
+}

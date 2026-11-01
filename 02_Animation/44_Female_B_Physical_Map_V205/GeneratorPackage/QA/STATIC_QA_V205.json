@@ -1,0 +1,23 @@
+{
+  "version": "V205",
+  "checks": {
+    "generator_python_compiles": true,
+    "ue_import_python_compiles": true,
+    "female_fbx_bytes": 12314903,
+    "map_texture_bytes": 788283,
+    "actions": 7,
+    "expected_preview_frames": 227,
+    "map_open_m": [
+      0.576,
+      0.324
+    ],
+    "map_folded_m": [
+      0.192,
+      0.162
+    ],
+    "annotation_left_hand": true,
+    "right_hand_primary_anchor": true,
+    "jian_absent_from_preview": true
+  },
+  "status": "PASS_STATIC; DYNAMIC_BLENDER_QA_REQUIRED"
+}

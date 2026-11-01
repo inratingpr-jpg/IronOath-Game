@@ -1,0 +1,24 @@
+{
+  "build": "V214_5_JIAN_DRAW_SHEATH_FOUNDATION",
+  "base": "V214.4 JIAN SCABBARD SOURCE MASTER",
+  "status": "DRAW_SHEATH_PIPELINE_READY; BLENDER_GENERATION_AND_VISUAL_QA_REQUIRED",
+  "changes": [
+    "Canonical Jian storage moved to SCK_Hip_L_Weapon for right-hand draw",
+    "Scabbard fit recipe 99.8047 cm -> 75.0 cm along Y only",
+    "Four draw/sheath actions specified and generator added",
+    "Runtime weapon attach component and animation notify source added",
+    "Weapon profile V4 added"
+  ],
+  "protected": [
+    "Original Jian FBX unchanged",
+    "Original scabbard FBX unchanged",
+    "World V214.3 unchanged"
+  ],
+  "pending": [
+    "Run Blender generator",
+    "Visual blade/scabbard/hand/hip QA",
+    "Import generated FBX to UE5.8",
+    "Compile plugin",
+    "PIE/network validation"
+  ]
+}

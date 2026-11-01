@@ -1,0 +1,478 @@
+{
+  "version": "v150",
+  "system": "IronOath.Equipment.SocketRegistry",
+  "target": "IronOath_Female_Base_B_FIXED_v02",
+  "skeletonBoneCount": 61,
+  "coordinatePolicy": {
+    "authoritativeTransforms": "CALIBRATE_ON_FINAL_SKELETAL_MESH",
+    "reason": "Do not invent socket offsets before final DCC/Unreal visual calibration.",
+    "itemForwardAxis": "asset-defined; normalize during item import",
+    "scale": "1.0 only; never compensate item size by character socket scale"
+  },
+  "sockets": [
+    {
+      "name": "SCK_Hand_R_Primary",
+      "parentBone": "hand_r",
+      "role": "active",
+      "purpose": "primary held item",
+      "localTransform": {
+        "locationCm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "calibrationRequired": true
+    },
+    {
+      "name": "SCK_Hand_L_Primary",
+      "parentBone": "hand_l",
+      "role": "active",
+      "purpose": "left-hand held item / shield / bow",
+      "localTransform": {
+        "locationCm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "calibrationRequired": true
+    },
+    {
+      "name": "SCK_Back_Weapon_Main",
+      "parentBone": "spine_03",
+      "role": "storage",
+      "purpose": "large weapon centered/right on back",
+      "localTransform": {
+        "locationCm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "calibrationRequired": true
+    },
+    {
+      "name": "SCK_Back_Weapon_Secondary",
+      "parentBone": "spine_03",
+      "role": "storage",
+      "purpose": "secondary long weapon",
+      "localTransform": {
+        "locationCm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "calibrationRequired": true
+    },
+    {
+      "name": "SCK_Back_Bow",
+      "parentBone": "spine_03",
+      "role": "storage",
+      "purpose": "bow storage",
+      "localTransform": {
+        "locationCm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "calibrationRequired": true
+    },
+    {
+      "name": "SCK_Back_Quiver",
+      "parentBone": "spine_03",
+      "role": "storage",
+      "purpose": "arrow quiver",
+      "localTransform": {
+        "locationCm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "calibrationRequired": true
+    },
+    {
+      "name": "SCK_Back_Shield",
+      "parentBone": "spine_03",
+      "role": "storage",
+      "purpose": "shield storage",
+      "localTransform": {
+        "locationCm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "calibrationRequired": true
+    },
+    {
+      "name": "SCK_Hip_R_Weapon",
+      "parentBone": "pelvis",
+      "role": "storage",
+      "purpose": "one-hand weapon right hip",
+      "localTransform": {
+        "locationCm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "calibrationRequired": true
+    },
+    {
+      "name": "SCK_Hip_L_Weapon",
+      "parentBone": "pelvis",
+      "role": "storage",
+      "purpose": "one-hand weapon left hip",
+      "localTransform": {
+        "locationCm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "calibrationRequired": true
+    },
+    {
+      "name": "SCK_Belt_R_Tool",
+      "parentBone": "pelvis",
+      "role": "storage",
+      "purpose": "small tool right belt",
+      "localTransform": {
+        "locationCm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "calibrationRequired": true
+    },
+    {
+      "name": "SCK_Belt_L_Tool",
+      "parentBone": "pelvis",
+      "role": "storage",
+      "purpose": "small tool left belt",
+      "localTransform": {
+        "locationCm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "calibrationRequired": true
+    },
+    {
+      "name": "SCK_Belt_Front_Item",
+      "parentBone": "pelvis",
+      "role": "storage",
+      "purpose": "small consumable/front pouch",
+      "localTransform": {
+        "locationCm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "calibrationRequired": true
+    },
+    {
+      "name": "SCK_Belt_Back_Item",
+      "parentBone": "pelvis",
+      "role": "storage",
+      "purpose": "small utility/back belt",
+      "localTransform": {
+        "locationCm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "calibrationRequired": true
+    },
+    {
+      "name": "SCK_Chest_Item",
+      "parentBone": "spine_03",
+      "role": "storage",
+      "purpose": "chest-carried utility",
+      "localTransform": {
+        "locationCm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "calibrationRequired": true
+    },
+    {
+      "name": "SCK_Carry_Chest",
+      "parentBone": "spine_03",
+      "role": "interaction",
+      "purpose": "two-hand chest carry anchor",
+      "localTransform": {
+        "locationCm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "calibrationRequired": true
+    },
+    {
+      "name": "SCK_Carry_Shoulder_R",
+      "parentBone": "spine_03",
+      "role": "interaction",
+      "purpose": "shoulder carry anchor",
+      "localTransform": {
+        "locationCm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "calibrationRequired": true
+    },
+    {
+      "name": "SCK_Carry_Shoulder_L",
+      "parentBone": "spine_03",
+      "role": "interaction",
+      "purpose": "alternate shoulder carry anchor",
+      "localTransform": {
+        "locationCm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "calibrationRequired": true
+    },
+    {
+      "name": "SCK_Head_Utility",
+      "parentBone": "head",
+      "role": "utility",
+      "purpose": "head-bound utility reservation",
+      "localTransform": {
+        "locationCm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "calibrationRequired": true
+    }
+  ],
+  "itemOwnedIKTargets": [
+    {
+      "name": "IK_Grip_L",
+      "purpose": "secondary left-hand target on two-hand item"
+    },
+    {
+      "name": "IK_Grip_R",
+      "purpose": "optional secondary right-hand target"
+    },
+    {
+      "name": "IK_String_R",
+      "purpose": "bow string draw target"
+    },
+    {
+      "name": "IK_Load_R",
+      "purpose": "crossbow bolt/string loading contact"
+    },
+    {
+      "name": "IK_Carry_L",
+      "purpose": "left contact for large carried object"
+    },
+    {
+      "name": "IK_Carry_R",
+      "purpose": "right contact for large carried object"
+    }
+  ],
+  "rules": [
+    "Skeleton sockets attach item roots only.",
+    "Secondary hand contacts are item-owned IK targets, not extra skeleton bones.",
+    "Storage and active sockets are mutually exclusive for one replicated item instance.",
+    "Socket offsets remain calibration-pending until final visual pass."
+  ]
+}

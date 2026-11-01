@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>IronOath — v210 Diagnostic Character Proportions Preview</title>
+<style>
+:root{color-scheme:dark;--panel:rgba(8,12,16,.86);--text:#f5f6f7;--muted:#a6b1ba;--gold:#f2d37b;--good:#4bd88b;--bad:#ff5d68}
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#7fa8c5;color:var(--text);font-family:system-ui,Segoe UI,Arial,sans-serif}
+#skyCanvas{position:fixed;inset:0;width:100%;height:100%;display:block;z-index:0}
+#gl{position:fixed;inset:0;width:100%;height:100%;display:block;z-index:1}
+.hud{position:fixed;z-index:5;pointer-events:none}.panel{background:var(--panel);border:1px solid rgba(255,255,255,.13);border-radius:10px;padding:10px 12px;backdrop-filter:blur(8px)}
+.tl{left:14px;top:14px}.tr{right:14px;top:14px;text-align:right}.bl{left:14px;bottom:14px}.title{font-weight:900;letter-spacing:.05em;color:var(--gold)}
+.small{font-size:12px;color:var(--muted);margin-top:3px}.coords{font:700 14px ui-monospace,Consolas,monospace;margin-top:7px}.ok{color:var(--good)}.bad{color:var(--bad)}.water{color:#62d9ff}
+#crosshair{position:fixed;z-index:4;left:50%;top:50%;width:18px;height:18px;transform:translate(-50%,-50%);pointer-events:none}
+#crosshair:before,#crosshair:after{content:"";position:absolute;background:rgba(255,255,255,.9)}#crosshair:before{left:8px;top:0;width:2px;height:18px}#crosshair:after{top:8px;left:0;width:18px;height:2px}
+#toast{position:fixed;z-index:20;left:50%;top:18%;transform:translateX(-50%);display:none;background:rgba(93,18,24,.94);border:1px solid #a6424b;border-radius:9px;padding:10px 14px}#toast.show{display:block}
+#edgeWarning{position:fixed;z-index:19;left:50%;top:14px;transform:translateX(-50%);display:none;min-width:330px;max-width:72vw;text-align:center;background:rgba(88,63,5,.94);border:1px solid #d8af43;border-radius:10px;padding:10px 15px;font-weight:800;letter-spacing:.02em;pointer-events:none}#edgeWarning.show{display:block}#edgeWarning.danger{background:rgba(104,20,25,.96);border-color:#ff646d;color:#fff}#edgeWarning.blocked{background:rgba(126,0,8,.98);border-color:#ff303c;color:#fff}
+#mapOverlay{position:fixed;z-index:15;inset:0;background:rgba(2,4,6,.96);display:none;align-items:center;justify-content:center;padding:8px}#mapOverlay.open{display:flex}
+.mapCard{width:min(1600px,99vw);background:#11161b;border:1px solid #2d3740;border-radius:10px;overflow:hidden;box-shadow:0 24px 90px rgba(0,0,0,.7)}.mapHead{display:flex;justify-content:space-between;align-items:center;padding:11px 14px;border-bottom:1px solid #2d3740}
+.mapHead button{background:#202932;color:#fff;border:1px solid #3c4a56;border-radius:7px;padding:7px 10px;cursor:pointer}.mapHead .small{margin:0}
+#mapCanvas{width:100%;height:auto;max-height:calc(100vh - 112px);display:block;background:#000;cursor:grab;touch-action:none;user-select:none}#mapCanvas:active{cursor:grabbing}.mapInfo{padding:9px 14px;color:#bbc4cb;font-size:12px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+#waterFx{position:fixed;z-index:3;inset:0;pointer-events:none;opacity:0;transition:opacity .18s;background:linear-gradient(rgba(28,155,185,.02),rgba(8,82,120,.12));box-shadow:inset 0 0 120px rgba(5,85,120,.18)}#waterFx.wade{opacity:.10}#waterFx.swim{opacity:.22}
+#craftPanel{position:fixed;z-index:25;right:18px;top:90px;width:min(390px,92vw);display:none;background:rgba(9,13,18,.96);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:14px;box-shadow:0 18px 60px rgba(0,0,0,.45)}#craftPanel.open{display:block}#craftPanel h3{margin:0 0 8px;color:var(--gold)}#craftPanel .row{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid rgba(255,255,255,.08)}#craftPanel button{width:100%;margin-top:8px;background:#27313a;color:#fff;border:1px solid #465462;border-radius:8px;padding:9px;cursor:pointer;text-align:left}#craftPanel button:disabled{opacity:.42;cursor:not-allowed}#craftPanel .cost{font-size:12px;color:var(--muted)}#craftPanel .tabs{display:flex;gap:8px;margin-bottom:8px}#craftPanel .tabs button{margin:0;text-align:center}#craftPanel .activeTab{border-color:var(--gold);color:var(--gold)}#gatherHint{position:fixed;z-index:8;left:50%;bottom:70px;transform:translateX(-50%);display:none;background:rgba(0,0,0,.72);border:1px solid rgba(255,255,255,.14);border-radius:8px;padding:8px 11px;font-size:13px;pointer-events:none}#gatherHint.show{display:block}#error{position:fixed;z-index:30;inset:0;display:none;align-items:center;justify-content:center;background:#101419;padding:30px;text-align:center}#error.show{display:flex}
+kbd{color:var(--gold);font-weight:800}
+#waterFx.underwater{opacity:1;background:linear-gradient(rgba(8,70,94,.48),rgba(2,35,59,.78));box-shadow:inset 0 0 180px rgba(0,22,38,.85)}
+#caveFx{position:fixed;z-index:3;inset:0;pointer-events:none;opacity:0;transition:opacity .22s;background:radial-gradient(circle at 50% 45%,rgba(20,18,14,.02),rgba(2,3,4,.38) 72%,rgba(0,0,0,.62));box-shadow:inset 0 0 190px rgba(0,0,0,.72)}#caveFx.on{opacity:1}
+
+#creatorOverlay{position:fixed;z-index:60;inset:0;display:none;background:radial-gradient(circle at 50% 35%,rgba(62,45,28,.42),rgba(6,7,8,.97) 72%);padding:18px;color:#eee9dc;overflow:auto}
+#creatorOverlay.open{display:block}
+.creatorShell{width:min(1560px,98vw);min-height:min(920px,96vh);margin:0 auto;background:linear-gradient(180deg,rgba(22,19,16,.98),rgba(10,10,10,.98));border:1px solid #705c3b;box-shadow:0 24px 90px rgba(0,0,0,.75),inset 0 0 70px rgba(116,83,42,.08);border-radius:6px;overflow:hidden}
+.creatorTop{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;padding:14px 22px;border-bottom:1px solid #5b4930;background:linear-gradient(180deg,#1f1a15,#12100e)}
+.creatorBrand{font:800 16px Georgia,serif;letter-spacing:.12em;color:#e7c98e}.creatorSteps{font:600 13px Georgia,serif;color:#8f877a;word-spacing:12px}.creatorSteps b{color:#e7c98e}
+.creatorGrid{display:grid;grid-template-columns:minmax(300px,1fr) minmax(390px,1.2fr) minmax(300px,1fr);gap:14px;padding:14px;min-height:760px}
+.creatorPanel{border:1px solid #4b3d2b;background:rgba(13,12,11,.93);padding:15px;box-shadow:inset 0 0 30px rgba(0,0,0,.35)}
+.creatorPanel h3{margin:0 0 9px;font:700 15px Georgia,serif;letter-spacing:.07em;color:#e1c58c;border-bottom:1px solid rgba(225,197,140,.18);padding-bottom:6px}.creatorPanel h3:not(:first-child){margin-top:18px}
+.creatorOptionGrid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}.creatorOptionGrid.four{grid-template-columns:repeat(4,1fr)}
+.creatorChoice{min-height:58px;border:1px solid #5c5142;background:#211d18;color:#d7cec0;border-radius:3px;padding:6px;cursor:pointer;font:600 11px Georgia,serif;line-height:1.15;transition:.12s;position:relative}.creatorChoice:hover{border-color:#b89356;background:#29231b}.creatorChoice.active{border-color:#e0b968;box-shadow:0 0 0 1px #e0b968,inset 0 0 15px rgba(224,185,104,.13);color:#ffe8b9}
+.creatorChoice .faceDot{display:block;width:30px;height:30px;margin:0 auto 5px;border-radius:50%;background:radial-gradient(circle at 45% 38%,#d3a989 0 26%,#7a5844 27% 29%,#b98262 30% 55%,#2a211c 56% 100%);border:1px solid rgba(255,255,255,.16)}
+.creatorSwatches{display:grid;grid-template-columns:repeat(8,1fr);gap:7px}.creatorSwatch{height:38px;border:1px solid #5c5142;border-radius:2px;cursor:pointer;box-shadow:inset 0 0 0 1px rgba(255,255,255,.05)}.creatorSwatch.active{outline:2px solid #e0b968;outline-offset:1px}
+.creatorPreview{position:relative;border:1px solid #57462e;background:#171410;overflow:hidden;display:flex;flex-direction:column;min-height:720px}.creatorPreview:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.66));z-index:1;pointer-events:none}.creatorConcept{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.44;filter:saturate(.82) contrast(1.04)}
+.creatorPreviewContent{position:relative;z-index:2;margin-top:auto;padding:22px;background:linear-gradient(transparent,rgba(6,6,6,.88) 30%)}.creatorGenderTabs{display:flex;gap:8px;margin-bottom:12px}.creatorGenderTabs button{flex:1;background:#221d17;border:1px solid #695333;color:#e5d7c0;padding:9px;cursor:pointer;font:700 13px Georgia,serif}.creatorGenderTabs button.active{border-color:#e0b968;color:#ffe8b9;background:#312719}
+.creatorName{font:800 22px Georgia,serif;color:#f1d59c;letter-spacing:.06em}.creatorSummary{margin-top:7px;color:#c8bca8;font:13px/1.45 Georgia,serif}.creatorNote{margin-top:10px;color:#968d80;font-size:11px}.creatorLiveTag{position:absolute;z-index:3;top:14px;left:50%;transform:translateX(-50%);background:rgba(9,9,9,.82);border:1px solid #6e5735;color:#e7c98e;padding:7px 10px;font:700 11px Georgia,serif;letter-spacing:.08em;white-space:nowrap}
+.creatorHairGrid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;max-height:420px;overflow:auto;padding-right:2px}.creatorHair{min-height:112px;padding:5px}.creatorHair .hairIcon{display:block;height:82px;border-radius:8px;margin:0 auto 5px;width:100%;background:linear-gradient(90deg,#21160f,#6a4027 48%,#2b1b12);box-shadow:inset 0 0 8px rgba(255,255,255,.12);background-size:contain!important}.creatorHair .hairText{display:block;font-size:10px;line-height:1.15}
+.creatorRange{width:100%;accent-color:#cfa55c}.creatorRangeRow{display:grid;grid-template-columns:1fr 70px;gap:10px;align-items:center;color:#c8bca8;font:12px Georgia,serif}.creatorValue{text-align:right;color:#f1d59c}
+.creatorFooter{display:flex;justify-content:space-between;gap:10px;padding:13px 18px;border-top:1px solid #5b4930;background:#100e0c}.creatorFooter .leftBtns{display:flex;gap:8px}.creatorBtn{border:1px solid #6d5735;background:#211b14;color:#e8d9c1;padding:10px 16px;cursor:pointer;border-radius:3px;font:700 12px Georgia,serif;letter-spacing:.04em}.creatorBtn:hover{border-color:#c99f5c}.creatorBtn.primary{min-width:190px;background:linear-gradient(#3a2d1b,#21180f);border-color:#c59b57;color:#ffe4aa;font-size:14px}
+#openCreator{pointer-events:auto;margin-top:7px;background:#24201a;color:#f2d37b;border:1px solid #665432;border-radius:6px;padding:5px 8px;cursor:pointer;font-size:11px}
+.creatorMaleOnly.hidden,.creatorFemaleOnly.hidden{display:none!important}
+.creatorPartBlock{margin-top:14px;border-top:1px solid rgba(225,197,140,.16);padding-top:12px}.creatorPartBlock h4{margin:10px 0 6px;color:#d9bd86;font:700 11px Georgia,serif;letter-spacing:.05em}.creatorPartGrid{display:grid;grid-template-columns:repeat(5,1fr);gap:5px}.creatorPartGrid .creatorChoice{min-height:44px;padding:5px 3px;font-size:10px}.creatorPartCustom{color:#8d8375;font:10px/1.35 Georgia,serif;margin-top:8px}.creatorPartGrid.custom:after{content:"CUSTOM";grid-column:1/-1;text-align:right;color:#d5a75f;font:700 9px Georgia,serif;letter-spacing:.08em;padding-top:2px}.creatorFine{margin-top:16px;border-top:1px solid rgba(225,197,140,.16);padding-top:12px}.creatorFineTitle{font:700 12px Georgia,serif;letter-spacing:.06em;color:#d8bc84;margin-bottom:8px}.creatorFineGrid{display:grid;gap:7px}.creatorFineGrid.compact{gap:5px}.creatorFineRow{display:grid;grid-template-columns:112px 1fr 42px;gap:8px;align-items:center;color:#c8bca8;font:11px Georgia,serif}.creatorFineRow input{width:100%;accent-color:#cfa55c}.creatorFineRow output{text-align:right;color:#f1d59c;font-variant-numeric:tabular-nums}.creatorPresetHint{font:10px/1.35 Georgia,serif;color:#8f877a;margin-top:6px}.creatorSubhead{display:flex;align-items:center;justify-content:space-between;gap:10px}.creatorBadge{font:700 9px Georgia,serif;letter-spacing:.08em;border:1px solid #654f31;color:#cba86b;padding:3px 6px;border-radius:10px}.creatorChoice.active .faceDot{box-shadow:0 0 0 2px #d7ae63}.creatorPanel{scrollbar-color:#665137 #16120f;scrollbar-width:thin}.creatorGrid>.creatorPanel{max-height:760px;overflow:auto}.creatorPreviewTools{display:flex;gap:6px;margin-top:10px}.creatorPreviewTools button{flex:1;border:1px solid #5d4b31;background:#17130f;color:#cdbb9e;padding:7px;font:700 10px Georgia,serif;cursor:pointer}.creatorPreviewTools button:hover{border-color:#b48d50;color:#f5ddb0}
+@media(max-width:1050px){.creatorGrid{grid-template-columns:1fr 1.1fr}.creatorGrid>.creatorPanel:last-child{grid-column:1/-1}.creatorPreview{min-height:600px}}@media(max-width:720px){#creatorOverlay{padding:4px}.creatorGrid{grid-template-columns:1fr}.creatorPreview{order:-1;min-height:450px}.creatorSteps{display:none}.creatorOptionGrid,.creatorHairGrid{grid-template-columns:repeat(5,minmax(56px,1fr))}.creatorShell{width:100%}}
+
+
+#buildPanel{position:fixed;z-index:28;left:50%;bottom:26px;transform:translateX(-50%);width:min(920px,96vw);display:none;background:rgba(10,12,13,.97);border:1px solid #6c5737;border-radius:12px;box-shadow:0 22px 70px rgba(0,0,0,.62);padding:13px}
+#buildPanel.open{display:block}.buildHead{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px}.buildTitle{font:800 16px Georgia,serif;color:#f0d293;letter-spacing:.06em}.buildClose{background:#211d18;color:#e7d8bc;border:1px solid #625039;border-radius:7px;padding:7px 10px;cursor:pointer}.buildTabs{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-bottom:10px}.buildTab{background:#201c17;color:#cbbda7;border:1px solid #514431;border-radius:7px;padding:9px;cursor:pointer;font-weight:800}.buildTab.active{color:#ffe5a8;border-color:#c8a25f;background:#31271b}.buildGrid{display:grid;grid-template-columns:repeat(4,minmax(150px,1fr));gap:9px;max-height:48vh;overflow:auto}.buildCard{position:relative;background:#17191a;border:1px solid #3e4548;border-radius:9px;overflow:hidden;cursor:pointer;text-align:left;color:#eee;padding:0}.buildCard:hover{border-color:#a98b57}.buildCard.selected{border-color:#e1b96c;box-shadow:0 0 0 1px #e1b96c}.buildCard.locked{cursor:not-allowed;opacity:.64}.buildCard img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:#232526}.buildCardBody{padding:8px 9px}.buildCardName{font-weight:800;font-size:12px}.buildCardMeta{font-size:10px;color:#9fa8ad;margin-top:4px}.buildLock{position:absolute;right:8px;top:8px;background:rgba(9,9,9,.86);border:1px solid #c29d5b;color:#f0d293;border-radius:14px;padding:4px 7px;font-size:10px;font-weight:800}.buildFooter{display:flex;justify-content:space-between;gap:10px;margin-top:10px;color:#aab1b5;font-size:11px}.buildFooter b{color:#e9c77f}
+#buildHint{position:fixed;z-index:12;left:50%;bottom:72px;transform:translateX(-50%);display:none;min-width:360px;max-width:94vw;text-align:center;background:rgba(8,10,11,.90);border:1px solid #78633f;border-radius:9px;padding:8px 12px;color:#ddd;font-size:12px;pointer-events:none;box-shadow:0 8px 28px rgba(0,0,0,.38)}#buildHint.show{display:block}#buildHint .good{color:#63e49a;text-shadow:0 0 8px rgba(99,228,154,.28)}#buildHint .bad{color:#ff747c;text-shadow:0 0 8px rgba(255,116,124,.28)}
+@media(max-width:760px){.buildGrid{grid-template-columns:repeat(2,1fr)}.buildTabs{grid-template-columns:repeat(2,1fr)}}
+
+</style>
+<style>#creatorLive2D{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:radial-gradient(ellipse,#384039,#141a18 70%)}.creatorPreviewContent{pointer-events:none}.creatorPreviewContent button{pointer-events:auto}.creatorNote{max-height:42px;overflow:auto}</style><style>
+/* ===== v171 Character Creator final layout ===== */
+#creatorOverlay{padding:10px;background:radial-gradient(circle at 52% 32%,rgba(80,66,46,.34),rgba(5,6,7,.985) 73%)}
+.creatorShell{width:min(1660px,99vw);min-height:min(940px,98vh);border-color:#80663f}
+.creatorTop{padding:12px 18px}.creatorBrand{font-size:15px}.creatorSteps{font-size:11px;word-spacing:3px}
+.creatorNavV171{display:grid;grid-template-columns:repeat(5,minmax(118px,1fr)) minmax(240px,1.5fr);gap:7px;align-items:center;padding:9px 14px;background:#0d0c0b;border-bottom:1px solid #4f402c;position:sticky;top:0;z-index:8}
+.creatorTabV171{height:39px;border:1px solid #50432f;background:#171411;color:#aaa092;border-radius:4px;font:800 11px Georgia,serif;letter-spacing:.055em;cursor:pointer}.creatorTabV171 span{display:inline-grid;place-items:center;width:19px;height:19px;border-radius:50%;border:1px solid #5f513d;margin-right:5px;font-size:9px}.creatorTabV171:hover{border-color:#a8834d;color:#e8d6b7}.creatorTabV171.active{border-color:#d4aa62;background:linear-gradient(#3a2e1d,#21180f);color:#ffe2a5;box-shadow:inset 0 0 18px rgba(224,185,104,.09)}
+.creatorTabHintV171{text-align:right;color:#817a70;font:10px/1.35 Georgia,serif;padding-right:6px}
+.creatorGrid{min-height:780px;grid-template-columns:minmax(340px,410px) minmax(480px,1fr) minmax(340px,430px);gap:10px;padding:10px}.creatorGrid.v171-left-only{grid-template-columns:minmax(360px,440px) minmax(560px,1fr)}.creatorGrid.v171-left-only #creatorPreviewV171{grid-column:2}.creatorGrid.v171-right-only{grid-template-columns:minmax(560px,1fr) minmax(360px,460px)}.creatorGrid.v171-right-only #creatorPreviewV171{grid-column:1;grid-row:1}.creatorGrid.v171-right-only #creatorBodyPanelV171{grid-column:2;grid-row:1}.creatorGrid.v171-center-wide{grid-template-columns:minmax(300px,360px) minmax(580px,1fr) minmax(300px,360px)}
+.creatorPanel{max-height:780px!important;border-color:#443927;padding:13px}.creatorPanel [data-creator-tabs][hidden]{display:none!important}
+.creatorPreview{min-height:780px;background:radial-gradient(ellipse at 50% 43%,#46514a 0,#26302c 36%,#111513 72%,#090b0a 100%);border-color:#6d5736;user-select:none}.creatorPreview:after{content:"";position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:72%;height:18%;background:radial-gradient(ellipse,rgba(0,0,0,.55),transparent 68%);pointer-events:none}.creatorLiveTag{top:13px;left:14px;transform:none;background:rgba(8,9,8,.74);font-size:9px}.creatorCameraV171{position:absolute;z-index:5;top:12px;right:12px;display:flex;flex-direction:column;gap:6px;align-items:flex-end;pointer-events:auto}.creatorCameraModeV171{display:flex;gap:4px}.creatorCameraModeV171 button{border:1px solid #5e4b31;background:rgba(15,14,12,.90);color:#bfb29c;padding:6px 8px;border-radius:3px;font:700 9px Georgia,serif;cursor:pointer}.creatorCameraModeV171 button.active{color:#ffe0a1;border-color:#c79c57}.creatorCameraReadoutV171{display:flex;gap:5px}.creatorCameraReadoutV171 span{min-width:42px;text-align:center;background:rgba(7,8,7,.72);border:1px solid #40382c;border-radius:3px;color:#b9ad99;padding:3px 5px;font:9px monospace}
+#creatorLive2D{cursor:grab;background:transparent!important;touch-action:none}#creatorLive2D:active{cursor:grabbing}.creatorPreviewContent{padding:16px 18px 17px}.creatorName{font-size:18px}.creatorSummary{font-size:11px}.creatorNote{font-size:10px;max-height:none}.creatorPreviewTools{display:grid;grid-template-columns:repeat(4,1fr)}
+.creatorFooter{position:sticky;bottom:0;z-index:9;padding:10px 14px}.creatorFooter .leftBtns{flex-wrap:wrap}.creatorBtn.primary{min-width:240px}
+@media(max-width:1150px){.creatorNavV171{grid-template-columns:repeat(5,1fr)}.creatorTabHintV171{display:none}.creatorGrid,.creatorGrid.v171-left-only,.creatorGrid.v171-right-only,.creatorGrid.v171-center-wide{grid-template-columns:1fr 1.2fr}.creatorGrid.v171-right-only #creatorBodyPanelV171{grid-column:1}.creatorGrid.v171-right-only #creatorPreviewV171{grid-column:2}.creatorGrid>.creatorPanel:last-child{grid-column:auto}.creatorPreview{min-height:650px}}
+@media(max-width:760px){.creatorNavV171{grid-template-columns:repeat(5,minmax(58px,1fr));padding:6px}.creatorTabV171{font-size:0}.creatorTabV171 span{font-size:9px;margin:0}.creatorGrid,.creatorGrid.v171-left-only,.creatorGrid.v171-right-only,.creatorGrid.v171-center-wide{display:flex;flex-direction:column}.creatorPreview{order:-1;min-height:500px}.creatorPanel{max-height:none!important}.creatorCameraModeV171 button{font-size:8px;padding:5px}.creatorFooter{position:relative}.creatorBtn.primary{min-width:180px}}
+</style></head>
+<body>
+<canvas id="skyCanvas"></canvas>
+<canvas id="gl"></canvas>
+<canvas id="weatherCanvas" style="position:fixed;inset:0;pointer-events:none;z-index:3"></canvas><div id="waterFx"></div><div id="caveFx"></div>
+<div id="crosshair"></div>
+<div id="toast"></div>
+<div id="edgeWarning"></div>
+<div id="gatherHint"></div>
+<div id="craftPanel"><div class="tabs"><button class="activeTab" id="tabInventory">Инвентарь [I]</button><button id="tabCraft">Крафт [C]</button></div><div id="inventoryView"></div><div id="craftView" style="display:none"></div></div>
+<div id="buildHint"></div>
+<div aria-label="Меню строительства" id="buildPanel">
+<div class="buildHead"><div><div class="buildTitle">СТРОИТЕЛЬСТВО</div><div class="small">Открытые и закрытые элементы видны отдельно от инвентаря</div></div><button class="buildClose" id="buildClose">Закрыть [B]</button></div>
+<div class="buildTabs" id="buildTabs"></div>
+<div class="buildGrid" id="buildGrid"></div>
+<div class="buildFooter"><span><b>ЛКМ</b> поставить · <b>R</b> повернуть · <b>X</b> удалить ближайшую · <b>Esc</b> отменить</span><span id="buildStatus">—</span></div>
+</div>
+<div class="hud panel tl">
+<div class="title">IRON OATH · V214.2 · ROAD SCALE + WORLD INTEREST</div>
+<div style="pointer-events:auto;margin-top:8px"><select aria-label="Проверка водной системы" id="waterStations"><option value="">Перейти к воде…</option><option value="0">Исток снежного озера</option><option value="1">Северный водопад</option><option value="2">Центральный водопад</option><option value="3">Восточный водопад</option><option value="4">Каскад перед озером</option><option value="5">Южный водопад</option><option value="6">Выход из озера джунглей</option></select></div><div style="pointer-events:auto;margin-top:6px"><select aria-label="Быстрый переход к биому" id="biomeStations"><option value="">Перейти к биому…</option><option value="jungle">Джунгли</option><option value="mountains">Центральный горный хребет</option><option value="snow">Снежные горы</option><option value="desert">Пустыня</option><option value="cave">Пещера-шахта v100</option></select></div><div class="small" id="biomeStatus"></div><div id="skyInfo" style="display:none"></div><div style="pointer-events:auto;margin-top:6px"><label>Погода <select id="weatherMode"><option value="auto">По биому · цикл</option><option value="clear">Ясно</option><option value="rain">Дождь</option><option value="snow">Снег</option><option value="sand">Песчаный ветер</option></select></label></div><div class="coords" id="coords">X 0 · Y 0 · Z 0</div>
+<div class="small ok" id="surface">COLLIDER: OK</div>
+<div class="small" id="cameraMode">КАМЕРА: 1-Е ЛИЦО · V · G плечо · MMB центр</div><div class="small" id="combatStatus">БОЙ: ВЫКЛ · F</div><div class="small" id="characterStatus">ПЕРСОНАЖ: —</div><button id="openCreator">ПЕРСОНАЖ [P]</button>
+</div>
+<div class="hud panel tr">
+<div id="heading">КУРС: 0°</div>
+<div class="small" id="distance">ПРОЙДЕНО: 0 м</div>
+<div class="small" id="lost">КРАЙ МИРА: —</div>
+</div>
+<div class="hud panel bl">
+<div class="small"><kbd>WASD</kbd> движение · <kbd>F</kbd> бой · <kbd>1–6</kbd> профиль оружия · <kbd>ЛКМ</kbd> атака · <kbd>ПКМ</kbd> щит/guard/прицел · <kbd>Q</kbd> тяжёлая · <kbd>R</kbd> parry · <kbd>X</kbd> dodge · <kbd>L</kbd> lock-on · <kbd>B</kbd> строительство · <kbd>Shift</kbd> спринт · <kbd>Ctrl</kbd> присесть/нырнуть · <kbd>Space</kbd> прыжок · <kbd>V</kbd> камера · <b>Мышь: 360° обзор</b> · <b>Колесо: зум</b> · <b>СКМ: за спину</b> · <kbd>P</kbd> персонаж · <kbd>M</kbd> карта</div>
+</div>
+<div id="mapOverlay">
+<div class="mapCard">
+<div class="mapHead">
+<div><b>КАРТА M · 16×9 км</b><div class="small">камера карты v166 · колесо — масштаб к курсору · ЛКМ/ПКМ — панорама · F — игрок · Home — весь мир</div></div>
+<div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end"><button id="mapFocusPlayer">Игрок [F]</button><button id="mapWholeWorld">Весь мир [Home]</button><button id="toggleMapMode">MASTER / TECH [T]</button><button id="closeMap">Закрыть</button></div>
+</div>
+<canvas height="900" id="mapCanvas" width="1600"></canvas>
+<div class="mapInfo"><span>КАРТА: 16×9 км · Север сверху · X −8000…+8000 · Y −4500…+4500</span><span>Колесо: zoom · ЛКМ/ПКМ: двигать · F: игрок · Home: общий вид · T: MASTER/TECH · M/Esc: закрыть</span></div>
+</div>
+</div>
+<div aria-label="Создание персонажа" class="open" data-creator-tab="face" id="creatorOverlay">
+<div class="creatorShell">
+<div class="creatorTop"><div class="creatorBrand">IRON OATH · РЕДАКТОР ПЕРСОНАЖА · v210</div><div class="creatorSteps"><b>ВНЕШНОСТЬ</b> · 74 BASE MORPHS · 28 BONE CONTROLS · 20 HAIR SLOTS</div></div><div aria-label="Разделы редактора" class="creatorNavV171" id="creatorNavV171">
+<button class="creatorTabV171 active" data-creator-tab="face"><span>1</span> ЛИЦО</button>
+<button class="creatorTabV171" data-creator-tab="body"><span>2</span> ТЕЛО</button>
+<button class="creatorTabV171" data-creator-tab="hair"><span>3</span> ВОЛОСЫ</button>
+<button class="creatorTabV171" data-creator-tab="colors"><span>4</span> ЦВЕТА</button>
+<button class="creatorTabV171" data-creator-tab="presets"><span>5</span> ПРЕСЕТЫ</button>
+<div class="creatorTabHintV171">ЛКМ по модели — вращение · колесо — zoom · двойной клик — центр</div>
+</div>
+<div class="creatorGrid" id="creatorGridV171">
+<section class="creatorPanel" id="creatorFacePanelV171">
+<h3 data-creator-tabs="face presets">ПРЕСЕТЫ ЛИЦА</h3>
+<div class="creatorOptionGrid" data-creator-tabs="face presets" id="facePresetOptions">
+<button class="creatorChoice" data-char="facePreset" data-value="0"><span class="faceDot"></span>01</button><button class="creatorChoice" data-char="facePreset" data-value="1"><span class="faceDot"></span>02</button><button class="creatorChoice" data-char="facePreset" data-value="2"><span class="faceDot"></span>03</button><button class="creatorChoice" data-char="facePreset" data-value="3"><span class="faceDot"></span>04</button><button class="creatorChoice" data-char="facePreset" data-value="4"><span class="faceDot"></span>05</button>
+</div>
+<h3 data-creator-tabs="colors">ОТТЕНОК КОЖИ</h3><div class="creatorSwatches" data-creator-tabs="colors" id="skinOptions"></div>
+<h3 data-creator-tabs="colors">ЦВЕТ ГЛАЗ</h3><div class="creatorSwatches" data-creator-tabs="colors" id="eyeOptions"></div>
+<h3 data-creator-tabs="face">ВОЗРАСТ</h3><div class="creatorOptionGrid" data-creator-tabs="face" id="ageOptions"><button class="creatorChoice" data-char="age" data-value="0">20+</button><button class="creatorChoice" data-char="age" data-value="1">30+</button><button class="creatorChoice" data-char="age" data-value="2">40+</button><button class="creatorChoice" data-char="age" data-value="3">50+</button><button class="creatorChoice" data-char="age" data-value="4">60+</button></div>
+<h3 data-creator-tabs="face colors">ДЕТАЛИ ЛИЦА</h3><div class="creatorOptionGrid" data-creator-tabs="face colors" id="detailOptions"><button class="creatorChoice" data-char="detail" data-value="0">Нет</button><button class="creatorChoice" data-char="detail" data-value="1">Веснушки</button><button class="creatorChoice" data-char="detail" data-value="2">Родинка</button><button class="creatorChoice" data-char="detail" data-value="3">Шрам</button><button class="creatorChoice" data-char="detail" data-value="4">Обветрено</button></div>
+<div class="creatorFine" data-creator-tabs="colors"><div class="creatorSubhead"><div class="creatorFineTitle">МАТЕРИАЛ КОЖИ</div><span class="creatorBadge">8 PBR ПАРАМЕТРОВ</span></div><div class="creatorFineGrid compact">
+<label class="creatorFineRow">Шероховатость<input id="skinRoughnessRange" max="100" min="0" type="range" value="55"/><output id="skinRoughnessValue">55</output></label>
+<label class="creatorFineRow">Микродеталь<input id="skinDetailAmountRange" max="100" min="0" type="range" value="45"/><output id="skinDetailAmountValue">45</output></label>
+<label class="creatorFineRow">Покраснение<input id="skinRednessRange" max="100" min="0" type="range" value="50"/><output id="skinRednessValue">50</output></label>
+<label class="creatorFineRow">Веснушки<input id="frecklesAmountRange" max="100" min="0" type="range" value="0"/><output id="frecklesAmountValue">0</output></label>
+<label class="creatorFineRow">Родинки<input id="moleAmountRange" max="100" min="0" type="range" value="0"/><output id="moleAmountValue">0</output></label>
+<label class="creatorFineRow">Шрамы<input id="scarAmountRange" max="100" min="0" type="range" value="0"/><output id="scarAmountValue">0</output></label>
+<label class="creatorFineRow">Обветренность<input id="weatheringRange" max="100" min="0" type="range" value="15"/><output id="weatheringValue">15</output></label>
+<label class="creatorFineRow">Subsurface<input id="skinSubsurfaceRange" max="100" min="0" type="range" value="55"/><output id="skinSubsurfaceValue">55</output></label>
+</div><div class="creatorPresetHint">Быстрые кнопки «Детали лица» выше выставляют стартовые значения; ползунки позволяют настроить материал независимо.</div></div><div class="creatorFine" data-creator-tabs="colors"><div class="creatorSubhead"><div class="creatorFineTitle">PBR ЛИЦО / ГЛАЗА</div><span class="creatorBadge">v172</span></div><div class="creatorFineGrid compact">
+<div class="creatorPresetHint">Цвет губ</div><div class="creatorSwatches" id="lipColorOptions"></div>
+<label class="creatorFineRow">Губы roughness<input id="lipRoughnessRange" max="100" min="0" type="range" value="42"/><output id="lipRoughnessValue">42</output></label>
+<label class="creatorFineRow">Влажность губ<input id="lipWetnessRange" max="100" min="0" type="range" value="18"/><output id="lipWetnessValue">18</output></label>
+<label class="creatorFineRow">Влажность глаз<input id="eyeWetnessRange" max="100" min="0" type="range" value="62"/><output id="eyeWetnessValue">62</output></label>
+<label class="creatorFineRow">Cornea roughness<input id="eyeCorneaRoughnessRange" max="100" min="0" type="range" value="12"/><output id="eyeCorneaRoughnessValue">12</output></label>
+<div class="creatorPresetHint">Цвет бровей</div><div class="creatorSwatches" id="browColorOptions"></div>
+<label class="creatorFineRow">Плотность бровей<input id="browOpacityRange" max="100" min="0" type="range" value="90"/><output id="browOpacityValue">90</output></label>
+<div class="creatorPresetHint">Цвет ресниц</div><div class="creatorSwatches" id="lashColorOptions"></div>
+<label class="creatorFineRow">Плотность ресниц<input id="lashOpacityRange" max="100" min="0" type="range" value="94"/><output id="lashOpacityValue">94</output></label>
+<label class="creatorFineRow">Матовый блеск бровей<input id="browRoughnessRange" max="100" min="0" type="range" value="42"/><output id="browRoughnessValue">42</output></label>
+<label class="creatorFineRow">Матовый блеск ресниц<input id="lashRoughnessRange" max="100" min="0" type="range" value="30"/><output id="lashRoughnessValue">30</output></label>
+</div></div>
+<div class="creatorFine" data-creator-tabs="colors hair"><div class="creatorSubhead"><div class="creatorFineTitle">PBR ВОЛОСЫ</div><span class="creatorBadge">20 GROOM SLOTS</span></div><div class="creatorFineGrid compact">
+<label class="creatorFineRow">Hair roughness<input id="hairRoughnessRange" max="100" min="0" type="range" value="48"/><output id="hairRoughnessValue">48</output></label>
+<label class="creatorFineRow">Hair specular<input id="hairSpecularRange" max="100" min="0" type="range" value="42"/><output id="hairSpecularValue">42</output></label>
+</div></div>
+<div class="creatorFine" data-creator-tabs="colors"><div class="creatorSubhead"><div class="creatorFineTitle">ТЕСТ ИГРОВЫХ СЛОЁВ</div><span class="creatorBadge">НЕ СОХРАНЯЕТСЯ</span></div><div class="creatorFineGrid compact">
+<label class="creatorFineRow">Вода / дождь<input id="runtimeWetnessRange" max="100" min="0" type="range" value="0"/><output id="runtimeWetnessValue">0</output></label>
+<label class="creatorFineRow">Пот<input id="runtimeSweatRange" max="100" min="0" type="range" value="0"/><output id="runtimeSweatValue">0</output></label>
+<label class="creatorFineRow">Пыль<input id="runtimeDirtDustRange" max="100" min="0" type="range" value="0"/><output id="runtimeDirtDustValue">0</output></label>
+<label class="creatorFineRow">Грязь<input id="runtimeDirtMudRange" max="100" min="0" type="range" value="0"/><output id="runtimeDirtMudValue">0</output></label>
+<label class="creatorFineRow">Кровь<input id="runtimeBloodRange" max="100" min="0" type="range" value="0"/><output id="runtimeBloodValue">0</output></label>
+</div><button class="creatorBtn" id="runtimeMaterialResetV172" style="width:100%;margin-top:8px">ОЧИСТИТЬ ИГРОВЫЕ СЛОИ</button></div><h3 data-creator-tabs="face">ФОРМЫ ЧАСТЕЙ ЛИЦА</h3>
+<div class="creatorPartBlock" data-creator-tabs="face">
+<h4>ГЛАЗА</h4><div class="creatorPartGrid" id="eyeShapeOptions"></div>
+<h4>НОС</h4><div class="creatorPartGrid" id="noseShapeOptions"></div>
+<h4>ГУБЫ</h4><div class="creatorPartGrid" id="lipsShapeOptions"></div>
+<h4>ПОДБОРОДОК</h4><div class="creatorPartGrid" id="chinShapeOptions"></div>
+<h4>УШИ</h4><div class="creatorPartGrid" id="earShapeOptions"></div>
+<h4>БРОВИ</h4><div class="creatorPartGrid" id="browShapeOptions"></div>
+<div class="creatorPartCustom">После ручного изменения связанного морфа модуль автоматически переходит в режим CUSTOM. Это поведение сохраняется в JSON для Unreal.</div>
+</div>
+<div class="creatorFine" data-creator-tabs="face"><div class="creatorSubhead"><div class="creatorFineTitle">ТОЧНАЯ НАСТРОЙКА ЛИЦА</div><span class="creatorBadge">36 МОРФОВ ЛИЦА</span></div><div class="creatorFineGrid">
+<label class="creatorFineRow">Ширина лица<input id="faceWidthRange" max="100" min="0" type="range" value="50"/><output id="faceWidthValue">50</output></label>
+<label class="creatorFineRow">Высота лица<input id="faceHeightRange" max="100" min="0" type="range" value="50"/><output id="faceHeightValue">50</output></label>
+<label class="creatorFineRow">Челюсть<input id="jawWidthRange" max="100" min="0" type="range" value="50"/><output id="jawWidthValue">50</output></label>
+<label class="creatorFineRow">Размер глаз<input id="eyeSizeRange" max="100" min="0" type="range" value="50"/><output id="eyeSizeValue">50</output></label>
+<label class="creatorFineRow">Посадка глаз<input id="eyeSpacingRange" max="100" min="0" type="range" value="50"/><output id="eyeSpacingValue">50</output></label>
+<label class="creatorFineRow">Высота глаз<input id="eyeHeightRange" max="100" min="0" type="range" value="50"/><output id="eyeHeightValue">50</output></label>
+<label class="creatorFineRow">Нос<input id="noseSizeRange" max="100" min="0" type="range" value="50"/><output id="noseSizeValue">50</output></label>
+<label class="creatorFineRow">Ширина носа<input id="noseWidthRange" max="100" min="0" type="range" value="50"/><output id="noseWidthValue">50</output></label>
+<label class="creatorFineRow">Длина носа<input id="noseLengthRange" max="100" min="0" type="range" value="50"/><output id="noseLengthValue">50</output></label>
+<label class="creatorFineRow">Переносица<input id="noseBridgeRange" max="100" min="0" type="range" value="50"/><output id="noseBridgeValue">50</output></label>
+<label class="creatorFineRow">Скулы<input id="cheekWidthRange" max="100" min="0" type="range" value="50"/><output id="cheekWidthValue">50</output></label>
+<label class="creatorFineRow">Ширина подбородка<input id="chinWidthRange" max="100" min="0" type="range" value="50"/><output id="chinWidthValue">50</output></label>
+<label class="creatorFineRow">Высота подбородка<input id="chinHeightRange" max="100" min="0" type="range" value="50"/><output id="chinHeightValue">50</output></label>
+<label class="creatorFineRow">Глубина подбородка<input id="chinDepthRange" max="100" min="0" type="range" value="50"/><output id="chinDepthValue">50</output></label>
+<label class="creatorFineRow">Ширина рта<input id="mouthWidthRange" max="100" min="0" type="range" value="50"/><output id="mouthWidthValue">50</output></label>
+<label class="creatorFineRow">Высота рта<input id="mouthHeightRange" max="100" min="0" type="range" value="50"/><output id="mouthHeightValue">50</output></label>
+<label class="creatorFineRow">Полнота губ<input id="lipFullnessRange" max="100" min="0" type="range" value="50"/><output id="lipFullnessValue">50</output></label>
+<label class="creatorFineRow">Высота бровей<input id="browHeightRange" max="100" min="0" type="range" value="50"/><output id="browHeightValue">50</output></label>
+<label class="creatorFineRow">Ширина бровей<input id="browWidthRange" max="100" min="0" type="range" value="50"/><output id="browWidthValue">50</output></label>
+<label class="creatorFineRow">Размер ушей<input id="earSizeRange" max="100" min="0" type="range" value="50"/><output id="earSizeValue">50</output></label>
+<label class="creatorFineRow">Длина ушей<input id="earLengthRange" max="100" min="0" type="range" value="50"/><output id="earLengthValue">50</output></label>
+<label class="creatorFineRow">Ширина висков<input id="templeWidthRange" max="100" min="0" type="range" value="50"/><output id="templeWidthValue">50</output></label>
+<label class="creatorFineRow">Высота скул<input id="cheekHeightRange" max="100" min="0" type="range" value="50"/><output id="cheekHeightValue">50</output></label>
+<label class="creatorFineRow">Высота челюсти<input id="jawHeightRange" max="100" min="0" type="range" value="50"/><output id="jawHeightValue">50</output></label>
+<label class="creatorFineRow">Угол челюсти<input id="jawAngleRange" max="100" min="0" type="range" value="50"/><output id="jawAngleValue">50</output></label>
+<label class="creatorFineRow">Наклон глаз<input id="eyeTiltRange" max="100" min="0" type="range" value="50"/><output id="eyeTiltValue">50</output></label>
+<label class="creatorFineRow">Глубина глаз<input id="eyeDepthRange" max="100" min="0" type="range" value="50"/><output id="eyeDepthValue">50</output></label>
+<label class="creatorFineRow">Верхнее веко<input id="upperLidRange" max="100" min="0" type="range" value="50"/><output id="upperLidValue">50</output></label>
+<label class="creatorFineRow">Нижнее веко<input id="lowerLidRange" max="100" min="0" type="range" value="50"/><output id="lowerLidValue">50</output></label>
+<label class="creatorFineRow">Проекция носа<input id="noseProjectionRange" max="100" min="0" type="range" value="50"/><output id="noseProjectionValue">50</output></label>
+<label class="creatorFineRow">Кончик носа<input id="noseTipRange" max="100" min="0" type="range" value="50"/><output id="noseTipValue">50</output></label>
+<label class="creatorFineRow">Верхняя губа<input id="upperLipFullnessRange" max="100" min="0" type="range" value="50"/><output id="upperLipFullnessValue">50</output></label>
+<label class="creatorFineRow">Нижняя губа<input id="lowerLipFullnessRange" max="100" min="0" type="range" value="50"/><output id="lowerLipFullnessValue">50</output></label>
+<label class="creatorFineRow">Угол бровей<input id="browAngleRange" max="100" min="0" type="range" value="50"/><output id="browAngleValue">50</output></label>
+<label class="creatorFineRow">Положение ушей<input id="earAngleRange" max="100" min="0" type="range" value="50"/><output id="earAngleValue">50</output></label>
+<label class="creatorFineRow">Асимметрия лица<input id="faceAsymmetryRange" max="100" min="0" type="range" value="50"/><output id="faceAsymmetryValue">50</output></label>
+</div><div class="creatorPresetHint">Выбор пресета лица задаёт стартовые значения. После этого каждый параметр можно изменить вручную.</div></div>
+</section>
+<main class="creatorPreview" id="creatorPreviewV171">
+<canvas aria-label="Превью персонажа: вращайте мышью, колесо меняет масштаб" height="800" id="creatorLive2D" tabindex="0" width="600"></canvas><div class="creatorCameraV171" id="creatorCameraV171">
+<div class="creatorCameraModeV171">
+<button class="active" id="creatorViewBodyV171">ВСЁ ТЕЛО</button>
+<button id="creatorViewFaceV171">ЛИЦО</button>
+<button id="creatorViewResetV171">ЦЕНТР</button>
+</div>
+<div class="creatorCameraReadoutV171"><span id="creatorYawV171">0°</span><span id="creatorPitchV171">0°</span><span id="creatorZoomV171">×1.00</span></div>
+</div>
+<div class="creatorLiveTag">LIVE PREVIEW · v210 · DIAGNOSTIC PROXY</div>
+<div class="creatorPreviewContent">
+<div class="creatorGenderTabs"><button id="genderFemale">ЖЕНЩИНА</button><button id="genderMale">МУЖЧИНА</button></div>
+<div class="creatorName" id="creatorName">ЖЕНСКИЙ ПЕРСОНАЖ</div><div class="creatorSummary" id="creatorSummary"></div>
+<div class="creatorNote">v210: WebPreview — только диагностический proxy. Он НЕ является Female B для Unreal. Единственный активный UE5 source находится в 01_Character/01_Models/Female_B/GameMesh_v210_UE5_SOURCE. Production morph pipeline v183–v194 включён в проект.</div><button id="previewWalk2D" type="button">АНИМАЦИЯ: ХОДЬБА / ПОКОЙ</button><div class="creatorPreviewTools"><button id="creatorPresetSoft">МЯГКИЙ ПРОФИЛЬ</button><button id="creatorPresetStrong">ВЫРАЗИТЕЛЬНЫЙ</button><button id="creatorSaveLocalV171">СОХРАНИТЬ</button><button id="creatorLoadLocalV171">ЗАГРУЗИТЬ</button></div>
+</div>
+</main>
+<section class="creatorPanel" id="creatorBodyPanelV171">
+<h3 data-creator-tabs="hair">ВОЛОСЫ</h3><div class="creatorHairGrid" data-creator-tabs="hair" id="hairOptions"></div>
+<h3 data-creator-tabs="hair colors">ЦВЕТ ВОЛОС</h3><div class="creatorSwatches" data-creator-tabs="hair colors" id="hairColorOptions"></div>
+<div class="creatorMaleOnly" data-creator-tabs="hair" id="beardBlock"><h3>БОРОДА</h3><div class="creatorOptionGrid" id="beardOptions"><button class="creatorChoice" data-char="beardStyle" data-value="0">Нет</button><button class="creatorChoice" data-char="beardStyle" data-value="1">Щетина</button><button class="creatorChoice" data-char="beardStyle" data-value="2">Короткая</button><button class="creatorChoice" data-char="beardStyle" data-value="3">Густая</button><button class="creatorChoice" data-char="beardStyle" data-value="4">Длинная</button></div></div>
+<h3 data-creator-tabs="body presets">ТЕЛОСЛОЖЕНИЕ</h3><div class="creatorOptionGrid four" data-creator-tabs="body presets" id="bodyOptions"><button class="creatorChoice" data-char="bodyType" data-value="0">Стройное</button><button class="creatorChoice" data-char="bodyType" data-value="1">Атлетичное</button><button class="creatorChoice" data-char="bodyType" data-value="2">Сильное</button><button class="creatorChoice" data-char="bodyType" data-value="3">Крепкое</button></div>
+<h3 data-creator-tabs="body">РОСТ</h3><div class="creatorRangeRow" data-creator-tabs="body"><input class="creatorRange" id="heightRange" max="100" min="0" type="range" value="50"/><span class="creatorValue" id="heightValue">100%</span></div>
+<div class="creatorFine" data-creator-tabs="body"><div class="creatorSubhead"><div class="creatorFineTitle">ПРОПОРЦИИ СКЕЛЕТА</div><span class="creatorBadge">28 КОСТНЫХ ПАРАМЕТРОВ</span></div><div class="creatorFineGrid">
+<label class="creatorFineRow">Позвоночник<input id="spineLengthRange" max="100" min="0" type="range" value="50"/><output id="spineLengthValue">100%</output></label>
+<label class="creatorFineRow">Длина шеи<input id="neckLengthRange" max="100" min="0" type="range" value="50"/><output id="neckLengthValue">100%</output></label>
+<label class="creatorFineRow">Ключицы<input id="clavicleWidthRange" max="100" min="0" type="range" value="50"/><output id="clavicleWidthValue">100%</output></label>
+<label class="creatorFineRow">Ширина таза<input id="pelvisWidthRange" max="100" min="0" type="range" value="50"/><output id="pelvisWidthValue">100%</output></label>
+<label class="creatorFineRow">Длина плеча<input id="upperArmLengthRange" max="100" min="0" type="range" value="50"/><output id="upperArmLengthValue">100%</output></label>
+<label class="creatorFineRow">Предплечье<input id="lowerArmLengthRange" max="100" min="0" type="range" value="50"/><output id="lowerArmLengthValue">100%</output></label>
+<label class="creatorFineRow">Размер кисти<input id="handScaleRange" max="100" min="0" type="range" value="50"/><output id="handScaleValue">100%</output></label>
+<label class="creatorFineRow">Длина бедра<input id="thighLengthRange" max="100" min="0" type="range" value="50"/><output id="thighLengthValue">100%</output></label>
+<label class="creatorFineRow">Длина голени<input id="calfLengthRange" max="100" min="0" type="range" value="50"/><output id="calfLengthValue">100%</output></label>
+<label class="creatorFineRow">Размер стопы<input id="footScaleRange" max="100" min="0" type="range" value="50"/><output id="footScaleValue">100%</output></label>
+<label class="creatorFineRow">Размер головы<input id="headScaleRange" max="100" min="0" type="range" value="50"/><output id="headScaleValue">100%</output></label>
+<label class="creatorFineRow">Грудной отдел<input id="thoracicLengthRange" max="100" min="0" type="range" value="50"/><output id="thoracicLengthValue">100%</output></label>
+<label class="creatorFineRow">Поясничный отдел<input id="lumbarLengthRange" max="100" min="0" type="range" value="50"/><output id="lumbarLengthValue">100%</output></label>
+<label class="creatorFineRow">Глубина таза<input id="pelvisDepthRange" max="100" min="0" type="range" value="50"/><output id="pelvisDepthValue">100%</output></label>
+<label class="creatorFineRow">Наклон таза<input id="pelvisTiltRange" max="100" min="0" type="range" value="50"/><output id="pelvisTiltValue">0°</output></label>
+<label class="creatorFineRow">Длина ключиц<input id="clavicleLengthRange" max="100" min="0" type="range" value="50"/><output id="clavicleLengthValue">100%</output></label>
+<label class="creatorFineRow">Длина кисти<input id="handLengthRange" max="100" min="0" type="range" value="48"/><output id="handLengthValue">100%</output></label>
+<label class="creatorFineRow">Ширина кисти<input id="handWidthRange" max="100" min="0" type="range" value="42"/><output id="handWidthValue">98%</output></label>
+<label class="creatorFineRow">Большой палец<input id="thumbLengthRange" max="100" min="0" type="range" value="47"/><output id="thumbLengthValue">99%</output></label>
+<label class="creatorFineRow">Указательный<input id="indexLengthRange" max="100" min="0" type="range" value="49"/><output id="indexLengthValue">100%</output></label>
+<label class="creatorFineRow">Средний палец<input id="middleLengthRange" max="100" min="0" type="range" value="54"/><output id="middleLengthValue">101%</output></label>
+<label class="creatorFineRow">Безымянный<input id="ringLengthRange" max="100" min="0" type="range" value="50"/><output id="ringLengthValue">100%</output></label>
+<label class="creatorFineRow">Мизинец<input id="pinkyLengthRange" max="100" min="0" type="range" value="44"/><output id="pinkyLengthValue">98%</output></label>
+<label class="creatorFineRow">Ширина стопы<input id="footWidthRange" max="100" min="0" type="range" value="50"/><output id="footWidthValue">100%</output></label>
+<label class="creatorFineRow">Ширина головы<input id="headWidthRange" max="100" min="0" type="range" value="50"/><output id="headWidthValue">100%</output></label>
+<label class="creatorFineRow">Длина стопы<input id="footLengthRange" max="100" min="0" type="range" value="50"/><output id="footLengthValue">100%</output></label>
+<label class="creatorFineRow">Глубина головы<input id="headDepthRange" max="100" min="0" type="range" value="50"/><output id="headDepthValue">100%</output></label>
+<label class="creatorFineRow">Высота головы<input id="headHeightRange" max="100" min="0" type="range" value="50"/><output id="headHeightValue">100%</output></label>
+</div><div class="creatorPresetHint">Это именно пропорции костей, а не мышечность. Кисть использует 30 костей пальцев: thumb/index/middle/ring/pinky × 3 фаланги × 2 руки. Пальцы имеют разные базовые длины и ограничения сгиба; Hand IK и grip profiles подготовлены под бой, оружие и предметы.</div><button class="creatorBtn" id="creatorSkeletonReset" style="width:100%;margin-top:8px">СБРОСИТЬ КОСТИ 100%</button></div>
+<div class="creatorFine" data-creator-tabs="body"><div class="creatorSubhead"><div class="creatorFineTitle">ТОЧНАЯ НАСТРОЙКА ТЕЛА</div><span class="creatorBadge">8 МОРФОВ ТЕЛА</span></div><div class="creatorFineGrid">
+<label class="creatorFineRow">Плечи<input id="shouldersRange" max="100" min="0" type="range" value="50"/><output id="shouldersValue">50</output></label>
+<label class="creatorFineRow">Талия / торс<input id="waistRange" max="100" min="0" type="range" value="50"/><output id="waistValue">50</output></label>
+<label class="creatorFineRow">Таз<input id="hipsRange" max="100" min="0" type="range" value="50"/><output id="hipsValue">50</output></label>
+<label class="creatorFineRow">Мышечность<input id="muscleRange" max="100" min="0" type="range" value="50"/><output id="muscleValue">50</output></label>
+<label class="creatorFineRow">Грудная клетка<input id="chestRange" max="100" min="0" type="range" value="50"/><output id="chestValue">50</output></label>
+<label class="creatorFineRow">Толщина рук<input id="armSizeRange" max="100" min="0" type="range" value="50"/><output id="armSizeValue">50</output></label>
+<label class="creatorFineRow">Толщина ног<input id="legSizeRange" max="100" min="0" type="range" value="50"/><output id="legSizeValue">50</output></label>
+<label class="creatorFineRow">Шея<input id="neckWidthRange" max="100" min="0" type="range" value="50"/><output id="neckWidthValue">50</output></label>
+</div><div class="creatorPresetHint">Телосложение задаёт базовый профиль, а ползунки позволяют корректировать его отдельно.</div></div>
+<div class="creatorFine creatorFemaleOnly" data-creator-tabs="body" id="femaleBodyBlock"><div class="creatorSubhead"><div class="creatorFineTitle">ЖЕНСКИЕ ФОРМЫ ТЕЛА</div><span class="creatorBadge">38 MORPH TARGETS</span></div><div class="creatorFineGrid">
+<label class="creatorFineRow">Размер груди<input id="breastSizeRange" max="100" min="0" type="range" value="50"/><output id="breastSizeValue">50</output></label>
+<label class="creatorFineRow">Полнота груди<input id="breastFullnessRange" max="100" min="0" type="range" value="50"/><output id="breastFullnessValue">50</output></label>
+<label class="creatorFineRow">Высота груди<input id="breastHeightRange" max="100" min="0" type="range" value="50"/><output id="breastHeightValue">50</output></label>
+<label class="creatorFineRow">Расстояние груди<input id="breastSpacingRange" max="100" min="0" type="range" value="50"/><output id="breastSpacingValue">50</output></label>
+<label class="creatorFineRow">Выступ груди<input id="breastProjectionRange" max="100" min="0" type="range" value="50"/><output id="breastProjectionValue">50</output></label>
+<label class="creatorFineRow">Под грудью<input id="underbustWidthRange" max="100" min="0" type="range" value="50"/><output id="underbustWidthValue">50</output></label>
+<label class="creatorFineRow">Объём ягодиц<input id="buttSizeRange" max="100" min="0" type="range" value="50"/><output id="buttSizeValue">50</output></label>
+<label class="creatorFineRow">Выступ ягодиц<input id="buttProjectionRange" max="100" min="0" type="range" value="50"/><output id="buttProjectionValue">50</output></label>
+<label class="creatorFineRow">Полнота бёдер<input id="hipFullnessRange" max="100" min="0" type="range" value="50"/><output id="hipFullnessValue">50</output></label>
+<label class="creatorFineRow">Полнота живота<input id="bellyFullnessRange" max="100" min="0" type="range" value="50"/><output id="bellyFullnessValue">50</output></label>
+<label class="creatorFineRow">Общий жир<input id="bodyFatRange" max="100" min="0" type="range" value="50"/><output id="bodyFatValue">50</output></label>
+<label class="creatorFineRow">Полнота бёдер/ног<input id="thighFullnessRange" max="100" min="0" type="range" value="50"/><output id="thighFullnessValue">50</output></label>
+<label class="creatorFineRow">Верх руки<input id="upperArmFullnessRange" max="100" min="0" type="range" value="50"/><output id="upperArmFullnessValue">50</output></label>
+<label class="creatorFineRow">Предплечья<input id="forearmFullnessRange" max="100" min="0" type="range" value="50"/><output id="forearmFullnessValue">50</output></label>
+<label class="creatorFineRow">Наружная полнота бёдер<input id="outerThighFullnessRange" max="100" min="0" type="range" value="50"/><output id="outerThighFullnessValue">50</output></label>
+<label class="creatorFineRow">Икры<input id="calfFullnessRange" max="100" min="0" type="range" value="50"/><output id="calfFullnessValue">50</output></label>
+<label class="creatorFineRow">Форма плеч<input id="shoulderRoundnessRange" max="100" min="0" type="range" value="50"/><output id="shoulderRoundnessValue">50</output></label>
+<label class="creatorFineRow">Ширина спины<input id="backWidthRange" max="100" min="0" type="range" value="50"/><output id="backWidthValue">50</output></label>
+<label class="creatorFineRow">Ширина грудной клетки<input id="ribcageWidthRange" max="100" min="0" type="range" value="50"/><output id="ribcageWidthValue">50</output></label>
+<label class="creatorFineRow">Глубина грудной клетки<input id="ribcageDepthRange" max="100" min="0" type="range" value="50"/><output id="ribcageDepthValue">50</output></label>
+<label class="creatorFineRow">Мягкая ширина таза<input id="pelvisSoftWidthRange" max="100" min="0" type="range" value="50"/><output id="pelvisSoftWidthValue">50</output></label>
+<label class="creatorFineRow">Ширина ягодиц<input id="gluteWidthRange" max="100" min="0" type="range" value="50"/><output id="gluteWidthValue">50</output></label>
+<label class="creatorFineRow">Верх ягодиц<input id="gluteUpperFullnessRange" max="100" min="0" type="range" value="50"/><output id="gluteUpperFullnessValue">50</output></label>
+<label class="creatorFineRow">Низ ягодиц<input id="gluteLowerFullnessRange" max="100" min="0" type="range" value="50"/><output id="gluteLowerFullnessValue">50</output></label>
+<label class="creatorFineRow">Глубина живота<input id="abdomenDepthRange" max="100" min="0" type="range" value="50"/><output id="abdomenDepthValue">50</output></label>
+<label class="creatorFineRow">Нижний живот<input id="lowerAbdomenFullnessRange" max="100" min="0" type="range" value="50"/><output id="lowerAbdomenFullnessValue">50</output></label>
+<label class="creatorFineRow">Бока / фланки<input id="flankFullnessRange" max="100" min="0" type="range" value="50"/><output id="flankFullnessValue">50</output></label>
+<label class="creatorFineRow">Изгиб поясницы<input id="lumbarCurveRange" max="100" min="0" type="range" value="50"/><output id="lumbarCurveValue">50</output></label>
+<label class="creatorFineRow">Верхняя полнота груди<input id="breastUpperFullnessRange" max="100" min="0" type="range" value="50"/><output id="breastUpperFullnessValue">50</output></label>
+<label class="creatorFineRow">Нижняя полнота груди<input id="breastLowerFullnessRange" max="100" min="0" type="range" value="50"/><output id="breastLowerFullnessValue">50</output></label>
+<label class="creatorFineRow">Ширина основания груди<input id="breastBaseWidthRange" max="100" min="0" type="range" value="50"/><output id="breastBaseWidthValue">50</output></label>
+<label class="creatorFineRow">Трапеции<input id="trapeziusFullnessRange" max="100" min="0" type="range" value="50"/><output id="trapeziusFullnessValue">50</output></label>
+<label class="creatorFineRow">Основание шеи<input id="neckBaseWidthRange" max="100" min="0" type="range" value="50"/><output id="neckBaseWidthValue">50</output></label>
+<label class="creatorFineRow">Толщина ладони<input id="palmThicknessRange" max="100" min="0" type="range" value="50"/><output id="palmThicknessValue">50</output></label>
+<label class="creatorFineRow">Ширина запястья<input id="wristWidthRange" max="100" min="0" type="range" value="50"/><output id="wristWidthValue">50</output></label>
+<label class="creatorFineRow">Толщина пальцев<input id="fingerThicknessRange" max="100" min="0" type="range" value="50"/><output id="fingerThicknessValue">50</output></label>
+<label class="creatorFineRow">Ширина лодыжки<input id="ankleWidthRange" max="100" min="0" type="range" value="50"/><output id="ankleWidthValue">50</output></label>
+<label class="creatorFineRow">Подъём стопы<input id="footInstepHeightRange" max="100" min="0" type="range" value="50"/><output id="footInstepHeightValue">50</output></label>
+</div><div class="creatorPresetHint">В v113 женские формы расширены до 38 Morph Targets. Грудь получила верх/низ/основание; шея — основание и трапеции; кисть/пальцы и стопа — отдельную толщину/ширину. `breast_l / breast_r` остаются только для мягкого secondary motion после body + corrective morphs.</div></div>
+</section>
+</div>
+<div class="creatorFooter"><div class="leftBtns"><button class="creatorBtn" id="creatorRandom">СЛУЧАЙНО</button><button class="creatorBtn" id="creatorReset">СБРОСИТЬ</button><button class="creatorBtn" id="creatorExport">ЭКСПОРТ JSON</button><button class="creatorBtn" id="creatorImport">ИМПОРТ JSON</button><input accept="application/json,.json" hidden="" id="creatorImportFile" type="file"/></div><button class="creatorBtn primary" id="creatorStart">СОХРАНИТЬ ПЕРСОНАЖА →</button></div>
+</div>
+</div>
+<div id="error"><div><h2>WebGL2 недоступен</h2><p>Открой эту версию в актуальном Chrome/Edge с включённым аппаратным ускорением.</p></div></div>
+<script src="world_data.js"></script>
+<script src="webgl_game.js"></script>
+<script>
+window.IRONOATH_SKINNING_V127={version:"v127",status:"PRODUCTION_MESH_PRESENT_CONTRACT_READY",profile:"../01_Character/03_Skinning/SKINNING_WEIGHT_PROFILE_V127.json",stressPoses:"../01_Character/03_Skinning/SKINNING_STRESS_POSES_V127.json",productionMeshPresent:true};
+window.IRONOATH_FACIAL_V128={version:"v128",status:"RUNTIME_AND_CONTRACT_READY_FINAL_MESH_MORPHS_PENDING",channels:52,emotions:11,visemes:15,skeletonTopologyChanged:false};
+</script>
+</body>
+</html>

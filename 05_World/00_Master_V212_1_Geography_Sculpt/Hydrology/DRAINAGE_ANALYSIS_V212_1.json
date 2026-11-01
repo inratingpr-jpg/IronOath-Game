@@ -1,0 +1,13 @@
+{
+  "method": "D8_DIAGNOSTIC_NO_SINK_FILL",
+  "grid": [
+    1009,
+    568
+  ],
+  "cell_area_m2": 251.95263290501387,
+  "channel_threshold_upstream_area_m2": 600000.0,
+  "candidate_channel_cells": 1432,
+  "candidate_overlap_existing_water_cells": 497,
+  "overlap_rate": 0.3471,
+  "purpose": "Planning/QA only. Does not create or move gameplay water automatically."
+}

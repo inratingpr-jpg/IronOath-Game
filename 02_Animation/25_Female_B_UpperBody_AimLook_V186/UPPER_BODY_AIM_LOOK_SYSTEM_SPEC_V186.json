@@ -1,0 +1,117 @@
+{
+  "version": "V186",
+  "system": "IronOath.FemaleB.UpperBodyAimLook",
+  "engine": "Unreal Engine 5.8",
+  "base": "V185",
+  "skeletonTopologyChanged": false,
+  "goal": "Upper-body additive camera look and aim system layered over 8-way locomotion without affecting pelvis/legs.",
+  "bones": {
+    "branchRoot": "spine_01",
+    "spine": [
+      "spine_01",
+      "spine_02",
+      "spine_03"
+    ],
+    "neck": "neck_01",
+    "head": "head"
+  },
+  "runtime": {
+    "externalInput": [
+      "bAimModeRequested"
+    ],
+    "outputs": [
+      "AimYawRaw",
+      "AimPitchRaw",
+      "AimOffsetYaw",
+      "AimOffsetPitch",
+      "AimOffsetAlpha",
+      "LookYaw",
+      "LookPitch",
+      "LookAlpha",
+      "UpperBodyLayerAlpha",
+      "SpineLookYaw",
+      "SpineLookPitch",
+      "NeckLookYaw",
+      "NeckLookPitch",
+      "HeadLookYaw",
+      "HeadLookPitch",
+      "bUpperBodyActive"
+    ],
+    "policy": {
+      "idleYawLimit": 90,
+      "movingYawLimit": 65,
+      "sprintYawLimit": 35,
+      "transitionYawLimit": 40,
+      "aimPitchUp": 60,
+      "aimPitchDown": 55,
+      "lookYawLimit": 55,
+      "lookPitchUp": 35,
+      "lookPitchDown": 30,
+      "sprintAimWeight": 0.65,
+      "crouchAimWeight": 0.9
+    }
+  },
+  "generatedAssets": {
+    "aimPoses": 9,
+    "aimOffset": "/Game/IronOath/Characters/Female/Animations/UpperBodyV186/AO_FemaleB_UpperBody_V186",
+    "samples": [
+      {
+        "yaw": -90,
+        "pitch": -60,
+        "name": "A_FemaleB_Aim_L_Down_V186"
+      },
+      {
+        "yaw": 0,
+        "pitch": -60,
+        "name": "A_FemaleB_Aim_C_Down_V186"
+      },
+      {
+        "yaw": 90,
+        "pitch": -60,
+        "name": "A_FemaleB_Aim_R_Down_V186"
+      },
+      {
+        "yaw": -90,
+        "pitch": 0,
+        "name": "A_FemaleB_Aim_L_Center_V186"
+      },
+      {
+        "yaw": 0,
+        "pitch": 0,
+        "name": "A_FemaleB_Aim_C_Center_V186"
+      },
+      {
+        "yaw": 90,
+        "pitch": 0,
+        "name": "A_FemaleB_Aim_R_Center_V186"
+      },
+      {
+        "yaw": -90,
+        "pitch": 60,
+        "name": "A_FemaleB_Aim_L_Up_V186"
+      },
+      {
+        "yaw": 0,
+        "pitch": 60,
+        "name": "A_FemaleB_Aim_C_Up_V186"
+      },
+      {
+        "yaw": 90,
+        "pitch": 60,
+        "name": "A_FemaleB_Aim_R_Up_V186"
+      }
+    ]
+  },
+  "graphOrder": [
+    "V185 locomotion cached pose",
+    "AO_FemaleB_UpperBody_V186 using AimOffsetYaw/Pitch",
+    "Layered Blend Per Bone from spine_01 (Mesh Space Rotation Blend)",
+    "V186 camera-look Transform/ControlRig fallback for spine/neck/head",
+    "V182/V183 foot IK and foot-lock remain lower-body owners"
+  ],
+  "notes": [
+    "Aim samples are Mesh Space additive against A_FemaleB_Idle frame 0.",
+    "Look bone offsets are only for non-aim camera look; zero them while AimOffsetAlpha is active to prevent double rotation.",
+    "Weapon-specific hand IK/recoil is intentionally deferred to a later weapon layer."
+  ]
+}

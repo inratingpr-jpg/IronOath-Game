@@ -1,0 +1,22 @@
+{
+  "version": "V198",
+  "server_authoritative": [
+    "Start Slide",
+    "Start DiveRoll",
+    "movement velocity during action",
+    "finish/cancel action"
+  ],
+  "client_requests": [
+    "ServerTrySlide",
+    "ServerTryDiveRoll",
+    "Traversal ServerTryTraversal for SprintVault"
+  ],
+  "replicated": [
+    "bAgilityActive",
+    "CurrentAction",
+    "CurrentState",
+    "AgilityProgress01",
+    "CurrentActionSpeed"
+  ],
+  "note": "V198 uses CharacterMovement walking/crouch replication as a safe scaffold. For competitive low-latency prediction, move Slide/DiveRoll to MOVE_Custom with saved moves later."
+}

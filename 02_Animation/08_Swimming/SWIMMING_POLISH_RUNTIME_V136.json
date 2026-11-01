@@ -1,0 +1,125 @@
+{
+  "version": "v136",
+  "base": "v135",
+  "system": "female swimming polish / surface + underwater 3D movement + height-aware shore exits",
+  "stateRange": [
+    418,
+    449
+  ],
+  "stateCount": 32,
+  "totalAnimationStates": 450,
+  "surface": {
+    "idle": "swimTreadWater",
+    "fast": "swimSurfaceFast",
+    "turn": [
+      "swimSurfaceTurnLeft",
+      "swimSurfaceTurnRight"
+    ],
+    "directionalLegacy": [
+      "swimMove",
+      "swimBack",
+      "swimStrafeLeft",
+      "swimStrafeRight"
+    ]
+  },
+  "underwater": {
+    "idle": "swimUnderwaterIdle",
+    "directional": [
+      "swimUnderwaterForward",
+      "swimUnderwaterBack",
+      "swimUnderwaterLeft",
+      "swimUnderwaterRight"
+    ],
+    "vertical": [
+      "swimUnderwaterAscend",
+      "swimUnderwaterDescend"
+    ],
+    "turn": [
+      "swimUnderwaterTurnLeft",
+      "swimUnderwaterTurnRight"
+    ],
+    "fast": "swimUnderwaterFast"
+  },
+  "transitions": {
+    "dive": [
+      "swimDiveEntryPolish",
+      "swimSubmergeTransition"
+    ],
+    "emerge": [
+      "swimEmergeTransition",
+      "swimSurfaceRecoverBreath"
+    ],
+    "entry": [
+      "swimEnterWaterStep",
+      "swimEnterWaterDrop"
+    ]
+  },
+  "exhaustion": {
+    "staminaThreshold": 0.18,
+    "surface": [
+      "swimSurfaceExhaustedIdle",
+      "swimSurfaceExhaustedMove"
+    ],
+    "underwater": [
+      "swimUnderwaterExhaustedIdle",
+      "swimUnderwaterExhaustedMove"
+    ],
+    "animationOnly": true
+  },
+  "current": {
+    "braceThreshold": 0.62,
+    "strongThreshold": 0.82,
+    "states": [
+      "swimCurrentBrace",
+      "swimCurrentDriftLeft",
+      "swimCurrentDriftRight"
+    ],
+    "gameplayVelocityOwnedExternally": true
+  },
+  "shoreExit": {
+    "lowMaxM": 0.45,
+    "mediumMaxM": 0.9,
+    "highMaxM": 1.35,
+    "ledgeMaxM": 1.75,
+    "maxSlopeDeg": 58,
+    "minClearanceM": 1.18,
+    "classes": {
+      "low": "swimExitShoreLow",
+      "medium": "swimExitShoreMedium",
+      "high": "swimExitShoreHigh",
+      "ledge": [
+        "swimExitLedgeGrab",
+        "swimExitLedgeClimb"
+      ]
+    },
+    "motionWarpTargets": [
+      "SwimExitAnchor",
+      "SwimExitTop",
+      "SwimExitLand"
+    ]
+  },
+  "network": {
+    "serverAuthoritativeTransitions": [
+      "dive",
+      "surface",
+      "shoreExit",
+      "waterEntry"
+    ],
+    "replicate": [
+      "SwimLayer",
+      "SwimState",
+      "SwimVerticalIntent",
+      "SwimExitClass",
+      "SwimExitAnchor",
+      "WaterCurrentStrength"
+    ],
+    "clientCosmetic": [
+      "strokePhase",
+      "bodyPitch",
+      "surfaceBob"
+    ]
+  },
+  "skeletonTopologyChanged": false,
+  "requiresProductionSkeletalMeshForFinalClips": true,
+  "productionNote": "Contracts/runtime selection are ready. Final Animation Sequences, buoyancy, water collision and hand placement at shore exits require the production Skeletal Mesh in Unreal."
+}

@@ -1,0 +1,16 @@
+{
+  "version": "V193",
+  "checks": [
+    "Physics Asset valid",
+    "pelvis/spine_03/clavicle_l/clavicle_r present",
+    "4 get-up sequences created",
+    "4 get-up montages created",
+    "FullBodyRecovery slot connected",
+    "Pose Snapshot name exactly IronOathRagdollPose",
+    "Back/Front/Left/Right classification checked in PIE",
+    "capsule does not remain at pre-ragdoll location",
+    "no recovery while airborne",
+    "death ragdoll cannot get up",
+    "network client sees snapshot-to-getup without hard snap"
+  ]
+}

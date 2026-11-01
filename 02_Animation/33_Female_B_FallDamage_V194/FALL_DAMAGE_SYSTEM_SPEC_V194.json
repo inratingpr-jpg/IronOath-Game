@@ -1,0 +1,31 @@
+{
+  "version": "V194",
+  "fix": 15,
+  "runtime": "1.13.0",
+  "ue_target": "5.8",
+  "outcomes": [
+    "Safe",
+    "HardLanding",
+    "LandingRoll",
+    "Knockdown",
+    "Lethal"
+  ],
+  "thresholds_cm_s": {
+    "hard": 900,
+    "damage_start": 1050,
+    "roll_min": 1100,
+    "roll_max": 1500,
+    "roll_horizontal_min": 260,
+    "knockdown": 1650,
+    "lethal": 2500
+  },
+  "lethal_min_distance_cm": 2200,
+  "lethal_policy": "force Health=0 on server, immediate Death Ragdoll, no recovery",
+  "nonlethal_damage": {
+    "max_before_lethal": 85,
+    "exponent": 1.35,
+    "roll_multiplier": 0.55
+  },
+  "slot": "FullBodyLanding",
+  "skeleton_topology_changed": false
+}

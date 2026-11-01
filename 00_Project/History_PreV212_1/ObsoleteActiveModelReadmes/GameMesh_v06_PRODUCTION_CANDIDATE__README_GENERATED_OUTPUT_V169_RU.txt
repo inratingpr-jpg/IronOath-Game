@@ -1,0 +1,1 @@
+Здесь появится IronOath_Female_Base_B_FIXED_v06_PRODUCTION_CANDIDATE.fbx после запуска RUN_FEMALE_B_PRODUCTION_CANDIDATE_V169.bat. Исходный FBX не перезаписывается.

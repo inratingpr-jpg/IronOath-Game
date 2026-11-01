@@ -1,0 +1,27 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.8",
+  "Category": "Games",
+  "Description": "IronOath V213.7 unified final-candidate master. V213.5/V213.6 systems preserved; final F7 character asset pending; UE5.8 Compile/PIE not run.",
+  "Modules": [
+    {
+      "Name": "IronOath",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ],
+  "Plugins": [
+    {
+      "Name": "PythonScriptPlugin",
+      "Enabled": true
+    },
+    {
+      "Name": "ModelingToolsEditorMode",
+      "Enabled": true
+    },
+    {
+      "Name": "IronOathAnimationRuntime",
+      "Enabled": true
+    }
+  ]
+}

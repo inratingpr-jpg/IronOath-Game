@@ -1,0 +1,65 @@
+{
+  "version": "JIAN_FEMALE_B_BIND_V2",
+  "character": "IronOath_Female_Base_B_FIXED_v02",
+  "weapon": "SM_IO_Chinese_Jian_01",
+  "hand": "right",
+  "characterSocket": "SCK_Hand_R_Primary",
+  "itemGripMarker": "Grip_R",
+  "handPose": "sword1H",
+  "fingerGripMapping": "Sword -> sword1H",
+  "secondaryHand": null,
+  "twoHanded": false,
+  "attachmentSolve": {
+    "method": "characterSocket * inverse(itemGripMarker)",
+    "meshScale": 1.0,
+    "neverScaleSocketToFit": true
+  },
+  "itemSpaceGrip": {
+    "locationCm": [
+      -2.1762,
+      84.2407,
+      0.8681
+    ],
+    "rotationDeg": [
+      0,
+      -90,
+      0
+    ],
+    "basisStatus": "GEOMETRY_DERIVED"
+  },
+  "trace": {
+    "profile": "Sword",
+    "radiusCm": 4.5,
+    "samples": 5,
+    "baseLocationCm": [
+      -2.0718,
+      68.0,
+      0.8319
+    ],
+    "tipLocationCm": [
+      -2.0718,
+      0.8,
+      0.8319
+    ]
+  },
+  "femaleBHandSocket": {
+    "parentBone": "hand_r",
+    "locationCm": [
+      0,
+      0,
+      0
+    ],
+    "rotationDeg": [
+      0,
+      0,
+      0
+    ],
+    "status": "VISUAL_CALIBRATION_PENDING_CHARACTER_MESH",
+    "reason": "The current full merge contains Female B socket/IK definitions but not her mesh; exact palm/finger intersection cannot be truthfully signed off without the character mesh."
+  },
+  "scabbard": {
+    "status": "DEFERRED_USER_ASSET",
+    "pairingRequiredNow": false
+  },
+  "productionStatus": "ITEM_GRIP_PRECALIBRATED_CHARACTER_VISUAL_QA_PENDING"
+}

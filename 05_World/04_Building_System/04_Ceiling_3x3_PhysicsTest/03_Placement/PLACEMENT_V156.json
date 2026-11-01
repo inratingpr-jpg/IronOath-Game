@@ -1,0 +1,15 @@
+{
+  "assetId": "Building.Ceiling.Test.3x3",
+  "dimensionsCm": [
+    300,
+    300,
+    20
+  ],
+  "pivotPolicy": "BOTTOM_CENTER",
+  "snapRule": "FOUNDATION_CENTER_TOP",
+  "minimumSupportingWalls": 2,
+  "sameFoundationRequired": true,
+  "supportedBy": [
+    "Wall"
+  ]
+}

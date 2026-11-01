@@ -1,0 +1,27 @@
+{
+  "version": "V214.5",
+  "weapon": "SM_IO_Chinese_Jian_01",
+  "scabbardSource": "SM_IO_Chinese_Jian_Scabbard_01",
+  "scabbardGeneratedCandidate": "Generated/SM_IO_Chinese_Jian_Scabbard_01_FIT.fbx",
+  "character": "Female B",
+  "storageSide": "LEFT",
+  "storageSocket": "SCK_Hip_L_Weapon",
+  "activeSocket": "SCK_Hand_R_Primary",
+  "drawClips": [
+    "A_Female_Jian1H_Draw",
+    "A_Female_Jian1H_Draw_Fast"
+  ],
+  "sheathClips": [
+    "A_Female_Jian1H_Sheath",
+    "A_Female_Jian1H_Sheath_Fast"
+  ],
+  "runtimeAttachment": {
+    "component": "IronOathWeaponEquipComponent",
+    "notify": "AnimNotify_IronOathWeaponAttach"
+  },
+  "calibration": {
+    "storedWeaponRelativeTransform": "OUTPUT_BY_BLENDER_AFTER_VISUAL_ALIGNMENT",
+    "scabbardRelativeTransform": "OUTPUT_BY_BLENDER_AFTER_VISUAL_ALIGNMENT"
+  },
+  "status": "BINDING_FOUNDATION_READY; GENERATED_ASSETS_PENDING_BLENDER"
+}

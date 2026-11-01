@@ -1,0 +1,25 @@
+{
+  "version": "V214.1",
+  "goal": "Support dense world population without requiring all NPCs to run full AI when unloaded.",
+  "simulation_layers": [
+    {
+      "state": "FULL_AI",
+      "condition": "player_relevant_cell_loaded",
+      "behavior": "navigation, combat, animation, work interactions"
+    },
+    {
+      "state": "HIBERNATED_ROSTER",
+      "condition": "site_not_relevant_to_any_player",
+      "behavior": "no navigation ticks; retain roster, wounds, ownership, schedules"
+    },
+    {
+      "state": "ECONOMIC_SIMULATION",
+      "condition": "owned mine/lode unloaded",
+      "behavior": "calculate output from workers, tools, lode quality and elapsed time; no remote animation"
+    }
+  ],
+  "site_budget_rule": "active_combat_budget_near_players is a local encounter cap, not total population.",
+  "global_hard_cap": "NOT_SET_REQUIRES_UE5_SERVER_PROFILING",
+  "multiplayer_target_players": 20,
+  "runtime_status": "DATA_FOUNDATION_ONLY"
+}

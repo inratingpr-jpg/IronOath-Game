@@ -1,0 +1,17 @@
+{
+  "checks": [
+    "no active rope inventory/traversal",
+    "no active slide/dive-roll/sprint-vault in historical mode",
+    "ledge catch not guaranteed",
+    "ledge transfer range <=155cm",
+    "stamina drains while hanging",
+    "failed transfer enters falling",
+    "18m+ high-energy fall can resolve lethal",
+    "death ragdoll blocks get-up",
+    "EdgeGrip used for ledge/ladder",
+    "legacy modern files not referenced by active manifest"
+  ],
+  "ue_compile_required": true,
+  "pie_required": true,
+  "multiplayer_test_required": true
+}

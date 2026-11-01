@@ -1,0 +1,13 @@
+UNREAL v121 — FEMALE NATURAL MOTION
+
+ABP_IronOath_Female:
+1. Directional locomotion BlendSpace: forward/back/strafe.
+2. Additive Natural Motion layer after locomotion and before proportional Control Rig.
+3. Reduce additive weight when combat/weapon Hand IK is active.
+4. Use Root Motion for mantle/vault/roll/sit/kneel/pickup-low/push-pull only.
+5. Hair + cloth secondary physics remain last.
+6. Idle variants selected only after 5.5–10.5s of calm dry grounded idle.
+7. HairAdjust may be skipped for short/pixie styles.
+8. Never encode runtime pose/state into appearance presets.
+
+Required clip names are listed in CHARACTER_NATURAL_MOTION_RUNTIME_V121.json.

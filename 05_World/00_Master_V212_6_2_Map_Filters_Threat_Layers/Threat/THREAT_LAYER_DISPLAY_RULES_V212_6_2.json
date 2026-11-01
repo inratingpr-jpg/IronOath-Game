@@ -1,0 +1,49 @@
+{
+  "version": "V212.6.2",
+  "source": "DT_IO_MapThreatGrid_125m_V212_6.csv",
+  "cells": 9216,
+  "world_level_range": [
+    1,
+    70
+  ],
+  "rendering": {
+    "biome_color_remains_primary": true,
+    "threat_overlay": "semi-transparent hatch/tint",
+    "show_numeric_level": "regional/local only",
+    "default_on": false
+  },
+  "filtering": {
+    "bands": [
+      [
+        1,
+        10
+      ],
+      [
+        11,
+        20
+      ],
+      [
+        21,
+        30
+      ],
+      [
+        31,
+        40
+      ],
+      [
+        41,
+        50
+      ],
+      [
+        51,
+        60
+      ],
+      [
+        61,
+        70
+      ]
+    ],
+    "intersection_rule": "cell visible when [level_min,level_max] intersects selected band/range"
+  },
+  "gameplay": "Pure visualization. Spawn/AI systems read authoritative zone data independently."
+}

@@ -1,0 +1,16 @@
+UNREAL v126 — MMORPG FEMALE COMBAT ANIMATION
+
+1. Master: ABP_IronOath_Female.
+2. Weapon-specific logic: Linked Anim Layers / child layers, not six duplicated master AnimBP.
+3. Base locomotion: shared 8-way + Orientation Warping + Distance Matching + inertialization.
+4. Weapon layers: ABP_Female_Combat_Unarmed / 1H / SwordShield / 2H / Spear / Bow.
+5. Slots: UpperBody_Combat, FullBody_Combat, HitReact_Additive.
+6. Light hit reacts: partial/additive so feet continue locomotion. Heavy hit/stagger/knockdown/death: full-body.
+7. Combo logic: startup -> active -> recovery. Input buffer 0.18 s. Queue only in normalized combo window. No attack-spam replacement.
+8. Cancellation: per-action windows for Dodge/Parry/Block. Death/Ragdoll/Knockdown have higher priority than normal attacks.
+9. Lock-on: strafe/orient-to-target, Aim Offset yaw/pitch, Orientation Warping distributed through legs/spine.
+10. Turns: 45/90/135/180 L/R.
+11. Motion Warping: committed target attacks/lunges use CombatTarget window, not manual SetActorLocation.
+12. Multiplayer: AnimBP Root Motion Mode = Root Motion from Montages Only. Server authoritative ability/action. Replicate montage/action trigger and authoritative target/warp data. Use Root Motion Source for dynamic programmatic moves. Avoid Root Motion from Everything.
+13. Foot sync markers: LeftPlant/RightPlant. Weapon layers must preserve sync group when overriding locomotion.
+14. Hand IK and 30-finger-bone grip profiles remain after weapon layer, before correctives/secondary physics.

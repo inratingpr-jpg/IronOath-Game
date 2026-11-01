@@ -1,0 +1,14 @@
+{
+  "checks": [
+    "safe jump no damage",
+    "hard landing montage",
+    "roll only inside roll band with horizontal momentum",
+    "knockdown enters V193 ragdoll and can recover if alive",
+    "lethal sets Health=0 immediately",
+    "lethal uses Death purpose and never Get-Up",
+    "low-health nonlethal damage can still kill",
+    "block/parry/armor do not reduce fall damage",
+    "invulnerable target ignores fall damage",
+    "multiplayer server is authoritative"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "version": "V214.3_ACCESS_ROAD_REPROFILE",
+  "title": "ACCESS_ROAD_SWITCHBACK_AND_TRAVERSAL_CANON",
+  "base_project": "V214.2_ROAD_WORLD_INTEREST_MASTER",
+  "canonical_path": "05_World/00_Master_V214_3_Access_Road_Reprofile",
+  "terrain_authority": "V212.9.1_TRANSITION_FIXED",
+  "terrain_source_path": "05_World/00_Master_V212_9_2_Road_Reprofile",
+  "road_authority": "V214.3_TRAVERSAL_CANON_OVER_V212.9.2_GEOMETRY",
+  "roads": 43,
+  "road_status": "PASS_43_OF_43",
+  "map_size_km": [
+    16,
+    9
+  ],
+  "world_bounds_m": {
+    "xmin": -8000,
+    "xmax": 8000,
+    "ymin": -4500,
+    "ymax": 4500
+  },
+  "location_foundation_source": "V214.0_LOCATION_FOUNDATION",
+  "factions": 8,
+  "peaceful_settlements": 6,
+  "ordinary_mines_secured": 22,
+  "deep_lodes_owned_or_neutral": 28,
+  "rich_strategic_lodes": 10,
+  "resource_canon": "COPPER/TIN/IRON/SILVER/GOLD; BRONZE_ORE_FORBIDDEN; LEAD_INACTIVE",
+  "preblender_ready": false,
+  "status": "18_FLAGGED_ACCESS_ROUTES_REPROFILED; 3_BRIDGE_STRUCTURES_RESERVED; 3D_BUILDINGS_NOT_CREATED; UE5_COMPILE_PIE_NOT_RUN",
+  "road_width_status": "43_OF_43_WIDTH_CANON; WEBPREVIEW_100M_ROAD_INFLATION_REMOVED",
+  "world_interest_pois": 25,
+  "watchtowers": 12,
+  "caravan_camps": 8,
+  "bridge_crossing_candidates": 5,
+  "access_connector_status": {
+    "TERRAIN_AWARE_CANDIDATE_V214_2": 25,
+    "TERRAIN_CONFORMED_V214_2": 2,
+    "TERRAIN_CONFORMED_V214_3": 15,
+    "TERRAIN_CONFORMED_BRIDGE_REQUIRED_V214_3": 3,
+    "REVIEW_REQUIRED": 0
+  },
+  "map_icon_foundation": "V214.2_ATLAS_PLUS_INDIVIDUAL_PNG",
+  "main_road_traversal_overrides": {
+    "road_35": {
+      "from": "cart_road",
+      "to": "mountain_road",
+      "reason": "15.15deg max grade; remove wagon expectation"
+    },
+    "road_41": {
+      "from": "cart_road",
+      "to": "mountain_road",
+      "reason": "16.24deg max grade; remove wagon expectation"
+    }
+  }
+}

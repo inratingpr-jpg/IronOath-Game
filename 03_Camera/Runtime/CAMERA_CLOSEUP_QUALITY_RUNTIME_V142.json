@@ -1,0 +1,64 @@
+{
+  "version": "v142",
+  "base": "v141",
+  "system": "Camera Close-Up Quality Protection",
+  "animationStateCount": 575,
+  "addsAnimationStates": false,
+  "zoom": {
+    "modes": [
+      "third",
+      "orbit"
+    ],
+    "distanceMinM": 0.72,
+    "inspectionEnterM": 1.85,
+    "qualityLockEnterM": 2.25,
+    "qualityLockExitM": 2.75,
+    "wheelStepM": 0.45
+  },
+  "focus": {
+    "closeUpTarget": "face/head region",
+    "bodyTargetZScale": 1.28,
+    "faceTargetZScale": 1.58,
+    "shoulderOffsetFadesNearFace": true
+  },
+  "clipping": {
+    "normalNearClipM": 0.12,
+    "closeNearClipM": 0.035,
+    "bodyNoClipRadiusM": 0.58,
+    "cameraCollisionRetained": true
+  },
+  "browserPreview": {
+    "proceduralCharacterHasDistanceLOD": false,
+    "normalDprCap": 1.5,
+    "closeUpDprCap": 2.0,
+    "qualityLossFromMeshLODExpected": false,
+    "note": "Browser preview is procedural proxy, not production Skeletal Mesh."
+  },
+  "productionUE": {
+    "bodyLOD0LockWithinM": 2.25,
+    "bodyLOD0ReleaseM": 2.75,
+    "faceLOD0WithinM": 3.0,
+    "groomLOD0WithinM": 2.75,
+    "facialMorphs": "full-rate",
+    "correctiveMorphs": "full-rate",
+    "textureStreamingPriority": "boost near player close-up",
+    "textureMipBias": 0,
+    "skinMaterial": "high detail",
+    "hairSimulation": "full near camera",
+    "clothSimulation": "full near camera",
+    "hysteresis": true,
+    "implementation": [
+      "SkeletalMeshComponent forced LOD only during quality lock",
+      "Groom close LOD lock",
+      "Stream/prefetch character textures before close-up",
+      "Restore automatic LOD outside exit threshold"
+    ]
+  },
+  "safety": {
+    "stableAnimationIds": "0-574",
+    "skeletonChanged": false,
+    "gameplayAuthorityChanged": false,
+    "productionVisualQACompleted": false,
+    "requiresProductionSkeletalMeshForFinalVerification": true
+  }
+}

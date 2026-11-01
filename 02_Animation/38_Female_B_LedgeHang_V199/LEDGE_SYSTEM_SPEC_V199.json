@@ -1,0 +1,22 @@
+{
+  "version": "V199",
+  "runtime": "1.18.0",
+  "component": "UIronOathLedgeComponent",
+  "states": [
+    "Grabbing",
+    "Hanging",
+    "Shimmying",
+    "ClimbingUp",
+    "Dropping"
+  ],
+  "detection": [
+    "vertical wall sphere sweep",
+    "walkable top trace",
+    "hang capsule clearance",
+    "stand-up capsule clearance"
+  ],
+  "shimmy": "revalidates wall/top/capsule continuously; straight ledges by default; corners disabled",
+  "motion_warp_target": "LedgeClimbEnd",
+  "slot": "FullBodyLedge",
+  "skeleton_changed": false
+}

@@ -1,0 +1,37 @@
+{
+  "version": "v182",
+  "tests": [
+    {
+      "id": "flat",
+      "pass": "both foot offsets near 0; no jitter"
+    },
+    {
+      "id": "slope_up",
+      "pass": "feet follow normal; pelvis compensates without knee inversion"
+    },
+    {
+      "id": "slope_side",
+      "pass": "left/right foot heights can differ; roll remains <=22 deg"
+    },
+    {
+      "id": "step",
+      "pass": "10-34 cm step does not leave one foot floating"
+    },
+    {
+      "id": "rock",
+      "pass": "individual foot traces stay stable on uneven collision"
+    },
+    {
+      "id": "jump",
+      "pass": "FootIKAlpha fades toward 0 while falling"
+    },
+    {
+      "id": "land",
+      "pass": "alpha returns without foot snap"
+    },
+    {
+      "id": "sprint",
+      "pass": "IK remains cosmetic and CharacterMovement speed is unchanged"
+    }
+  ]
+}

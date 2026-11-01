@@ -1,0 +1,18 @@
+{
+  "FileVersion": 3,
+  "Version": 19,
+  "VersionName": "1.18.0",
+  "FriendlyName": "IronOath Animation Runtime",
+  "Description": "IronOath V199 runtime: V198 agility/traversal stack plus server-authoritative ledge grab, hang, shimmy, drop and climb-up with AnimBP IK bridge for UE5.8.",
+  "Category": "IronOath",
+  "CreatedBy": "IronOath",
+  "CanContainContent": false,
+  "EnabledByDefault": true,
+  "Modules": [
+    {
+      "Name": "IronOathAnimationRuntime",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}

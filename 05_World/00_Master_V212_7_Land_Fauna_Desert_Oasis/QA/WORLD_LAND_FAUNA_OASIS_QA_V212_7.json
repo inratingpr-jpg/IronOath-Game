@@ -1,0 +1,31 @@
+{
+  "version": "V212.7",
+  "status": "PASS",
+  "land_species_count": 32,
+  "threat_zone_count": 14,
+  "oasis_center_xy": [
+    4112.33,
+    -2143.51
+  ],
+  "oasis_water_size_m": [
+    300.0,
+    210.0
+  ],
+  "oasis_nearest_road_m": 507.4,
+  "oasis_nearest_mine_m": 1469.0,
+  "terrain_center_z_before_m": 111.72,
+  "water_surface_z_m": 108.52,
+  "terrain_max_abs_delta_m": 14.32,
+  "water_layer_updated": true,
+  "map_redrawn_with_oasis": true,
+  "animal_3d_models_included": false,
+  "fish_fauna_included": false,
+  "no_anaconda": true,
+  "no_desert_elephant_or_rhino": true,
+  "native_oasis_vegetation_dominant": true,
+  "date_palms_dominant": false,
+  "notes": [
+    "V212.7 defines species/habitat/spawn contracts only; skeletal meshes, rigs and AnimBPs are future asset work.",
+    "Oasis water is a real geographic water polygon and raster layer, not a decorative map dot."
+  ]
+}

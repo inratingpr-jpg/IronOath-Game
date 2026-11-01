@@ -1,0 +1,106 @@
+{
+  "version": "V214.2",
+  "source": "AI-generated approved IronOath 12th-century China map icon atlas",
+  "atlas_grid": {
+    "columns": 5,
+    "rows": 4,
+    "source_size_px": [
+      1448,
+      1086
+    ]
+  },
+  "individual_icons_px": [
+    256,
+    256
+  ],
+  "icons": {
+    "village": {
+      "file": "village.png"
+    },
+    "large_village": {
+      "file": "large_village.png"
+    },
+    "fort": {
+      "file": "fort.png"
+    },
+    "palace_boss": {
+      "file": "palace_boss.png"
+    },
+    "final_citadel": {
+      "file": "final_citadel.png"
+    },
+    "ruins": {
+      "file": "ruins.png"
+    },
+    "natural_cave": {
+      "file": "natural_cave.png"
+    },
+    "watchtower": {
+      "file": "watchtower.png"
+    },
+    "caravan_camp": {
+      "file": "caravan_camp.png"
+    },
+    "bridge_crossing": {
+      "file": "bridge_crossing.png"
+    },
+    "copper_mine": {
+      "file": "copper_mine.png"
+    },
+    "tin_mine": {
+      "file": "tin_mine.png"
+    },
+    "iron_mine": {
+      "file": "iron_mine.png"
+    },
+    "silver_mine": {
+      "file": "silver_mine.png"
+    },
+    "gold_mine": {
+      "file": "gold_mine.png"
+    },
+    "copper_lode": {
+      "file": "copper_lode.png"
+    },
+    "tin_lode": {
+      "file": "tin_lode.png"
+    },
+    "iron_lode": {
+      "file": "iron_lode.png"
+    },
+    "silver_lode": {
+      "file": "silver_lode.png"
+    },
+    "rich_strategic_lode": {
+      "file": "rich_strategic_lode.png"
+    },
+    "gold_lode": {
+      "file": "gold_lode.png"
+    }
+  },
+  "semantic_mapping": {
+    "peaceful_village_small": "village",
+    "peaceful_village_large": "large_village",
+    "fort": "fort",
+    "regional_boss_complex": "palace_boss",
+    "final_mountain_citadel": "final_citadel",
+    "ruin": "ruins",
+    "natural_cave": "natural_cave",
+    "watchtower": "watchtower",
+    "caravan_camp": "caravan_camp",
+    "bridge_crossing": "bridge_crossing",
+    "copper_mine": "copper_mine",
+    "tin_mine": "tin_mine",
+    "iron_mine": "iron_mine",
+    "silver_mine": "silver_mine",
+    "gold_mine": "gold_mine",
+    "copper_lode": "copper_lode",
+    "tin_lode": "tin_lode",
+    "iron_lode": "iron_lode",
+    "silver_lode": "silver_lode",
+    "gold_lode": "gold_lode",
+    "rich_strategic_lode": "rich_strategic_lode"
+  },
+  "gold_lode_note": "Temporary art alias uses gold_mine icon; dedicated Gold Lode art can replace file without changing map data.",
+  "status": "ICON_ASSET_FOUNDATION_READY"
+}

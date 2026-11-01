@@ -1,0 +1,35 @@
+{
+  "assetId": "Building.Foundation.Test.3x3",
+  "collisionType": "SIMPLE_BOX",
+  "collisionBoundsCm": {
+    "center": [
+      0,
+      0,
+      10
+    ],
+    "extent": [
+      150,
+      150,
+      10
+    ]
+  },
+  "physics": {
+    "foundationSimulatesPhysics": false,
+    "blocksPlayer": true,
+    "blocksWorldDynamic": true,
+    "blocksProjectiles": true,
+    "canReceiveStructuralLoads": true
+  },
+  "structuralTest": {
+    "supportRoot": true,
+    "supportedAttachmentTypes": [
+      "Wall",
+      "Pillar",
+      "Foundation",
+      "Stair",
+      "Fence"
+    ],
+    "unsupportedDetachDelaySeconds": 0.35,
+    "collapseTestMode": "ENABLE_IN_TEST_BUILD_ONLY"
+  }
+}

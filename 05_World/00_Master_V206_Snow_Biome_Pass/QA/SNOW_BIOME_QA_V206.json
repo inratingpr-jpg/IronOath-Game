@@ -1,0 +1,20 @@
+{
+  "status": "STATIC_PASS",
+  "snow_conifers": 1533,
+  "snow_shrubs": 2844,
+  "conifer_rules": {
+    "spacing_m": 76,
+    "max_slope_deg": 33,
+    "water_clearance_m": 24,
+    "road_buffer_extra_m": 8
+  },
+  "shrub_rules": {
+    "spacing_m": 56,
+    "max_slope_deg": 38,
+    "water_clearance_m": 8,
+    "road_buffer_extra_m": 5
+  },
+  "terrain_shader_snow_color_preserved": true,
+  "existing_snow_rock_system_preserved": true,
+  "note": "Browser visual result still requires local WebGL run."
+}

@@ -1,0 +1,14 @@
+{
+  "version": "v208",
+  "name": "HairCleanup + Legacy/Persistence merged project",
+  "base": "v182",
+  "active_system_branch": "Legacy v207",
+  "female_visual_candidate": "GameMesh_v11_HAIR_CLEANUP",
+  "female_visual_candidate_status": "QA candidate; not runtime replacement; only 2 shape keys",
+  "notes": [
+    "No common-file conflicts during merge",
+    "HairCleanup visual branch preserved",
+    "Legacy/Persistence branch preserved",
+    "Production 88-morph workflow not replaced by HairCleanup candidate"
+  ]
+}

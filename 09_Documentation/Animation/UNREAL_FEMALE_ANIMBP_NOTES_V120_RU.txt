@@ -1,0 +1,47 @@
+IRONOATH v120 — ЖЕНСКАЯ АНИМАЦИЯ / UNREAL
+
+Цель: ABP_IronOath_Female на общем male/female Skeleton.
+
+1. Grounded State Machine
+- Idle, Walk, Run, Sprint.
+- Crouch Idle / Crouch Walk.
+- Turn Left/Right 90 при низкой скорости.
+- Локомоция in-place; Speed/Direction управляют BlendSpace.
+
+2. Airborne
+- Jump Start -> Fall Loop -> Land Soft/Hard.
+- Hard Landing при падении примерно от 3 м (порог можно балансировать).
+- LandingSeverity 0..1 передавать в additive landing / camera / cloth reaction.
+
+3. Swimming
+- Swim Idle / Swim Forward.
+- bUnderwater и VerticalSpeed используются для dive/rise и наклона корпуса.
+
+4. Context / Root Motion
+- Climb, mantle, vault, roll, sit transition и контекстные interaction montage — Root Motion.
+- Обычная ходьба/бег/спринт — in-place для предсказуемого CharacterMovement/networking.
+
+5. Control Rig / IK order
+Base animation -> пропорции скелета v115 -> Foot IK / pelvis adjustment / Hand IK -> PoseDriver corrective morphs v112 -> cloth/hair physics v118/v119.
+Нельзя применять proportional bone scaling после IK: это даст сдвиг стоп/оружия.
+
+6. Required clips contract
+A_Female_Idle
+A_Female_Walk
+A_Female_Run
+A_Female_Sprint
+A_Female_Jump_Start
+A_Female_Fall_Loop
+A_Female_Land_Soft
+A_Female_Land_Hard
+A_Female_Swim_Idle
+A_Female_Swim_Forward
+A_Female_Crouch_Idle
+A_Female_Crouch_Walk
+A_Female_Turn_L_90
+A_Female_Turn_R_90
+A_Female_Climb_Loop
+A_Female_Sit_Idle
+A_Female_Interact
+
+ВАЖНО: v120 определяет state machine, runtime variables, blend policy и рабочее браузерное procedural preview. Реальные UE Animation Sequence .uasset требуют финальный Skeletal Mesh/Skeleton и импорт/ретаргет самих клипов; их наличие в архиве не имитируется.

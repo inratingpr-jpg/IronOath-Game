@@ -1,0 +1,37 @@
+{
+  "version": "V214.1",
+  "purpose": "20-player PvP ownership foundation for Deep Ore Lodes; tuning values are initial design data, not compiled runtime.",
+  "profiles": {
+    "STANDARD_V214_1": {
+      "clear_hostiles_if_present": true,
+      "claim_channel_seconds_initial_tuning": 60,
+      "stabilize_hold_seconds_initial_tuning": 120,
+      "conflict_radius_m": 280,
+      "requires_claim_structure": true,
+      "player_build_outside_mining_footprint": false
+    },
+    "RICH_STRATEGIC_V214_1": {
+      "clear_hostiles_if_present": true,
+      "defeat_elite_or_captain": true,
+      "claim_channel_seconds_initial_tuning": 90,
+      "stabilize_hold_seconds_initial_tuning": 180,
+      "conflict_radius_m": 400,
+      "requires_claim_structure": true,
+      "player_build_outside_mining_footprint": false
+    }
+  },
+  "ownership_states": [
+    "NEUTRAL",
+    "NPC_FACTION",
+    "PLAYER_GUILD",
+    "CONTESTED"
+  ],
+  "anti_monopoly_design": [
+    "22 ordinary mines remain non-lode world resource POIs",
+    "18 standard lodes include neutral/minor-faction starts",
+    "10 rich lodes start under regional military pressure",
+    "No guild hard-cap encoded before playtest"
+  ],
+  "offline_rule": "No offline-protection value hard-coded in V214.1; requires multiplayer playtest.",
+  "runtime_status": "DATA_ONLY"
+}

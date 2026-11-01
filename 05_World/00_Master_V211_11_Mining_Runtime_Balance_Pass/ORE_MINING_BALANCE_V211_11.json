@@ -1,0 +1,71 @@
+{
+  "version": "V211_11",
+  "ores": {
+    "copper": {
+      "required_tool_tier": 0,
+      "base_work_units": 100,
+      "yield_min": 4,
+      "yield_max": 7,
+      "recovery_min_minutes": 25,
+      "recovery_max_minutes": 40,
+      "xp": 8,
+      "hardness": 1.0,
+      "label_ru": "Медь"
+    },
+    "tin": {
+      "required_tool_tier": 0,
+      "base_work_units": 110,
+      "yield_min": 2,
+      "yield_max": 4,
+      "recovery_min_minutes": 35,
+      "recovery_max_minutes": 50,
+      "xp": 10,
+      "hardness": 1.1,
+      "label_ru": "Олово"
+    },
+    "iron": {
+      "required_tool_tier": 1,
+      "base_work_units": 140,
+      "yield_min": 5,
+      "yield_max": 8,
+      "recovery_min_minutes": 30,
+      "recovery_max_minutes": 45,
+      "xp": 14,
+      "hardness": 1.4,
+      "label_ru": "Железо"
+    },
+    "lead": {
+      "required_tool_tier": 1,
+      "base_work_units": 105,
+      "yield_min": 3,
+      "yield_max": 5,
+      "recovery_min_minutes": 40,
+      "recovery_max_minutes": 60,
+      "xp": 11,
+      "hardness": 1.05,
+      "label_ru": "Свинец/галенит"
+    },
+    "silver": {
+      "required_tool_tier": 2,
+      "base_work_units": 150,
+      "yield_min": 1,
+      "yield_max": 3,
+      "recovery_min_minutes": 55,
+      "recovery_max_minutes": 80,
+      "xp": 18,
+      "hardness": 1.5,
+      "label_ru": "Серебро"
+    },
+    "gold": {
+      "required_tool_tier": 2,
+      "base_work_units": 160,
+      "yield_min": 1,
+      "yield_max": 2,
+      "recovery_min_minutes": 75,
+      "recovery_max_minutes": 110,
+      "xp": 22,
+      "hardness": 1.6,
+      "label_ru": "Золото"
+    }
+  }
+}

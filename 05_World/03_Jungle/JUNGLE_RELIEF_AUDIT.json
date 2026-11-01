@@ -1,0 +1,48 @@
+{
+  "version": "v89",
+  "jungle_area_km2": 67.89,
+  "height_m": [
+    2.5,
+    814.3
+  ],
+  "median_height_m": 280.9,
+  "slope_percent": {
+    "under_10": 52.5,
+    "under_20": 77.5,
+    "over_30": 13.9
+  },
+  "zone_share_percent": {
+    "floodplain": 25.07,
+    "main_forest": 48.92,
+    "karst": 14.79,
+    "ridge_transition": 11.23
+  },
+  "ravines": 16,
+  "karst_massifs": 24,
+  "passes": 2,
+  "waterfall_basins": 5,
+  "invariants": {
+    "world_size_m": [
+      16000,
+      9000
+    ],
+    "water_mask_unchanged": true,
+    "water_surface_unchanged": true,
+    "terrain_under_water_unchanged": true,
+    "terrain_outside_jungle_unchanged": true,
+    "decor_unchanged": true,
+    "ore_generation_code_unchanged": true
+  },
+  "pass_audit": [
+    {
+      "y": 550,
+      "max_centerline_slope": 20.9,
+      "p95_corridor_slope": 20.89
+    },
+    {
+      "y": -2450,
+      "max_centerline_slope": 3.82,
+      "p95_corridor_slope": 4.41
+    }
+  ]
+}

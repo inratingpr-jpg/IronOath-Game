@@ -1,0 +1,20 @@
+{
+  "version": "V203",
+  "weapon": "SM_IO_Chinese_Jian_01",
+  "weaponProfile": "WEAPON_CHINESE_JIAN_01_PROFILE_V2.json",
+  "animationProfile": "jian1H",
+  "combatRuntimePatch": "JIAN_1H_RUNTIME_PATCH_V203.json",
+  "activeSocket": "SCK_Hand_R_Primary",
+  "gripMarker": "Grip_R",
+  "handPose": "sword1H",
+  "trace": {
+    "profile": "Sword",
+    "base": "Trace_Base",
+    "tip": "Trace_Tip",
+    "radiusCm": 4.5,
+    "samples": 5
+  },
+  "equipStatus": "PENDING_SCABBARD_ASSET",
+  "combatReadyUnsheathed": true,
+  "status": "BINDING_SPEC_READY"
+}

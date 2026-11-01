@@ -1,0 +1,992 @@
+{
+  "version": "v150",
+  "sourceManifest": "02_Animation/00_Master/FEMALE_B_ANIMATION_STATE_MANIFEST_V147.csv",
+  "groups": {
+    "bow": [
+      {
+        "id": 79,
+        "state": "combatIdleBow",
+        "expectedAsset": "A_Female_Combat_Idle_Bow"
+      },
+      {
+        "id": 88,
+        "state": "equipBow",
+        "expectedAsset": "A_Female_Equip_Bow"
+      },
+      {
+        "id": 89,
+        "state": "unequipBow",
+        "expectedAsset": "A_Female_Unequip_Bow"
+      },
+      {
+        "id": 112,
+        "state": "bowDraw",
+        "expectedAsset": "A_Female_Bow_Draw"
+      },
+      {
+        "id": 113,
+        "state": "bowAim",
+        "expectedAsset": "A_Female_Bow_Aim"
+      },
+      {
+        "id": 114,
+        "state": "bowRelease",
+        "expectedAsset": "A_Female_Bow_Release"
+      },
+      {
+        "id": 150,
+        "state": "bowAimEnter",
+        "expectedAsset": "A_Female_Bow_Aim_Enter"
+      },
+      {
+        "id": 151,
+        "state": "bowAimExit",
+        "expectedAsset": "A_Female_Bow_Aim_Exit"
+      },
+      {
+        "id": 160,
+        "state": "combatMoveBow",
+        "expectedAsset": "A_Female_Combat_MoveOverlay_Bow"
+      },
+      {
+        "id": 162,
+        "state": "bowAimMove",
+        "expectedAsset": "A_Female_Bow_Aim_MoveOverlay"
+      },
+      {
+        "id": 193,
+        "state": "narrowSqueeze",
+        "expectedAsset": "A_Female_Traversal_Narrow_Squeeze"
+      },
+      {
+        "id": 336,
+        "state": "weaponInspectBow",
+        "expectedAsset": "A_Female_Context_Weapon_Inspect_Bow"
+      },
+      {
+        "id": 383,
+        "state": "bowStanceLow",
+        "expectedAsset": "A_Female_CombatPolish_Bow_Stance_A"
+      },
+      {
+        "id": 384,
+        "state": "bowStanceReady",
+        "expectedAsset": "A_Female_CombatPolish_Bow_Stance_B"
+      },
+      {
+        "id": 385,
+        "state": "bowMoveForward",
+        "expectedAsset": "A_Female_CombatPolish_Bow_Move_F"
+      },
+      {
+        "id": 386,
+        "state": "bowMoveBack",
+        "expectedAsset": "A_Female_CombatPolish_Bow_Move_B"
+      },
+      {
+        "id": 387,
+        "state": "bowMoveLeft",
+        "expectedAsset": "A_Female_CombatPolish_Bow_Move_L"
+      },
+      {
+        "id": 388,
+        "state": "bowMoveRight",
+        "expectedAsset": "A_Female_CombatPolish_Bow_Move_R"
+      },
+      {
+        "id": 389,
+        "state": "bowAnticipation",
+        "expectedAsset": "A_Female_CombatPolish_Bow_Anticipation"
+      },
+      {
+        "id": 390,
+        "state": "bowRecovery",
+        "expectedAsset": "A_Female_CombatPolish_Bow_Recovery"
+      },
+      {
+        "id": 391,
+        "state": "bowTurnLeft",
+        "expectedAsset": "A_Female_CombatPolish_Bow_Turn_L"
+      },
+      {
+        "id": 392,
+        "state": "bowTurnRight",
+        "expectedAsset": "A_Female_CombatPolish_Bow_Turn_R"
+      },
+      {
+        "id": 393,
+        "state": "bowRecoil",
+        "expectedAsset": "A_Female_CombatPolish_Bow_Recoil"
+      },
+      {
+        "id": 468,
+        "state": "socialBowRespect",
+        "expectedAsset": "A_Female_Social_Bow_Respect"
+      },
+      {
+        "id": 520,
+        "state": "mountedBowAim",
+        "expectedAsset": "A_Female_Mounted_Bow_Aim"
+      },
+      {
+        "id": 521,
+        "state": "mountedBowDraw",
+        "expectedAsset": "A_Female_Mounted_Bow_Draw"
+      },
+      {
+        "id": 522,
+        "state": "mountedBowRelease",
+        "expectedAsset": "A_Female_Mounted_Bow_Release"
+      },
+      {
+        "id": 554,
+        "state": "deathWeaponBowFront",
+        "expectedAsset": "A_Female_Death_Weapon_Bow_Front"
+      },
+      {
+        "id": 555,
+        "state": "deathWeaponBowBack",
+        "expectedAsset": "A_Female_Death_Weapon_Bow_Back"
+      },
+      {
+        "id": 599,
+        "state": "removeArrowSelf",
+        "expectedAsset": "A_Female_Medical_Remove_Arrow_Self"
+      },
+      {
+        "id": 633,
+        "state": "serveBowl",
+        "expectedAsset": "A_Female_Life_Serve_Bowl"
+      },
+      {
+        "id": 687,
+        "state": "bowStringMaintain",
+        "expectedAsset": "A_Female_Life_Bow_String_Maintain"
+      },
+      {
+        "id": 699,
+        "state": "crossbowEquip",
+        "expectedAsset": "A_Female_Crossbow_Equip"
+      },
+      {
+        "id": 700,
+        "state": "crossbowUnequip",
+        "expectedAsset": "A_Female_Crossbow_Unequip"
+      },
+      {
+        "id": 701,
+        "state": "crossbowIdle",
+        "expectedAsset": "A_Female_Crossbow_Idle"
+      },
+      {
+        "id": 702,
+        "state": "crossbowMoveOverlay",
+        "expectedAsset": "A_Female_Crossbow_Move_Overlay"
+      },
+      {
+        "id": 703,
+        "state": "crossbowAimEnter",
+        "expectedAsset": "A_Female_Crossbow_Aim_Enter"
+      },
+      {
+        "id": 704,
+        "state": "crossbowAimHold",
+        "expectedAsset": "A_Female_Crossbow_Aim_Hold"
+      },
+      {
+        "id": 705,
+        "state": "crossbowAimExit",
+        "expectedAsset": "A_Female_Crossbow_Aim_Exit"
+      },
+      {
+        "id": 706,
+        "state": "crossbowFire",
+        "expectedAsset": "A_Female_Crossbow_Fire"
+      },
+      {
+        "id": 707,
+        "state": "crossbowReloadStart",
+        "expectedAsset": "A_Female_Crossbow_Reload_Start"
+      },
+      {
+        "id": 708,
+        "state": "crossbowStringCock",
+        "expectedAsset": "A_Female_Crossbow_String_Cock"
+      },
+      {
+        "id": 709,
+        "state": "crossbowBoltInsert",
+        "expectedAsset": "A_Female_Crossbow_Bolt_Insert"
+      },
+      {
+        "id": 710,
+        "state": "crossbowReloadEnd",
+        "expectedAsset": "A_Female_Crossbow_Reload_End"
+      },
+      {
+        "id": 711,
+        "state": "crossbowCrouchAim",
+        "expectedAsset": "A_Female_Crossbow_Crouch_Aim"
+      },
+      {
+        "id": 712,
+        "state": "crossbowCrouchFire",
+        "expectedAsset": "A_Female_Crossbow_Crouch_Fire"
+      },
+      {
+        "id": 713,
+        "state": "bowDrawArrowFromQuiver",
+        "expectedAsset": "A_Female_Bow_Draw_Arrow_From_Quiver"
+      },
+      {
+        "id": 714,
+        "state": "bowNockArrow",
+        "expectedAsset": "A_Female_Bow_Nock_Arrow"
+      },
+      {
+        "id": 715,
+        "state": "bowCancelDraw",
+        "expectedAsset": "A_Female_Bow_Cancel_Draw"
+      },
+      {
+        "id": 716,
+        "state": "bowQuickNock",
+        "expectedAsset": "A_Female_Bow_Quick_Nock"
+      },
+      {
+        "id": 717,
+        "state": "bowCrouchNock",
+        "expectedAsset": "A_Female_Bow_Crouch_Nock"
+      },
+      {
+        "id": 940,
+        "state": "guildCeremonialBow",
+        "expectedAsset": "A_Female_Guild_Ceremonial_Bow"
+      }
+    ],
+    "crossbow": [
+      {
+        "id": 699,
+        "state": "crossbowEquip",
+        "expectedAsset": "A_Female_Crossbow_Equip"
+      },
+      {
+        "id": 700,
+        "state": "crossbowUnequip",
+        "expectedAsset": "A_Female_Crossbow_Unequip"
+      },
+      {
+        "id": 701,
+        "state": "crossbowIdle",
+        "expectedAsset": "A_Female_Crossbow_Idle"
+      },
+      {
+        "id": 702,
+        "state": "crossbowMoveOverlay",
+        "expectedAsset": "A_Female_Crossbow_Move_Overlay"
+      },
+      {
+        "id": 703,
+        "state": "crossbowAimEnter",
+        "expectedAsset": "A_Female_Crossbow_Aim_Enter"
+      },
+      {
+        "id": 704,
+        "state": "crossbowAimHold",
+        "expectedAsset": "A_Female_Crossbow_Aim_Hold"
+      },
+      {
+        "id": 705,
+        "state": "crossbowAimExit",
+        "expectedAsset": "A_Female_Crossbow_Aim_Exit"
+      },
+      {
+        "id": 706,
+        "state": "crossbowFire",
+        "expectedAsset": "A_Female_Crossbow_Fire"
+      },
+      {
+        "id": 707,
+        "state": "crossbowReloadStart",
+        "expectedAsset": "A_Female_Crossbow_Reload_Start"
+      },
+      {
+        "id": 708,
+        "state": "crossbowStringCock",
+        "expectedAsset": "A_Female_Crossbow_String_Cock"
+      },
+      {
+        "id": 709,
+        "state": "crossbowBoltInsert",
+        "expectedAsset": "A_Female_Crossbow_Bolt_Insert"
+      },
+      {
+        "id": 710,
+        "state": "crossbowReloadEnd",
+        "expectedAsset": "A_Female_Crossbow_Reload_End"
+      },
+      {
+        "id": 711,
+        "state": "crossbowCrouchAim",
+        "expectedAsset": "A_Female_Crossbow_Crouch_Aim"
+      },
+      {
+        "id": 712,
+        "state": "crossbowCrouchFire",
+        "expectedAsset": "A_Female_Crossbow_Crouch_Fire"
+      },
+      {
+        "id": 802,
+        "state": "ballistaBoltLoad",
+        "expectedAsset": "A_Female_Siege_Ballista_Bolt_Load"
+      }
+    ],
+    "shield": [
+      {
+        "id": 76,
+        "state": "combatIdleSwordShield",
+        "expectedAsset": "A_Female_Combat_Idle_SwordShield"
+      },
+      {
+        "id": 82,
+        "state": "equipShield",
+        "expectedAsset": "A_Female_Equip_Shield"
+      },
+      {
+        "id": 83,
+        "state": "unequipShield",
+        "expectedAsset": "A_Female_Unequip_Shield"
+      },
+      {
+        "id": 99,
+        "state": "shieldBlockEnter",
+        "expectedAsset": "A_Female_Shield_Block_Enter"
+      },
+      {
+        "id": 100,
+        "state": "shieldBlockHold",
+        "expectedAsset": "A_Female_Shield_Block_Hold"
+      },
+      {
+        "id": 101,
+        "state": "shieldBlockExit",
+        "expectedAsset": "A_Female_Shield_Block_Exit"
+      },
+      {
+        "id": 102,
+        "state": "shieldBash",
+        "expectedAsset": "A_Female_Shield_Bash"
+      },
+      {
+        "id": 157,
+        "state": "combatMoveSwordShield",
+        "expectedAsset": "A_Female_Combat_MoveOverlay_SwordShield"
+      },
+      {
+        "id": 161,
+        "state": "shieldBlockMove",
+        "expectedAsset": "A_Female_Shield_Block_MoveOverlay"
+      },
+      {
+        "id": 309,
+        "state": "rainShieldFace",
+        "expectedAsset": "A_Female_Context_Rain_Shield_Face"
+      },
+      {
+        "id": 337,
+        "state": "weaponCheckShield",
+        "expectedAsset": "A_Female_Context_Weapon_Check_Shield"
+      },
+      {
+        "id": 350,
+        "state": "shieldStanceGuarded",
+        "expectedAsset": "A_Female_CombatPolish_Shield_Stance_A"
+      },
+      {
+        "id": 351,
+        "state": "shieldStanceTight",
+        "expectedAsset": "A_Female_CombatPolish_Shield_Stance_B"
+      },
+      {
+        "id": 352,
+        "state": "shieldMoveForward",
+        "expectedAsset": "A_Female_CombatPolish_Shield_Move_F"
+      },
+      {
+        "id": 353,
+        "state": "shieldMoveBack",
+        "expectedAsset": "A_Female_CombatPolish_Shield_Move_B"
+      },
+      {
+        "id": 354,
+        "state": "shieldMoveLeft",
+        "expectedAsset": "A_Female_CombatPolish_Shield_Move_L"
+      },
+      {
+        "id": 355,
+        "state": "shieldMoveRight",
+        "expectedAsset": "A_Female_CombatPolish_Shield_Move_R"
+      },
+      {
+        "id": 356,
+        "state": "shieldAnticipation",
+        "expectedAsset": "A_Female_CombatPolish_Shield_Anticipation"
+      },
+      {
+        "id": 357,
+        "state": "shieldRecovery",
+        "expectedAsset": "A_Female_CombatPolish_Shield_Recovery"
+      },
+      {
+        "id": 358,
+        "state": "shieldTurnLeft",
+        "expectedAsset": "A_Female_CombatPolish_Shield_Turn_L"
+      },
+      {
+        "id": 359,
+        "state": "shieldTurnRight",
+        "expectedAsset": "A_Female_CombatPolish_Shield_Turn_R"
+      },
+      {
+        "id": 360,
+        "state": "shieldRecoil",
+        "expectedAsset": "A_Female_CombatPolish_Shield_Recoil"
+      },
+      {
+        "id": 548,
+        "state": "deathWeaponShieldFront",
+        "expectedAsset": "A_Female_Death_Weapon_Shield_Front"
+      },
+      {
+        "id": 549,
+        "state": "deathWeaponShieldBack",
+        "expectedAsset": "A_Female_Death_Weapon_Shield_Back"
+      }
+    ],
+    "spear": [
+      {
+        "id": 78,
+        "state": "combatIdleSpear",
+        "expectedAsset": "A_Female_Combat_Idle_Spear"
+      },
+      {
+        "id": 86,
+        "state": "equipSpear",
+        "expectedAsset": "A_Female_Equip_Spear"
+      },
+      {
+        "id": 87,
+        "state": "unequipSpear",
+        "expectedAsset": "A_Female_Unequip_Spear"
+      },
+      {
+        "id": 108,
+        "state": "spearThrust1",
+        "expectedAsset": "A_Female_Spear_Thrust_01"
+      },
+      {
+        "id": 109,
+        "state": "spearThrust2",
+        "expectedAsset": "A_Female_Spear_Thrust_02"
+      },
+      {
+        "id": 110,
+        "state": "spearSweep",
+        "expectedAsset": "A_Female_Spear_Sweep"
+      },
+      {
+        "id": 111,
+        "state": "spearHeavy",
+        "expectedAsset": "A_Female_Spear_Heavy"
+      },
+      {
+        "id": 154,
+        "state": "combatLungeSpear",
+        "expectedAsset": "A_Female_Spear_Lunge"
+      },
+      {
+        "id": 159,
+        "state": "combatMoveSpear",
+        "expectedAsset": "A_Female_Combat_MoveOverlay_Spear"
+      },
+      {
+        "id": 335,
+        "state": "weaponInspectSpear",
+        "expectedAsset": "A_Female_Context_Weapon_Inspect_Spear"
+      },
+      {
+        "id": 372,
+        "state": "spearStanceForward",
+        "expectedAsset": "A_Female_CombatPolish_Spear_Stance_A"
+      },
+      {
+        "id": 373,
+        "state": "spearStanceWide",
+        "expectedAsset": "A_Female_CombatPolish_Spear_Stance_B"
+      },
+      {
+        "id": 374,
+        "state": "spearMoveForward",
+        "expectedAsset": "A_Female_CombatPolish_Spear_Move_F"
+      },
+      {
+        "id": 375,
+        "state": "spearMoveBack",
+        "expectedAsset": "A_Female_CombatPolish_Spear_Move_B"
+      },
+      {
+        "id": 376,
+        "state": "spearMoveLeft",
+        "expectedAsset": "A_Female_CombatPolish_Spear_Move_L"
+      },
+      {
+        "id": 377,
+        "state": "spearMoveRight",
+        "expectedAsset": "A_Female_CombatPolish_Spear_Move_R"
+      },
+      {
+        "id": 378,
+        "state": "spearAnticipation",
+        "expectedAsset": "A_Female_CombatPolish_Spear_Anticipation"
+      },
+      {
+        "id": 379,
+        "state": "spearRecovery",
+        "expectedAsset": "A_Female_CombatPolish_Spear_Recovery"
+      },
+      {
+        "id": 380,
+        "state": "spearTurnLeft",
+        "expectedAsset": "A_Female_CombatPolish_Spear_Turn_L"
+      },
+      {
+        "id": 381,
+        "state": "spearTurnRight",
+        "expectedAsset": "A_Female_CombatPolish_Spear_Turn_R"
+      },
+      {
+        "id": 382,
+        "state": "spearRecoil",
+        "expectedAsset": "A_Female_CombatPolish_Spear_Recoil"
+      },
+      {
+        "id": 552,
+        "state": "deathWeaponSpearFront",
+        "expectedAsset": "A_Female_Death_Weapon_Spear_Front"
+      },
+      {
+        "id": 553,
+        "state": "deathWeaponSpearBack",
+        "expectedAsset": "A_Female_Death_Weapon_Spear_Back"
+      }
+    ],
+    "torch_lantern": [
+      {
+        "id": 728,
+        "state": "torchEquip",
+        "expectedAsset": "A_Female_Light_Torch_Equip"
+      },
+      {
+        "id": 729,
+        "state": "torchUnequip",
+        "expectedAsset": "A_Female_Light_Torch_Unequip"
+      },
+      {
+        "id": 730,
+        "state": "torchIdle",
+        "expectedAsset": "A_Female_Light_Torch_Idle"
+      },
+      {
+        "id": 731,
+        "state": "torchWalkOverlay",
+        "expectedAsset": "A_Female_Light_Torch_Walk_Overlay"
+      },
+      {
+        "id": 732,
+        "state": "torchRunOverlay",
+        "expectedAsset": "A_Female_Light_Torch_Run_Overlay"
+      },
+      {
+        "id": 733,
+        "state": "torchIgnite",
+        "expectedAsset": "A_Female_Light_Torch_Ignite"
+      },
+      {
+        "id": 734,
+        "state": "torchExtinguish",
+        "expectedAsset": "A_Female_Light_Torch_Extinguish"
+      },
+      {
+        "id": 735,
+        "state": "torchRaiseInspect",
+        "expectedAsset": "A_Female_Light_Torch_Raise_Inspect"
+      },
+      {
+        "id": 736,
+        "state": "torchPlaceGround",
+        "expectedAsset": "A_Female_Light_Torch_Place_Ground"
+      },
+      {
+        "id": 737,
+        "state": "torchThrow",
+        "expectedAsset": "A_Female_Light_Torch_Throw"
+      },
+      {
+        "id": 738,
+        "state": "lanternEquip",
+        "expectedAsset": "A_Female_Light_Lantern_Equip"
+      },
+      {
+        "id": 739,
+        "state": "lanternUnequip",
+        "expectedAsset": "A_Female_Light_Lantern_Unequip"
+      },
+      {
+        "id": 740,
+        "state": "lanternIdle",
+        "expectedAsset": "A_Female_Light_Lantern_Idle"
+      },
+      {
+        "id": 741,
+        "state": "lanternRaise",
+        "expectedAsset": "A_Female_Light_Lantern_Raise"
+      },
+      {
+        "id": 742,
+        "state": "lanternHang",
+        "expectedAsset": "A_Female_Light_Lantern_Hang"
+      },
+      {
+        "id": 743,
+        "state": "lanternLight",
+        "expectedAsset": "A_Female_Light_Lantern_Light"
+      },
+      {
+        "id": 744,
+        "state": "lanternExtinguish",
+        "expectedAsset": "A_Female_Light_Lantern_Extinguish"
+      }
+    ],
+    "medical": [
+      {
+        "id": 575,
+        "state": "selfBandageArmL",
+        "expectedAsset": "A_Female_Medical_Self_Bandage_Arm_L"
+      },
+      {
+        "id": 576,
+        "state": "selfBandageArmR",
+        "expectedAsset": "A_Female_Medical_Self_Bandage_Arm_R"
+      },
+      {
+        "id": 577,
+        "state": "selfBandageLegL",
+        "expectedAsset": "A_Female_Medical_Self_Bandage_Leg_L"
+      },
+      {
+        "id": 578,
+        "state": "selfBandageLegR",
+        "expectedAsset": "A_Female_Medical_Self_Bandage_Leg_R"
+      },
+      {
+        "id": 579,
+        "state": "selfBandageTorso",
+        "expectedAsset": "A_Female_Medical_Self_Bandage_Torso"
+      },
+      {
+        "id": 580,
+        "state": "selfBandageHead",
+        "expectedAsset": "A_Female_Medical_Self_Bandage_Head"
+      },
+      {
+        "id": 587,
+        "state": "selfSplintArmL",
+        "expectedAsset": "A_Female_Medical_Self_Splint_Arm_L"
+      },
+      {
+        "id": 588,
+        "state": "selfSplintArmR",
+        "expectedAsset": "A_Female_Medical_Self_Splint_Arm_R"
+      },
+      {
+        "id": 589,
+        "state": "selfSplintLegL",
+        "expectedAsset": "A_Female_Medical_Self_Splint_Leg_L"
+      },
+      {
+        "id": 590,
+        "state": "selfSplintLegR",
+        "expectedAsset": "A_Female_Medical_Self_Splint_Leg_R"
+      },
+      {
+        "id": 591,
+        "state": "medicineDrinkStanding",
+        "expectedAsset": "A_Female_Medical_Drink_Standing"
+      },
+      {
+        "id": 592,
+        "state": "medicineDrinkCrouch",
+        "expectedAsset": "A_Female_Medical_Drink_Crouch"
+      },
+      {
+        "id": 593,
+        "state": "medicineDrinkSeated",
+        "expectedAsset": "A_Female_Medical_Drink_Seated"
+      },
+      {
+        "id": 594,
+        "state": "medicinePowderOrPill",
+        "expectedAsset": "A_Female_Medical_Consume_Powder_Pill"
+      },
+      {
+        "id": 595,
+        "state": "antidoteDrink",
+        "expectedAsset": "A_Female_Medical_Drink_Antidote"
+      },
+      {
+        "id": 596,
+        "state": "quickBandageStanding",
+        "expectedAsset": "A_Female_Medical_Quick_Bandage"
+      },
+      {
+        "id": 602,
+        "state": "allyBandageUpperStanding",
+        "expectedAsset": "A_Female_Medical_Ally_Bandage_Upper"
+      },
+      {
+        "id": 603,
+        "state": "allyBandageLowerKneel",
+        "expectedAsset": "A_Female_Medical_Ally_Bandage_Lower_Kneel"
+      },
+      {
+        "id": 604,
+        "state": "allySplintArm",
+        "expectedAsset": "A_Female_Medical_Ally_Splint_Arm"
+      },
+      {
+        "id": 605,
+        "state": "allySplintLeg",
+        "expectedAsset": "A_Female_Medical_Ally_Splint_Leg"
+      },
+      {
+        "id": 606,
+        "state": "allyFeedMedicine",
+        "expectedAsset": "A_Female_Medical_Ally_Feed_Medicine"
+      }
+    ],
+    "fishing": [
+      {
+        "id": 671,
+        "state": "fishingCast",
+        "expectedAsset": "A_Female_Life_Fishing_Cast"
+      },
+      {
+        "id": 672,
+        "state": "fishingWait",
+        "expectedAsset": "A_Female_Life_Fishing_Wait"
+      },
+      {
+        "id": 673,
+        "state": "fishingHookSet",
+        "expectedAsset": "A_Female_Life_Fishing_Hook_Set"
+      },
+      {
+        "id": 674,
+        "state": "fishingReel",
+        "expectedAsset": "A_Female_Life_Fishing_Reel"
+      },
+      {
+        "id": 675,
+        "state": "fishingFight",
+        "expectedAsset": "A_Female_Life_Fishing_Fight"
+      },
+      {
+        "id": 676,
+        "state": "fishingLand",
+        "expectedAsset": "A_Female_Life_Fishing_Land"
+      },
+      {
+        "id": 677,
+        "state": "fishingCollect",
+        "expectedAsset": "A_Female_Life_Fishing_Collect"
+      }
+    ],
+    "hammer_build": [
+      {
+        "id": 634,
+        "state": "buildHammerLow",
+        "expectedAsset": "A_Female_Life_Build_Hammer_Low"
+      },
+      {
+        "id": 635,
+        "state": "buildHammerMid",
+        "expectedAsset": "A_Female_Life_Build_Hammer_Mid"
+      },
+      {
+        "id": 636,
+        "state": "buildHammerHigh",
+        "expectedAsset": "A_Female_Life_Build_Hammer_High"
+      },
+      {
+        "id": 637,
+        "state": "buildHammerOverhead",
+        "expectedAsset": "A_Female_Life_Build_Hammer_Overhead"
+      },
+      {
+        "id": 638,
+        "state": "buildBraceHold",
+        "expectedAsset": "A_Female_Life_Build_Brace_Hold"
+      },
+      {
+        "id": 639,
+        "state": "repairHammerLow",
+        "expectedAsset": "A_Female_Life_Repair_Hammer_Low"
+      },
+      {
+        "id": 640,
+        "state": "repairHammerHigh",
+        "expectedAsset": "A_Female_Life_Repair_Hammer_High"
+      },
+      {
+        "id": 647,
+        "state": "anvilHammer",
+        "expectedAsset": "A_Female_Life_Anvil_Hammer"
+      }
+    ],
+    "carry": [
+      {
+        "id": 35,
+        "state": "carryIdle",
+        "expectedAsset": "A_Female_Carry_Idle"
+      },
+      {
+        "id": 36,
+        "state": "carryWalk",
+        "expectedAsset": "A_Female_Carry_Walk"
+      },
+      {
+        "id": 232,
+        "state": "carrySmallIdle",
+        "expectedAsset": "A_Female_Interact_Carry_Small_Idle"
+      },
+      {
+        "id": 233,
+        "state": "carrySmallWalk",
+        "expectedAsset": "A_Female_Interact_Carry_Small_Walk"
+      },
+      {
+        "id": 234,
+        "state": "carryMediumIdle",
+        "expectedAsset": "A_Female_Interact_Carry_Medium_Idle"
+      },
+      {
+        "id": 235,
+        "state": "carryMediumWalk",
+        "expectedAsset": "A_Female_Interact_Carry_Medium_Walk"
+      },
+      {
+        "id": 236,
+        "state": "carryHeavyIdle",
+        "expectedAsset": "A_Female_Interact_Carry_Heavy_Idle"
+      },
+      {
+        "id": 237,
+        "state": "carryHeavyWalk",
+        "expectedAsset": "A_Female_Interact_Carry_Heavy_Walk"
+      },
+      {
+        "id": 614,
+        "state": "casualtyShoulderCarry",
+        "expectedAsset": "A_Female_Medical_Casualty_Shoulder_Carry"
+      },
+      {
+        "id": 767,
+        "state": "coopCarryHeavyPairEnter",
+        "expectedAsset": "A_Female_Coop_Carry_Heavy_Pair_Enter"
+      },
+      {
+        "id": 768,
+        "state": "coopCarryHeavyPairLoop",
+        "expectedAsset": "A_Female_Coop_Carry_Heavy_Pair_Loop"
+      },
+      {
+        "id": 769,
+        "state": "coopCarryHeavyPairExit",
+        "expectedAsset": "A_Female_Coop_Carry_Heavy_Pair_Exit"
+      },
+      {
+        "id": 808,
+        "state": "siegeAmmoCarry",
+        "expectedAsset": "A_Female_Siege_Ammo_Carry"
+      },
+      {
+        "id": 830,
+        "state": "jobCarryCrate",
+        "expectedAsset": "A_Female_Job_Carry_Crate"
+      },
+      {
+        "id": 931,
+        "state": "guildBannerCarryIdle",
+        "expectedAsset": "A_Female_Guild_Banner_Carry_Idle"
+      }
+    ],
+    "throw": [
+      {
+        "id": 718,
+        "state": "javelinReady",
+        "expectedAsset": "A_Female_Throwable_Javelin_Ready"
+      },
+      {
+        "id": 719,
+        "state": "javelinAim",
+        "expectedAsset": "A_Female_Throwable_Javelin_Aim"
+      },
+      {
+        "id": 720,
+        "state": "javelinThrow",
+        "expectedAsset": "A_Female_Throwable_Javelin_Throw"
+      },
+      {
+        "id": 721,
+        "state": "javelinRecover",
+        "expectedAsset": "A_Female_Throwable_Javelin_Recover"
+      },
+      {
+        "id": 722,
+        "state": "smallThrowReady",
+        "expectedAsset": "A_Female_Throwable_Small_Ready"
+      },
+      {
+        "id": 723,
+        "state": "smallThrowAim",
+        "expectedAsset": "A_Female_Throwable_Small_Aim"
+      },
+      {
+        "id": 724,
+        "state": "smallThrowRelease",
+        "expectedAsset": "A_Female_Throwable_Small_Release"
+      },
+      {
+        "id": 725,
+        "state": "slingLoad",
+        "expectedAsset": "A_Female_Sling_Load"
+      },
+      {
+        "id": 726,
+        "state": "slingSpin",
+        "expectedAsset": "A_Female_Sling_Spin"
+      },
+      {
+        "id": 727,
+        "state": "slingRelease",
+        "expectedAsset": "A_Female_Sling_Release"
+      },
+      {
+        "id": 737,
+        "state": "torchThrow",
+        "expectedAsset": "A_Female_Light_Torch_Throw"
+      }
+    ]
+  },
+  "note": "References existing state contracts only; no new animation states added in v150."
+}

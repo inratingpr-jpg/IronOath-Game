@@ -1,0 +1,25 @@
+{
+  "priority": [
+    "Death/Ragdoll",
+    "Ragdoll Recovery",
+    "Ledge",
+    "Traversal",
+    "Agility",
+    "Ladder",
+    "Swimming",
+    "Fall/Landing",
+    "Ground"
+  ],
+  "slot": "FullBodyLedge",
+  "blendspace": "BS_FemaleB_LedgeShimmy_V199",
+  "blend_axis": "LedgeShimmyInput [-1..1]",
+  "ik": [
+    "LeftLedgeHandTargetCS",
+    "RightLedgeHandTargetCS",
+    "LeftLedgeFootTargetCS",
+    "RightLedgeFootTargetCS",
+    "LedgeIKAlpha"
+  ],
+  "finger_pose": "EdgeGrip",
+  "warp_target": "LedgeClimbEnd"
+}

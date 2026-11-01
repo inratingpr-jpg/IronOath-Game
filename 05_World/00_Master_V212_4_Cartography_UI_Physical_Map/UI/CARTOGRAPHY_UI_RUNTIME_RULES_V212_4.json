@@ -1,0 +1,88 @@
+{
+  "version": "V212.4",
+  "title": "CARTOGRAPHY_UI_PHYSICAL_MAP",
+  "base": "V212.3_GAME_CARTOGRAPHY_SYSTEM",
+  "physical_map": {
+    "open_size_m": [
+      0.576,
+      0.324
+    ],
+    "folded_size_m": [
+      0.192,
+      0.162
+    ],
+    "panels": [
+      3,
+      2
+    ],
+    "aspect_ratio": "16:9",
+    "material": "paper_or_paper_on_thin_cloth_backing",
+    "thickness_visual_m": 0.0006,
+    "historical_direction": "12th-century China-compatible paper chart; avoid modern plastic/leather GPS-device styling",
+    "mesh_open": "PhysicalMap/Meshes/SM_IO_PhysicalMap_Open_V212_4.obj",
+    "mesh_folded": "PhysicalMap/Meshes/SM_IO_PhysicalMap_Folded_V212_4.obj"
+  },
+  "interaction": {
+    "toggle_key": "M",
+    "requires_map_item": true,
+    "server_pause": false,
+    "states": [
+      "CLOSED",
+      "EQUIP",
+      "UNFOLD",
+      "HOLD",
+      "INSPECT",
+      "ANNOTATE",
+      "FOLD",
+      "UNEQUIP"
+    ],
+    "inspect_mode": "move/zoom camera closer to physical map; do not transform paper into fullscreen GPS UI",
+    "max_inspect_magnification": 2.25,
+    "no_minimap": true,
+    "no_exact_player_arrow": true,
+    "no_world_route_line": true
+  },
+  "two_layer_knowledge_model": {
+    "memory_overlay": {
+      "owner_only": true,
+      "physical_ink": false,
+      "purpose": "Represent remembered local detail while the player studies the chart.",
+      "style": "faint/dashed/translucent; never visible to other players as literal ink",
+      "sources": [
+        "TRAVERSED",
+        "SURVEYED"
+      ]
+    },
+    "ink_map": {
+      "persistent": true,
+      "shareable": true,
+      "physical_chart_data": true,
+      "sources": [
+        "BASE_CHART",
+        "CARTOGRAPHER_UPDATE",
+        "PLAYER_ANNOTATION",
+        "EXPLICIT_SHARED_COPY"
+      ],
+      "rule": "Walking through a cell does not automatically permanently draw it on paper."
+    }
+  },
+  "annotation": {
+    "personal_marks_supported": true,
+    "default_tool": "charcoal_or_period_writing_tool_hook",
+    "tool_inventory_requirement": "DEFERRED_GAMEPLAY_DECISION",
+    "marker_types": [
+      "personal_pin",
+      "danger",
+      "resource_note",
+      "meeting_point",
+      "custom_note"
+    ],
+    "text_entry": "UI note is optional; in-world writing animation asset pending"
+  },
+  "rendering": {
+    "base_texture": "PhysicalMap/Textures/T_IO_Map_BaseChart_V212_4_4096x2304.png",
+    "runtime_overlay_target": "RT_IO_MapOverlay_V212_4_2048x1152",
+    "owner_memory_layer": "RT_IO_MapMemory_V212_4_2048x1152",
+    "material_contract": "paper base + cartographic ink + owner-only memory overlay; no emissive glow"
+  }
+}

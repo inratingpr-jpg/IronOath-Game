@@ -1,0 +1,15 @@
+{
+  "version": "V185",
+  "checks": [
+    "11 new directional loop AnimationSequence assets exist",
+    "BS_FemaleB_8Way exists and has 4 speed rows / cyclic direction axis",
+    "all V185 loop clips contain FootPlant_L and FootPlant_R curves",
+    "DirectionalWarpAngle remains within +/- MaxDirectionalWarpAngle",
+    "DirectionalWarpAlpha is zero in air and during Start/Stop/Pivot/Turn-In-Place",
+    "no skeleton topology change",
+    "Foot Lock releases during pivot as in V184",
+    "test F, FR, R, BR, B, BL, L, FL at Walk and Run speeds",
+    "test camera-facing upper body against diagonal movement",
+    "native Orientation Warping remains disabled until IK helper bones exist"
+  ]
+}

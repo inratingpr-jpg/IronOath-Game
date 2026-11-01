@@ -1,0 +1,11 @@
+{
+  "version": "v182",
+  "name": "CURRENT_WORKING_CLEAN_BLENDER_FINGER_QA_FIX",
+  "base": "v181",
+  "fixes": [
+    "Removed hard-coded expectation of exactly 9 corrected finger pairs",
+    "Accepts actual source-dependent corrected pair count",
+    "Requires every left/right finger pair to be within threshold after correction",
+    "Blender UI runner reports actual corrected pair count"
+  ]
+}

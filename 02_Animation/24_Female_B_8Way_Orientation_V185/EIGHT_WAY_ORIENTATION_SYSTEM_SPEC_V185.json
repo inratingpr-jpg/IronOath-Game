@@ -1,0 +1,66 @@
+{
+  "version": "V185",
+  "engine": "Unreal Engine 5.8",
+  "system": "Female B 8-Way Directional Locomotion + Orientation Warp Ready",
+  "base": "V184/FIX5",
+  "skeletonTopologyChanged": false,
+  "nativeOrientationWarping": {
+    "enabledByDefault": false,
+    "reason": "Current Female B skeleton has FK foot_l/foot_r and no dedicated ik_foot_root/ik_foot_l/ik_foot_r helpers. UE5.8 native Orientation Warping expects an IK foot root and IK feet, followed by leg IK. V185 does not mutate skeleton topology just to satisfy the node.",
+    "futureRequirement": [
+      "Animation Warping plugin",
+      "root-motion locomotion source or graph/manual setup",
+      "dedicated IK foot root + left/right IK feet",
+      "Leg IK downstream"
+    ]
+  },
+  "safeFallbackImplemented": {
+    "type": "8-way authored/procedural directional clips + runtime directional warp variables",
+    "directions": [
+      "F",
+      "FR",
+      "R",
+      "BR",
+      "B",
+      "BL",
+      "L",
+      "FL"
+    ],
+    "speedRowsCmS": [
+      0,
+      170,
+      380,
+      600
+    ],
+    "blendSpace": "/Game/IronOath/Characters/Female/Animations/DirectionalV185/BS_FemaleB_8Way",
+    "runtimeOutputs": [
+      "DirectionalBlendAngle",
+      "DirectionalWarpAngle",
+      "DirectionalWarpAlpha",
+      "LowerBodyYawOffset",
+      "SpineCounterYaw01",
+      "SpineCounterYaw02",
+      "SpineCounterYaw03",
+      "DirectionalLeanRoll",
+      "DirectionalLeanPitch",
+      "OctantDirection"
+    ]
+  },
+  "integrationOrder": [
+    "LocomotionSM output",
+    "V185 optional directional Control Rig yaw compensation (pelvis/spine only; no root rotation)",
+    "V183/V182 foot-lock and ground placement stages",
+    "final pose"
+  ],
+  "limits": {
+    "maxResidualWarpDegrees": 45.0,
+    "minWarpSpeedCmS": 65.0,
+    "disableDuring": [
+      "airborne",
+      "start",
+      "stop",
+      "pivot",
+      "turn-in-place"
+    ]
+  }
+}

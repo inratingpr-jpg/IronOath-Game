@@ -1,0 +1,45 @@
+{
+  "version": "V190",
+  "profiles": {
+    "Knife": {
+      "radius_cm": 3.0,
+      "samples": 4,
+      "base_socket": "Trace_Base",
+      "tip_socket": "Trace_Tip",
+      "recommended_hitstop_light": 0.03,
+      "recommended_hitstop_heavy": 0.05
+    },
+    "Sword": {
+      "radius_cm": 4.5,
+      "samples": 5,
+      "base_socket": "Trace_Base",
+      "tip_socket": "Trace_Tip",
+      "recommended_hitstop_light": 0.035,
+      "recommended_hitstop_heavy": 0.06
+    },
+    "Axe": {
+      "radius_cm": 6.0,
+      "samples": 5,
+      "base_socket": "Trace_Base",
+      "tip_socket": "Trace_Tip",
+      "recommended_hitstop_light": 0.045,
+      "recommended_hitstop_heavy": 0.08
+    },
+    "Pickaxe": {
+      "radius_cm": 5.0,
+      "samples": 5,
+      "base_socket": "Trace_Base",
+      "tip_socket": "Trace_Tip",
+      "recommended_hitstop_light": 0.045,
+      "recommended_hitstop_heavy": 0.075
+    },
+    "Spear": {
+      "radius_cm": 3.5,
+      "samples": 6,
+      "base_socket": "Trace_Base",
+      "tip_socket": "Trace_Tip",
+      "recommended_hitstop_light": 0.035,
+      "recommended_hitstop_heavy": 0.065
+    }
+  }
+}

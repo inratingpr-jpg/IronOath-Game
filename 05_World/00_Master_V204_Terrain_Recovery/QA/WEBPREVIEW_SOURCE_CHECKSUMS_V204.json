@@ -1,0 +1,437 @@
+[
+  {
+    "path": "08_WebPreview/.world_data.js.jM3Ko5",
+    "bytes": 262144,
+    "sha256": "497d6525dcee9ea025b26c9b61a1d7b399227afa92c33bd46e7d342a12ef6d6d"
+  },
+  {
+    "path": "08_WebPreview/CHARACTER_CREATOR_FEMALE_CONCEPT.png",
+    "bytes": 2377144,
+    "sha256": "e6d1c88b8b43d58188e727b7acce438249603f3718311ad2583a7974bcad7082"
+  },
+  {
+    "path": "08_WebPreview/CHARACTER_CREATOR_MALE_CONCEPT.png",
+    "bytes": 2303570,
+    "sha256": "e6bc7b831f9ae3b8bd6937808731215842ad36db6d276253a508555658a846e5"
+  },
+  {
+    "path": "08_WebPreview/assets/building/ceiling_3x3.png",
+    "bytes": 7591,
+    "sha256": "0439a22ddfb208f73e04080f78fe59fb90177244aab1dbd92dc22812ac8d25b9"
+  },
+  {
+    "path": "08_WebPreview/assets/building/ceiling_reinforced_locked.png",
+    "bytes": 8846,
+    "sha256": "cbda49c04f86ca2d16d70aa420fee61e7be36938c44bff19193c89b8e29fc9a1"
+  },
+  {
+    "path": "08_WebPreview/assets/building/foundation_3x3.png",
+    "bytes": 8157,
+    "sha256": "0f9eb39d6d4dcc6222760584f48eb60827ac67edaa41516859023d5a39075215"
+  },
+  {
+    "path": "08_WebPreview/assets/building/foundation_stone_locked.png",
+    "bytes": 8896,
+    "sha256": "f184dc8a6bebba8bb60fd1f518214e068607c8c6965632c8f53b73528a8154e4"
+  },
+  {
+    "path": "08_WebPreview/assets/building/roof_3x3.png",
+    "bytes": 7327,
+    "sha256": "12c5f22b1ff437e11e015fae756513f267e57e4906478b71a5dcbcfec1bc2578"
+  },
+  {
+    "path": "08_WebPreview/assets/building/roof_tile_locked.png",
+    "bytes": 8310,
+    "sha256": "6691c7c65598b592ac492c7a931d6502b5beffd5435210dff4254c8792148705"
+  },
+  {
+    "path": "08_WebPreview/assets/building/wall_3m.png",
+    "bytes": 5713,
+    "sha256": "71f96f612140657fa9779496fa1f8578c9022f335149b6cbbbd492b2eb66735e"
+  },
+  {
+    "path": "08_WebPreview/assets/building/wall_window_locked.png",
+    "bytes": 6863,
+    "sha256": "23e074f06e74038778f9678ab83cea13070a9f92f6b274b2f5eed8f235448274"
+  },
+  {
+    "path": "08_WebPreview/assets/character_creator/female_hair_01.png",
+    "bytes": 115475,
+    "sha256": "4786f1482f562e551a98c1a04762c1cbb8505770ab37dd66e6d24c44bc4d63ae"
+  },
+  {
+    "path": "08_WebPreview/assets/character_creator/female_hair_01_long_straight.png",
+    "bytes": 55795,
+    "sha256": "111cb1032a290e1cdb1888487291546f4f0b5e82b8df54ff45c6a2f483db68c6"
+  },
+  {
+    "path": "08_WebPreview/assets/character_creator/female_hair_02.png",
+    "bytes": 122949,
+    "sha256": "dfa70620ad5ef599424197a87895734c8932bfe6e78545afa1225f5d4433bd3d"
+  },
+  {
+    "path": "08_WebPreview/assets/character_creator/female_hair_02_long_wavy.png",
+    "bytes": 69591,
+    "sha256": "974dad37a7172a20b6ad620ffda4d71920ab1b2add6bd5da1745bcd5cd61835e"
+  },
+  {
+    "path": "08_WebPreview/assets/character_creator/female_hair_03.png",
+    "bytes": 113722,
+    "sha256": "d6376bc0bf2c252eb4d2e1fbfc31361b0604225ef7f4472d18affacbd366c8b9"
+  },
+  {
+    "path": "08_WebPreview/assets/character_creator/female_hair_03_high_ponytail.png",
+    "bytes": 55579,
+    "sha256": "571f880643e884bcc835f20c31f031d0863cbbb07841abc4d5a241974d0fa2ea"
+  },
+  {
+    "path": "08_WebPreview/assets/character_creator/female_hair_04.png",
+    "bytes": 119212,
+    "sha256": "85d711f37e1ed3938e13bc826c725ce2a32f555241bfae8332514e19d85cb276"
+  },
+  {
+    "path": "08_WebPreview/assets/character_creator/female_hair_04_long_high_ponytail.png",
+    "bytes": 65266,
+    "sha256": "62b03aa36cfe54f85273bbf4790ceec85a5a34d7f6bf226f4c610a8d6456b8ee"
+  },
+  {
+    "path": "08_WebPreview/assets/character_creator/female_hair_05.png",
+    "bytes": 110716,
+    "sha256": "d9a365416a11231b2c1574604dc94c3100da09d04879fab17dd464a3f543c413"
+  },
+  {
+    "path": "08_WebPreview/assets/character_creator/female_hair_05_wavy_ponytail.png",
+    "bytes": 39638,
+    "sha256": "b3c275c82da0f1150e4dfd5e6773e20bd07d4da260407d5814742a15799920fc"
+  },
+  {
+    "path": "08_WebPreview/assets/character_creator/female_hair_06.png",
+    "bytes": 110819,
+    "sha256": "1d9c9748b6d35fa36ad65e594d377daf3bd4a2b6128b66778bf23f011eff42f3"
+  },
+  {
+    "path": "08_WebPreview/assets/character_creator/female_hair_07.png",
+    "bytes": 110540,
+    "sha256": "8f87ce23fd5d26e29d3976f8283bddd9427627d276e9324bb3325228d61c073d"
+  },
+  {
+    "path": "08_WebPreview/assets/character_creator/female_hair_08.png",
+    "bytes": 117812,
+    "sha256": "6e4705c8d162979f08fe822d5f8c876a677ead6d46c50c8e690d722806f5e6a2"
+  },
+  {
+    "path": "08_WebPreview/assets/character_creator/female_hair_09.png",
+    "bytes": 113088,
+    "sha256": "11fec46790d957ab8fd30b45d5ecd55566c656cbc5d08d98ea6e6ca3557c68ad"
+  },
+  {
+    "path": "08_WebPreview/assets/character_creator/female_hair_10.png",
+    "bytes": 111302,
+    "sha256": "cbeddeb1ca36756b3d90923693d7385d2ed94654fbac79b566060bd9ae1a8326"
+  },
+  {
+    "path": "08_WebPreview/assets/character_creator/female_hair_11.png",
+    "bytes": 116993,
+    "sha256": "2359cc6727779ab8faaa4bbf65b3c7fd677335ff624f3128178e02f3da789234"
+  },
+  {
+    "path": "08_WebPreview/assets/character_creator/female_hair_12.png",
+    "bytes": 112542,
+    "sha256": "afac6a7c2f949c027ccd128bb0aa60f196bfe1561590a559c1f15e7853dc4236"
+  },
+  {
+    "path": "08_WebPreview/assets/character_creator/female_hair_13.png",
+    "bytes": 112161,
+    "sha256": "a8e4d6dd5d3f645562d19e0f137fea001210bca167fb825f98eade29d0912392"
+  },
+  {
+    "path": "08_WebPreview/assets/character_creator/female_hair_14.png",
+    "bytes": 109707,
+    "sha256": "886715f71d776fa807c22b33dc64ed032bd0312dbb6200e05ac801727741e3a3"
+  },
+  {
+    "path": "08_WebPreview/assets/character_creator/female_hair_15.png",
+    "bytes": 119144,
+    "sha256": "b0ab79a21aeaa1f1d6d3f1b8b2a065a17966347d34e64a402a1bb62379001cda"
+  },
+  {
+    "path": "08_WebPreview/assets/character_creator/female_hair_16.png",
+    "bytes": 117275,
+    "sha256": "5c47b0e093c70dc378bb0b00276ac97e284da8aa994732bdce260bf77bda60ac"
+  },
+  {
+    "path": "08_WebPreview/assets/character_creator/female_hair_17.png",
+    "bytes": 121891,
+    "sha256": "c15f8580b64b416577b48535a0c19e8490208dcd1fcc06a7d2a673f2ff7c1ea9"
+  },
+  {
+    "path": "08_WebPreview/assets/character_creator/female_hair_18.png",
+    "bytes": 105319,
+    "sha256": "560aa59fdd706a7cf9135c99a63c37d933c7dc120b99b855214912d6f8474d3a"
+  },
+  {
+    "path": "08_WebPreview/assets/character_creator/female_hair_19.png",
+    "bytes": 116577,
+    "sha256": "0e8d210f7b0c5c950fe9e5a059cc7e4c0cd8a3e9121d8e17ae4b6e7e78df966b"
+  },
+  {
+    "path": "08_WebPreview/assets/character_creator/female_hair_20.png",
+    "bytes": 128495,
+    "sha256": "dd764425e0c3a5111956dc31563c38391703a87f1b36638f1f5bc433ba08b4e0"
+  },
+  {
+    "path": "08_WebPreview/assets/jungle_asset_1.png",
+    "bytes": 2389273,
+    "sha256": "be14a5b0dfadc94582d6ff574381b86d47a0aacaf86ebe4adeff284d199ad629"
+  },
+  {
+    "path": "08_WebPreview/assets/jungle_asset_2.png",
+    "bytes": 2632205,
+    "sha256": "22f8aee654caaaa6157a8788e074c9bebf5297ee2c0b474354dbb32c79a20c43"
+  },
+  {
+    "path": "08_WebPreview/assets/jungle_asset_3.png",
+    "bytes": 2725518,
+    "sha256": "21f0ac0a3fbace04c09321274375a6446f5808ef2406035aa3df062e9a284542"
+  },
+  {
+    "path": "08_WebPreview/assets/jungle_asset_4.png",
+    "bytes": 2568095,
+    "sha256": "a3c8cf616474f66a49be863a8654088ed35af95d3b31d412f4218fa9fbf6aa07"
+  },
+  {
+    "path": "08_WebPreview/assets/jungle_atlas.png",
+    "bytes": 1261686,
+    "sha256": "a9d9996f5a4b52c91128f1d9dbfa49d5bbff408cc3ddb49adeda2e59f68e0d7c"
+  },
+  {
+    "path": "08_WebPreview/assets/mountains/ridge/RIDGE_TYPES_MANIFEST_RU.txt",
+    "bytes": 1197,
+    "sha256": "996ee1a43bce9452b6102abfa67843e487747b2aa05f17278645851f3a225b01"
+  },
+  {
+    "path": "08_WebPreview/assets/mountains/ridge/ridge_type_01_dominant_pass.png",
+    "bytes": 2497385,
+    "sha256": "287a9c194f79c6a744866809f2d85adfe52fab684074d39629d68861d7e45ba0"
+  },
+  {
+    "path": "08_WebPreview/assets/mountains/ridge/ridge_type_02_twin_peaks.png",
+    "bytes": 2786747,
+    "sha256": "eb916b16bf2f56b48be078de44303df1f7d703797a30d1b9a00d7ebdbc3bfa76"
+  },
+  {
+    "path": "08_WebPreview/assets/mountains/ridge/ridge_type_03_long_ridge.png",
+    "bytes": 1926342,
+    "sha256": "e30f52cdb02b55d9759757c5a2e9000573cd7a62d482eaf1332da95945ba5783"
+  },
+  {
+    "path": "08_WebPreview/assets/mountains/ridge/ridge_type_04_plateau.png",
+    "bytes": 3023309,
+    "sha256": "0b2453a6b84c05db6c3fee5859f74dc6eb3452a18ef2b6e9791403e567d79a43"
+  },
+  {
+    "path": "08_WebPreview/assets/mountains/ridge/ridge_type_05_spires.png",
+    "bytes": 2800117,
+    "sha256": "a42ee15f4e0d1186cccf037bddd81bd6b4d36df37604b319e4e6ba70dcf3f1df"
+  },
+  {
+    "path": "08_WebPreview/assets/mountains/ridge/ridge_type_06_horseshoe.png",
+    "bytes": 2736604,
+    "sha256": "b644763b6628157ad161a13cfbb282f2798ffc029c994734885b81a139b7d9bb"
+  },
+  {
+    "path": "08_WebPreview/assets/mountains/ridge/ridge_type_07_terraces.png",
+    "bytes": 2951270,
+    "sha256": "2abe35657fe079f65b50337fb53af42c7ea73b3bf4b02871c26e9b8d69c5290f"
+  },
+  {
+    "path": "08_WebPreview/assets/mountains/ridge/ridge_type_08_high_saddle.png",
+    "bytes": 2722736,
+    "sha256": "a24ce7e9897cdca216b05d0440a56f22b119bb8aa205e3f7d18fe18ccdddc772"
+  },
+  {
+    "path": "08_WebPreview/assets/mountains/ridge/ridge_type_09_multi_pass.png",
+    "bytes": 3137378,
+    "sha256": "26d33aeb4de5aa2fafc4bc1d635231b0a5b064cfafae828219f13b71a88a5524"
+  },
+  {
+    "path": "08_WebPreview/assets/mountains/ridge/ridge_type_10_hero_route.png",
+    "bytes": 2887243,
+    "sha256": "3ad1c755612cbefbaf9e293369f4d4a7db016bb9eb7f17d924f5df90ecf64d92"
+  },
+  {
+    "path": "08_WebPreview/assets/ores/ORE_ASSETS_MANIFEST_RU.txt",
+    "bytes": 764,
+    "sha256": "b6b0370541f3b48ef6eb48e47a6b4ae91888882aaed462624c3ddb50a6cbfaf8"
+  },
+  {
+    "path": "08_WebPreview/assets/ores/ore_active_atlas.png",
+    "bytes": 1505172,
+    "sha256": "5634382cfb5ca778770ca8bc182c6a6842c5d5285562f307f60359aceb1f7795"
+  },
+  {
+    "path": "08_WebPreview/assets/ores/ore_copper.png",
+    "bytes": 1726408,
+    "sha256": "48b54825110626cb77beed0e916a481e192ea8ba14f7fc6c93c790c9a682f70e"
+  },
+  {
+    "path": "08_WebPreview/assets/ores/ore_gold.png",
+    "bytes": 1708228,
+    "sha256": "d0d590d02968c55a409bc3bb1a42bff1ec04f3f2f31ec737d350ef42e9379a30"
+  },
+  {
+    "path": "08_WebPreview/assets/ores/ore_iron.png",
+    "bytes": 1677278,
+    "sha256": "397e93382132476bd9b7836da2d08a6ec267a2328e16d52ac3092566aadd7d34"
+  },
+  {
+    "path": "08_WebPreview/assets/ores/ore_mithril.png",
+    "bytes": 1737011,
+    "sha256": "a04725408facadc27cc67a4f129b74b4fb8d46bf38b1b5499de2fae748635e9d"
+  },
+  {
+    "path": "08_WebPreview/assets/ores/ore_silver.png",
+    "bytes": 1604929,
+    "sha256": "9d0e4585b2bc6deb09a3ec6cf27eb330acdc6b95169df79f8f3244cae5453e32"
+  },
+  {
+    "path": "08_WebPreview/assets/ores/ore_star.png",
+    "bytes": 1743605,
+    "sha256": "f423b79f5a7de0993afa6179552ca845b2a704a48d12bbe8ce4ec71cfe47f52e"
+  },
+  {
+    "path": "08_WebPreview/assets/ores/ore_tin.png",
+    "bytes": 1444763,
+    "sha256": "3c26232055725edd506037f3ddc3000887d315a289d83b96fc70ae05e57a45e4"
+  },
+  {
+    "path": "08_WebPreview/assets/ores/ore_titanium.png",
+    "bytes": 1734399,
+    "sha256": "b4f5d46dde688e05de4cdd61f6b009f1d802b8f70bfa32341c809ed93e25fac3"
+  },
+  {
+    "path": "08_WebPreview/assets/rocks/ROCK_ASSETS_MANIFEST_RU.txt",
+    "bytes": 642,
+    "sha256": "34cf110ce08014d7c4421e4620722bbf8596a843778ab72ffe62174ee8bd320d"
+  },
+  {
+    "path": "08_WebPreview/assets/rocks/desert_rock.png",
+    "bytes": 1929710,
+    "sha256": "9d7aad81eecdb7aac1eed16f47de44a3bebd5efd0c946ff23dcebb49887e93c5"
+  },
+  {
+    "path": "08_WebPreview/assets/rocks/jungle_rock_01.png",
+    "bytes": 1789771,
+    "sha256": "d3fb3479c9986b9e4f2dfd5c841592db6bb84c86e0728d096d0020aa60aaa67f"
+  },
+  {
+    "path": "08_WebPreview/assets/rocks/jungle_rock_02.png",
+    "bytes": 1962567,
+    "sha256": "a78d9668283d4a5c025dc159c6cd90f36619e5d52c256a0346e1d00bb48d5c7d"
+  },
+  {
+    "path": "08_WebPreview/assets/rocks/jungle_rock_03.png",
+    "bytes": 1923912,
+    "sha256": "384728249ca8ece16b61c8874009a853d7d506455815a49ce60100f66afe09b1"
+  },
+  {
+    "path": "08_WebPreview/assets/rocks/kamni_rossyp_01.png",
+    "bytes": 1016267,
+    "sha256": "3bb917121eb5ee218e779f2784f1ca6b7d861dcbb8501f66e3ca6baa174f09f6"
+  },
+  {
+    "path": "08_WebPreview/assets/rocks/mountain_boulder.png",
+    "bytes": 2044269,
+    "sha256": "2f6ddffa5db8352ffebfd6f6709d7a8d005a97622c2faca77795fb19f6fd629e"
+  },
+  {
+    "path": "08_WebPreview/assets/rocks/mountain_cluster.png",
+    "bytes": 1932751,
+    "sha256": "59a57b0207486a1aef73907beac66f256b19f1f0cb4def7a4a6632f2924a2d8b"
+  },
+  {
+    "path": "08_WebPreview/assets/rocks/mountain_scree.png",
+    "bytes": 1916514,
+    "sha256": "b0062cc899dedee98a6d4ee9378758e92108e52a0c0151ff11cbac912cec07bf"
+  },
+  {
+    "path": "08_WebPreview/assets/rocks/mountain_spire.png",
+    "bytes": 1316349,
+    "sha256": "e26f285339f9d70b106a4fb6ae07c880a1e5fe1098327e95ff3a5f3817fbc1da"
+  },
+  {
+    "path": "08_WebPreview/assets/rocks/riverside_cobbles.png",
+    "bytes": 1549190,
+    "sha256": "2c5fbbc6a19b2d4f3bc865556211d8c6f064d51e7d0d3292127c1e2e72ff9817"
+  },
+  {
+    "path": "08_WebPreview/assets/rocks/rock_world_atlas.png",
+    "bytes": 2703695,
+    "sha256": "c85d022e95fcb1428225670b75c791e40ba1e8412b23fbccf7b79afb4a4cd2aa"
+  },
+  {
+    "path": "08_WebPreview/assets/rocks/skala_klaster_01.png",
+    "bytes": 1213643,
+    "sha256": "2616c4fb18f0d167e062ecb90bbd33c4da01d2572b7b5e3a977d2a052f8a89d7"
+  },
+  {
+    "path": "08_WebPreview/assets/rocks/skala_klaster_02_granit.png",
+    "bytes": 1603342,
+    "sha256": "994bb87594ab9800325a58788e9134c1418ecec3838954cbd0c438235762acfe"
+  },
+  {
+    "path": "08_WebPreview/assets/rocks/skala_lowpoly_01.png",
+    "bytes": 1381315,
+    "sha256": "58aa82387f8b19e2bc11653655d758c1a912b55df5d4ca9f6877e4db9a1c27b3"
+  },
+  {
+    "path": "08_WebPreview/assets/rocks/skala_monolit_01.png",
+    "bytes": 1190523,
+    "sha256": "229aeda653fe2d99d519c3eebafe74ac811b03e05e9af2604aa5ff7e7f0c37b8"
+  },
+  {
+    "path": "08_WebPreview/assets/rocks/valun_01_bazovyj.png",
+    "bytes": 1586071,
+    "sha256": "7df7ce1e3f572e4037de9a31345f1dd48ea7a03739c8d134ac1b25d08fb1a625"
+  },
+  {
+    "path": "08_WebPreview/assets/rocks/valun_02_granitnyj.png",
+    "bytes": 1551976,
+    "sha256": "c9a9eb077592351c7c98838adbc1d0658db0eae5174f7fc782c517e0c86a3ac5"
+  },
+  {
+    "path": "08_WebPreview/assets/rocks/valun_03_sloistyj.png",
+    "bytes": 1567759,
+    "sha256": "552ba3bdd096a8cd7737ab2540c3803c59f9d8ba57828595a3b159068a45b0e3"
+  },
+  {
+    "path": "08_WebPreview/collider_mask.png",
+    "bytes": 5662,
+    "sha256": "90a69e63aa36c42832a0a8b2e1387d5314c199f8a5a07ab7f6a2ac2edea07a64"
+  },
+  {
+    "path": "08_WebPreview/index.html",
+    "bytes": 61765,
+    "sha256": "530089bc33488c2b0737fe297011ca957c8b8d7f492d61bce3351e403b5166d7"
+  },
+  {
+    "path": "08_WebPreview/map_concept.png",
+    "bytes": 4083049,
+    "sha256": "84cc2a84ffb2d71735d1c9aa26d694e3a2914493752adfa8124a350071ac0b63"
+  },
+  {
+    "path": "08_WebPreview/map_exact.png",
+    "bytes": 249368,
+    "sha256": "c0659e94996d4577c7f4b4bc9fb265f2cee350b6f0fb7063629fbb78645e32c5"
+  },
+  {
+    "path": "08_WebPreview/webgl_game.js",
+    "bytes": 6270734,
+    "sha256": "dd63db54d2671dde42adc91402f8771e4e1d9498562dd2a6ad019dbd9e303306"
+  },
+  {
+    "path": "08_WebPreview/world_data.js",
+    "bytes": 3453093,
+    "sha256": "6a0a30473258458e5d6230cc471700c2fa53dae711ebd59b280e73c19b468295"
+  }
+]

@@ -1,0 +1,12 @@
+v141 — КАМЕРА / ANIMATION MOTION
+
+Рекомендуемая UE-связка: PlayerCameraManager + SpringArmComponent + CameraComponent.
+Профили камеры должны читаться из состояния персонажа, но не владеть gameplay-логикой.
+First Person: отдельная camera socket/Control Rig привязка после импорта реального Skeletal Mesh. Не привязывать камеру напрямую к jitter головы — использовать фильтр/стабилизатор.
+Third Person: SpringArm collision, camera lag и shoulder offset.
+Orbit: yaw камеры независим от actor yaw.
+Combat/Bow: shoulder framing + FOV interpolation; не менять hit windows.
+Landing/Hit/Recoil: импульсы ограничены и затухают экспоненциально.
+Death/Ragdoll: временный effective third-person, но пользовательский режим не перезаписывается.
+Mount/Vehicle: дистанция/FOV зависят от gait/speed.
+Сеть: камера полностью client-local; сервер не реплицирует FOV, shake, shoulder side, orbit yaw.

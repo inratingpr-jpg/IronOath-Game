@@ -1,0 +1,15 @@
+ClipName,Owner,State,AssetStatus
+juvenile_idle,Young,Idle,FutureRealFBX
+juvenile_walk,Young,Walk,FutureRealFBX
+juvenile_run,Young,Run,FutureRealFBX
+juvenile_follow,Young,Follow,FutureRealFBX
+juvenile_feed,Young,Feed,FutureRealFBX
+juvenile_drink,Young,Drink,FutureRealFBX
+juvenile_sleep,Young,Sleep,FutureRealFBX
+juvenile_alert,Young,Alert,FutureRealFBX
+juvenile_flee,Young,Flee,FutureRealFBX
+juvenile_death,Young,Death,FutureRealFBX
+mother_call,Mother,Call,FutureRealFBX
+young_call,Young,Call,FutureRealFBX
+mother_defend,Mother,Defend,FutureRealFBX
+family_regroup,Family,Regroup,FutureRealFBX

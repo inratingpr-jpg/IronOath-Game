@@ -1,0 +1,14 @@
+{
+  "version": "V213.9",
+  "source": "06_Tools/Unreal_5_8/Mining_Runtime_V213_9/PluginSource/IronOathMiningRuntime",
+  "active_ore_types": [
+    "copper",
+    "tin",
+    "iron",
+    "silver",
+    "gold"
+  ],
+  "lead_active": false,
+  "bronze_ore_active": false,
+  "note": "V211_11 preserved as historical source; use V213_9 source for future integration."
+}

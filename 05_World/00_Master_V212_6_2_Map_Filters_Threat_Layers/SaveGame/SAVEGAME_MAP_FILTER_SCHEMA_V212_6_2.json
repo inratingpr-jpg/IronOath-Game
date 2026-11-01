@@ -1,0 +1,40 @@
+{
+  "version": "V212.6.2",
+  "client_local_filter_preferences": {
+    "BIOMES": true,
+    "ROADS": true,
+    "WATER": true,
+    "CONTOURS": false,
+    "THREAT_LEVELS": false,
+    "BASES": true,
+    "CAMPFIRES": true,
+    "MINES": true,
+    "CAVES": true,
+    "ORE_BADGES": true,
+    "PASSES": true,
+    "SHE_MARKERS": true,
+    "SHARED_COORDS": true,
+    "PERSONAL_PINS": true,
+    "WILDLIFE": false,
+    "ENEMIES": false,
+    "DANGER": true
+  },
+  "threat_selected_range": [
+    1,
+    70
+  ],
+  "knowledge_data_reference": "existing V212.6/V212.6.1 SaveGame schemas",
+  "observation_records": {
+    "fields": [
+      "type",
+      "world_x",
+      "world_y",
+      "created_server_time",
+      "expires_server_time",
+      "confidence",
+      "shared_scope"
+    ],
+    "server_validated": true
+  },
+  "note": "Turning a filter off does not delete knowledge or observations."
+}

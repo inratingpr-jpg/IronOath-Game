@@ -1,0 +1,35 @@
+{
+  "version": "V203",
+  "result": "PASS_WITH_ASSET_BLOCKERS",
+  "profileSpec": "PASS",
+  "runtimeMapping": "PASS",
+  "weaponBinding": "PASS",
+  "legacyGenericOneHandDisabled": "PASS",
+  "newAnimationAssetCount": 19,
+  "newAnimationAssetsPresentInArchive": 0,
+  "realAnimationFilesFoundInPart3": 0,
+  "blockers": [
+    {
+      "type": "ANIMATION_ASSETS",
+      "count": 19,
+      "status": "PENDING_AUTHORING_OR_IMPORT"
+    },
+    {
+      "type": "SCABBARD",
+      "count": 2,
+      "status": "DEFERRED_USER_ASSET"
+    },
+    {
+      "type": "FEMALE_B_VISUAL_GRIP_QA",
+      "count": 1,
+      "status": "PENDING_CHARACTER_MESH"
+    }
+  ],
+  "keptExisting": [
+    "parry",
+    "parrySuccess",
+    "guardBreak",
+    "guardBreakRecover"
+  ],
+  "truthfulnessNote": "This pass defines production runtime/state/notify contracts. It does not contain fabricated FBX/UAsset combat animation clips."
+}

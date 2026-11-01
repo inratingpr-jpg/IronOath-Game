@@ -1,0 +1,11 @@
+{
+  "asset": "SM_IO_Chinese_Jian_01",
+  "socket_policy": {
+    "Grip_R": "center of usable hilt; calibrate to Female B hand pose sword1H",
+    "Trace_Base": "blade root just forward of guard",
+    "Trace_Tip": "blade point; do not include pommel/hilt in damage trace",
+    "Sheath_Mouth": "same longitudinal station as blade root/guard transition"
+  },
+  "automatic_blender_script": "Tools/IO_PREP_CHINESE_JIAN_01.py",
+  "warning": "Do not hard-code source FBX axis coordinates into UE5; imported FBX has parent-axis conversion. Run the Blender helper or place sockets after UE5 visual verification."
+}

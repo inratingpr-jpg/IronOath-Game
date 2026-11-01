@@ -1,0 +1,3821 @@
+{
+  "version": "V212.8.1",
+  "placements": [
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "populus_euphratica",
+      "x": 4213.58,
+      "y": -2143.51,
+      "z_surface_m": 106.67,
+      "placement_index": 0
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "populus_euphratica",
+      "x": 4013.62,
+      "y": -2214.04,
+      "z_surface_m": 106.94,
+      "placement_index": 1
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "populus_euphratica",
+      "x": 4126.89,
+      "y": -2014.15,
+      "z_surface_m": 111.48,
+      "placement_index": 2
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "populus_euphratica",
+      "x": 4185.56,
+      "y": -2218.01,
+      "z_surface_m": 106.82,
+      "placement_index": 3
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "populus_euphratica",
+      "x": 3961.69,
+      "y": -2122.73,
+      "z_surface_m": 109.47,
+      "placement_index": 4
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "populus_euphratica",
+      "x": 4202.48,
+      "y": -2098.78,
+      "z_surface_m": 106.71,
+      "placement_index": 5
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "populus_euphratica",
+      "x": 4076.12,
+      "y": -2248.56,
+      "z_surface_m": 109.41,
+      "placement_index": 6
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "populus_euphratica",
+      "x": 4033.01,
+      "y": -2024.39,
+      "z_surface_m": 111.73,
+      "placement_index": 7
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "populus_euphratica",
+      "x": 4230.64,
+      "y": -2177.21,
+      "z_surface_m": 106.81,
+      "placement_index": 8
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "populus_euphratica",
+      "x": 3965.75,
+      "y": -2190.7,
+      "z_surface_m": 110.32,
+      "placement_index": 9
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "populus_euphratica",
+      "x": 4159.99,
+      "y": -2064.07,
+      "z_surface_m": 106.78,
+      "placement_index": 10
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "populus_euphratica",
+      "x": 4155.74,
+      "y": -2251.47,
+      "z_surface_m": 109.68,
+      "placement_index": 11
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "populus_euphratica",
+      "x": 3958.6,
+      "y": -2074.02,
+      "z_surface_m": 111.94,
+      "placement_index": 12
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "populus_euphratica",
+      "x": 4240.81,
+      "y": -2121.48,
+      "z_surface_m": 106.83,
+      "placement_index": 13
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "populus_euphratica",
+      "x": 4017.91,
+      "y": -2248.27,
+      "z_surface_m": 111.26,
+      "placement_index": 14
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "populus_euphratica",
+      "x": 4097.16,
+      "y": -2052.2,
+      "z_surface_m": 106.83,
+      "placement_index": 15
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "populus_euphratica",
+      "x": 4227.53,
+      "y": -2219.24,
+      "z_surface_m": 109.82,
+      "placement_index": 16
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "populus_euphratica",
+      "x": 4007.89,
+      "y": -2146.88,
+      "z_surface_m": 106.68,
+      "placement_index": 17
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "populus_euphratica",
+      "x": 4209.54,
+      "y": -2068.05,
+      "z_surface_m": 107.07,
+      "placement_index": 18
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "populus_euphratica",
+      "x": 4104.49,
+      "y": -2275.79,
+      "z_surface_m": 111.52,
+      "placement_index": 19
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "populus_euphratica",
+      "x": 4033.12,
+      "y": -2069.47,
+      "z_surface_m": 106.82,
+      "placement_index": 20
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "populus_euphratica",
+      "x": 4267.19,
+      "y": -2159.76,
+      "z_surface_m": 109.76,
+      "placement_index": 21
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "populus_euphratica",
+      "x": 4021.93,
+      "y": -2192.57,
+      "z_surface_m": 106.73,
+      "placement_index": 22
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "populus_euphratica",
+      "x": 4143.66,
+      "y": -2034.88,
+      "z_surface_m": 109.54,
+      "placement_index": 23
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "populus_euphratica",
+      "x": 4199.52,
+      "y": -2262.19,
+      "z_surface_m": 113.91,
+      "placement_index": 24
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "populus_euphratica",
+      "x": 3989.21,
+      "y": -2112.87,
+      "z_surface_m": 106.83,
+      "placement_index": 25
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "populus_euphratica",
+      "x": 4259.26,
+      "y": -2090.56,
+      "z_surface_m": 110.72,
+      "placement_index": 26
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "populus_euphratica",
+      "x": 4067.65,
+      "y": -2226.78,
+      "z_surface_m": 106.8,
+      "placement_index": 27
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4196.08,
+      "y": -2143.51,
+      "z_surface_m": 106.56,
+      "placement_index": 0
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4005.91,
+      "y": -2219.55,
+      "z_surface_m": 109.13,
+      "placement_index": 1
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4130.24,
+      "y": -1984.29,
+      "z_surface_m": 116.5,
+      "placement_index": 2
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4184.88,
+      "y": -2217.32,
+      "z_surface_m": 106.82,
+      "placement_index": 3
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 3935.26,
+      "y": -2119.08,
+      "z_surface_m": 112.24,
+      "placement_index": 4
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4191.76,
+      "y": -2104.1,
+      "z_surface_m": 106.64,
+      "placement_index": 5
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4072.16,
+      "y": -2260.06,
+      "z_surface_m": 110.56,
+      "placement_index": 6
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4013.1,
+      "y": -1994.48,
+      "z_surface_m": 116.46,
+      "placement_index": 7
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4234.09,
+      "y": -2178.2,
+      "z_surface_m": 106.83,
+      "placement_index": 8
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 3936.51,
+      "y": -2200.12,
+      "z_surface_m": 114.21,
+      "placement_index": 9
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4156.64,
+      "y": -2069.66,
+      "z_surface_m": 106.72,
+      "placement_index": 10
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4161.75,
+      "y": -2266.4,
+      "z_surface_m": 112.0,
+      "placement_index": 11
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 3917.06,
+      "y": -2055.24,
+      "z_surface_m": 119.33,
+      "placement_index": 12
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4249.09,
+      "y": -2120.06,
+      "z_surface_m": 106.91,
+      "placement_index": 13
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 3996.96,
+      "y": -2271.51,
+      "z_surface_m": 115.85,
+      "placement_index": 14
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4097.56,
+      "y": -2054.61,
+      "z_surface_m": 106.8,
+      "placement_index": 15
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4246.53,
+      "y": -2231.73,
+      "z_surface_m": 113.98,
+      "placement_index": 16
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4022.57,
+      "y": -2146.41,
+      "z_surface_m": 106.6,
+      "placement_index": 17
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4218.95,
+      "y": -2060.75,
+      "z_surface_m": 110.09,
+      "placement_index": 18
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4102.58,
+      "y": -2307.91,
+      "z_surface_m": 116.96,
+      "placement_index": 19
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4032.03,
+      "y": -2068.46,
+      "z_surface_m": 106.85,
+      "placement_index": 20
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4296.57,
+      "y": -2162.85,
+      "z_surface_m": 115.12,
+      "placement_index": 21
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4030.05,
+      "y": -2188.16,
+      "z_surface_m": 106.66,
+      "placement_index": 22
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4147.62,
+      "y": -2021.14,
+      "z_surface_m": 111.43,
+      "placement_index": 23
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4222.4,
+      "y": -2293.34,
+      "z_surface_m": 124.49,
+      "placement_index": 24
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 3983.03,
+      "y": -2111.34,
+      "z_surface_m": 106.85,
+      "placement_index": 25
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4290.53,
+      "y": -2079.29,
+      "z_surface_m": 115.86,
+      "placement_index": 26
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4069.62,
+      "y": -2223.11,
+      "z_surface_m": 106.76,
+      "placement_index": 27
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4054.39,
+      "y": -2017.85,
+      "z_surface_m": 111.77,
+      "placement_index": 28
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4188.04,
+      "y": -2174.55,
+      "z_surface_m": 106.58,
+      "placement_index": 29
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 3971.04,
+      "y": -2172.56,
+      "z_surface_m": 107.0,
+      "placement_index": 30
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4224.12,
+      "y": -2007.9,
+      "z_surface_m": 117.9,
+      "placement_index": 31
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4132.83,
+      "y": -2236.54,
+      "z_surface_m": 106.86,
+      "placement_index": 32
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 3968.75,
+      "y": -2056.78,
+      "z_surface_m": 112.85,
+      "placement_index": 33
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4207.93,
+      "y": -2137.33,
+      "z_surface_m": 106.63,
+      "placement_index": 34
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4006.05,
+      "y": -2233.12,
+      "z_surface_m": 110.38,
+      "placement_index": 35
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4113.39,
+      "y": -1974.19,
+      "z_surface_m": 118.32,
+      "placement_index": 36
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4200.62,
+      "y": -2219.43,
+      "z_surface_m": 106.9,
+      "placement_index": 37
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 3921.16,
+      "y": -2129.69,
+      "z_surface_m": 114.14,
+      "placement_index": 38
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4197.02,
+      "y": -2093.37,
+      "z_surface_m": 106.71,
+      "placement_index": 39
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4082.46,
+      "y": -2271.59,
+      "z_surface_m": 111.18,
+      "placement_index": 40
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 3991.17,
+      "y": -1993.34,
+      "z_surface_m": 118.5,
+      "placement_index": 41
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4249.09,
+      "y": -2172.75,
+      "z_surface_m": 107.0,
+      "placement_index": 42
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 3932.27,
+      "y": -2215.58,
+      "z_surface_m": 116.32,
+      "placement_index": 43
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4152.9,
+      "y": -2058.15,
+      "z_surface_m": 106.8,
+      "placement_index": 44
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4179.18,
+      "y": -2271.59,
+      "z_surface_m": 113.6,
+      "placement_index": 45
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4029.54,
+      "y": -2112.9,
+      "z_surface_m": 106.64,
+      "placement_index": 46
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4257.77,
+      "y": -2108.53,
+      "z_surface_m": 109.59,
+      "placement_index": 47
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4004.74,
+      "y": -2286.7,
+      "z_surface_m": 117.77,
+      "placement_index": 48
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4085.64,
+      "y": -2046.58,
+      "z_surface_m": 106.91,
+      "placement_index": 49
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4265.34,
+      "y": -2228.29,
+      "z_surface_m": 117.22,
+      "placement_index": 50
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4011.1,
+      "y": -2153.35,
+      "z_surface_m": 106.67,
+      "placement_index": 51
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4217.72,
+      "y": -2046.93,
+      "z_surface_m": 111.48,
+      "placement_index": 52
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4120.46,
+      "y": -2317.47,
+      "z_surface_m": 118.59,
+      "placement_index": 53
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "tamarix",
+      "x": 4015.82,
+      "y": -2067.12,
+      "z_surface_m": 107.01,
+      "placement_index": 54
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4128.33,
+      "y": -2143.51,
+      "z_surface_m": 106.2,
+      "placement_index": 0
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4088.62,
+      "y": -2160.45,
+      "z_surface_m": 106.3,
+      "placement_index": 1
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4116.55,
+      "y": -2105.97,
+      "z_surface_m": 106.4,
+      "placement_index": 2
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4127.82,
+      "y": -2159.27,
+      "z_surface_m": 106.26,
+      "placement_index": 3
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4071.35,
+      "y": -2137.86,
+      "z_surface_m": 106.34,
+      "placement_index": 4
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4128.17,
+      "y": -2135.65,
+      "z_surface_m": 106.23,
+      "placement_index": 5
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4103.26,
+      "y": -2169.82,
+      "z_surface_m": 106.34,
+      "placement_index": 6
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4088.79,
+      "y": -2108.15,
+      "z_surface_m": 106.43,
+      "placement_index": 7
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4138.85,
+      "y": -2151.06,
+      "z_surface_m": 106.28,
+      "placement_index": 8
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4071.3,
+      "y": -2156.72,
+      "z_surface_m": 106.36,
+      "placement_index": 9
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4121.46,
+      "y": -2128.29,
+      "z_surface_m": 106.26,
+      "placement_index": 10
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4123.61,
+      "y": -2171.57,
+      "z_surface_m": 106.34,
+      "placement_index": 11
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4065.74,
+      "y": -2122.45,
+      "z_surface_m": 106.41,
+      "placement_index": 12
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4142.61,
+      "y": -2138.32,
+      "z_surface_m": 106.29,
+      "placement_index": 13
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4085.21,
+      "y": -2173.6,
+      "z_surface_m": 106.41,
+      "placement_index": 14
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4109.21,
+      "y": -2124.7,
+      "z_surface_m": 106.28,
+      "placement_index": 15
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4143.27,
+      "y": -2163.85,
+      "z_surface_m": 106.34,
+      "placement_index": 16
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4094.72,
+      "y": -2144.08,
+      "z_surface_m": 106.22,
+      "placement_index": 17
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4136.27,
+      "y": -2124.93,
+      "z_surface_m": 106.32,
+      "placement_index": 18
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4110.02,
+      "y": -2182.42,
+      "z_surface_m": 106.42,
+      "placement_index": 19
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4094.98,
+      "y": -2127.29,
+      "z_surface_m": 106.28,
+      "placement_index": 20
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4155.18,
+      "y": -2148.01,
+      "z_surface_m": 106.35,
+      "placement_index": 21
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4095.59,
+      "y": -2152.6,
+      "z_surface_m": 106.23,
+      "placement_index": 22
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4120.35,
+      "y": -2115.7,
+      "z_surface_m": 106.34,
+      "placement_index": 23
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4138.53,
+      "y": -2179.18,
+      "z_surface_m": 106.43,
+      "placement_index": 24
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4083.88,
+      "y": -2136.43,
+      "z_surface_m": 106.29,
+      "placement_index": 25
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4154.1,
+      "y": -2128.46,
+      "z_surface_m": 106.38,
+      "placement_index": 26
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4103.39,
+      "y": -2160.18,
+      "z_surface_m": 106.25,
+      "placement_index": 27
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4099.02,
+      "y": -2114.65,
+      "z_surface_m": 106.35,
+      "placement_index": 28
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4126.91,
+      "y": -2149.49,
+      "z_surface_m": 106.22,
+      "placement_index": 29
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4080.78,
+      "y": -2150.0,
+      "z_surface_m": 106.31,
+      "placement_index": 30
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4138.71,
+      "y": -2111.5,
+      "z_surface_m": 106.41,
+      "placement_index": 31
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4116.72,
+      "y": -2163.45,
+      "z_surface_m": 106.27,
+      "placement_index": 32
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4079.05,
+      "y": -2123.41,
+      "z_surface_m": 106.36,
+      "placement_index": 33
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4131.51,
+      "y": -2142.27,
+      "z_surface_m": 106.22,
+      "placement_index": 34
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4088.29,
+      "y": -2163.78,
+      "z_surface_m": 106.32,
+      "placement_index": 35
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4112.58,
+      "y": -2103.3,
+      "z_surface_m": 106.43,
+      "placement_index": 36
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4131.62,
+      "y": -2160.1,
+      "z_surface_m": 106.28,
+      "placement_index": 37
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4067.66,
+      "y": -2140.28,
+      "z_surface_m": 106.37,
+      "placement_index": 38
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4129.87,
+      "y": -2133.13,
+      "z_surface_m": 106.24,
+      "placement_index": 39
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4105.5,
+      "y": -2172.8,
+      "z_surface_m": 106.36,
+      "placement_index": 40
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4083.39,
+      "y": -2107.64,
+      "z_surface_m": 106.44,
+      "placement_index": 41
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4142.69,
+      "y": -2150.0,
+      "z_surface_m": 106.3,
+      "placement_index": 42
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4069.95,
+      "y": -2160.47,
+      "z_surface_m": 106.37,
+      "placement_index": 43
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4120.95,
+      "y": -2125.38,
+      "z_surface_m": 106.25,
+      "placement_index": 44
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4127.77,
+      "y": -2173.09,
+      "z_surface_m": 106.37,
+      "placement_index": 45
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4095.97,
+      "y": -2137.46,
+      "z_surface_m": 106.22,
+      "placement_index": 46
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4145.06,
+      "y": -2135.64,
+      "z_surface_m": 106.32,
+      "placement_index": 47
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4086.84,
+      "y": -2177.43,
+      "z_surface_m": 106.42,
+      "placement_index": 48
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4106.54,
+      "y": -2122.49,
+      "z_surface_m": 106.28,
+      "placement_index": 49
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4147.97,
+      "y": -2163.26,
+      "z_surface_m": 106.36,
+      "placement_index": 50
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4091.62,
+      "y": -2145.52,
+      "z_surface_m": 106.24,
+      "placement_index": 51
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4136.33,
+      "y": -2121.52,
+      "z_surface_m": 106.32,
+      "placement_index": 52
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4114.27,
+      "y": -2184.96,
+      "z_surface_m": 106.45,
+      "placement_index": 53
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4091.04,
+      "y": -2126.66,
+      "z_surface_m": 106.29,
+      "placement_index": 54
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4158.76,
+      "y": -2145.36,
+      "z_surface_m": 106.37,
+      "placement_index": 55
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4094.1,
+      "y": -2155.26,
+      "z_surface_m": 106.25,
+      "placement_index": 56
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4117.83,
+      "y": -2112.77,
+      "z_surface_m": 106.37,
+      "placement_index": 57
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4121.94,
+      "y": -2154.4,
+      "z_surface_m": 106.23,
+      "placement_index": 58
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4080.07,
+      "y": -2137.72,
+      "z_surface_m": 106.3,
+      "placement_index": 59
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4155.19,
+      "y": -2124.57,
+      "z_surface_m": 106.4,
+      "placement_index": 60
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4104.18,
+      "y": -2163.11,
+      "z_surface_m": 106.28,
+      "placement_index": 61
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4094.66,
+      "y": -2113.3,
+      "z_surface_m": 106.36,
+      "placement_index": 62
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4130.49,
+      "y": -2149.52,
+      "z_surface_m": 106.24,
+      "placement_index": 63
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4078.51,
+      "y": -2152.85,
+      "z_surface_m": 106.32,
+      "placement_index": 64
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4136.76,
+      "y": -2107.68,
+      "z_surface_m": 106.43,
+      "placement_index": 65
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4119.63,
+      "y": -2165.55,
+      "z_surface_m": 106.3,
+      "placement_index": 66
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4074.31,
+      "y": -2124.24,
+      "z_surface_m": 106.37,
+      "placement_index": 67
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4134.52,
+      "y": -2140.62,
+      "z_surface_m": 106.25,
+      "placement_index": 68
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4088.52,
+      "y": -2167.25,
+      "z_surface_m": 106.34,
+      "placement_index": 69
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4108.07,
+      "y": -2100.89,
+      "z_surface_m": 106.46,
+      "placement_index": 70
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4135.68,
+      "y": -2160.53,
+      "z_surface_m": 106.29,
+      "placement_index": 71
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4064.22,
+      "y": -2143.14,
+      "z_surface_m": 106.38,
+      "placement_index": 72
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4131.13,
+      "y": -2130.34,
+      "z_surface_m": 106.26,
+      "placement_index": 73
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4108.31,
+      "y": -2175.67,
+      "z_surface_m": 106.36,
+      "placement_index": 74
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4101.17,
+      "y": -2131.93,
+      "z_surface_m": 106.24,
+      "placement_index": 75
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4146.47,
+      "y": -2148.49,
+      "z_surface_m": 106.31,
+      "placement_index": 76
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4069.13,
+      "y": -2164.48,
+      "z_surface_m": 106.4,
+      "placement_index": 77
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4119.87,
+      "y": -2122.45,
+      "z_surface_m": 106.28,
+      "placement_index": 78
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4132.31,
+      "y": -2174.25,
+      "z_surface_m": 106.38,
+      "placement_index": 79
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4092.35,
+      "y": -2137.65,
+      "z_surface_m": 106.24,
+      "placement_index": 80
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4147.13,
+      "y": -2132.61,
+      "z_surface_m": 106.33,
+      "placement_index": 81
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4089.12,
+      "y": -2181.24,
+      "z_surface_m": 106.45,
+      "placement_index": 82
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4103.4,
+      "y": -2120.51,
+      "z_surface_m": 106.32,
+      "placement_index": 83
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4152.73,
+      "y": -2162.19,
+      "z_surface_m": 106.38,
+      "placement_index": 84
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4088.73,
+      "y": -2147.37,
+      "z_surface_m": 106.26,
+      "placement_index": 85
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4135.81,
+      "y": -2117.99,
+      "z_surface_m": 106.34,
+      "placement_index": 86
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4114.4,
+      "y": -2157.01,
+      "z_surface_m": 106.24,
+      "placement_index": 87
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4086.86,
+      "y": -2126.44,
+      "z_surface_m": 106.31,
+      "placement_index": 88
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "phragmites",
+      "x": 4162.04,
+      "y": -2142.29,
+      "z_surface_m": 106.39,
+      "placement_index": 89
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4123.83,
+      "y": -2143.51,
+      "z_surface_m": 106.18,
+      "placement_index": 0
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4095.15,
+      "y": -2155.79,
+      "z_surface_m": 106.25,
+      "placement_index": 1
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4115.4,
+      "y": -2116.23,
+      "z_surface_m": 106.34,
+      "placement_index": 2
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4123.53,
+      "y": -2154.91,
+      "z_surface_m": 106.23,
+      "placement_index": 3
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4082.57,
+      "y": -2139.4,
+      "z_surface_m": 106.28,
+      "placement_index": 4
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4123.74,
+      "y": -2137.85,
+      "z_surface_m": 106.19,
+      "placement_index": 5
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4105.75,
+      "y": -2162.59,
+      "z_surface_m": 106.27,
+      "placement_index": 6
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4095.21,
+      "y": -2117.8,
+      "z_surface_m": 106.33,
+      "placement_index": 7
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4131.53,
+      "y": -2148.98,
+      "z_surface_m": 106.24,
+      "placement_index": 8
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4082.52,
+      "y": -2153.11,
+      "z_surface_m": 106.3,
+      "placement_index": 9
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4118.92,
+      "y": -2132.52,
+      "z_surface_m": 106.23,
+      "placement_index": 10
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4120.52,
+      "y": -2163.87,
+      "z_surface_m": 106.27,
+      "placement_index": 11
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4078.45,
+      "y": -2128.19,
+      "z_surface_m": 106.34,
+      "placement_index": 12
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4134.27,
+      "y": -2139.75,
+      "z_surface_m": 106.25,
+      "placement_index": 13
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4092.62,
+      "y": -2165.38,
+      "z_surface_m": 106.33,
+      "placement_index": 14
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4110.07,
+      "y": -2129.91,
+      "z_surface_m": 106.22,
+      "placement_index": 15
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4134.8,
+      "y": -2158.28,
+      "z_surface_m": 106.29,
+      "placement_index": 16
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4099.65,
+      "y": -2143.92,
+      "z_surface_m": 106.19,
+      "placement_index": 17
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4129.69,
+      "y": -2130.03,
+      "z_surface_m": 106.26,
+      "placement_index": 18
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4110.65,
+      "y": -2171.79,
+      "z_surface_m": 106.33,
+      "placement_index": 19
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4099.77,
+      "y": -2131.77,
+      "z_surface_m": 106.24,
+      "placement_index": 20
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4143.46,
+      "y": -2146.78,
+      "z_surface_m": 106.29,
+      "placement_index": 21
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4100.25,
+      "y": -2150.06,
+      "z_surface_m": 106.21,
+      "placement_index": 22
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4118.15,
+      "y": -2123.33,
+      "z_surface_m": 106.28,
+      "placement_index": 23
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4131.38,
+      "y": -2169.45,
+      "z_surface_m": 106.35,
+      "placement_index": 24
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4091.73,
+      "y": -2138.38,
+      "z_surface_m": 106.24,
+      "placement_index": 25
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4142.68,
+      "y": -2132.57,
+      "z_surface_m": 106.31,
+      "placement_index": 26
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4105.87,
+      "y": -2155.55,
+      "z_surface_m": 106.21,
+      "placement_index": 27
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4102.67,
+      "y": -2122.56,
+      "z_surface_m": 106.29,
+      "placement_index": 28
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4122.82,
+      "y": -2147.81,
+      "z_surface_m": 106.19,
+      "placement_index": 29
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4089.46,
+      "y": -2148.21,
+      "z_surface_m": 106.24,
+      "placement_index": 30
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4131.51,
+      "y": -2120.25,
+      "z_surface_m": 106.33,
+      "placement_index": 31
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4115.51,
+      "y": -2157.93,
+      "z_surface_m": 106.24,
+      "placement_index": 32
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4088.16,
+      "y": -2128.91,
+      "z_surface_m": 106.31,
+      "placement_index": 33
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4126.16,
+      "y": -2142.62,
+      "z_surface_m": 106.2,
+      "placement_index": 34
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4094.89,
+      "y": -2158.21,
+      "z_surface_m": 106.27,
+      "placement_index": 35
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4112.51,
+      "y": -2114.27,
+      "z_surface_m": 106.34,
+      "placement_index": 36
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4126.3,
+      "y": -2155.52,
+      "z_surface_m": 106.24,
+      "placement_index": 37
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4079.88,
+      "y": -2141.16,
+      "z_surface_m": 106.3,
+      "placement_index": 38
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4124.99,
+      "y": -2136.01,
+      "z_surface_m": 106.21,
+      "placement_index": 39
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4107.37,
+      "y": -2164.77,
+      "z_surface_m": 106.3,
+      "placement_index": 40
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4091.29,
+      "y": -2117.43,
+      "z_surface_m": 106.34,
+      "placement_index": 41
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4134.33,
+      "y": -2148.21,
+      "z_surface_m": 106.25,
+      "placement_index": 42
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4081.53,
+      "y": -2155.84,
+      "z_surface_m": 106.3,
+      "placement_index": 43
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "typha",
+      "x": 4118.56,
+      "y": -2130.4,
+      "z_surface_m": 106.23,
+      "placement_index": 44
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "date_palm",
+      "x": 4186.08,
+      "y": -2143.51,
+      "z_surface_m": 106.52,
+      "placement_index": 0
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "date_palm",
+      "x": 4045.35,
+      "y": -2191.37,
+      "z_surface_m": 106.63,
+      "placement_index": 1
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "date_palm",
+      "x": 4121.77,
+      "y": -2059.65,
+      "z_surface_m": 106.77,
+      "placement_index": 2
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "date_palm",
+      "x": 4163.29,
+      "y": -2195.36,
+      "z_surface_m": 106.59,
+      "placement_index": 3
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "date_palm",
+      "x": 4013.03,
+      "y": -2129.81,
+      "z_surface_m": 106.67,
+      "placement_index": 4
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "date_palm",
+      "x": 4177.03,
+      "y": -2111.41,
+      "z_surface_m": 106.55,
+      "placement_index": 5
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "date_palm",
+      "x": 4087.99,
+      "y": -2214.14,
+      "z_surface_m": 106.68,
+      "placement_index": 6
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "date_palm",
+      "x": 4061.24,
+      "y": -2066.78,
+      "z_surface_m": 106.77,
+      "placement_index": 7
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "date_palm",
+      "x": 4193.76,
+      "y": -2166.71,
+      "z_surface_m": 106.6,
+      "placement_index": 8
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "date_palm",
+      "x": 4016.4,
+      "y": -2174.4,
+      "z_surface_m": 106.69,
+      "placement_index": 9
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "ephedra",
+      "x": 4307.33,
+      "y": -2143.51,
+      "z_surface_m": 115.94,
+      "placement_index": 0
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "ephedra",
+      "x": 3936.47,
+      "y": -2269.17,
+      "z_surface_m": 123.41,
+      "placement_index": 1
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "ephedra",
+      "x": 4136.98,
+      "y": -1924.4,
+      "z_surface_m": 122.55,
+      "placement_index": 2
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "ephedra",
+      "x": 4246.48,
+      "y": -2279.99,
+      "z_surface_m": 125.72,
+      "placement_index": 3
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "ephedra",
+      "x": 3852.4,
+      "y": -2107.65,
+      "z_surface_m": 122.65,
+      "placement_index": 4
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "ephedra",
+      "x": 4283.16,
+      "y": -2058.75,
+      "z_surface_m": 116.77,
+      "placement_index": 5
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "ephedra",
+      "x": 4048.48,
+      "y": -2328.78,
+      "z_surface_m": 119.87,
+      "placement_index": 6
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "ephedra",
+      "x": 3978.92,
+      "y": -1943.15,
+      "z_surface_m": 121.05,
+      "placement_index": 7
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "ephedra",
+      "x": 4326.44,
+      "y": -2204.5,
+      "z_surface_m": 126.01,
+      "placement_index": 8
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "ephedra",
+      "x": 3861.43,
+      "y": -2224.29,
+      "z_surface_m": 124.94,
+      "placement_index": 9
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "ephedra",
+      "x": 4201.31,
+      "y": -1995.2,
+      "z_surface_m": 118.46,
+      "placement_index": 10
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "ephedra",
+      "x": 4188.17,
+      "y": -2332.11,
+      "z_surface_m": 124.5,
+      "placement_index": 11
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "ephedra",
+      "x": 3855.44,
+      "y": -2027.39,
+      "z_surface_m": 122.56,
+      "placement_index": 12
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "ephedra",
+      "x": 4342.24,
+      "y": -2104.08,
+      "z_surface_m": 123.28,
+      "placement_index": 13
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "ephedra",
+      "x": 3951.93,
+      "y": -2321.47,
+      "z_surface_m": 125.22,
+      "placement_index": 14
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "ephedra",
+      "x": 4084.39,
+      "y": -1975.35,
+      "z_surface_m": 117.13,
+      "placement_index": 15
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "ephedra",
+      "x": 4311.81,
+      "y": -2274.65,
+      "z_surface_m": 133.32,
+      "placement_index": 16
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "ephedra",
+      "x": 3913.13,
+      "y": -2149.94,
+      "z_surface_m": 115.37,
+      "placement_index": 17
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "ephedra",
+      "x": 4284.48,
+      "y": -2009.89,
+      "z_surface_m": 123.06,
+      "placement_index": 18
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "ephedra",
+      "x": 4099.1,
+      "y": -2366.63,
+      "z_surface_m": 121.66,
+      "placement_index": 19
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "ephedra",
+      "x": 3968.27,
+      "y": -2008.85,
+      "z_surface_m": 118.72,
+      "placement_index": 20
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "ephedra",
+      "x": 4378.27,
+      "y": -2171.42,
+      "z_surface_m": 129.55,
+      "placement_index": 21
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "ephedra",
+      "x": 3942.55,
+      "y": -2235.65,
+      "z_surface_m": 116.99,
+      "placement_index": 22
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "ephedra",
+      "x": 4167.27,
+      "y": -1953.02,
+      "z_surface_m": 121.78,
+      "placement_index": 23
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "ephedra",
+      "x": 4258.41,
+      "y": -2342.36,
+      "z_surface_m": 133.06,
+      "placement_index": 24
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "ephedra",
+      "x": 3891.01,
+      "y": -2088.44,
+      "z_surface_m": 120.2,
+      "placement_index": 25
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "ephedra",
+      "x": 4362.7,
+      "y": -2053.28,
+      "z_surface_m": 124.63,
+      "placement_index": 26
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "ephedra",
+      "x": 4029.6,
+      "y": -2297.7,
+      "z_surface_m": 117.68,
+      "placement_index": 27
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "ephedra",
+      "x": 4025.08,
+      "y": -1954.3,
+      "z_surface_m": 119.53,
+      "placement_index": 28
+    },
+    {
+      "oasis_id": "desert_oasis_01",
+      "species_id": "ephedra",
+      "x": 4286.08,
+      "y": -2214.74,
+      "z_surface_m": 118.25,
+      "placement_index": 29
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "populus_euphratica",
+      "x": 7055.75,
+      "y": -3281.75,
+      "z_surface_m": 142.19,
+      "placement_index": 0
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "populus_euphratica",
+      "x": 6883.11,
+      "y": -3342.58,
+      "z_surface_m": 143.24,
+      "placement_index": 1
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "populus_euphratica",
+      "x": 6980.79,
+      "y": -3170.31,
+      "z_surface_m": 146.41,
+      "placement_index": 2
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "populus_euphratica",
+      "x": 7031.45,
+      "y": -3346.05,
+      "z_surface_m": 142.69,
+      "placement_index": 3
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "populus_euphratica",
+      "x": 6838.43,
+      "y": -3263.84,
+      "z_surface_m": 141.61,
+      "placement_index": 4
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "populus_euphratica",
+      "x": 7046.13,
+      "y": -3243.11,
+      "z_surface_m": 142.59,
+      "placement_index": 5
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "populus_euphratica",
+      "x": 6937.03,
+      "y": -3372.33,
+      "z_surface_m": 144.05,
+      "placement_index": 6
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "populus_euphratica",
+      "x": 6899.94,
+      "y": -3179.15,
+      "z_surface_m": 144.77,
+      "placement_index": 7
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "populus_euphratica",
+      "x": 7070.33,
+      "y": -3310.83,
+      "z_surface_m": 140.12,
+      "placement_index": 8
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "populus_euphratica",
+      "x": 6841.95,
+      "y": -3322.41,
+      "z_surface_m": 141.71,
+      "placement_index": 9
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "populus_euphratica",
+      "x": 7009.4,
+      "y": -3213.16,
+      "z_surface_m": 142.91,
+      "placement_index": 10
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "populus_euphratica",
+      "x": 7005.68,
+      "y": -3374.82,
+      "z_surface_m": 143.63,
+      "placement_index": 11
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "populus_euphratica",
+      "x": 6835.86,
+      "y": -3221.91,
+      "z_surface_m": 141.03,
+      "placement_index": 12
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "populus_euphratica",
+      "x": 7079.08,
+      "y": -3262.75,
+      "z_surface_m": 140.78,
+      "placement_index": 13
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "populus_euphratica",
+      "x": 6886.91,
+      "y": -3372.0,
+      "z_surface_m": 142.35,
+      "placement_index": 14
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "populus_euphratica",
+      "x": 6955.16,
+      "y": -3202.93,
+      "z_surface_m": 143.15,
+      "placement_index": 15
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "tamarix",
+      "x": 7038.25,
+      "y": -3281.75,
+      "z_surface_m": 141.69,
+      "placement_index": 0
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "tamarix",
+      "x": 6879.98,
+      "y": -3344.82,
+      "z_surface_m": 142.6,
+      "placement_index": 1
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "tamarix",
+      "x": 6983.06,
+      "y": -3150.12,
+      "z_surface_m": 145.83,
+      "placement_index": 2
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "tamarix",
+      "x": 7028.56,
+      "y": -3343.1,
+      "z_surface_m": 142.87,
+      "placement_index": 3
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "tamarix",
+      "x": 6821.7,
+      "y": -3261.53,
+      "z_surface_m": 140.96,
+      "placement_index": 4
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "tamarix",
+      "x": 7034.51,
+      "y": -3248.87,
+      "z_surface_m": 142.02,
+      "placement_index": 5
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "tamarix",
+      "x": 6934.96,
+      "y": -3378.34,
+      "z_surface_m": 144.08,
+      "placement_index": 6
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "tamarix",
+      "x": 6886.24,
+      "y": -3158.58,
+      "z_surface_m": 142.77,
+      "placement_index": 7
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "tamarix",
+      "x": 7069.36,
+      "y": -3310.55,
+      "z_surface_m": 140.59,
+      "placement_index": 8
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "tamarix",
+      "x": 6822.8,
+      "y": -3328.58,
+      "z_surface_m": 139.72,
+      "placement_index": 9
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "tamarix",
+      "x": 7005.15,
+      "y": -3220.25,
+      "z_surface_m": 142.45,
+      "placement_index": 10
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "tamarix",
+      "x": 7009.18,
+      "y": -3383.53,
+      "z_surface_m": 142.59,
+      "placement_index": 11
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "tamarix",
+      "x": 6806.92,
+      "y": -3208.82,
+      "z_surface_m": 137.3,
+      "placement_index": 12
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "tamarix",
+      "x": 7081.71,
+      "y": -3262.29,
+      "z_surface_m": 140.44,
+      "placement_index": 13
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "tamarix",
+      "x": 6872.85,
+      "y": -3387.6,
+      "z_surface_m": 139.91,
+      "placement_index": 14
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "tamarix",
+      "x": 6955.97,
+      "y": -3207.81,
+      "z_surface_m": 143.09,
+      "placement_index": 15
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "tamarix",
+      "x": 7079.35,
+      "y": -3354.78,
+      "z_surface_m": 137.92,
+      "placement_index": 16
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "tamarix",
+      "x": 6893.32,
+      "y": -3284.17,
+      "z_surface_m": 141.81,
+      "placement_index": 17
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "tamarix",
+      "x": 7056.64,
+      "y": -3213.14,
+      "z_surface_m": 144.03,
+      "placement_index": 18
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "tamarix",
+      "x": 6960.19,
+      "y": -3417.64,
+      "z_surface_m": 140.97,
+      "placement_index": 19
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "tamarix",
+      "x": 6901.54,
+      "y": -3219.4,
+      "z_surface_m": 143.12,
+      "placement_index": 20
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "tamarix",
+      "x": 7120.69,
+      "y": -3297.75,
+      "z_surface_m": 134.69,
+      "placement_index": 21
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "tamarix",
+      "x": 6899.69,
+      "y": -3318.96,
+      "z_surface_m": 142.13,
+      "placement_index": 22
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "tamarix",
+      "x": 6997.49,
+      "y": -3180.36,
+      "z_surface_m": 146.66,
+      "placement_index": 23
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "tamarix",
+      "x": 7059.2,
+      "y": -3405.55,
+      "z_surface_m": 136.7,
+      "placement_index": 24
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "tamarix",
+      "x": 6860.94,
+      "y": -3255.05,
+      "z_surface_m": 143.08,
+      "placement_index": 25
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "tamarix",
+      "x": 7115.63,
+      "y": -3228.64,
+      "z_surface_m": 136.68,
+      "placement_index": 26
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "tamarix",
+      "x": 6932.71,
+      "y": -3347.98,
+      "z_surface_m": 142.85,
+      "placement_index": 27
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "tamarix",
+      "x": 6920.27,
+      "y": -3177.7,
+      "z_surface_m": 146.08,
+      "placement_index": 28
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "tamarix",
+      "x": 7031.51,
+      "y": -3307.68,
+      "z_surface_m": 141.81,
+      "placement_index": 29
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "tamarix",
+      "x": 6851.08,
+      "y": -3305.84,
+      "z_surface_m": 142.44,
+      "placement_index": 30
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "tamarix",
+      "x": 7060.67,
+      "y": -3169.64,
+      "z_surface_m": 143.87,
+      "placement_index": 31
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "tamarix",
+      "x": 6985.29,
+      "y": -3359.07,
+      "z_surface_m": 143.1,
+      "placement_index": 32
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "tamarix",
+      "x": 6849.43,
+      "y": -3209.97,
+      "z_surface_m": 141.68,
+      "placement_index": 33
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "tamarix",
+      "x": 7047.97,
+      "y": -3276.6,
+      "z_surface_m": 141.94,
+      "placement_index": 34
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "tamarix",
+      "x": 6880.18,
+      "y": -3356.01,
+      "z_surface_m": 142.87,
+      "placement_index": 35
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6981.0,
+      "y": -3281.75,
+      "z_surface_m": 141.64,
+      "placement_index": 0
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6949.91,
+      "y": -3294.85,
+      "z_surface_m": 141.28,
+      "placement_index": 1
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6971.48,
+      "y": -3253.01,
+      "z_surface_m": 142.31,
+      "placement_index": 2
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6980.33,
+      "y": -3294.04,
+      "z_surface_m": 141.31,
+      "placement_index": 3
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6936.78,
+      "y": -3277.41,
+      "z_surface_m": 141.36,
+      "placement_index": 4
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6980.76,
+      "y": -3275.54,
+      "z_surface_m": 141.84,
+      "placement_index": 5
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6961.26,
+      "y": -3302.05,
+      "z_surface_m": 141.18,
+      "placement_index": 6
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6950.25,
+      "y": -3254.71,
+      "z_surface_m": 142.08,
+      "placement_index": 7
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6988.85,
+      "y": -3287.62,
+      "z_surface_m": 141.37,
+      "placement_index": 8
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6936.78,
+      "y": -3291.88,
+      "z_surface_m": 141.0,
+      "placement_index": 9
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6975.42,
+      "y": -3269.81,
+      "z_surface_m": 141.98,
+      "placement_index": 10
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6976.94,
+      "y": -3303.35,
+      "z_surface_m": 141.13,
+      "placement_index": 11
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6932.66,
+      "y": -3265.66,
+      "z_surface_m": 141.44,
+      "placement_index": 12
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6991.69,
+      "y": -3277.73,
+      "z_surface_m": 141.48,
+      "placement_index": 13
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6947.48,
+      "y": -3304.8,
+      "z_surface_m": 140.93,
+      "placement_index": 14
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6965.81,
+      "y": -3267.06,
+      "z_surface_m": 142.1,
+      "placement_index": 15
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6992.03,
+      "y": -3297.38,
+      "z_surface_m": 140.91,
+      "placement_index": 16
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6954.29,
+      "y": -3282.2,
+      "z_surface_m": 141.64,
+      "placement_index": 17
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6986.74,
+      "y": -3267.4,
+      "z_surface_m": 141.87,
+      "placement_index": 18
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6966.49,
+      "y": -3311.51,
+      "z_surface_m": 141.05,
+      "placement_index": 19
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6954.75,
+      "y": -3269.13,
+      "z_surface_m": 141.96,
+      "placement_index": 20
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 7001.13,
+      "y": -3285.2,
+      "z_surface_m": 140.99,
+      "placement_index": 21
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6955.08,
+      "y": -3288.9,
+      "z_surface_m": 141.49,
+      "placement_index": 22
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6974.43,
+      "y": -3260.32,
+      "z_surface_m": 142.15,
+      "placement_index": 23
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6988.28,
+      "y": -3309.01,
+      "z_surface_m": 141.02,
+      "placement_index": 24
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6946.2,
+      "y": -3276.26,
+      "z_surface_m": 141.58,
+      "placement_index": 25
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 7000.26,
+      "y": -3270.21,
+      "z_surface_m": 141.4,
+      "placement_index": 26
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6961.25,
+      "y": -3294.79,
+      "z_surface_m": 141.42,
+      "placement_index": 27
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6958.01,
+      "y": -3259.55,
+      "z_surface_m": 142.17,
+      "placement_index": 28
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6979.85,
+      "y": -3286.51,
+      "z_surface_m": 141.54,
+      "placement_index": 29
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6943.86,
+      "y": -3286.76,
+      "z_surface_m": 141.4,
+      "placement_index": 30
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6988.44,
+      "y": -3257.25,
+      "z_surface_m": 142.03,
+      "placement_index": 31
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6971.67,
+      "y": -3297.28,
+      "z_surface_m": 141.29,
+      "placement_index": 32
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6942.7,
+      "y": -3266.31,
+      "z_surface_m": 141.81,
+      "placement_index": 33
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6983.38,
+      "y": -3280.77,
+      "z_surface_m": 141.57,
+      "placement_index": 34
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6949.71,
+      "y": -3297.38,
+      "z_surface_m": 141.17,
+      "placement_index": 35
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6968.44,
+      "y": -3251.01,
+      "z_surface_m": 142.38,
+      "placement_index": 36
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6983.22,
+      "y": -3294.62,
+      "z_surface_m": 141.24,
+      "placement_index": 37
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6934.0,
+      "y": -3279.27,
+      "z_surface_m": 141.23,
+      "placement_index": 38
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6982.0,
+      "y": -3273.61,
+      "z_surface_m": 141.84,
+      "placement_index": 39
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6962.99,
+      "y": -3304.3,
+      "z_surface_m": 141.07,
+      "placement_index": 40
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6946.15,
+      "y": -3254.36,
+      "z_surface_m": 141.99,
+      "placement_index": 41
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6991.75,
+      "y": -3286.77,
+      "z_surface_m": 141.26,
+      "placement_index": 42
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6935.8,
+      "y": -3294.74,
+      "z_surface_m": 141.0,
+      "placement_index": 43
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6974.97,
+      "y": -3267.6,
+      "z_surface_m": 142.07,
+      "placement_index": 44
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6980.11,
+      "y": -3304.48,
+      "z_surface_m": 140.94,
+      "placement_index": 45
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6955.31,
+      "y": -3276.97,
+      "z_surface_m": 141.79,
+      "placement_index": 46
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "phragmites",
+      "x": 6993.52,
+      "y": -3275.67,
+      "z_surface_m": 141.58,
+      "placement_index": 47
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "typha",
+      "x": 6977.25,
+      "y": -3281.75,
+      "z_surface_m": 141.7,
+      "placement_index": 0
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "typha",
+      "x": 6955.2,
+      "y": -3291.08,
+      "z_surface_m": 141.49,
+      "placement_index": 1
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "typha",
+      "x": 6970.56,
+      "y": -3261.24,
+      "z_surface_m": 142.17,
+      "placement_index": 2
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "typha",
+      "x": 6976.83,
+      "y": -3290.48,
+      "z_surface_m": 141.48,
+      "placement_index": 3
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "typha",
+      "x": 6945.8,
+      "y": -3278.65,
+      "z_surface_m": 141.58,
+      "placement_index": 4
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "typha",
+      "x": 6977.1,
+      "y": -3277.36,
+      "z_surface_m": 141.8,
+      "placement_index": 5
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "typha",
+      "x": 6963.27,
+      "y": -3296.21,
+      "z_surface_m": 141.32,
+      "placement_index": 6
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "typha",
+      "x": 6955.4,
+      "y": -3262.44,
+      "z_surface_m": 142.1,
+      "placement_index": 7
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "typha",
+      "x": 6982.89,
+      "y": -3285.92,
+      "z_surface_m": 141.47,
+      "placement_index": 8
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "typha",
+      "x": 6945.8,
+      "y": -3288.98,
+      "z_surface_m": 141.3,
+      "placement_index": 9
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "typha",
+      "x": 6973.33,
+      "y": -3273.28,
+      "z_surface_m": 141.92,
+      "placement_index": 10
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "typha",
+      "x": 6974.44,
+      "y": -3297.14,
+      "z_surface_m": 141.25,
+      "placement_index": 11
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "typha",
+      "x": 6942.83,
+      "y": -3270.26,
+      "z_surface_m": 141.74,
+      "placement_index": 12
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "typha",
+      "x": 6984.93,
+      "y": -3278.89,
+      "z_surface_m": 141.68,
+      "placement_index": 13
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "typha",
+      "x": 6953.42,
+      "y": -3298.2,
+      "z_surface_m": 141.23,
+      "placement_index": 14
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "typha",
+      "x": 6966.52,
+      "y": -3271.32,
+      "z_surface_m": 142.02,
+      "placement_index": 15
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "typha",
+      "x": 6985.21,
+      "y": -3292.9,
+      "z_surface_m": 141.24,
+      "placement_index": 16
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "typha",
+      "x": 6958.38,
+      "y": -3282.07,
+      "z_surface_m": 141.73,
+      "placement_index": 17
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "typha",
+      "x": 6981.41,
+      "y": -3271.53,
+      "z_surface_m": 141.93,
+      "placement_index": 18
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "typha",
+      "x": 6966.99,
+      "y": -3303.0,
+      "z_surface_m": 141.19,
+      "placement_index": 19
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "typha",
+      "x": 6958.66,
+      "y": -3272.79,
+      "z_surface_m": 141.91,
+      "placement_index": 20
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "typha",
+      "x": 6991.71,
+      "y": -3284.21,
+      "z_surface_m": 141.26,
+      "placement_index": 21
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "date_palm",
+      "x": 7029.5,
+      "y": -3281.75,
+      "z_surface_m": 141.36,
+      "placement_index": 0
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "date_palm",
+      "x": 6912.78,
+      "y": -3321.39,
+      "z_surface_m": 141.97,
+      "placement_index": 1
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "date_palm",
+      "x": 6976.05,
+      "y": -3212.43,
+      "z_surface_m": 142.7,
+      "placement_index": 2
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "date_palm",
+      "x": 7010.5,
+      "y": -3324.73,
+      "z_surface_m": 141.88,
+      "placement_index": 3
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "date_palm",
+      "x": 6886.11,
+      "y": -3270.42,
+      "z_surface_m": 142.12,
+      "placement_index": 4
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "date_palm",
+      "x": 7021.95,
+      "y": -3255.1,
+      "z_surface_m": 141.62,
+      "placement_index": 5
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "ephedra",
+      "x": 7128.25,
+      "y": -3281.75,
+      "z_surface_m": 133.69,
+      "placement_index": 0
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "ephedra",
+      "x": 6822.78,
+      "y": -3385.69,
+      "z_surface_m": 137.67,
+      "placement_index": 1
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "ephedra",
+      "x": 6988.76,
+      "y": -3099.49,
+      "z_surface_m": 144.97,
+      "placement_index": 2
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "ephedra",
+      "x": 7078.89,
+      "y": -3394.31,
+      "z_surface_m": 134.96,
+      "placement_index": 3
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "ephedra",
+      "x": 6752.48,
+      "y": -3251.98,
+      "z_surface_m": 135.2,
+      "placement_index": 4
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "ephedra",
+      "x": 7108.65,
+      "y": -3212.09,
+      "z_surface_m": 137.99,
+      "placement_index": 5
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "ephedra",
+      "x": 6915.38,
+      "y": -3435.17,
+      "z_surface_m": 138.89,
+      "placement_index": 6
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "ephedra",
+      "x": 6857.19,
+      "y": -3114.96,
+      "z_surface_m": 138.26,
+      "placement_index": 7
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "ephedra",
+      "x": 7145.06,
+      "y": -3332.12,
+      "z_surface_m": 127.73,
+      "placement_index": 8
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "ephedra",
+      "x": 6759.8,
+      "y": -3348.87,
+      "z_surface_m": 136.06,
+      "placement_index": 9
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "ephedra",
+      "x": 7041.49,
+      "y": -3159.68,
+      "z_surface_m": 145.49,
+      "placement_index": 10
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "ephedra",
+      "x": 7031.12,
+      "y": -3438.1,
+      "z_surface_m": 137.52,
+      "placement_index": 11
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "ephedra",
+      "x": 6754.24,
+      "y": -3185.01,
+      "z_surface_m": 133.2,
+      "placement_index": 12
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "ephedra",
+      "x": 7158.34,
+      "y": -3249.15,
+      "z_surface_m": 129.7,
+      "placement_index": 13
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "ephedra",
+      "x": 6834.87,
+      "y": -3429.73,
+      "z_surface_m": 136.09,
+      "placement_index": 14
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "ephedra",
+      "x": 6945.22,
+      "y": -3143.14,
+      "z_surface_m": 146.54,
+      "placement_index": 15
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "ephedra",
+      "x": 7133.77,
+      "y": -3390.56,
+      "z_surface_m": 127.08,
+      "placement_index": 16
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "ephedra",
+      "x": 6804.64,
+      "y": -3287.03,
+      "z_surface_m": 139.12,
+      "placement_index": 17
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "ephedra",
+      "x": 7110.74,
+      "y": -3171.15,
+      "z_surface_m": 138.31,
+      "placement_index": 18
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "ephedra",
+      "x": 6957.24,
+      "y": -3467.43,
+      "z_surface_m": 137.61,
+      "placement_index": 19
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "ephedra",
+      "x": 6849.34,
+      "y": -3170.61,
+      "z_surface_m": 139.8,
+      "placement_index": 20
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "ephedra",
+      "x": 7189.12,
+      "y": -3304.93,
+      "z_surface_m": 123.2,
+      "placement_index": 21
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "ephedra",
+      "x": 6828.59,
+      "y": -3357.55,
+      "z_surface_m": 139.02,
+      "placement_index": 22
+    },
+    {
+      "oasis_id": "desert_oasis_02",
+      "species_id": "ephedra",
+      "x": 7013.78,
+      "y": -3123.91,
+      "z_surface_m": 146.62,
+      "placement_index": 23
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "populus_euphratica",
+      "x": 2915.89,
+      "y": -428.57,
+      "z_surface_m": 205.85,
+      "placement_index": 0
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "populus_euphratica",
+      "x": 2801.22,
+      "y": -468.53,
+      "z_surface_m": 204.18,
+      "placement_index": 1
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "populus_euphratica",
+      "x": 2865.26,
+      "y": -356.37,
+      "z_surface_m": 209.82,
+      "placement_index": 2
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "populus_euphratica",
+      "x": 2898.98,
+      "y": -471.13,
+      "z_surface_m": 206.01,
+      "placement_index": 3
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "populus_euphratica",
+      "x": 2772.61,
+      "y": -416.91,
+      "z_surface_m": 205.68,
+      "placement_index": 4
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "tamarix",
+      "x": 2904.64,
+      "y": -428.57,
+      "z_surface_m": 203.63,
+      "placement_index": 0
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "tamarix",
+      "x": 2801.5,
+      "y": -468.33,
+      "z_surface_m": 204.18,
+      "placement_index": 1
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "tamarix",
+      "x": 2866.18,
+      "y": -348.21,
+      "z_surface_m": 210.24,
+      "placement_index": 2
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "tamarix",
+      "x": 2896.01,
+      "y": -468.11,
+      "z_surface_m": 206.34,
+      "placement_index": 3
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "tamarix",
+      "x": 2766.71,
+      "y": -416.09,
+      "z_surface_m": 205.13,
+      "placement_index": 4
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "tamarix",
+      "x": 2901.27,
+      "y": -406.68,
+      "z_surface_m": 203.9,
+      "placement_index": 5
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "tamarix",
+      "x": 2836.31,
+      "y": -489.02,
+      "z_surface_m": 204.64,
+      "placement_index": 6
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "tamarix",
+      "x": 2807.26,
+      "y": -353.66,
+      "z_surface_m": 210.51,
+      "placement_index": 7
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "tamarix",
+      "x": 2921.65,
+      "y": -446.95,
+      "z_surface_m": 206.37,
+      "placement_index": 8
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "tamarix",
+      "x": 2767.82,
+      "y": -457.33,
+      "z_surface_m": 202.32,
+      "placement_index": 9
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "tamarix",
+      "x": 2881.34,
+      "y": -388.23,
+      "z_surface_m": 206.86,
+      "placement_index": 10
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "tamarix",
+      "x": 2882.6,
+      "y": -491.87,
+      "z_surface_m": 205.29,
+      "placement_index": 11
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "tamarix",
+      "x": 2759.36,
+      "y": -384.37,
+      "z_surface_m": 206.87,
+      "placement_index": 12
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "tamarix",
+      "x": 2928.9,
+      "y": -416.26,
+      "z_surface_m": 206.59,
+      "placement_index": 13
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "tamarix",
+      "x": 2798.8,
+      "y": -493.29,
+      "z_surface_m": 202.46,
+      "placement_index": 14
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "tamarix",
+      "x": 2849.19,
+      "y": -380.7,
+      "z_surface_m": 207.94,
+      "placement_index": 15
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "phragmites",
+      "x": 2864.64,
+      "y": -428.57,
+      "z_surface_m": 202.62,
+      "placement_index": 0
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "phragmites",
+      "x": 2846.57,
+      "y": -436.12,
+      "z_surface_m": 202.74,
+      "placement_index": 1
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "phragmites",
+      "x": 2858.99,
+      "y": -412.12,
+      "z_surface_m": 202.92,
+      "placement_index": 2
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "phragmites",
+      "x": 2864.14,
+      "y": -435.69,
+      "z_surface_m": 202.69,
+      "placement_index": 3
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "phragmites",
+      "x": 2839.08,
+      "y": -426.08,
+      "z_surface_m": 202.81,
+      "placement_index": 4
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "phragmites",
+      "x": 2864.46,
+      "y": -424.94,
+      "z_surface_m": 202.64,
+      "placement_index": 5
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "phragmites",
+      "x": 2853.11,
+      "y": -440.25,
+      "z_surface_m": 202.76,
+      "placement_index": 6
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "phragmites",
+      "x": 2846.84,
+      "y": -413.1,
+      "z_surface_m": 202.97,
+      "placement_index": 7
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "phragmites",
+      "x": 2869.05,
+      "y": -431.96,
+      "z_surface_m": 202.68,
+      "placement_index": 8
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "phragmites",
+      "x": 2839.11,
+      "y": -434.38,
+      "z_surface_m": 202.81,
+      "placement_index": 9
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "phragmites",
+      "x": 2861.31,
+      "y": -421.61,
+      "z_surface_m": 202.67,
+      "placement_index": 10
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "phragmites",
+      "x": 2862.13,
+      "y": -440.98,
+      "z_surface_m": 202.76,
+      "placement_index": 11
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "phragmites",
+      "x": 2836.8,
+      "y": -419.37,
+      "z_surface_m": 202.86,
+      "placement_index": 12
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "phragmites",
+      "x": 2870.67,
+      "y": -426.25,
+      "z_surface_m": 202.68,
+      "placement_index": 13
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "phragmites",
+      "x": 2845.24,
+      "y": -441.77,
+      "z_surface_m": 202.82,
+      "placement_index": 14
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "phragmites",
+      "x": 2855.72,
+      "y": -420.05,
+      "z_surface_m": 202.66,
+      "placement_index": 15
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "phragmites",
+      "x": 2870.79,
+      "y": -437.54,
+      "z_surface_m": 202.74,
+      "placement_index": 16
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "phragmites",
+      "x": 2848.96,
+      "y": -428.83,
+      "z_surface_m": 202.62,
+      "placement_index": 17
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "typha",
+      "x": 2863.14,
+      "y": -428.57,
+      "z_surface_m": 202.62,
+      "placement_index": 0
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "typha",
+      "x": 2849.05,
+      "y": -434.35,
+      "z_surface_m": 202.64,
+      "placement_index": 1
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "typha",
+      "x": 2858.53,
+      "y": -416.18,
+      "z_surface_m": 202.78,
+      "placement_index": 2
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "typha",
+      "x": 2862.56,
+      "y": -434.09,
+      "z_surface_m": 202.62,
+      "placement_index": 3
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "typha",
+      "x": 2843.47,
+      "y": -426.68,
+      "z_surface_m": 202.67,
+      "placement_index": 4
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "typha",
+      "x": 2862.92,
+      "y": -425.7,
+      "z_surface_m": 202.62,
+      "placement_index": 5
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "typha",
+      "x": 2854.07,
+      "y": -437.48,
+      "z_surface_m": 202.67,
+      "placement_index": 6
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "typha",
+      "x": 2849.4,
+      "y": -416.95,
+      "z_surface_m": 202.82,
+      "placement_index": 7
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "date_palm",
+      "x": 2901.89,
+      "y": -428.57,
+      "z_surface_m": 203.48,
+      "placement_index": 0
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "date_palm",
+      "x": 2817.96,
+      "y": -456.57,
+      "z_surface_m": 203.96,
+      "placement_index": 1
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "ephedra",
+      "x": 2967.14,
+      "y": -428.57,
+      "z_surface_m": 205.36,
+      "placement_index": 0
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "ephedra",
+      "x": 2757.7,
+      "y": -499.62,
+      "z_surface_m": 198.26,
+      "placement_index": 1
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "ephedra",
+      "x": 2871.1,
+      "y": -304.48,
+      "z_surface_m": 213.31,
+      "placement_index": 2
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "ephedra",
+      "x": 2932.93,
+      "y": -505.67,
+      "z_surface_m": 205.01,
+      "placement_index": 3
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "ephedra",
+      "x": 2710.01,
+      "y": -408.27,
+      "z_surface_m": 200.74,
+      "placement_index": 4
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "ephedra",
+      "x": 2953.55,
+      "y": -380.73,
+      "z_surface_m": 206.72,
+      "placement_index": 5
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "ephedra",
+      "x": 2821.02,
+      "y": -533.36,
+      "z_surface_m": 201.51,
+      "placement_index": 6
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "ephedra",
+      "x": 2781.57,
+      "y": -315.07,
+      "z_surface_m": 213.58,
+      "placement_index": 7
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "ephedra",
+      "x": 2978.15,
+      "y": -463.04,
+      "z_surface_m": 204.9,
+      "placement_index": 8
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "ephedra",
+      "x": 2715.09,
+      "y": -474.31,
+      "z_surface_m": 195.36,
+      "placement_index": 9
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "ephedra",
+      "x": 2907.38,
+      "y": -344.83,
+      "z_surface_m": 209.2,
+      "placement_index": 10
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "ephedra",
+      "x": 2900.05,
+      "y": -535.28,
+      "z_surface_m": 205.07,
+      "placement_index": 11
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "ephedra",
+      "x": 2711.58,
+      "y": -362.77,
+      "z_surface_m": 205.08,
+      "placement_index": 12
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "ephedra",
+      "x": 2987.12,
+      "y": -406.28,
+      "z_surface_m": 205.07,
+      "placement_index": 13
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "ephedra",
+      "x": 2766.3,
+      "y": -529.35,
+      "z_surface_m": 197.57,
+      "placement_index": 14
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "ephedra",
+      "x": 2841.36,
+      "y": -333.59,
+      "z_surface_m": 212.37,
+      "placement_index": 15
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "ephedra",
+      "x": 2970.04,
+      "y": -502.79,
+      "z_surface_m": 205.43,
+      "placement_index": 16
+    },
+    {
+      "oasis_id": "desert_oasis_03",
+      "species_id": "ephedra",
+      "x": 2744.74,
+      "y": -432.2,
+      "z_surface_m": 202.26,
+      "placement_index": 17
+    }
+  ]
+}

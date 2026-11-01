@@ -1,0 +1,54 @@
+{
+  "id": "boss_ridge_final_citadel_01",
+  "biome": "ridge",
+  "design_role": "FINAL_MOUNTAIN_FORTRESS",
+  "strategic_zone": {
+    "center_x": 0.0,
+    "center_y": 2875.0,
+    "full_width_m": 1600,
+    "full_length_m": 1400,
+    "player_base_exclusion": true
+  },
+  "anchors": [
+    {
+      "role": "LOWER_APPROACH_GATE",
+      "x": -530.0,
+      "y": 2150.0,
+      "z": 1054.39,
+      "note": "Nearest established road approach; future connector/fortified ascent."
+    },
+    {
+      "role": "MAIN_CITADEL_SHOULDER",
+      "x": -62.5,
+      "y": 2562.5,
+      "z": 1453.56,
+      "slope_deg": 3.65,
+      "core_footprint_m": [
+        500,
+        400
+      ]
+    },
+    {
+      "role": "UPPER_BOSS_KEEP_SUMMIT",
+      "x": 15.87,
+      "y": 3146.83,
+      "z": 1607.98,
+      "slope_deg": 0.4,
+      "core_footprint_m": [
+        220,
+        180
+      ]
+    }
+  ],
+  "outer_military_belt_m": [
+    850,
+    700
+  ],
+  "recommended_level_min": 62,
+  "recommended_level_max": 70,
+  "notes": [
+    "Use natural shoulder for main complex; do not flatten entire summit.",
+    "Upper keep uses highest confirmed ridge summit.",
+    "Fortress region may override legacy threat-grid labels."
+  ]
+}

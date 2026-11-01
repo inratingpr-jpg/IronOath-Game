@@ -1,0 +1,57 @@
+{
+  "version": "V212.9.1",
+  "base": "V212.8.3",
+  "status": "PASS_TERRAIN; ROAD_REPROFILE_REQUIRED_4",
+  "orientation_correction": {
+    "v212_9_issue": "north-up biome raster was compared to south-up raw terrain without vertical flip",
+    "v212_9_1": "all QA uses correct south-up alignment; display is flipped north-up only at render time"
+  },
+  "seam_slope_stats": {
+    "snow_ridge": {
+      "median_deg": 26.93,
+      "p95_deg": 39.44,
+      "over45_pct": 2.86,
+      "pixels": 4331
+    },
+    "jungle_ridge": {
+      "median_deg": 29.36,
+      "p95_deg": 44.65,
+      "over45_pct": 4.86,
+      "pixels": 10342
+    },
+    "desert_ridge": {
+      "median_deg": 28.55,
+      "p95_deg": 35.34,
+      "over45_pct": 0.02,
+      "pixels": 5759
+    }
+  },
+  "terrain": {
+    "min_m": -2.0,
+    "max_m": 1608.0,
+    "global_slope_gt60_pct": 0.0728,
+    "delta_abs_p95_m": 41.41,
+    "delta_abs_p99_m": 75.03,
+    "delta_abs_max_m": 148.96
+  },
+  "preserved": {
+    "oases": 3,
+    "permanent_water": true,
+    "mines_xy": 22,
+    "natural_caves_xy": 5,
+    "passes_xy": 6,
+    "roads_count": 43
+  },
+  "roads": {
+    "pass_without_major_reprofile": 39,
+    "reprofile_required": [
+      "road_04",
+      "road_11",
+      "road_18",
+      "road_21"
+    ],
+    "policy": "do not deform global mountain terrain to rescue these four routes; local reroute/serpentine pass next"
+  },
+  "render_validation": "CORRECT_ORIENTATION_RENDERED",
+  "ue5_uassets_generated": false
+}

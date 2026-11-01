@@ -1,0 +1,66 @@
+{
+  "version": "V212.4",
+  "character": "Female B Production Ready",
+  "prop": "SM_IO_PhysicalMap",
+  "status": "ANIMATION_ASSETS_PENDING",
+  "socket_strategy": {
+    "folded_primary_attach": "hand_r",
+    "open_primary_attach": "hand_r",
+    "left_hand": "IK to map Grip_L target while open",
+    "right_grip_target_local_cm": [
+      24.0,
+      0.0,
+      -10.0
+    ],
+    "left_grip_target_local_cm": [
+      -24.0,
+      0.0,
+      -10.0
+    ],
+    "center_target_local_cm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "note": "Targets are prop-local starting points; final hand/finger QA required in Blender/UE5."
+  },
+  "clips": [
+    {
+      "id": "A_Female_Map_Equip",
+      "duration_s": 0.55,
+      "status": "PENDING"
+    },
+    {
+      "id": "A_Female_Map_Unfold",
+      "duration_s": 1.15,
+      "status": "PENDING"
+    },
+    {
+      "id": "A_Female_Map_Hold_Idle",
+      "duration_s": 2.4,
+      "loop": true,
+      "status": "PENDING"
+    },
+    {
+      "id": "A_Female_Map_Inspect",
+      "duration_s": 0.45,
+      "status": "PENDING"
+    },
+    {
+      "id": "A_Female_Map_Annotate",
+      "duration_s": 1.4,
+      "status": "PENDING_TOOL_DECISION"
+    },
+    {
+      "id": "A_Female_Map_Fold",
+      "duration_s": 1.05,
+      "status": "PENDING"
+    },
+    {
+      "id": "A_Female_Map_Unequip",
+      "duration_s": 0.5,
+      "status": "PENDING"
+    }
+  ],
+  "combat_rule": "Opening the map exits Jian combat stance; map and sword cannot occupy the right hand simultaneously."
+}

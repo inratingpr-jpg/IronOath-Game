@@ -1,0 +1,52 @@
+{
+  "version": "V188",
+  "skeleton": "Female B 61-bone production skeleton",
+  "fingerBoneCount": 30,
+  "axisPolicy": "Calibrate local anatomical flexion/spread axes once in CR_FemaleB_Fingers_V188. Do not assume X/Y/Z before visual verification.",
+  "maxCurlDeg": {
+    "thumb": [
+      35,
+      55,
+      45
+    ],
+    "index": [
+      72,
+      92,
+      58
+    ],
+    "middle": [
+      75,
+      96,
+      62
+    ],
+    "ring": [
+      78,
+      98,
+      64
+    ],
+    "pinky": [
+      82,
+      100,
+      68
+    ]
+  },
+  "maxSpreadDeg": {
+    "index": 11,
+    "middle": 4,
+    "ring": 7,
+    "pinky": 13
+  },
+  "thumbOppositionDeg": {
+    "thumb_01": 28,
+    "thumb_02": 12,
+    "thumb_03": 0
+  },
+  "rules": [
+    "Curl is distributed per segment by maxCurlDeg * normalized curl.",
+    "Spread is applied only to proximal *_01 bones and mirrored between left/right hands.",
+    "Thumb opposition is additive to thumb_01/thumb_02 after curl.",
+    "Clamp all normalized channels before conversion.",
+    "V188 should be evaluated after V187 Hand IK so fingers close around the final grip transform."
+  ],
+  "requiresPIEVisualCalibration": true
+}

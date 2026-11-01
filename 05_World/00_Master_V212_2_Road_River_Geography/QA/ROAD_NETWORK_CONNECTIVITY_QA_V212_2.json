@@ -1,0 +1,18 @@
+{
+  "active_road_components": 5,
+  "component_road_counts": [
+    25,
+    10,
+    1,
+    6,
+    1
+  ],
+  "planned_connectors_required_for_single_network": 4,
+  "planned_connector_types": {
+    "DRY_CONNECTOR": 2,
+    "MAJOR_BRIDGE_CORRIDOR": 1,
+    "BRIDGE_OR_FERRY_CORRIDOR": 1
+  },
+  "network_components_if_all_planned_links_built": 1,
+  "policy": "Proposals are not active roads. Existing 43-road canon remains unchanged until UE5 visual approval."
+}

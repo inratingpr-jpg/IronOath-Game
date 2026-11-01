@@ -1,0 +1,19 @@
+{
+  "part": "PART_3_ANIMATION_UE5",
+  "version": "V202",
+  "runtime": "1.21.0",
+  "base": "V201",
+  "status": "STATIC_PRODUCTION_QA_PASS_AWAITING_UE58_COMPILE_PIE",
+  "stateCounts": {
+    "KEEP": 666,
+    "POLISH": 220,
+    "REPLACE": 49,
+    "REMOVE": 14
+  },
+  "activeRegistry": "02_Animation/00_Master/CHARACTER_ANIMATION_RUNTIME_V202_PRODUCTION.json",
+  "activePlugin": "06_Tools/Unreal_5_8/Female_B_FinalQA_V202/PluginSource",
+  "skeletonChanged": false,
+  "historicalSetting": "China XII century Song/Jin survival",
+  "fullFileCountIncludingIndex": 1134,
+  "patchFileCountIncludingIndex": 59
+}

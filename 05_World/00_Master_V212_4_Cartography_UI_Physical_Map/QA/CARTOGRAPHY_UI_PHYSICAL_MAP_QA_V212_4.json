@@ -1,0 +1,38 @@
+{
+  "version": "V212.4",
+  "status": "PASS",
+  "checks": {
+    "world_size_preserved": [
+      16000,
+      9000
+    ],
+    "map_open_size_m": [
+      0.576,
+      0.324
+    ],
+    "map_folded_size_m": [
+      0.192,
+      0.162
+    ],
+    "panel_count": 6,
+    "base_texture_px": [
+      4096,
+      2304
+    ],
+    "knowledge_cells": 9216,
+    "resource_mines_hidden_by_default": 22,
+    "natural_caves_hidden_by_default": 5,
+    "public_passes_on_base_chart": 6,
+    "planned_connectors_rendered_as_real_roads": false,
+    "exact_player_arrow": false,
+    "minimap": false,
+    "world_route_line": false,
+    "physical_map_not_fullscreen_default": true,
+    "memory_separated_from_persistent_ink": true,
+    "female_b_map_animation_assets_exist": false,
+    "ue5_uassets_generated": false
+  },
+  "notes": [
+    "PASS applies to data/UI/prop contracts and generated reference assets. Character map animations and final UE5 UMG/UAsset integration remain pending."
+  ]
+}

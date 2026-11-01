@@ -1,0 +1,59 @@
+IRONOATH V213 — UE5.8 BUILD / IMPORT CHECKLIST
+
+A. COMPILE
+1. Установлены Visual Studio 2022, MSVC v143, Windows SDK.
+2. Правый клик IronOath.uproject -> Generate Visual Studio project files.
+3. Открыть IronOath.sln.
+4. Configuration: Development Editor / Win64.
+5. Build IronOathEditor.
+
+B. FEMALE B
+Execute Python Script:
+06_Tools/Unreal_5_8/IO_IMPORT_FEMALE_B.py
+
+Проверить:
+- Skeletal Mesh создан;
+- skeleton 61 bones;
+- morph targets импортированы;
+- материалы/текстуры назначить вручную после проверки slot names;
+- socket SCK_Hand_R_Primary должен существовать или быть создан на skeleton.
+
+C. JIAN
+Execute Python Script:
+06_Tools/Unreal_5_8/IO_IMPORT_JIAN.py
+
+Проверить:
+- static mesh scale ~98.6 cm full length;
+- добавить/проверить sockets Trace_Base / Trace_Tip;
+- attach к SCK_Hand_R_Primary.
+
+D. WORLD
+Импортировать 4033x2269 U16 PNG.
+Scale:
+X 396.825397
+Y 396.825397
+Z 320.3125
+Landscape actor Z = +81000 cm.
+World = 16x9 km.
+
+E. ROADS
+Использовать только:
+ROADS_CONFORMED_LOCAL_M_V212_9_2.geojson
+DT_IO_RoadSplineControlPoints_V212_9_2.csv
+
+F. FIRST PIE
+Проверить:
+- WASD;
+- mouse look;
+- V camera 1/3;
+- Shift sprint;
+- Ctrl crouch;
+- Space jump;
+- E interaction;
+- LMB light attack;
+- Q heavy;
+- R lunge;
+- RMB parry;
+- F5 save / F9 load.
+
+Не считать Animation Blueprint готовым: montages/AnimBP остаются следующим editor-pass.

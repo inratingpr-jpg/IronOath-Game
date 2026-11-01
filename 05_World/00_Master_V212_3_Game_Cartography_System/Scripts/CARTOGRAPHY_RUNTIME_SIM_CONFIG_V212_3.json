@@ -1,0 +1,32 @@
+{
+  "version": "V212.3",
+  "discovery": {
+    "cell_entry_promotes_to": "TRAVERSED",
+    "mine_radius_m": 60,
+    "cave_radius_m": 45,
+    "road_reveal_distance_m": 35
+  },
+  "example_route_m": [
+    [
+      -1990,
+      2680
+    ],
+    [
+      -1900,
+      2570
+    ],
+    [
+      -1780,
+      2450
+    ],
+    [
+      -1650,
+      2300
+    ],
+    [
+      -1500,
+      2100
+    ]
+  ],
+  "purpose": "QA only; demonstrates deterministic reveal without exact player marker."
+}

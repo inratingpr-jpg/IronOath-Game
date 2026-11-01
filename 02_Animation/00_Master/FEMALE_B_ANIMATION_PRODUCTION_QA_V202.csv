@@ -1,0 +1,950 @@
+﻿id,name,clip,production_status,production_enabled,ue58_visual_review,reason
+0,idle,A_Female_Idle,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+1,walk,A_Female_Walk,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+2,run,A_Female_Run,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+3,sprint,A_Female_Sprint,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+4,jumpRise,A_Female_Jump_Start,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+5,fall,A_Female_Fall_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+6,landSoft,A_Female_Land_Soft,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+7,landHard,A_Female_Land_Hard,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+8,swimIdle,A_Female_Swim_Idle,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+9,swimMove,A_Female_Swim_Forward,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+10,crouchIdle,A_Female_Crouch_Idle,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+11,crouchWalk,A_Female_Crouch_Walk,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+12,turnLeft,A_Female_Turn_L_90,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+13,turnRight,A_Female_Turn_R_90,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+14,climb,A_Female_Climb_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+15,sit,A_Female_Sit_Idle,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+16,interact,A_Female_Interact,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+17,walkBack,A_Female_Walk_Back,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+18,strafeLeft,A_Female_Strafe_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+19,strafeRight,A_Female_Strafe_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+20,runBack,A_Female_Run_Back,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+21,wadeWalk,A_Female_Wade_Walk,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+22,swimDive,A_Female_Swim_Dive,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+23,swimUnderwater,A_Female_Swim_Underwater,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+24,sitDown,A_Female_Sit_Down,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+25,standUp,A_Female_Stand_From_Sit,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+26,kneelDown,A_Female_Kneel_Down,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+27,kneelIdle,A_Female_Kneel_Idle,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+28,riseFromKneel,A_Female_Rise_From_Kneel,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+29,ledgeHang,A_Female_Ledge_Hang,POLISH,YES,REQUIRED,Keep slow/risky with stamina and failed catches; no guaranteed parkour precision.
+30,mantle,A_Female_Mantle,POLISH,YES,REQUIRED,Keep as physical climb/mantle with effort; no arcade vault presentation.
+31,stepOverLow,A_Female_Traversal_Step_Over_Low,POLISH,YES,REQUIRED,"Keep as cautious obstacle crossing, not parkour."
+32,fallRecoveryRoll,A_Female_Fall_Recovery_Roll,KEEP,YES,REQUIRED,Automatic fall mitigation only; never a voluntary dodge/i-frame.
+33,pickupLow,A_Female_Pickup_Low,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+34,pickupHigh,A_Female_Pickup_High,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+35,carryIdle,A_Female_Carry_Idle,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+36,carryWalk,A_Female_Carry_Walk,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+37,pushPull,A_Female_Push_Pull,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+38,idleWeightShift,A_Female_Idle_WeightShift,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+39,idleLookAround,A_Female_Idle_LookAround,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+40,idleShoulderEase,A_Female_Idle_ShoulderEase,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+41,idleHandsHips,A_Female_Idle_HandsHips,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+42,hairAdjust,A_Female_Idle_HairAdjust,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+43,clothingAdjust,A_Female_Idle_ClothingAdjust,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+44,coldShiver,A_Female_Cold_Shiver,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+45,tiredBreath,A_Female_Tired_Breath,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+46,seatedLegShift,A_Female_Seated_LegShift,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+47,walkDiagLeft,A_Female_Walk_Diag_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+48,walkDiagRight,A_Female_Walk_Diag_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+49,walkDiagBackLeft,A_Female_Walk_Diag_Back_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+50,walkDiagBackRight,A_Female_Walk_Diag_Back_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+51,runStrafeLeft,A_Female_Run_Strafe_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+52,runStrafeRight,A_Female_Run_Strafe_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+53,runDiagLeft,A_Female_Run_Diag_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+54,runDiagRight,A_Female_Run_Diag_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+55,runDiagBackLeft,A_Female_Run_Diag_Back_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+56,runDiagBackRight,A_Female_Run_Diag_Back_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+57,locomotionStart,A_Female_Locomotion_Start,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+58,locomotionStop,A_Female_Locomotion_Stop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+59,pivotLeft,A_Female_Pivot_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+60,pivotRight,A_Female_Pivot_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+61,crouchBack,A_Female_Crouch_Back,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+62,crouchStrafeLeft,A_Female_Crouch_Strafe_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+63,crouchStrafeRight,A_Female_Crouch_Strafe_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+64,crouchDiagLeft,A_Female_Crouch_Diag_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+65,crouchDiagRight,A_Female_Crouch_Diag_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+66,swimBack,A_Female_Swim_Back,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+67,swimStrafeLeft,A_Female_Swim_Strafe_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+68,swimStrafeRight,A_Female_Swim_Strafe_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+69,swimSurface,A_Female_Swim_Surface,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+70,swimExitWater,A_Female_Swim_Exit_Water,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+71,balanceWalk,A_Female_Balance_Walk,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+72,stumble,A_Female_Stumble,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+73,recoverBalance,A_Female_Recover_Balance,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+74,combatIdleUnarmed,A_Female_Combat_Idle_Unarmed,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+75,combatIdleOneHand,A_Female_Combat_Idle_1H,REPLACE,NO,REQUIRED,Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography.
+76,combatIdleSwordShield,A_Female_Combat_Idle_SwordShield,POLISH,YES,REQUIRED,Use a Chinese dao/jian + period shield profile; avoid European heater/kite-shield stance.
+77,combatIdleTwoHand,A_Female_Combat_Idle_2H,REPLACE,NO,REQUIRED,Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography.
+78,combatIdleSpear,A_Female_Combat_Idle_Spear,POLISH,YES,REQUIRED,Historically valid; verify practical Song/Jin stance and avoid cinematic spinning.
+79,combatIdleBow,A_Female_Combat_Idle_Bow,POLISH,YES,REQUIRED,"Historically valid; verify Song/Jin draw, quiver access, posture and clothing clearance."
+80,equipOneHand,A_Female_Equip_1H,REPLACE,NO,REQUIRED,Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography.
+81,unequipOneHand,A_Female_Unequip_1H,REPLACE,NO,REQUIRED,Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography.
+82,equipShield,A_Female_Equip_Shield,POLISH,YES,REQUIRED,Shield form and guard must match a Chinese period shield; avoid European shield choreography.
+83,unequipShield,A_Female_Unequip_Shield,POLISH,YES,REQUIRED,Shield form and guard must match a Chinese period shield; avoid European shield choreography.
+84,equipTwoHand,A_Female_Equip_2H,REPLACE,NO,REQUIRED,Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography.
+85,unequipTwoHand,A_Female_Unequip_2H,REPLACE,NO,REQUIRED,Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography.
+86,equipSpear,A_Female_Equip_Spear,POLISH,YES,REQUIRED,Historically valid; verify practical Song/Jin stance and avoid cinematic spinning.
+87,unequipSpear,A_Female_Unequip_Spear,POLISH,YES,REQUIRED,Historically valid; verify practical Song/Jin stance and avoid cinematic spinning.
+88,equipBow,A_Female_Equip_Bow,POLISH,YES,REQUIRED,"Historically valid; verify Song/Jin draw, quiver access, posture and clothing clearance."
+89,unequipBow,A_Female_Unequip_Bow,POLISH,YES,REQUIRED,"Historically valid; verify Song/Jin draw, quiver access, posture and clothing clearance."
+90,unarmedShortStrike1,A_Female_Unarmed_Short_Strike_01,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+91,unarmedPalmStrike,A_Female_Unarmed_Palm_Strike,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+92,unarmedShortStrike2,A_Female_Unarmed_Short_Strike_02,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+93,unarmedKick,A_Female_Unarmed_Kick,POLISH,YES,REQUIRED,Keep only a low practical kick; no high-kick or modern showcase choreography.
+94,unarmedGuard,A_Female_Unarmed_Guard,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+95,oneHandLight1,A_Female_1H_Light_01,REPLACE,NO,REQUIRED,Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography.
+96,oneHandLight2,A_Female_1H_Light_02,REPLACE,NO,REQUIRED,Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography.
+97,oneHandLight3,A_Female_1H_Light_03,REPLACE,NO,REQUIRED,Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography.
+98,oneHandHeavy,A_Female_1H_Heavy,REPLACE,NO,REQUIRED,Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography.
+99,shieldBlockEnter,A_Female_Shield_Block_Enter,POLISH,YES,REQUIRED,Shield form and guard must match a Chinese period shield; avoid European shield choreography.
+100,shieldBlockHold,A_Female_Shield_Block_Hold,POLISH,YES,REQUIRED,Shield form and guard must match a Chinese period shield; avoid European shield choreography.
+101,shieldBlockExit,A_Female_Shield_Block_Exit,POLISH,YES,REQUIRED,Shield form and guard must match a Chinese period shield; avoid European shield choreography.
+102,shieldBash,A_Female_Shield_Bash,POLISH,YES,REQUIRED,Shield form and guard must match a Chinese period shield; avoid European shield choreography.
+103,parry,A_Female_Parry,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+104,twoHandLight1,A_Female_2H_Light_01,REPLACE,NO,REQUIRED,Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography.
+105,twoHandLight2,A_Female_2H_Light_02,REPLACE,NO,REQUIRED,Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography.
+106,twoHandLight3,A_Female_2H_Light_03,REPLACE,NO,REQUIRED,Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography.
+107,twoHandHeavy,A_Female_2H_Heavy,REPLACE,NO,REQUIRED,Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography.
+108,spearThrust1,A_Female_Spear_Thrust_01,POLISH,YES,REQUIRED,Historically valid; verify practical Song/Jin stance and avoid cinematic spinning.
+109,spearThrust2,A_Female_Spear_Thrust_02,POLISH,YES,REQUIRED,Historically valid; verify practical Song/Jin stance and avoid cinematic spinning.
+110,spearSweep,A_Female_Spear_Sweep,POLISH,YES,REQUIRED,Use a controlled spear sweep; no spinning arcade flourish.
+111,spearHeavy,A_Female_Spear_Heavy,POLISH,YES,REQUIRED,Historically valid; verify practical Song/Jin stance and avoid cinematic spinning.
+112,bowDraw,A_Female_Bow_Draw,POLISH,YES,REQUIRED,"Historically valid; verify Song/Jin draw, quiver access, posture and clothing clearance."
+113,bowAim,A_Female_Bow_Aim,POLISH,YES,REQUIRED,"Historically valid; verify Song/Jin draw, quiver access, posture and clothing clearance."
+114,bowRelease,A_Female_Bow_Release,POLISH,YES,REQUIRED,"Historically valid; verify Song/Jin draw, quiver access, posture and clothing clearance."
+119,hitFront,A_Female_Hit_Front,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+120,hitBack,A_Female_Hit_Back,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+121,hitLeft,A_Female_Hit_Left,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+122,hitRight,A_Female_Hit_Right,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+123,hitHeavy,A_Female_Hit_Heavy,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+124,stagger,A_Female_Stagger,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+125,knockdownFront,A_Female_Knockdown_Front,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+126,knockdownBack,A_Female_Knockdown_Back,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+127,getUpFront,A_Female_GetUp_Front,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+128,getUpBack,A_Female_GetUp_Back,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+129,deathFront,A_Female_Death_Front,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+130,deathBack,A_Female_Death_Back,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+131,ragdollEnter,A_Female_Ragdoll_Enter,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+132,ragdollRecover,A_Female_Ragdoll_Recover,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+133,guardBreak,A_Female_Guard_Break,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+134,exhaustedCombat,A_Female_Combat_Exhausted,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+135,combatTurn180,A_Female_Combat_Turn_180,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+136,combatTurn45Left,A_Female_Combat_Turn_L_45,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+137,combatTurn45Right,A_Female_Combat_Turn_R_45,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+138,combatTurn90Left,A_Female_Combat_Turn_L_90,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+139,combatTurn90Right,A_Female_Combat_Turn_R_90,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+140,combatTurn135Left,A_Female_Combat_Turn_L_135,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+141,combatTurn135Right,A_Female_Combat_Turn_R_135,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+142,combatTurn180Left,A_Female_Combat_Turn_L_180,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+143,combatTurn180Right,A_Female_Combat_Turn_R_180,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+144,lockOnEnter,A_Female_LockOn_Enter,KEEP,YES,REQUIRED,Technical targeting transition only; no modern HUD/body choreography is implied.
+145,lockOnExit,A_Female_LockOn_Exit,KEEP,YES,REQUIRED,Technical targeting transition only; no modern HUD/body choreography is implied.
+146,blockHitLight,A_Female_Block_Hit_Light,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+147,blockHitHeavy,A_Female_Block_Hit_Heavy,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+148,parrySuccess,A_Female_Parry_Success,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+149,guardBreakRecover,A_Female_GuardBreak_Recover,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+150,bowAimEnter,A_Female_Bow_Aim_Enter,POLISH,YES,REQUIRED,"Historically valid; verify Song/Jin draw, quiver access, posture and clothing clearance."
+151,bowAimExit,A_Female_Bow_Aim_Exit,POLISH,YES,REQUIRED,"Historically valid; verify Song/Jin draw, quiver access, posture and clothing clearance."
+152,combatLunge1H,A_Female_1H_Lunge,REPLACE,NO,REQUIRED,Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography.
+153,combatLunge2H,A_Female_2H_Lunge,REPLACE,NO,REQUIRED,Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography.
+154,combatLungeSpear,A_Female_Spear_Lunge,POLISH,YES,REQUIRED,Replace modern fencing read with weapon-specific Chinese advancing attack.
+155,combatMoveUnarmed,A_Female_Combat_MoveOverlay_Unarmed,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+156,combatMoveOneHand,A_Female_Combat_MoveOverlay_1H,REPLACE,NO,REQUIRED,Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography.
+157,combatMoveSwordShield,A_Female_Combat_MoveOverlay_SwordShield,POLISH,YES,REQUIRED,Use a Chinese dao/jian + period shield profile; avoid European heater/kite-shield stance.
+158,combatMoveTwoHand,A_Female_Combat_MoveOverlay_2H,REPLACE,NO,REQUIRED,Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography.
+159,combatMoveSpear,A_Female_Combat_MoveOverlay_Spear,POLISH,YES,REQUIRED,Historically valid; verify practical Song/Jin stance and avoid cinematic spinning.
+160,combatMoveBow,A_Female_Combat_MoveOverlay_Bow,POLISH,YES,REQUIRED,"Historically valid; verify Song/Jin draw, quiver access, posture and clothing clearance."
+161,shieldBlockMove,A_Female_Shield_Block_MoveOverlay,POLISH,YES,REQUIRED,Shield form and guard must match a Chinese period shield; avoid European shield choreography.
+162,bowAimMove,A_Female_Bow_Aim_MoveOverlay,POLISH,YES,REQUIRED,"Historically valid; verify Song/Jin draw, quiver access, posture and clothing clearance."
+163,stepOverLow,A_Female_Traversal_StepOver_Low,POLISH,YES,REQUIRED,"Keep as cautious obstacle crossing, not parkour."
+164,stepOverHigh,A_Female_Traversal_StepOver_High,POLISH,YES,REQUIRED,"Keep as cautious obstacle crossing, not parkour."
+165,cautiousStepOver,A_Female_Traversal_Cautious_Step_Over,POLISH,YES,REQUIRED,"Keep as cautious obstacle crossing, not parkour."
+166,mantleAssisted,A_Female_Traversal_Mantle_Assisted,POLISH,YES,REQUIRED,Keep as physical climb/mantle with effort; no arcade vault presentation.
+167,mantleLow,A_Female_Traversal_Mantle_Low,POLISH,YES,REQUIRED,Keep as physical climb/mantle with effort; no arcade vault presentation.
+168,mantleHigh,A_Female_Traversal_Mantle_High,POLISH,YES,REQUIRED,Keep as physical climb/mantle with effort; no arcade vault presentation.
+169,ledgeGrab,A_Female_Traversal_Ledge_Grab,POLISH,YES,REQUIRED,Keep slow/risky with stamina and failed catches; no guaranteed parkour precision.
+170,ledgeHangIdle,A_Female_Traversal_Ledge_Hang_Idle,POLISH,YES,REQUIRED,Keep slow/risky with stamina and failed catches; no guaranteed parkour precision.
+171,ledgeShimmyLeft,A_Female_Traversal_Ledge_Shimmy_L,POLISH,YES,REQUIRED,Keep slow/risky with stamina and failed catches; no guaranteed parkour precision.
+172,ledgeShimmyRight,A_Female_Traversal_Ledge_Shimmy_R,POLISH,YES,REQUIRED,Keep slow/risky with stamina and failed catches; no guaranteed parkour precision.
+173,ledgeClimbLow,A_Female_Traversal_Ledge_Climb_Low,POLISH,YES,REQUIRED,Keep slow/risky with stamina and failed catches; no guaranteed parkour precision.
+174,ledgeClimbHigh,A_Female_Traversal_Ledge_Climb_High,POLISH,YES,REQUIRED,Keep slow/risky with stamina and failed catches; no guaranteed parkour precision.
+175,ledgeDrop,A_Female_Traversal_Ledge_Drop,POLISH,YES,REQUIRED,Keep slow/risky with stamina and failed catches; no guaranteed parkour precision.
+176,ladderMountBottom,A_Female_Traversal_Ladder_Mount_Bottom,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+177,ladderMountTop,A_Female_Traversal_Ladder_Mount_Top,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+178,ladderIdle,A_Female_Traversal_Ladder_Idle,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+179,ladderClimbUp,A_Female_Traversal_Ladder_Climb_Up,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+180,ladderClimbDown,A_Female_Traversal_Ladder_Climb_Down,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+181,ladderDismountTop,A_Female_Traversal_Ladder_Dismount_Top,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+182,ladderDismountBottom,A_Female_Traversal_Ladder_Dismount_Bottom,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+183,balanceEnter,A_Female_Traversal_Balance_Enter,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+184,balanceIdle,A_Female_Traversal_Balance_Idle,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+185,balanceWalkForward,A_Female_Traversal_Balance_Walk_Fwd,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+186,balanceWalkBack,A_Female_Traversal_Balance_Walk_Back,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+187,balanceTurn,A_Female_Traversal_Balance_Turn,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+188,balanceRecoverLeft,A_Female_Traversal_Balance_Recover_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+189,balanceRecoverRight,A_Female_Traversal_Balance_Recover_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+190,balanceExit,A_Female_Traversal_Balance_Exit,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+191,obstacleDuck,A_Female_Traversal_Duck_Under,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+193,narrowSqueeze,A_Female_Traversal_Narrow_Squeeze,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+194,traversalLandSoft,A_Female_Traversal_Land_Soft,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+195,traversalLandHard,A_Female_Traversal_Land_Hard,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+196,doorOpenPush,A_Female_Interact_Door_Open_Push,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+197,doorOpenPull,A_Female_Interact_Door_Open_Pull,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+198,doorClosePush,A_Female_Interact_Door_Close_Push,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+199,doorClosePull,A_Female_Interact_Door_Close_Pull,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+200,chestOpenLow,A_Female_Interact_Chest_Open_Low,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+201,chestOpenHigh,A_Female_Interact_Chest_Open_High,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+202,chestLootLow,A_Female_Interact_Chest_Loot_Low,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+203,chestLootHigh,A_Female_Interact_Chest_Loot_High,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+204,chestCloseLow,A_Female_Interact_Chest_Close_Low,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+205,leverPullDown,A_Female_Interact_Lever_Pull_Down,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+206,leverPushUp,A_Female_Interact_Lever_Push_Up,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+207,woodenLatchOperate,A_Female_Interact_Wooden_Latch,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+208,crankStart,A_Female_Interact_Crank_Start,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+209,crankLoop,A_Female_Interact_Crank_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+210,crankEnd,A_Female_Interact_Crank_End,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+211,pickupGroundOneHand,A_Female_Interact_Pickup_Ground_1H,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+212,pickupGroundTwoHand,A_Female_Interact_Pickup_Ground_2H,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+213,pickupTableOneHand,A_Female_Interact_Pickup_Table_1H,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+214,pickupTableTwoHand,A_Female_Interact_Pickup_Table_2H,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+215,putDownGround,A_Female_Interact_PutDown_Ground,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+216,putDownTable,A_Female_Interact_PutDown_Table,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+217,gatherHerb,A_Female_Interact_Gather_Herb,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+218,gatherBush,A_Female_Interact_Gather_Bush,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+219,mineSwing,A_Female_Interact_Mine_Swing,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+220,mineLoop,A_Female_Interact_Mine_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+221,chopSwing,A_Female_Interact_Chop_Swing,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+222,chopLoop,A_Female_Interact_Chop_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+223,skinKneelEnter,A_Female_Interact_Skin_Kneel_Enter,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+224,skinKneelLoop,A_Female_Interact_Skin_Kneel_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+225,skinKneelExit,A_Female_Interact_Skin_Kneel_Exit,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+226,sitChairEnter,A_Female_Interact_Sit_Chair_Enter,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+227,sitChairIdle,A_Female_Interact_Sit_Chair_Idle,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+228,sitChairExit,A_Female_Interact_Sit_Chair_Exit,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+229,sitBenchEnter,A_Female_Interact_Sit_Bench_Enter,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+230,sitBenchIdle,A_Female_Interact_Sit_Bench_Idle,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+231,sitBenchExit,A_Female_Interact_Sit_Bench_Exit,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+232,carrySmallIdle,A_Female_Interact_Carry_Small_Idle,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+233,carrySmallWalk,A_Female_Interact_Carry_Small_Walk,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+234,carryMediumIdle,A_Female_Interact_Carry_Medium_Idle,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+235,carryMediumWalk,A_Female_Interact_Carry_Medium_Walk,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+236,carryHeavyIdle,A_Female_Interact_Carry_Heavy_Idle,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+237,carryHeavyWalk,A_Female_Interact_Carry_Heavy_Walk,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+238,pushObjectEnter,A_Female_Interact_Push_Enter,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+239,pushObjectLoop,A_Female_Interact_Push_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+240,pushObjectExit,A_Female_Interact_Push_Exit,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+241,pullObjectEnter,A_Female_Interact_Pull_Enter,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+242,pullObjectLoop,A_Female_Interact_Pull_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+243,pullObjectExit,A_Female_Interact_Pull_Exit,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+244,handInteractLeft,A_Female_Interact_Hand_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+245,handInteractRight,A_Female_Interact_Hand_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+246,examineItem,A_Female_Interact_Examine_Item,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+247,drink,A_Female_Interact_Drink,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+248,eat,A_Female_Interact_Eat,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+249,placeItem,A_Female_Interact_Place_Item,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+250,interactionRecover,A_Female_Interact_Recover,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+251,conditionIdleMild,A_Female_Condition_Idle_Mild,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+252,conditionIdleSevere,A_Female_Condition_Idle_Severe,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+253,limpWalkLeft,A_Female_Condition_Limp_Walk_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+254,limpWalkRight,A_Female_Condition_Limp_Walk_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+255,limpRunLeft,A_Female_Condition_Limp_Run_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+256,limpRunRight,A_Female_Condition_Limp_Run_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+257,injuredArmIdleLeft,A_Female_Condition_Arm_Idle_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+258,injuredArmIdleRight,A_Female_Condition_Arm_Idle_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+259,injuredArmWalkLeft,A_Female_Condition_Arm_Move_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+260,injuredArmWalkRight,A_Female_Condition_Arm_Move_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+261,lowHealthIdle,A_Female_Condition_LowHealth_Idle,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+262,lowHealthWalk,A_Female_Condition_LowHealth_Walk,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+263,lowHealthRun,A_Female_Condition_LowHealth_Run,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+264,exhaustedIdle,A_Female_Condition_Exhausted_Idle,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+265,exhaustedWalk,A_Female_Condition_Exhausted_Walk,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+266,exhaustedRun,A_Female_Condition_Exhausted_Run,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+267,heavyBreathingStand,A_Female_Condition_Breathing_Heavy_Stand,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+268,heavyBreathingCrouch,A_Female_Condition_Breathing_Heavy_Crouch,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+269,painFlinchFront,A_Female_Condition_Pain_Flinch_F,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+270,painFlinchBack,A_Female_Condition_Pain_Flinch_B,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+271,painFlinchLeft,A_Female_Condition_Pain_Flinch_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+272,painFlinchRight,A_Female_Condition_Pain_Flinch_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+273,painTorso,A_Female_Condition_Pain_Torso,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+274,painArmLeft,A_Female_Condition_Pain_Arm_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+275,painArmRight,A_Female_Condition_Pain_Arm_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+276,painLegLeft,A_Female_Condition_Pain_Leg_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+277,painLegRight,A_Female_Condition_Pain_Leg_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+278,conditionStumble,A_Female_Condition_Stumble,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+279,conditionStumbleRecover,A_Female_Condition_Stumble_Recover,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+280,exhaustedKneelEnter,A_Female_Condition_Exhausted_Kneel_Enter,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+281,exhaustedKneelLoop,A_Female_Condition_Exhausted_Kneel_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+282,exhaustedKneelExit,A_Female_Condition_Exhausted_Kneel_Exit,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+283,exhaustedCollapse,A_Female_Condition_Exhausted_Collapse,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+284,exhaustedGroundIdle,A_Female_Condition_Exhausted_Ground_Idle,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+285,exhaustedRise,A_Female_Condition_Exhausted_Rise,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+286,dizzyIdle,A_Female_Condition_Dizzy_Idle,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+287,dizzyStep,A_Female_Condition_Dizzy_Move,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+288,dizzyRecover,A_Female_Condition_Dizzy_Recover,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+289,woundedCombatIdle,A_Female_Condition_Wounded_Combat_Idle,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+290,woundedCombatMove,A_Female_Condition_Wounded_Combat_Move,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+291,criticalCombatIdle,A_Female_Condition_Critical_Combat_Idle,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+292,criticalCombatMove,A_Female_Condition_Critical_Combat_Move,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+293,coldIdleMild,A_Female_Context_Cold_Idle_Mild,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+294,coldIdleSevere,A_Female_Context_Cold_Idle_Severe,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+295,coldShiverBurst,A_Female_Context_Cold_Shiver_Burst,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+296,rubArmsCold,A_Female_Context_Cold_Rub_Arms,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+297,warmHandsBreath,A_Female_Context_Cold_Warm_Hands_Breath,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+298,stompFeetCold,A_Female_Context_Cold_Stomp_Feet,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+299,snowBrushShoulders,A_Female_Context_Snow_Brush_Shoulders,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+300,heatIdleMild,A_Female_Context_Heat_Idle_Mild,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+301,heatIdleSevere,A_Female_Context_Heat_Idle_Severe,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+302,wipeBrowHeat,A_Female_Context_Heat_Wipe_Brow,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+303,fanFaceHeat,A_Female_Context_Heat_Fan_Face,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+304,shadeEyesSun,A_Female_Context_Heat_Shade_Eyes,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+305,dustBrushHeat,A_Female_Context_Dust_Brush_Clothes,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+306,windBraceMild,A_Female_Context_Wind_Brace_Mild,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+307,windBraceStrong,A_Female_Context_Wind_Brace_Strong,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+308,windHairProtect,A_Female_Context_Wind_Protect_Hair,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+309,rainShieldFace,A_Female_Context_Rain_Shield_Face,POLISH,YES,REQUIRED,Shield form and guard must match a Chinese period shield; avoid European shield choreography.
+310,wetIdleMild,A_Female_Context_Wet_Idle_Mild,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+311,wetIdleHeavy,A_Female_Context_Wet_Idle_Heavy,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+312,shakeWaterHands,A_Female_Context_Wet_Shake_Hands,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+313,wipeFaceWater,A_Female_Context_Wet_Wipe_Face,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+314,wringSleeveLeft,A_Female_Context_Wet_Wring_Sleeve_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+315,wringSleeveRight,A_Female_Context_Wet_Wring_Sleeve_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+316,clothingAdjustTop,A_Female_Context_Clothing_Adjust_Top,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+317,clothingAdjustWaist,A_Female_Context_Clothing_Adjust_Waist,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+318,clothingAdjustBoot,A_Female_Context_Clothing_Adjust_Boot,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+319,hairSweepLeft,A_Female_Context_Hair_Sweep_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+320,hairSweepRight,A_Female_Context_Hair_Sweep_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+321,hairRetie,A_Female_Context_Hair_Retie,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+322,hairCheck,A_Female_Context_Hair_Check,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+323,idleWeightShiftAltA,A_Female_Context_Idle_WeightShift_A,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+324,idleWeightShiftAltB,A_Female_Context_Idle_WeightShift_B,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+325,idleLookNear,A_Female_Context_Idle_Look_Near,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+326,idleLookFar,A_Female_Context_Idle_Look_Far,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+327,idleScanHorizon,A_Female_Context_Idle_Scan_Horizon,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+328,idleStretchShoulders,A_Female_Context_Idle_Stretch_Shoulders,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+329,idleStretchBack,A_Female_Context_Idle_Stretch_Back,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+330,idleCrackNeck,A_Female_Context_Idle_Crack_Neck,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+331,idleCrossArms,A_Female_Context_Idle_Cross_Arms,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+332,idleRelaxArms,A_Female_Context_Idle_Relax_Arms,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+333,weaponInspect1H,A_Female_Context_Weapon_Inspect_1H,REPLACE,NO,REQUIRED,Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography.
+334,weaponInspect2H,A_Female_Context_Weapon_Inspect_2H,REPLACE,NO,REQUIRED,Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography.
+335,weaponInspectSpear,A_Female_Context_Weapon_Inspect_Spear,POLISH,YES,REQUIRED,Historically valid; verify practical Song/Jin stance and avoid cinematic spinning.
+336,weaponInspectBow,A_Female_Context_Weapon_Inspect_Bow,POLISH,YES,REQUIRED,"Historically valid; verify Song/Jin draw, quiver access, posture and clothing clearance."
+337,weaponCheckShield,A_Female_Context_Weapon_Check_Shield,POLISH,YES,REQUIRED,Shield form and guard must match a Chinese period shield; avoid European shield choreography.
+338,weaponWipeBlade,A_Female_Context_Weapon_Wipe_Blade,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+339,combat1HStanceAlert,A_Female_CombatPolish_1H_Stance_A,REPLACE,NO,REQUIRED,Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography.
+340,combat1HStanceGuarded,A_Female_CombatPolish_1H_Stance_B,REPLACE,NO,REQUIRED,Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography.
+341,combat1HMoveForward,A_Female_CombatPolish_1H_Move_F,REPLACE,NO,REQUIRED,Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography.
+342,combat1HMoveBack,A_Female_CombatPolish_1H_Move_B,REPLACE,NO,REQUIRED,Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography.
+343,combat1HMoveLeft,A_Female_CombatPolish_1H_Move_L,REPLACE,NO,REQUIRED,Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography.
+344,combat1HMoveRight,A_Female_CombatPolish_1H_Move_R,REPLACE,NO,REQUIRED,Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography.
+345,combat1HAnticipation,A_Female_CombatPolish_1H_Anticipation,REPLACE,NO,REQUIRED,Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography.
+346,combat1HRecovery,A_Female_CombatPolish_1H_Recovery,REPLACE,NO,REQUIRED,Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography.
+347,combat1HTurnLeft,A_Female_CombatPolish_1H_Turn_L,REPLACE,NO,REQUIRED,Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography.
+348,combat1HTurnRight,A_Female_CombatPolish_1H_Turn_R,REPLACE,NO,REQUIRED,Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography.
+349,combat1HRecoil,A_Female_CombatPolish_1H_Recoil,REPLACE,NO,REQUIRED,Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography.
+350,shieldStanceGuarded,A_Female_CombatPolish_Shield_Stance_A,POLISH,YES,REQUIRED,Shield form and guard must match a Chinese period shield; avoid European shield choreography.
+351,shieldStanceTight,A_Female_CombatPolish_Shield_Stance_B,POLISH,YES,REQUIRED,Shield form and guard must match a Chinese period shield; avoid European shield choreography.
+352,shieldMoveForward,A_Female_CombatPolish_Shield_Move_F,POLISH,YES,REQUIRED,Shield form and guard must match a Chinese period shield; avoid European shield choreography.
+353,shieldMoveBack,A_Female_CombatPolish_Shield_Move_B,POLISH,YES,REQUIRED,Shield form and guard must match a Chinese period shield; avoid European shield choreography.
+354,shieldMoveLeft,A_Female_CombatPolish_Shield_Move_L,POLISH,YES,REQUIRED,Shield form and guard must match a Chinese period shield; avoid European shield choreography.
+355,shieldMoveRight,A_Female_CombatPolish_Shield_Move_R,POLISH,YES,REQUIRED,Shield form and guard must match a Chinese period shield; avoid European shield choreography.
+356,shieldAnticipation,A_Female_CombatPolish_Shield_Anticipation,POLISH,YES,REQUIRED,Shield form and guard must match a Chinese period shield; avoid European shield choreography.
+357,shieldRecovery,A_Female_CombatPolish_Shield_Recovery,POLISH,YES,REQUIRED,Shield form and guard must match a Chinese period shield; avoid European shield choreography.
+358,shieldTurnLeft,A_Female_CombatPolish_Shield_Turn_L,POLISH,YES,REQUIRED,Shield form and guard must match a Chinese period shield; avoid European shield choreography.
+359,shieldTurnRight,A_Female_CombatPolish_Shield_Turn_R,POLISH,YES,REQUIRED,Shield form and guard must match a Chinese period shield; avoid European shield choreography.
+360,shieldRecoil,A_Female_CombatPolish_Shield_Recoil,POLISH,YES,REQUIRED,Shield form and guard must match a Chinese period shield; avoid European shield choreography.
+361,twoHandStanceLow,A_Female_CombatPolish_2H_Stance_A,REPLACE,NO,REQUIRED,Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography.
+362,twoHandStanceHigh,A_Female_CombatPolish_2H_Stance_B,REPLACE,NO,REQUIRED,Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography.
+363,twoHandMoveForward,A_Female_CombatPolish_2H_Move_F,REPLACE,NO,REQUIRED,Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography.
+364,twoHandMoveBack,A_Female_CombatPolish_2H_Move_B,REPLACE,NO,REQUIRED,Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography.
+365,twoHandMoveLeft,A_Female_CombatPolish_2H_Move_L,REPLACE,NO,REQUIRED,Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography.
+366,twoHandMoveRight,A_Female_CombatPolish_2H_Move_R,REPLACE,NO,REQUIRED,Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography.
+367,twoHandAnticipation,A_Female_CombatPolish_2H_Anticipation,REPLACE,NO,REQUIRED,Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography.
+368,twoHandRecovery,A_Female_CombatPolish_2H_Recovery,REPLACE,NO,REQUIRED,Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography.
+369,twoHandTurnLeft,A_Female_CombatPolish_2H_Turn_L,REPLACE,NO,REQUIRED,Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography.
+370,twoHandTurnRight,A_Female_CombatPolish_2H_Turn_R,REPLACE,NO,REQUIRED,Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography.
+371,twoHandDrag,A_Female_CombatPolish_2H_Drag,REPLACE,NO,REQUIRED,Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography.
+372,spearStanceForward,A_Female_CombatPolish_Spear_Stance_A,POLISH,YES,REQUIRED,Historically valid; verify practical Song/Jin stance and avoid cinematic spinning.
+373,spearStanceWide,A_Female_CombatPolish_Spear_Stance_B,POLISH,YES,REQUIRED,Historically valid; verify practical Song/Jin stance and avoid cinematic spinning.
+374,spearMoveForward,A_Female_CombatPolish_Spear_Move_F,POLISH,YES,REQUIRED,Historically valid; verify practical Song/Jin stance and avoid cinematic spinning.
+375,spearMoveBack,A_Female_CombatPolish_Spear_Move_B,POLISH,YES,REQUIRED,Historically valid; verify practical Song/Jin stance and avoid cinematic spinning.
+376,spearMoveLeft,A_Female_CombatPolish_Spear_Move_L,POLISH,YES,REQUIRED,Historically valid; verify practical Song/Jin stance and avoid cinematic spinning.
+377,spearMoveRight,A_Female_CombatPolish_Spear_Move_R,POLISH,YES,REQUIRED,Historically valid; verify practical Song/Jin stance and avoid cinematic spinning.
+378,spearAnticipation,A_Female_CombatPolish_Spear_Anticipation,POLISH,YES,REQUIRED,Historically valid; verify practical Song/Jin stance and avoid cinematic spinning.
+379,spearRecovery,A_Female_CombatPolish_Spear_Recovery,POLISH,YES,REQUIRED,Historically valid; verify practical Song/Jin stance and avoid cinematic spinning.
+380,spearTurnLeft,A_Female_CombatPolish_Spear_Turn_L,POLISH,YES,REQUIRED,Historically valid; verify practical Song/Jin stance and avoid cinematic spinning.
+381,spearTurnRight,A_Female_CombatPolish_Spear_Turn_R,POLISH,YES,REQUIRED,Historically valid; verify practical Song/Jin stance and avoid cinematic spinning.
+382,spearRecoil,A_Female_CombatPolish_Spear_Recoil,POLISH,YES,REQUIRED,Historically valid; verify practical Song/Jin stance and avoid cinematic spinning.
+383,bowStanceLow,A_Female_CombatPolish_Bow_Stance_A,POLISH,YES,REQUIRED,"Historically valid; verify Song/Jin draw, quiver access, posture and clothing clearance."
+384,bowStanceReady,A_Female_CombatPolish_Bow_Stance_B,POLISH,YES,REQUIRED,"Historically valid; verify Song/Jin draw, quiver access, posture and clothing clearance."
+385,bowMoveForward,A_Female_CombatPolish_Bow_Move_F,POLISH,YES,REQUIRED,"Historically valid; verify Song/Jin draw, quiver access, posture and clothing clearance."
+386,bowMoveBack,A_Female_CombatPolish_Bow_Move_B,POLISH,YES,REQUIRED,"Historically valid; verify Song/Jin draw, quiver access, posture and clothing clearance."
+387,bowMoveLeft,A_Female_CombatPolish_Bow_Move_L,POLISH,YES,REQUIRED,"Historically valid; verify Song/Jin draw, quiver access, posture and clothing clearance."
+388,bowMoveRight,A_Female_CombatPolish_Bow_Move_R,POLISH,YES,REQUIRED,"Historically valid; verify Song/Jin draw, quiver access, posture and clothing clearance."
+389,bowAnticipation,A_Female_CombatPolish_Bow_Anticipation,POLISH,YES,REQUIRED,"Historically valid; verify Song/Jin draw, quiver access, posture and clothing clearance."
+390,bowRecovery,A_Female_CombatPolish_Bow_Recovery,POLISH,YES,REQUIRED,"Historically valid; verify Song/Jin draw, quiver access, posture and clothing clearance."
+391,bowTurnLeft,A_Female_CombatPolish_Bow_Turn_L,POLISH,YES,REQUIRED,"Historically valid; verify Song/Jin draw, quiver access, posture and clothing clearance."
+392,bowTurnRight,A_Female_CombatPolish_Bow_Turn_R,POLISH,YES,REQUIRED,"Historically valid; verify Song/Jin draw, quiver access, posture and clothing clearance."
+393,bowRecoil,A_Female_CombatPolish_Bow_Recoil,POLISH,YES,REQUIRED,"Historically valid; verify Song/Jin draw, quiver access, posture and clothing clearance."
+394,ragdollSettleBack,A_Female_Ragdoll_Settle_Back,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+395,ragdollSettleFront,A_Female_Ragdoll_Settle_Front,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+396,ragdollSettleLeft,A_Female_Ragdoll_Settle_Left,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+397,ragdollSettleRight,A_Female_Ragdoll_Settle_Right,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+398,ragdollGetUpBackAdvanced,A_Female_Ragdoll_GetUp_Back_Advanced,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+399,ragdollGetUpFrontAdvanced,A_Female_Ragdoll_GetUp_Front_Advanced,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+400,ragdollGetUpLeftAdvanced,A_Female_Ragdoll_GetUp_Left_Advanced,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+401,ragdollGetUpRightAdvanced,A_Female_Ragdoll_GetUp_Right_Advanced,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+402,ragdollGetUpBackSlopeUp,A_Female_Ragdoll_GetUp_Back_SlopeUp,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+403,ragdollGetUpBackSlopeDown,A_Female_Ragdoll_GetUp_Back_SlopeDown,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+404,ragdollGetUpFrontSlopeUp,A_Female_Ragdoll_GetUp_Front_SlopeUp,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+405,ragdollGetUpFrontSlopeDown,A_Female_Ragdoll_GetUp_Front_SlopeDown,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+406,ragdollGetUpLeftSlope,A_Female_Ragdoll_GetUp_Left_Slope,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+407,ragdollGetUpRightSlope,A_Female_Ragdoll_GetUp_Right_Slope,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+408,ragdollWallRecoverFront,A_Female_Ragdoll_Wall_Recover_Front,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+409,ragdollWallRecoverBack,A_Female_Ragdoll_Wall_Recover_Back,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+410,ragdollWallRecoverLeft,A_Female_Ragdoll_Wall_Recover_Left,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+411,ragdollWallRecoverRight,A_Female_Ragdoll_Wall_Recover_Right,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+412,ragdollRollBackToLeft,A_Female_Ragdoll_Roll_Back_To_Left,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+413,ragdollRollBackToRight,A_Female_Ragdoll_Roll_Back_To_Right,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+414,ragdollRollFrontToLeft,A_Female_Ragdoll_Roll_Front_To_Left,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+415,ragdollRollFrontToRight,A_Female_Ragdoll_Roll_Front_To_Right,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+416,ragdollBraceKneel,A_Female_Ragdoll_Brace_Kneel,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+417,ragdollStandFromKneel,A_Female_Ragdoll_Stand_From_Kneel,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+418,swimTreadWater,A_Female_Swim_Tread_Water,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+419,swimSurfaceFast,A_Female_Swim_Surface_Fast,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+420,swimSurfaceTurnLeft,A_Female_Swim_Surface_Turn_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+421,swimSurfaceTurnRight,A_Female_Swim_Surface_Turn_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+422,swimDiveEntryPolish,A_Female_Swim_Dive_Entry_Polish,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+423,swimSubmergeTransition,A_Female_Swim_Submerge_Transition,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+424,swimUnderwaterIdle,A_Female_Swim_Underwater_Idle,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+425,swimUnderwaterForward,A_Female_Swim_Underwater_Forward,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+426,swimUnderwaterBack,A_Female_Swim_Underwater_Back,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+427,swimUnderwaterLeft,A_Female_Swim_Underwater_Left,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+428,swimUnderwaterRight,A_Female_Swim_Underwater_Right,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+429,swimUnderwaterAscend,A_Female_Swim_Underwater_Ascend,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+430,swimUnderwaterDescend,A_Female_Swim_Underwater_Descend,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+431,swimUnderwaterTurnLeft,A_Female_Swim_Underwater_Turn_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+432,swimUnderwaterTurnRight,A_Female_Swim_Underwater_Turn_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+433,swimUnderwaterFast,A_Female_Swim_Underwater_Fast,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+434,swimEmergeTransition,A_Female_Swim_Emerge_Transition,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+435,swimSurfaceRecoverBreath,A_Female_Swim_Surface_Recover_Breath,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+436,swimSurfaceExhaustedIdle,A_Female_Swim_Surface_Exhausted_Idle,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+437,swimSurfaceExhaustedMove,A_Female_Swim_Surface_Exhausted_Move,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+438,swimUnderwaterExhaustedIdle,A_Female_Swim_Underwater_Exhausted_Idle,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+439,swimUnderwaterExhaustedMove,A_Female_Swim_Underwater_Exhausted_Move,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+440,swimCurrentBrace,A_Female_Swim_Current_Brace,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+441,swimCurrentDriftLeft,A_Female_Swim_Current_Drift_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+442,swimCurrentDriftRight,A_Female_Swim_Current_Drift_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+443,swimExitShoreLow,A_Female_Swim_Exit_Shore_Low,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+444,swimExitShoreMedium,A_Female_Swim_Exit_Shore_Medium,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+445,swimExitShoreHigh,A_Female_Swim_Exit_Shore_High,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+446,swimExitLedgeGrab,A_Female_Swim_Exit_Ledge_Grab,POLISH,YES,REQUIRED,Keep slow/risky with stamina and failed catches; no guaranteed parkour precision.
+447,swimExitLedgeClimb,A_Female_Swim_Exit_Ledge_Climb,POLISH,YES,REQUIRED,Keep slow/risky with stamina and failed catches; no guaranteed parkour precision.
+448,swimEnterWaterStep,A_Female_Swim_Enter_Water_Step,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+449,swimEnterWaterDrop,A_Female_Swim_Enter_Water_Drop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+450,socialTalkNeutralLoop,A_Female_Social_Talk_Neutral_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+451,socialTalkFriendlyLoop,A_Female_Social_Talk_Friendly_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+452,socialTalkSeriousLoop,A_Female_Social_Talk_Serious_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+453,socialListenNeutralLoop,A_Female_Social_Listen_Neutral_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+454,socialListenInterestedLoop,A_Female_Social_Listen_Interested_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+455,socialListenConcernedLoop,A_Female_Social_Listen_Concerned_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+456,socialGestureOpenPalm,A_Female_Social_Gesture_OpenPalm,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+457,socialGestureExplainLeft,A_Female_Social_Gesture_Explain_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+458,socialGestureExplainRight,A_Female_Social_Gesture_Explain_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+459,socialGesturePointSelf,A_Female_Social_Gesture_PointSelf,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+460,socialGestureNod,A_Female_Social_Gesture_Nod,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+461,socialGestureShakeHead,A_Female_Social_Gesture_ShakeHead,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+462,socialUncertainGesture,A_Female_Social_Uncertain_Gesture,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+463,socialGestureAgree,A_Female_Social_Gesture_Agree,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+464,socialGestureDisagree,A_Female_Social_Gesture_Disagree,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+465,socialWaveNear,A_Female_Social_Wave_Near,POLISH,YES,REQUIRED,Use sparingly; formal greeting remains gongshou/chashou.
+466,socialWaveFar,A_Female_Social_Wave_Far,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+467,socialGongshouGreeting,A_Female_Social_Gongshou_Greeting,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+468,socialBowRespect,A_Female_Social_Bow_Respect,POLISH,YES,REQUIRED,"Historically valid; verify Song/Jin draw, quiver access, posture and clothing clearance."
+469,socialPointForward,A_Female_Social_Point_Forward,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+470,socialPointLeft,A_Female_Social_Point_Left,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+471,socialPointRight,A_Female_Social_Point_Right,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+472,socialPointBehind,A_Female_Social_Point_Behind,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+473,socialChashouGreetingEnter,A_Female_Social_Chashou_Enter,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+474,socialChashouGreetingHold,A_Female_Social_Chashou_Hold,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+475,socialChashouGreetingExit,A_Female_Social_Chashou_Exit,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+476,socialOfferItem,A_Female_Social_Offer_Item,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+477,socialReceiveItem,A_Female_Social_Receive_Item,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+478,socialShowItem,A_Female_Social_Show_Item,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+479,socialInspectSharedItem,A_Female_Social_Inspect_Shared_Item,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+480,socialSitTalkLoop,A_Female_Social_Sit_Talk_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+481,socialSitListenLoop,A_Female_Social_Sit_Listen_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+482,socialSitGesture,A_Female_Social_Sit_Gesture,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+483,socialSitNod,A_Female_Social_Sit_Nod,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+484,socialSitShift,A_Female_Social_Sit_Shift,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+485,socialComfortShoulder,A_Female_Social_Comfort_Shoulder,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+486,socialSupportHugEnter,A_Female_Social_Support_Hug_Enter,POLISH,YES,REQUIRED,Contextual support only; never the default formal greeting.
+487,socialSupportHugLoop,A_Female_Social_Support_Hug_Loop,POLISH,YES,REQUIRED,Contextual support only; never the default formal greeting.
+488,socialSupportHugExit,A_Female_Social_Support_Hug_Exit,POLISH,YES,REQUIRED,Contextual support only; never the default formal greeting.
+489,socialConversationEnd,A_Female_Social_Conversation_End,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+490,mountFromLeft,A_Female_Mount_From_Left,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+491,mountFromRight,A_Female_Mount_From_Right,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+492,dismountLeft,A_Female_Dismount_Left,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+493,dismountRight,A_Female_Dismount_Right,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+494,mountedIdle,A_Female_Mounted_Idle,POLISH,YES,REQUIRED,"Horse tack, posture and weapon handling require Song/Jin visual QA."
+495,mountedWalk,A_Female_Mounted_Walk,POLISH,YES,REQUIRED,"Horse tack, posture and weapon handling require Song/Jin visual QA."
+496,mountedTrot,A_Female_Mounted_Trot,POLISH,YES,REQUIRED,"Horse tack, posture and weapon handling require Song/Jin visual QA."
+497,mountedCanter,A_Female_Mounted_Canter,POLISH,YES,REQUIRED,"Horse tack, posture and weapon handling require Song/Jin visual QA."
+498,mountedGallop,A_Female_Mounted_Gallop,POLISH,YES,REQUIRED,"Horse tack, posture and weapon handling require Song/Jin visual QA."
+499,mountedStart,A_Female_Mounted_Start,POLISH,YES,REQUIRED,"Horse tack, posture and weapon handling require Song/Jin visual QA."
+500,mountedStop,A_Female_Mounted_Stop,POLISH,YES,REQUIRED,"Horse tack, posture and weapon handling require Song/Jin visual QA."
+501,mountedTurnLeft,A_Female_Mounted_Turn_L,POLISH,YES,REQUIRED,"Horse tack, posture and weapon handling require Song/Jin visual QA."
+502,mountedTurnRight,A_Female_Mounted_Turn_R,POLISH,YES,REQUIRED,"Horse tack, posture and weapon handling require Song/Jin visual QA."
+503,mountedLeanLeft,A_Female_Mounted_Lean_L,POLISH,YES,REQUIRED,"Horse tack, posture and weapon handling require Song/Jin visual QA."
+504,mountedLeanRight,A_Female_Mounted_Lean_R,POLISH,YES,REQUIRED,"Horse tack, posture and weapon handling require Song/Jin visual QA."
+505,mountedUphill,A_Female_Mounted_Uphill,POLISH,YES,REQUIRED,"Horse tack, posture and weapon handling require Song/Jin visual QA."
+506,mountedDownhill,A_Female_Mounted_Downhill,POLISH,YES,REQUIRED,"Horse tack, posture and weapon handling require Song/Jin visual QA."
+507,mountedJumpStart,A_Female_Mounted_Jump_Start,POLISH,YES,REQUIRED,"Horse tack, posture and weapon handling require Song/Jin visual QA."
+508,mountedJumpAir,A_Female_Mounted_Jump_Air,POLISH,YES,REQUIRED,"Horse tack, posture and weapon handling require Song/Jin visual QA."
+509,mountedJumpLand,A_Female_Mounted_Jump_Land,POLISH,YES,REQUIRED,"Horse tack, posture and weapon handling require Song/Jin visual QA."
+510,mountedRearBrace,A_Female_Mounted_Rear_Brace,POLISH,YES,REQUIRED,"Horse tack, posture and weapon handling require Song/Jin visual QA."
+511,mountedSpookLeft,A_Female_Mounted_Spook_L,POLISH,YES,REQUIRED,"Horse tack, posture and weapon handling require Song/Jin visual QA."
+512,mountedSpookRight,A_Female_Mounted_Spook_R,POLISH,YES,REQUIRED,"Horse tack, posture and weapon handling require Song/Jin visual QA."
+513,mountedHitFront,A_Female_Mounted_Hit_Front,POLISH,YES,REQUIRED,"Horse tack, posture and weapon handling require Song/Jin visual QA."
+514,mountedHitLeft,A_Female_Mounted_Hit_L,POLISH,YES,REQUIRED,"Horse tack, posture and weapon handling require Song/Jin visual QA."
+515,mountedHitRight,A_Female_Mounted_Hit_R,POLISH,YES,REQUIRED,"Horse tack, posture and weapon handling require Song/Jin visual QA."
+516,mountedHeavyHit,A_Female_Mounted_Hit_Heavy,POLISH,YES,REQUIRED,"Horse tack, posture and weapon handling require Song/Jin visual QA."
+517,mountedRecover,A_Female_Mounted_Recover,POLISH,YES,REQUIRED,"Horse tack, posture and weapon handling require Song/Jin visual QA."
+518,mountedOneHandStrike,A_Female_Mounted_1H_Strike,POLISH,YES,REQUIRED,"Horse tack, posture and weapon handling require Song/Jin visual QA."
+519,mountedBlock,A_Female_Mounted_Block,POLISH,YES,REQUIRED,"Horse tack, posture and weapon handling require Song/Jin visual QA."
+520,mountedBowAim,A_Female_Mounted_Bow_Aim,POLISH,YES,REQUIRED,"Horse tack, posture and weapon handling require Song/Jin visual QA."
+521,mountedBowDraw,A_Female_Mounted_Bow_Draw,POLISH,YES,REQUIRED,"Horse tack, posture and weapon handling require Song/Jin visual QA."
+522,mountedBowRelease,A_Female_Mounted_Bow_Release,POLISH,YES,REQUIRED,"Horse tack, posture and weapon handling require Song/Jin visual QA."
+523,cartBoardLeft,A_Female_Cartboardleft,POLISH,YES,REQUIRED,"Vehicle geometry, seat and bracing must use XII-century Chinese cart/wagon props."
+524,cartBoardRight,A_Female_Cartboardright,POLISH,YES,REQUIRED,"Vehicle geometry, seat and bracing must use XII-century Chinese cart/wagon props."
+525,cartLeaveLeft,A_Female_Cartleaveleft,POLISH,YES,REQUIRED,"Vehicle geometry, seat and bracing must use XII-century Chinese cart/wagon props."
+526,cartLeaveRight,A_Female_Cartleaveright,POLISH,YES,REQUIRED,"Vehicle geometry, seat and bracing must use XII-century Chinese cart/wagon props."
+527,cartSeatIdle,A_Female_Cartseatidle,POLISH,YES,REQUIRED,"Vehicle geometry, seat and bracing must use XII-century Chinese cart/wagon props."
+528,cartStartBrace,A_Female_Cartstartbrace,POLISH,YES,REQUIRED,"Vehicle geometry, seat and bracing must use XII-century Chinese cart/wagon props."
+529,cartStopBrace,A_Female_Cartstopbrace,POLISH,YES,REQUIRED,"Vehicle geometry, seat and bracing must use XII-century Chinese cart/wagon props."
+530,cartTurnLeftBrace,A_Female_Cartturnleftbrace,POLISH,YES,REQUIRED,"Vehicle geometry, seat and bracing must use XII-century Chinese cart/wagon props."
+531,cartTurnRightBrace,A_Female_Cartturnrightbrace,POLISH,YES,REQUIRED,"Vehicle geometry, seat and bracing must use XII-century Chinese cart/wagon props."
+532,cartImpactFront,A_Female_Cartimpactfront,POLISH,YES,REQUIRED,"Vehicle geometry, seat and bracing must use XII-century Chinese cart/wagon props."
+533,cartImpactLeft,A_Female_Cartimpactleft,POLISH,YES,REQUIRED,"Vehicle geometry, seat and bracing must use XII-century Chinese cart/wagon props."
+534,cartImpactRight,A_Female_Cartimpactright,POLISH,YES,REQUIRED,"Vehicle geometry, seat and bracing must use XII-century Chinese cart/wagon props."
+535,cartImpactHeavy,A_Female_Cartimpactheavy,POLISH,YES,REQUIRED,"Vehicle geometry, seat and bracing must use XII-century Chinese cart/wagon props."
+536,cartRecover,A_Female_Cartrecover,POLISH,YES,REQUIRED,"Vehicle geometry, seat and bracing must use XII-century Chinese cart/wagon props."
+537,deathImpactFront,A_Female_Death_Impact_Front,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+538,deathImpactBack,A_Female_Death_Impact_Back,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+539,deathImpactLeft,A_Female_Death_Impact_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+540,deathImpactRight,A_Female_Death_Impact_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+541,deathCollapseForward,A_Female_Death_Collapse_Forward,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+542,deathCollapseBackward,A_Female_Death_Collapse_Backward,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+543,deathCollapseKnees,A_Female_Death_Collapse_Knees,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+544,deathCollapseSideLeft,A_Female_Death_Collapse_Side_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+545,deathCollapseSideRight,A_Female_Death_Collapse_Side_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+546,deathWeapon1HFront,A_Female_Death_Weapon_1H_Front,REPLACE,NO,REQUIRED,Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography.
+547,deathWeapon1HBack,A_Female_Death_Weapon_1H_Back,REPLACE,NO,REQUIRED,Generic one-hand combat must be authored as a named Chinese dao/jian profile; do not ship generic western sword choreography.
+548,deathWeaponShieldFront,A_Female_Death_Weapon_Shield_Front,POLISH,YES,REQUIRED,Shield form and guard must match a Chinese period shield; avoid European shield choreography.
+549,deathWeaponShieldBack,A_Female_Death_Weapon_Shield_Back,POLISH,YES,REQUIRED,Shield form and guard must match a Chinese period shield; avoid European shield choreography.
+550,deathWeapon2HFront,A_Female_Death_Weapon_2H_Front,REPLACE,NO,REQUIRED,Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography.
+551,deathWeapon2HBack,A_Female_Death_Weapon_2H_Back,REPLACE,NO,REQUIRED,Generic 2H combat must be authored as a named Chinese long-dao/polearm profile; do not ship European greatsword choreography.
+552,deathWeaponSpearFront,A_Female_Death_Weapon_Spear_Front,POLISH,YES,REQUIRED,Historically valid; verify practical Song/Jin stance and avoid cinematic spinning.
+553,deathWeaponSpearBack,A_Female_Death_Weapon_Spear_Back,POLISH,YES,REQUIRED,Historically valid; verify practical Song/Jin stance and avoid cinematic spinning.
+554,deathWeaponBowFront,A_Female_Death_Weapon_Bow_Front,POLISH,YES,REQUIRED,"Historically valid; verify Song/Jin draw, quiver access, posture and clothing clearance."
+555,deathWeaponBowBack,A_Female_Death_Weapon_Bow_Back,POLISH,YES,REQUIRED,"Historically valid; verify Song/Jin draw, quiver access, posture and clothing clearance."
+556,deathFallLowImpact,A_Female_Death_Fall_Low_Impact,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+557,deathFallMediumImpact,A_Female_Death_Fall_Medium_Impact,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+558,deathFallHighImpact,A_Female_Death_Fall_High_Impact,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+559,deathFallExtremeRagdoll,A_Female_Death_Fall_Extreme_Ragdoll,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+560,deathDrownSurfaceStruggle,A_Female_Death_Drown_Surface_Struggle,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+561,deathDrownSurfaceSubmerge,A_Female_Death_Drown_Surface_Submerge,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+562,deathDrownUnderwater,A_Female_Death_Drown_Underwater,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+563,deathDrownSink,A_Female_Death_Drown_Sink,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+564,deathDrownFloat,A_Female_Death_Drown_Float,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+565,deathMountedFront,A_Female_Death_Mounted_Front,POLISH,YES,REQUIRED,"Horse tack, posture and weapon handling require Song/Jin visual QA."
+566,deathMountedBack,A_Female_Death_Mounted_Back,POLISH,YES,REQUIRED,"Horse tack, posture and weapon handling require Song/Jin visual QA."
+567,deathMountedLeft,A_Female_Death_Mounted_L,POLISH,YES,REQUIRED,"Horse tack, posture and weapon handling require Song/Jin visual QA."
+568,deathMountedRight,A_Female_Death_Mounted_R,POLISH,YES,REQUIRED,"Horse tack, posture and weapon handling require Song/Jin visual QA."
+569,deathCartImpactFatal,A_Female_Deathcartimpactfatal,POLISH,YES,REQUIRED,"Vehicle geometry, seat and bracing must use XII-century Chinese cart/wagon props."
+570,deathCartEjectLeft,A_Female_Deathcartejectleft,POLISH,YES,REQUIRED,"Vehicle geometry, seat and bracing must use XII-century Chinese cart/wagon props."
+571,deathCartEjectRight,A_Female_Deathcartejectright,POLISH,YES,REQUIRED,"Vehicle geometry, seat and bracing must use XII-century Chinese cart/wagon props."
+572,finishReactionFront,A_Female_Finish_Reaction_Front,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+573,finishReactionBack,A_Female_Finish_Reaction_Back,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+574,finishReactionSide,A_Female_Finish_Reaction_Side,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+575,selfBandageArmL,A_Female_Medical_Self_Bandage_Arm_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+576,selfBandageArmR,A_Female_Medical_Self_Bandage_Arm_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+577,selfBandageLegL,A_Female_Medical_Self_Bandage_Leg_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+578,selfBandageLegR,A_Female_Medical_Self_Bandage_Leg_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+579,selfBandageTorso,A_Female_Medical_Self_Bandage_Torso,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+580,selfBandageHead,A_Female_Medical_Self_Bandage_Head,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+581,selfCleanWoundArmL,A_Female_Medical_Self_Clean_Wound_Arm_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+582,selfCleanWoundArmR,A_Female_Medical_Self_Clean_Wound_Arm_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+583,selfCleanWoundLegL,A_Female_Medical_Self_Clean_Wound_Leg_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+584,selfCleanWoundLegR,A_Female_Medical_Self_Clean_Wound_Leg_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+585,selfApplySalveTorso,A_Female_Medical_Self_Apply_Salve_Torso,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+586,selfApplyPoulticeLimb,A_Female_Medical_Self_Apply_Poultice_Limb,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+587,selfSplintArmL,A_Female_Medical_Self_Splint_Arm_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+588,selfSplintArmR,A_Female_Medical_Self_Splint_Arm_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+589,selfSplintLegL,A_Female_Medical_Self_Splint_Leg_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+590,selfSplintLegR,A_Female_Medical_Self_Splint_Leg_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+591,medicineDrinkStanding,A_Female_Medical_Drink_Standing,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+592,medicineDrinkCrouch,A_Female_Medical_Drink_Crouch,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+593,medicineDrinkSeated,A_Female_Medical_Drink_Seated,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+594,medicinePowderOrPill,A_Female_Medical_Consume_Powder_Pill,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+595,antidoteDrink,A_Female_Medical_Drink_Antidote,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+596,quickBandageStanding,A_Female_Medical_Quick_Bandage,POLISH,YES,REQUIRED,"Must remain a deliberate several-second medical action, not instant RPG healing."
+597,medicalDrinkDecoction,A_Female_Medical_Drink_Decoction,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+598,stopBleedingPressure,A_Female_Medical_Stop_Bleeding_Pressure,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+599,removeArrowSelf,A_Female_Medical_Remove_Arrow_Self,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+600,severeWoundStabilize,A_Female_Medical_Severe_Wound_Stabilize,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+601,fractureBraceSelf,A_Female_Medical_Fracture_Brace_Self,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+602,allyBandageUpperStanding,A_Female_Medical_Ally_Bandage_Upper,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+603,allyBandageLowerKneel,A_Female_Medical_Ally_Bandage_Lower_Kneel,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+604,allySplintArm,A_Female_Medical_Ally_Splint_Arm,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+605,allySplintLeg,A_Female_Medical_Ally_Splint_Leg,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+606,allyFeedMedicine,A_Female_Medical_Ally_Feed_Medicine,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+607,allyReviveStart,A_Female_Medical_Revive_Start,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+608,allyReviveLoop,A_Female_Medical_Revive_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+609,allyReviveFinish,A_Female_Medical_Revive_Finish,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+610,casualtyDragStart,A_Female_Medical_Casualty_Drag_Start,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+611,casualtyDragLoop,A_Female_Medical_Casualty_Drag_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+612,casualtyDragEnd,A_Female_Medical_Casualty_Drag_End,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+613,casualtyShoulderPickup,A_Female_Medical_Casualty_Shoulder_Pickup,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+614,casualtyShoulderCarry,A_Female_Medical_Casualty_Shoulder_Carry,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+615,casualtyShoulderDrop,A_Female_Medical_Casualty_Shoulder_Drop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+616,restGroundEnter,A_Female_Life_Rest_Ground_Enter,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+617,restGroundLoop,A_Female_Life_Rest_Ground_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+618,restGroundExit,A_Female_Life_Rest_Ground_Exit,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+619,bedLieDown,A_Female_Life_Bed_Lie_Down,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+620,bedSleepLoop,A_Female_Life_Bed_Sleep_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+621,bedWakeUp,A_Female_Life_Bed_Wake_Up,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+622,bedrollLieDown,A_Female_Life_Bedroll_Lie_Down,POLISH,YES,REQUIRED,Use mat/blanket bedding; never a modern sleeping bag silhouette.
+623,bedrollWakeUp,A_Female_Life_Bedroll_Wake_Up,POLISH,YES,REQUIRED,Use mat/blanket bedding; never a modern sleeping bag silhouette.
+624,fireIgniteKneel,A_Female_Life_Fire_Ignite_Kneel,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+625,fireAddFuel,A_Female_Life_Fire_Add_Fuel,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+626,fireTend,A_Female_Life_Fire_Tend,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+627,roastSkewerEnter,A_Female_Life_Roast_Skewer_Enter,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+628,roastSkewerLoop,A_Female_Life_Roast_Skewer_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+629,roastSkewerExit,A_Female_Life_Roast_Skewer_Exit,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+630,cookPotStir,A_Female_Life_Cook_Pot_Stir,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+631,cookPotTaste,A_Female_Life_Cook_Pot_Taste,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+632,cookPotPour,A_Female_Life_Cook_Pot_Pour,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+633,serveBowl,A_Female_Life_Serve_Bowl,POLISH,YES,REQUIRED,"Historically valid; verify Song/Jin draw, quiver access, posture and clothing clearance."
+634,buildHammerLow,A_Female_Life_Build_Hammer_Low,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+635,buildHammerMid,A_Female_Life_Build_Hammer_Mid,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+636,buildHammerHigh,A_Female_Life_Build_Hammer_High,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+637,buildHammerOverhead,A_Female_Life_Build_Hammer_Overhead,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+638,buildBraceHold,A_Female_Life_Build_Brace_Hold,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+639,repairHammerLow,A_Female_Life_Repair_Hammer_Low,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+640,repairHammerHigh,A_Female_Life_Repair_Hammer_High,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+641,reinforceStructure,A_Female_Life_Reinforce_Structure,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+642,dismantleStructure,A_Female_Life_Dismantle_Structure,POLISH,YES,REQUIRED,Keep as physical climb/mantle with effort; no arcade vault presentation.
+643,inspectStructure,A_Female_Life_Inspect_Structure,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+644,workbenchEnter,A_Female_Life_Workbench_Enter,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+645,workbenchLoop,A_Female_Life_Workbench_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+646,workbenchExit,A_Female_Life_Workbench_Exit,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+647,anvilHammer,A_Female_Life_Anvil_Hammer,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+648,forgeBellows,A_Female_Life_Forge_Bellows,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+649,forgeTongs,A_Female_Life_Forge_Tongs,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+650,grindstoneSharpen,A_Female_Life_Grindstone_Sharpen,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+651,handSew,A_Female_Life_Hand_Sew,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+652,loomWork,A_Female_Life_Loom_Work,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+653,mortarPestle,A_Female_Life_Mortar_Pestle,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+654,alchemyMix,A_Female_Life_Alchemy_Mix,POLISH,YES,REQUIRED,"Reframe/rename as herbal, apothecary or decoction preparation; no fantasy potion behavior."
+655,alchemyPour,A_Female_Life_Alchemy_Pour,POLISH,YES,REQUIRED,"Reframe/rename as herbal, apothecary or decoction preparation; no fantasy potion behavior."
+656,sawBench,A_Female_Life_Saw_Bench,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+657,carveWood,A_Female_Life_Carve_Wood,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+658,leatherPunch,A_Female_Life_Leather_Punch,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+659,leatherStitch,A_Female_Life_Leather_Stitch,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+660,workstationInspect,A_Female_Life_Workstation_Inspect,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+661,shovelDig,A_Female_Life_Shovel_Dig,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+662,hoeTill,A_Female_Life_Hoe_Till,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+663,plantSeed,A_Female_Life_Plant_Seed,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+664,waterCrop,A_Female_Life_Water_Crop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+665,sickleReap,A_Female_Life_Sickle_Reap,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+666,harvestCrop,A_Female_Life_Harvest_Crop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+667,pickTreeFruit,A_Female_Life_Pick_Tree_Fruit,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+668,fillWaterContainer,A_Female_Life_Fill_Water_Container,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+669,drinkFromSource,A_Female_Life_Drink_From_Source,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+670,washAtSource,A_Female_Life_Wash_At_Source,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+671,fishingCast,A_Female_Life_Fishing_Cast,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+672,fishingWait,A_Female_Life_Fishing_Wait,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+673,fishingHookSet,A_Female_Life_Fishing_Hook_Set,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+674,fishingReel,A_Female_Life_Fishing_Reel,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+675,fishingFight,A_Female_Life_Fishing_Fight,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+676,fishingLand,A_Female_Life_Fishing_Land,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+677,fishingCollect,A_Female_Life_Fishing_Collect,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+678,carcassInspect,A_Female_Life_Carcass_Inspect,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+679,carcassGutEnter,A_Female_Life_Carcass_Gut_Enter,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+680,carcassGutLoop,A_Female_Life_Carcass_Gut_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+681,carcassGutExit,A_Female_Life_Carcass_Gut_Exit,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+682,butcherCut,A_Female_Life_Butcher_Cut,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+683,butcherChop,A_Female_Life_Butcher_Chop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+684,collectCarcassYield,A_Female_Life_Carcass_Collect_Yield,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+685,bladeSharpen,A_Female_Life_Blade_Sharpen,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+686,weaponOil,A_Female_Life_Weapon_Oil,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+687,bowStringMaintain,A_Female_Life_Bow_String_Maintain,POLISH,YES,REQUIRED,"Historically valid; verify Song/Jin draw, quiver access, posture and clothing clearance."
+688,toolRepair,A_Female_Life_Tool_Repair,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+689,clothingMend,A_Female_Life_Clothing_Mend,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+690,armorPatchLeather,A_Female_Life_Armor_Patch_Leather,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+691,armorRepairMetal,A_Female_Life_Armor_Repair_Metal,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+692,animalFeed,A_Female_Life_Animal_Feed,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+693,animalPet,A_Female_Life_Animal_Pet,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+694,animalBrush,A_Female_Life_Animal_Brush,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+695,animalLeadAttach,A_Female_Life_Animal_Lead_Attach,POLISH,YES,REQUIRED,Use leather rein/halter/strap; no rope inventory or rope-traversal mechanic.
+696,animalLeadLoop,A_Female_Life_Animal_Lead_Loop,POLISH,YES,REQUIRED,Use leather rein/halter/strap; no rope inventory or rope-traversal mechanic.
+697,animalLeadDetach,A_Female_Life_Animal_Lead_Detach,POLISH,YES,REQUIRED,Use leather rein/halter/strap; no rope inventory or rope-traversal mechanic.
+698,animalCalm,A_Female_Life_Animal_Calm,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+699,crossbowEquip,A_Female_Crossbow_Equip,POLISH,YES,REQUIRED,"Historically valid; visually verify Song crossbow stock, foot-cocking/reload and stance."
+700,crossbowUnequip,A_Female_Crossbow_Unequip,POLISH,YES,REQUIRED,"Historically valid; visually verify Song crossbow stock, foot-cocking/reload and stance."
+701,crossbowIdle,A_Female_Crossbow_Idle,POLISH,YES,REQUIRED,"Historically valid; visually verify Song crossbow stock, foot-cocking/reload and stance."
+702,crossbowMoveOverlay,A_Female_Crossbow_Move_Overlay,POLISH,YES,REQUIRED,"Historically valid; visually verify Song crossbow stock, foot-cocking/reload and stance."
+703,crossbowAimEnter,A_Female_Crossbow_Aim_Enter,POLISH,YES,REQUIRED,"Historically valid; visually verify Song crossbow stock, foot-cocking/reload and stance."
+704,crossbowAimHold,A_Female_Crossbow_Aim_Hold,POLISH,YES,REQUIRED,"Historically valid; visually verify Song crossbow stock, foot-cocking/reload and stance."
+705,crossbowAimExit,A_Female_Crossbow_Aim_Exit,POLISH,YES,REQUIRED,"Historically valid; visually verify Song crossbow stock, foot-cocking/reload and stance."
+706,crossbowFire,A_Female_Crossbow_Fire,POLISH,YES,REQUIRED,"Historically valid; visually verify Song crossbow stock, foot-cocking/reload and stance."
+707,crossbowReloadStart,A_Female_Crossbow_Reload_Start,POLISH,YES,REQUIRED,"Historically valid; visually verify Song crossbow stock, foot-cocking/reload and stance."
+708,crossbowFootCock,A_Female_Crossbow_Foot_Cock,POLISH,YES,REQUIRED,"Historically valid; visually verify Song crossbow stock, foot-cocking/reload and stance."
+709,crossbowBoltInsert,A_Female_Crossbow_Bolt_Insert,POLISH,YES,REQUIRED,"Historically valid; visually verify Song crossbow stock, foot-cocking/reload and stance."
+710,crossbowReloadEnd,A_Female_Crossbow_Reload_End,POLISH,YES,REQUIRED,"Historically valid; visually verify Song crossbow stock, foot-cocking/reload and stance."
+711,crossbowCrouchAim,A_Female_Crossbow_Crouch_Aim,POLISH,YES,REQUIRED,"Historically valid; visually verify Song crossbow stock, foot-cocking/reload and stance."
+712,crossbowCrouchFire,A_Female_Crossbow_Crouch_Fire,POLISH,YES,REQUIRED,"Historically valid; visually verify Song crossbow stock, foot-cocking/reload and stance."
+713,bowDrawArrowFromQuiver,A_Female_Bow_Draw_Arrow_From_Quiver,POLISH,YES,REQUIRED,"Historically valid; verify Song/Jin draw, quiver access, posture and clothing clearance."
+714,bowNockArrow,A_Female_Bow_Nock_Arrow,POLISH,YES,REQUIRED,"Historically valid; verify Song/Jin draw, quiver access, posture and clothing clearance."
+715,bowCancelDraw,A_Female_Bow_Cancel_Draw,POLISH,YES,REQUIRED,"Historically valid; verify Song/Jin draw, quiver access, posture and clothing clearance."
+716,bowQuickNock,A_Female_Bow_Quick_Nock,POLISH,YES,REQUIRED,"Historically valid; verify Song/Jin draw, quiver access, posture and clothing clearance."
+717,bowCrouchNock,A_Female_Bow_Crouch_Nock,POLISH,YES,REQUIRED,"Historically valid; verify Song/Jin draw, quiver access, posture and clothing clearance."
+718,javelinReady,A_Female_Throwable_Javelin_Ready,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+719,javelinAim,A_Female_Throwable_Javelin_Aim,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+720,javelinThrow,A_Female_Throwable_Javelin_Throw,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+721,javelinRecover,A_Female_Throwable_Javelin_Recover,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+722,smallThrowReady,A_Female_Throwable_Small_Ready,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+723,smallThrowAim,A_Female_Throwable_Small_Aim,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+724,smallThrowRelease,A_Female_Throwable_Small_Release,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+725,slingLoad,A_Female_Sling_Load,POLISH,YES,REQUIRED,Optional secondary weapon; verify prop and release choreography before production.
+726,slingSpin,A_Female_Sling_Spin,POLISH,YES,REQUIRED,Optional secondary weapon; verify prop and release choreography before production.
+727,slingRelease,A_Female_Sling_Release,POLISH,YES,REQUIRED,Optional secondary weapon; verify prop and release choreography before production.
+728,torchEquip,A_Female_Light_Torch_Equip,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+729,torchUnequip,A_Female_Light_Torch_Unequip,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+730,torchIdle,A_Female_Light_Torch_Idle,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+731,torchWalkOverlay,A_Female_Light_Torch_Walk_Overlay,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+732,torchRunOverlay,A_Female_Light_Torch_Run_Overlay,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+733,torchIgnite,A_Female_Light_Torch_Ignite,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+734,torchExtinguish,A_Female_Light_Torch_Extinguish,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+735,torchRaiseInspect,A_Female_Light_Torch_Raise_Inspect,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+736,torchPlaceGround,A_Female_Light_Torch_Place_Ground,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+737,torchThrow,A_Female_Light_Torch_Throw,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+738,lanternEquip,A_Female_Light_Lantern_Equip,POLISH,YES,REQUIRED,Use a period-appropriate Chinese lantern and ignition method.
+739,lanternUnequip,A_Female_Light_Lantern_Unequip,POLISH,YES,REQUIRED,Use a period-appropriate Chinese lantern and ignition method.
+740,lanternIdle,A_Female_Light_Lantern_Idle,POLISH,YES,REQUIRED,Use a period-appropriate Chinese lantern and ignition method.
+741,lanternRaise,A_Female_Light_Lantern_Raise,POLISH,YES,REQUIRED,Use a period-appropriate Chinese lantern and ignition method.
+742,lanternHang,A_Female_Light_Lantern_Hang,POLISH,YES,REQUIRED,Use a period-appropriate Chinese lantern and ignition method.
+743,lanternLight,A_Female_Light_Lantern_Light,POLISH,YES,REQUIRED,Use a period-appropriate Chinese lantern and ignition method.
+744,lanternExtinguish,A_Female_Light_Lantern_Extinguish,POLISH,YES,REQUIRED,Use a period-appropriate Chinese lantern and ignition method.
+745,restraintBindHandsRear,A_Female_Restraint_Bind_Hands_Rear,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+746,restraintBindHandsFront,A_Female_Restraint_Bind_Hands_Front,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+747,restraintUnbind,A_Female_Restraint_Unbind,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+748,captiveKneelEnter,A_Female_Captive_Kneel_Enter,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+749,captiveKneelLoop,A_Female_Captive_Kneel_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+750,captiveKneelExit,A_Female_Captive_Kneel_Exit,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+751,captiveIdleBound,A_Female_Captive_Idle_Bound,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+752,captiveWalkBound,A_Female_Captive_Walk_Bound,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+753,captiveTurnBound,A_Female_Captive_Turn_Bound,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+754,escortGrabArmEnter,A_Female_Escort_Grab_Arm_Enter,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+755,escortWalkLoop,A_Female_Escort_Walk_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+756,escortRelease,A_Female_Escort_Release,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+757,prisonerStruggleLoop,A_Female_Captive_Struggle_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+758,prisonerFallKnees,A_Female_Captive_Fall_Knees,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+759,prisonerHelpStand,A_Female_Captive_Help_Stand,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+760,captiveWristEscortStart,A_Female_Captive_Wrist_Escort_Start,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+761,captiveWristEscortLoop,A_Female_Captive_Wrist_Escort_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+762,captiveWristEscortEnd,A_Female_Captive_Wrist_Escort_End,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+763,coopBoostOffer,A_Female_Coop_Boost_Offer,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+764,coopBoostReceive,A_Female_Coop_Boost_Receive,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+765,coopPullUpOffer,A_Female_Coop_Pull_Up_Offer,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+766,coopPullUpReceive,A_Female_Coop_Pull_Up_Receive,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+767,coopCarryHeavyPairEnter,A_Female_Coop_Carry_Heavy_Pair_Enter,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+768,coopCarryHeavyPairLoop,A_Female_Coop_Carry_Heavy_Pair_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+769,coopCarryHeavyPairExit,A_Female_Coop_Carry_Heavy_Pair_Exit,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+770,coopPassHeavyObject,A_Female_Coop_Pass_Heavy_Object,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+771,boatBoardLow,A_Female_Boat_Board_Low,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+772,boatBoardHigh,A_Female_Boat_Board_High,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+773,boatDisembark,A_Female_Boat_Disembark,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+774,boatSeatEnter,A_Female_Boat_Seat_Enter,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+775,boatSeatIdle,A_Female_Boat_Seat_Idle,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+776,boatSeatExit,A_Female_Boat_Seat_Exit,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+777,oarGrip,A_Female_Boat_Oar_Grip,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+778,rowPullLeft,A_Female_Boat_Row_Pull_Left,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+779,rowPullRight,A_Female_Boat_Row_Pull_Right,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+780,rowPullBoth,A_Female_Boat_Row_Pull_Both,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+781,rowRecover,A_Female_Boat_Row_Recover,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+782,paddleStrokeLeft,A_Female_Boat_Paddle_Stroke_Left,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+783,paddleStrokeRight,A_Female_Boat_Paddle_Stroke_Right,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+784,paddleBrace,A_Female_Boat_Paddle_Brace,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+785,rudderSteerLeft,A_Female_Boat_Rudder_Steer_Left,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+786,rudderSteerRight,A_Female_Boat_Rudder_Steer_Right,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+787,heavyGatePushOpen,A_Female_Siege_Heavy_Gate_Push_Open,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+788,heavyGatePushClose,A_Female_Siege_Heavy_Gate_Push_Close,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+789,portcullisCrankStart,A_Female_Siege_Portcullis_Crank_Start,REMOVE,NO,REQUIRED,Architecture-specific western-coded gate action is not approved for the XII-century China baseline. Keep archived only until a historically sourced Chinese gate mechanism exists.
+790,portcullisCrankLoop,A_Female_Siege_Portcullis_Crank_Loop,REMOVE,NO,REQUIRED,Architecture-specific western-coded gate action is not approved for the XII-century China baseline. Keep archived only until a historically sourced Chinese gate mechanism exists.
+791,portcullisCrankEnd,A_Female_Siege_Portcullis_Crank_End,REMOVE,NO,REQUIRED,Architecture-specific western-coded gate action is not approved for the XII-century China baseline. Keep archived only until a historically sourced Chinese gate mechanism exists.
+792,drawbridgeWinchStart,A_Female_Siege_Drawbridge_Winch_Start,REMOVE,NO,REQUIRED,Architecture-specific western-coded gate action is not approved for the XII-century China baseline. Keep archived only until a historically sourced Chinese gate mechanism exists.
+793,drawbridgeWinchLoop,A_Female_Siege_Drawbridge_Winch_Loop,REMOVE,NO,REQUIRED,Architecture-specific western-coded gate action is not approved for the XII-century China baseline. Keep archived only until a historically sourced Chinese gate mechanism exists.
+794,drawbridgeWinchEnd,A_Female_Siege_Drawbridge_Winch_End,REMOVE,NO,REQUIRED,Architecture-specific western-coded gate action is not approved for the XII-century China baseline. Keep archived only until a historically sourced Chinese gate mechanism exists.
+795,batteringRamGrip,A_Female_Siege_Ram_Grip,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+796,batteringRamPushLoop,A_Female_Siege_Ram_Push_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+797,batteringRamStrike,A_Female_Siege_Ram_Strike,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+798,batteringRamRecover,A_Female_Siege_Ram_Recover,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+799,bedCrossbowCrewTakePosition,A_Female_Siege_BedCrossbow_Crew_Position,POLISH,YES,REQUIRED,"Historically valid; visually verify Song crossbow stock, foot-cocking/reload and stance."
+800,bedCrossbowCrewAim,A_Female_Siege_BedCrossbow_Crew_Aim,POLISH,YES,REQUIRED,"Historically valid; visually verify Song crossbow stock, foot-cocking/reload and stance."
+801,bedCrossbowCrewDraw,A_Female_Siege_BedCrossbow_Crew_Draw,POLISH,YES,REQUIRED,"Historically valid; visually verify Song crossbow stock, foot-cocking/reload and stance."
+802,bedCrossbowCrewBoltLoad,A_Female_Siege_BedCrossbow_Bolt_Load,POLISH,YES,REQUIRED,"Historically valid; visually verify Song crossbow stock, foot-cocking/reload and stance."
+803,bedCrossbowCrewFire,A_Female_Siege_BedCrossbow_Fire,POLISH,YES,REQUIRED,"Historically valid; visually verify Song crossbow stock, foot-cocking/reload and stance."
+804,bedCrossbowCrewLeave,A_Female_Siege_BedCrossbow_Crew_Leave,POLISH,YES,REQUIRED,"Historically valid; visually verify Song crossbow stock, foot-cocking/reload and stance."
+805,tractionTrebuchetHaul,A_Female_Siege_TractionTrebuchet_Haul,POLISH,YES,REQUIRED,"Historically valid traction trebuchet; must read as coordinated crew hauling, not counterweight/winch artillery."
+806,tractionTrebuchetLoad,A_Female_Siege_TractionTrebuchet_Load,POLISH,YES,REQUIRED,"Historically valid traction trebuchet; must read as coordinated crew hauling, not counterweight/winch artillery."
+807,tractionTrebuchetRelease,A_Female_Siege_TractionTrebuchet_Release,POLISH,YES,REQUIRED,"Historically valid traction trebuchet; must read as coordinated crew hauling, not counterweight/winch artillery."
+808,siegeAmmoCarry,A_Female_Siege_Ammo_Carry,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+809,siegeAmmoLoad,A_Female_Siege_Ammo_Load,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+810,siegeRepair,A_Female_Siege_Repair,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+811,beehiveInspect,A_Female_Craft_Beehive_Inspect,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+812,beehiveSmoke,A_Female_Craft_Beehive_Smoke,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+813,beehiveHarvest,A_Female_Craft_Beehive_Harvest,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+814,furnaceFuel,A_Female_Craft_Furnace_Fuel,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+815,furnaceLoadOre,A_Female_Craft_Furnace_Load_Ore,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+816,furnaceTend,A_Female_Craft_Furnace_Tend,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+817,furnaceCollect,A_Female_Craft_Furnace_Collect,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+818,kilnLoad,A_Female_Craft_Kiln_Load,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+819,kilnTend,A_Female_Craft_Kiln_Tend,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+820,kilnCollect,A_Female_Craft_Kiln_Collect,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+821,millFeed,A_Female_Craft_Mill_Feed,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+822,millOperate,A_Female_Craft_Mill_Operate,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+823,potteryKneadClay,A_Female_Craft_Pottery_Knead_Clay,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+824,potteryWheelLoop,A_Female_Craft_Pottery_Wheel_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+825,potteryShapeFinish,A_Female_Craft_Pottery_Shape_Finish,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+826,tanningScrapeHide,A_Female_Craft_Tanning_Scrape_Hide,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+827,tanningRackStretch,A_Female_Craft_Tanning_Rack_Stretch,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+828,tanningRackFinish,A_Female_Craft_Tanning_Rack_Finish,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+829,jobPickupCrate,A_Female_Job_Pickup_Crate,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+830,jobCarryCrate,A_Female_Job_Carry_Crate,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+831,jobDropCrate,A_Female_Job_Drop_Crate,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+832,jobPickupSack,A_Female_Job_Pickup_Sack,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+833,jobShoulderSack,A_Female_Job_Shoulder_Sack,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+834,jobDropSack,A_Female_Job_Drop_Sack,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+835,jobPushCartEnter,A_Female_Job_Push_Cart_Enter,POLISH,YES,REQUIRED,"Vehicle geometry, seat and bracing must use XII-century Chinese cart/wagon props."
+836,jobPushCartLoop,A_Female_Job_Push_Cart_Loop,POLISH,YES,REQUIRED,"Vehicle geometry, seat and bracing must use XII-century Chinese cart/wagon props."
+837,jobPushCartExit,A_Female_Job_Push_Cart_Exit,POLISH,YES,REQUIRED,"Vehicle geometry, seat and bracing must use XII-century Chinese cart/wagon props."
+838,jobPullHandcartEnter,A_Female_Job_Pull_Handcart_Enter,POLISH,YES,REQUIRED,"Vehicle geometry, seat and bracing must use XII-century Chinese cart/wagon props."
+839,jobPullHandcartLoop,A_Female_Job_Pull_Handcart_Loop,POLISH,YES,REQUIRED,"Vehicle geometry, seat and bracing must use XII-century Chinese cart/wagon props."
+840,jobPullHandcartExit,A_Female_Job_Pull_Handcart_Exit,POLISH,YES,REQUIRED,"Vehicle geometry, seat and bracing must use XII-century Chinese cart/wagon props."
+841,jobCommandPointWork,A_Female_Job_Command_Point_Work,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+842,jobAcknowledgeOrder,A_Female_Job_Acknowledge_Order,POLISH,YES,REQUIRED,Keep slow/risky with stamina and failed catches; no guaranteed parkour precision.
+843,stealthEnterCrouch,A_Female_Stealth_Enter_Crouch,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+844,stealthIdleLow,A_Female_Stealth_Idle_Low,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+845,stealthWalkForward,A_Female_Stealth_Walk_Fwd,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+846,stealthWalkBack,A_Female_Stealth_Walk_Back,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+847,stealthStrafeLeft,A_Female_Stealth_Strafe_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+848,stealthStrafeRight,A_Female_Stealth_Strafe_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+849,stealthTurnLeft,A_Female_Stealth_Turn_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+850,stealthTurnRight,A_Female_Stealth_Turn_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+851,stealthPeekLeft,A_Female_Stealth_Peek_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+852,stealthPeekRight,A_Female_Stealth_Peek_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+853,stealthWallPressEnter,A_Female_Stealth_WallPress_Enter,REMOVE,NO,REQUIRED,Modern stealth-game wall-press choreography. Use crouch/peek/prone/cover instead.
+854,stealthWallPressIdle,A_Female_Stealth_WallPress_Idle,REMOVE,NO,REQUIRED,Modern stealth-game wall-press choreography. Use crouch/peek/prone/cover instead.
+855,stealthWallPressExit,A_Female_Stealth_WallPress_Exit,REMOVE,NO,REQUIRED,Modern stealth-game wall-press choreography. Use crouch/peek/prone/cover instead.
+856,proneEnter,A_Female_Prone_Enter,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+857,proneIdle,A_Female_Prone_Idle,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+858,proneCrawlForward,A_Female_Prone_Crawl_Fwd,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+859,proneCrawlBack,A_Female_Prone_Crawl_Back,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+860,proneTurnLeft,A_Female_Prone_Turn_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+861,proneTurnRight,A_Female_Prone_Turn_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+862,proneExit,A_Female_Prone_Exit,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+863,grappleFrontEnter,A_Female_Grapple_Front_Enter,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+864,grappleFrontStruggle,A_Female_Grapple_Front_Struggle,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+865,grappleFrontBreak,A_Female_Grapple_Front_Break,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+866,grappleRearEnter,A_Female_Grapple_Rear_Enter,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+867,grappleRearHold,A_Female_Grapple_Rear_Hold,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+868,grappleRearRelease,A_Female_Grapple_Rear_Release,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+869,nonlethalTakedownRear,A_Female_Takedown_Nonlethal_Rear,REMOVE,NO,REQUIRED,"Modern cinematic takedown choreography. Use grapple, stun, restraint or subdue states."
+870,nonlethalTakedownFront,A_Female_Takedown_Nonlethal_Front,REMOVE,NO,REQUIRED,"Modern cinematic takedown choreography. Use grapple, stun, restraint or subdue states."
+871,stunReelShort,A_Female_Stun_Reel_Short,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+872,stunReelHeavy,A_Female_Stun_Reel_Heavy,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+873,stunnedKneelEnter,A_Female_Stunned_Kneel_Enter,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+874,stunnedKneelLoop,A_Female_Stunned_Kneel_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+875,stunnedKneelRecover,A_Female_Stunned_Kneel_Recover,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+876,unconsciousFallForward,A_Female_Unconscious_Fall_Fwd,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+877,unconsciousFallBack,A_Female_Unconscious_Fall_Back,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+878,unconsciousLoop,A_Female_Unconscious_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+879,unconsciousWakeKneel,A_Female_Unconscious_Wake_Kneel,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+880,unconsciousWakeStand,A_Female_Unconscious_Wake_Stand,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+881,corpseInspectStand,A_Female_Loot_Corpse_Inspect_Stand,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+882,corpseRollOver,A_Female_Loot_Corpse_Roll_Over,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+883,corpseLootKneelEnter,A_Female_Loot_Corpse_Kneel_Enter,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+884,corpseLootUpperLoop,A_Female_Loot_Corpse_Upper_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+885,corpseLootLowerLoop,A_Female_Loot_Corpse_Lower_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+886,corpseLootExit,A_Female_Loot_Corpse_Exit,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+887,unconsciousSearchEnter,A_Female_Search_Unconscious_Enter,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+888,unconsciousSearchLoop,A_Female_Search_Unconscious_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+889,unconsciousSearchExit,A_Female_Search_Unconscious_Exit,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+890,groundLootSweep,A_Female_Loot_Ground_Sweep,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+891,instrumentEquip,A_Female_Instrument_Equip,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+892,instrumentUnequip,A_Female_Instrument_Unequip,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+893,lutePlayStandLoop,A_Female_Instrument_Lute_Stand_Loop,REPLACE,NO,REQUIRED,Replace asset with Song-period pipa posture and fingering; pipa is upright/finger-plucked by this period.
+894,lutePlaySeatedLoop,A_Female_Instrument_Lute_Seated_Loop,REPLACE,NO,REQUIRED,Replace asset with Song-period pipa posture and fingering; pipa is upright/finger-plucked by this period.
+895,fluteRaise,A_Female_Instrument_Flute_Raise,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+896,flutePlayLoop,A_Female_Instrument_Flute_Play_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+897,fluteLower,A_Female_Instrument_Flute_Lower,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+898,handDrumEquip,A_Female_Instrument_HandDrum_Equip,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+899,handDrumPlayLoop,A_Female_Instrument_HandDrum_Play_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+900,handDrumUnequip,A_Female_Instrument_HandDrum_Unequip,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+901,warHornRaise,A_Female_Instrument_WarHorn_Raise,POLISH,YES,REQUIRED,Keep only with an appropriate historical signal horn and military context.
+902,warHornBlow,A_Female_Instrument_WarHorn_Blow,POLISH,YES,REQUIRED,Keep only with an appropriate historical signal horn and military context.
+903,warHornLower,A_Female_Instrument_WarHorn_Lower,POLISH,YES,REQUIRED,Keep only with an appropriate historical signal horn and military context.
+904,warDrumEnter,A_Female_Instrument_WarDrum_Enter,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+905,warDrumPlayLoop,A_Female_Instrument_WarDrum_Play_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+906,warDrumExit,A_Female_Instrument_WarDrum_Exit,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+907,alcoholDrinkQuick,A_Female_Alcohol_Drink_Quick,POLISH,YES,REQUIRED,Quick swallow only; no potion/buff semantics.
+908,alcoholDrinkLong,A_Female_Alcohol_Drink_Long,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+909,tipsyIdle,A_Female_Tipsy_Idle,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+910,tipsyWalk,A_Female_Tipsy_Walk,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+911,drunkIdle,A_Female_Drunk_Idle,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+912,drunkWalk,A_Female_Drunk_Walk,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+913,drunkStumbleLeft,A_Female_Drunk_Stumble_L,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+914,drunkStumbleRight,A_Female_Drunk_Stumble_R,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+915,drunkTripFall,A_Female_Drunk_Trip_Fall,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+916,nauseaHoldStomach,A_Female_Nausea_Hold_Stomach,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+917,vomitEnter,A_Female_Vomit_Enter,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+918,vomitLoop,A_Female_Vomit_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+919,vomitRecover,A_Female_Vomit_Recover,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+920,surrenderHandsUpEnter,A_Female_Surrender_HandsUp_Enter,REMOVE,NO,REQUIRED,Modern-coded hands-up surrender pose. Use kneeling/submission states.
+921,surrenderHandsUpLoop,A_Female_Surrender_HandsUp_Loop,REMOVE,NO,REQUIRED,Modern-coded hands-up surrender pose. Use kneeling/submission states.
+922,surrenderHandsUpExit,A_Female_Surrender_HandsUp_Exit,REMOVE,NO,REQUIRED,Modern-coded hands-up surrender pose. Use kneeling/submission states.
+923,surrenderKneelEnter,A_Female_Surrender_Kneel_Enter,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+924,surrenderKneelLoop,A_Female_Surrender_Kneel_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+925,surrenderKneelExit,A_Female_Surrender_Kneel_Exit,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+926,guildSaluteFormal,A_Female_Guild_Salute_Formal,REPLACE,NO,REQUIRED,Replace generic guild salute with gongshou/chashou etiquette appropriate to Song/Jin China.
+927,guildOathKneelEnter,A_Female_Guild_Oath_Kneel_Enter,POLISH,YES,REQUIRED,Reframe visually as association/clan/company/military unit; avoid MMO guild presentation.
+928,guildOathKneelLoop,A_Female_Guild_Oath_Kneel_Loop,POLISH,YES,REQUIRED,Reframe visually as association/clan/company/military unit; avoid MMO guild presentation.
+929,guildOathKneelExit,A_Female_Guild_Oath_Kneel_Exit,POLISH,YES,REQUIRED,Reframe visually as association/clan/company/military unit; avoid MMO guild presentation.
+930,guildBannerPickup,A_Female_Guild_Banner_Pickup,POLISH,YES,REQUIRED,Reframe visually as association/clan/company/military unit; avoid MMO guild presentation.
+931,guildBannerCarryIdle,A_Female_Guild_Banner_Carry_Idle,POLISH,YES,REQUIRED,Reframe visually as association/clan/company/military unit; avoid MMO guild presentation.
+932,guildBannerWalk,A_Female_Guild_Banner_Walk,POLISH,YES,REQUIRED,Reframe visually as association/clan/company/military unit; avoid MMO guild presentation.
+933,guildBannerPlantStart,A_Female_Guild_Banner_Plant_Start,POLISH,YES,REQUIRED,Reframe visually as association/clan/company/military unit; avoid MMO guild presentation.
+934,guildBannerPlantFinish,A_Female_Guild_Banner_Plant_Finish,POLISH,YES,REQUIRED,Reframe visually as association/clan/company/military unit; avoid MMO guild presentation.
+935,guildBannerRaise,A_Female_Guild_Banner_Raise,POLISH,YES,REQUIRED,Reframe visually as association/clan/company/military unit; avoid MMO guild presentation.
+936,guildBannerLower,A_Female_Guild_Banner_Lower,POLISH,YES,REQUIRED,Reframe visually as association/clan/company/military unit; avoid MMO guild presentation.
+937,guildBannerRecoverGround,A_Female_Guild_Banner_Recover_Ground,POLISH,YES,REQUIRED,Reframe visually as association/clan/company/military unit; avoid MMO guild presentation.
+938,guildRallyCheer,A_Female_Guild_Rally_Cheer,POLISH,YES,REQUIRED,Reframe visually as association/clan/company/military unit; avoid MMO guild presentation.
+939,guildRallyRespond,A_Female_Guild_Rally_Respond,POLISH,YES,REQUIRED,Reframe visually as association/clan/company/military unit; avoid MMO guild presentation.
+940,guildCeremonialBow,A_Female_Guild_Ceremonial_Bow,POLISH,YES,REQUIRED,Reframe visually as association/clan/company/military unit; avoid MMO guild presentation.
+941,guildCommandAttention,A_Female_Guild_Command_Attention,POLISH,YES,REQUIRED,Reframe visually as association/clan/company/military unit; avoid MMO guild presentation.
+942,socialClap,A_Female_Emote_Clap,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+943,socialLaugh,A_Female_Emote_Laugh,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+944,socialCry,A_Female_Emote_Cry,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+945,socialBeckon,A_Female_Emote_Beckon,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+946,socialStopHand,A_Female_Emote_Stop_Hand,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+947,socialCelebrate,A_Female_Emote_Celebrate,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+948,socialDisappointedLowerGaze,A_Female_Social_Disappointed_Lower_Gaze,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+949,socialNervous,A_Female_Emote_Nervous,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+950,socialAngryGesture,A_Female_Emote_Angry_Gesture,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+951,socialFearCowerEnter,A_Female_Emote_Fear_Cower_Enter,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+952,socialFearCowerLoop,A_Female_Emote_Fear_Cower_Loop,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.
+953,socialFearCowerExit,A_Female_Emote_Fear_Cower_Exit,KEEP,YES,REQUIRED,Historically neutral/plausible action concept. Final visual approval still requires UE5.8 PIE review with period clothing/props.

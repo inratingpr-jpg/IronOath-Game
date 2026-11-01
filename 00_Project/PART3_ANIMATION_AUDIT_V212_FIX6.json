@@ -1,0 +1,16 @@
+{
+  "version": "V185",
+  "result": "prepared",
+  "newAssetsAtRuntime": {
+    "AnimSequence": 11,
+    "BlendSpace": 1
+  },
+  "newRuntimeOutputs": 10,
+  "preserved": [
+    "V182 Foot IK",
+    "V183 Foot Lock / anti-slide",
+    "V184 Start/Stop/Pivot"
+  ],
+  "knownConstraint": "Native UE5.8 Orientation Warping not auto-wired because current skeleton lacks dedicated IK foot helper bones.",
+  "validation": "Static package checks passed outside UE; run V185 Python validators and PIE in UE5.8."
+}

@@ -1,0 +1,22 @@
+{
+  "project": "IronOath v212",
+  "part": "PART 4",
+  "version": "V211_5",
+  "title": "MINE RESOURCE CANON PASS",
+  "base_version": "V208_MOUNTAIN_RIDGE_PASS",
+  "mine_count": 5,
+  "ore_contract": "1 mine = 1 ore",
+  "canonical_mines": [
+    "jungle_copper_mine_01",
+    "jungle_tin_mine_01",
+    "ridge_iron_mine_01",
+    "snow_silver_mine_01",
+    "desert_gold_mine_01"
+  ],
+  "assets": [
+    "Assets/IronOath_V211_5_MINE_WORLD_PROXIES.glb",
+    "Assets/IronOath_V211_5_MINE_WORLD_PROXIES.obj"
+  ],
+  "status": "STATIC_CANON_PASS; BLENDER_REVIEW_READY; UE5_NOT_YET_VALIDATED",
+  "known_dependency": "V209 WATER FINAL + V210 ROAD FINAL need merge if recovered"
+}

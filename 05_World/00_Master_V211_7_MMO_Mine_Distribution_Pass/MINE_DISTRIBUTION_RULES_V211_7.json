@@ -1,0 +1,76 @@
+{
+  "project": "IronOath v212",
+  "version": "V211_7",
+  "system": "MMO_MINE_DISTRIBUTION_CANON",
+  "world_size_m": [
+    16000,
+    9000
+  ],
+  "world_area_km2": 144,
+  "target_concurrent_players": 20,
+  "hard_rules": {
+    "one_mine_one_ore": true,
+    "mixed_ore_mines_forbidden": true,
+    "bronze_ore_exists": false,
+    "bronze_recipe": "copper + tin",
+    "surface_global_ore_fields": false,
+    "surface_metal_ore_gathering": false,
+    "resource_veins_live_inside_assigned_mine": true,
+    "natural_caves_are_separate_system": true,
+    "player_base_building_inside_resource_mines": false,
+    "rope_mechanic_available": false
+  },
+  "biome_ore_contract": {
+    "jungle": [
+      "copper",
+      "tin"
+    ],
+    "ridge": [
+      "iron"
+    ],
+    "snow": [
+      "silver",
+      "lead"
+    ],
+    "desert": [
+      "gold"
+    ]
+  },
+  "target_counts": {
+    "copper": 6,
+    "tin": 4,
+    "iron": 4,
+    "silver": 3,
+    "lead": 2,
+    "gold": 3
+  },
+  "historical_12c_contract": {
+    "allowed": [
+      "hand pick",
+      "hammer",
+      "wedge",
+      "wooden shoring",
+      "basket",
+      "oil lamp/torch",
+      "hand carry where appropriate"
+    ],
+    "forbidden": [
+      "rail tracks",
+      "industrial mine carts",
+      "explosive blasting",
+      "pneumatic/electric drills",
+      "electric lighting",
+      "modern concrete supports",
+      "fantasy ores",
+      "rope traversal/haul gameplay"
+    ],
+    "visual_note": "Hand-cut adits, irregular rock, timber supports only where structurally needed; no modern industrial silhouette."
+  },
+  "lead_note": "Lead resource is represented by galena; it is its own mine type and does not yield silver in this game canon.",
+  "disabled_noncanonical_ores": [
+    "mithril",
+    "titanium",
+    "star_ore",
+    "meteorite_iron"
+  ]
+}

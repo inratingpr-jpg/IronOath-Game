@@ -1,0 +1,17 @@
+IronOath V213.5 STATIC INTEGRATION QA
+PASS: IronOath.uproject JSON parse
+PASS: EngineAssociation == 5.8
+PASS: IronOathAnimationRuntime enabled in .uproject
+PASS: project Plugins/IronOathAnimationRuntime directory present
+PASS: runtime .uplugin module declaration
+PASS: V202 runtime source file count == 36
+PASS: runtime Build.cs present
+PASS: UHT generated-header include ordering
+PASS: JSON parse all (490)
+PASS: CSV parse all (165)
+PASS: no nested ZIP files
+PASS: no .uasset files (therefore no fake .uasset)
+PASS: V213.4 wildlife family/ecology contracts preserved
+WARN: no .umap files: visual world requires real UE import/build before PIE
+SUMMARY: PASS=13 WARN=1 FAIL=0
+UE5.8 UBT compile / Editor PIE: REQUIRED EXTERNALLY

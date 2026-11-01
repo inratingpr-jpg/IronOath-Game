@@ -1,0 +1,57 @@
+{
+  "version": "V203_JIAN_1H_PROFILE_SPEC",
+  "system": "IronOath.Animation.CombatProfile",
+  "periodTarget": "12th-century China grounded survival combat",
+  "weaponFamily": "jian_1h",
+  "weaponAsset": "SM_IO_Chinese_Jian_01",
+  "character": "IronOath_Female_Base_B_FIXED_v02",
+  "replacesGenericProfile": "oneHand",
+  "linkedLayer": "ABP_Female_Combat_Jian1H",
+  "stance": "combatIdleJian",
+  "moveOverlay": "combatMoveJian",
+  "orientation": "strafeWhenLocked",
+  "activeSocket": "SCK_Hand_R_Primary",
+  "handPose": "sword1H",
+  "weaponTraceProfile": "Sword",
+  "traceSockets": [
+    "Trace_Base",
+    "Trace_Tip"
+  ],
+  "guardModel": {
+    "holdBlock": false,
+    "parry": true,
+    "deflect": true,
+    "counterAfterParry": "jianCounterThrust",
+    "reason": "Jian profile uses timed parry/deflection rather than shield-like indefinite blocking."
+  },
+  "locomotion": {
+    "lockOnStrafe": true,
+    "blendspace": "BS_Female_Jian1H_CombatMove",
+    "directions": [
+      "forward",
+      "back",
+      "left",
+      "right"
+    ],
+    "turns": [
+      "jianTurnLeft",
+      "jianTurnRight"
+    ],
+    "lowerBodyPreservedForUpperBodyStrikes": true
+  },
+  "network": {
+    "serverAuthoritative": true,
+    "rootMotionMode": "Root Motion from Montages Only",
+    "dynamicTargetWarp": "CombatTarget",
+    "maxWarpTranslationM": 0.55,
+    "maxWarpYawDeg": 28
+  },
+  "scabbard": {
+    "status": "DEFERRED_USER_ASSET",
+    "equipUnequipFinalization": "PENDING_SCABBARD_ASSET",
+    "combatWithoutScabbard": "SUPPORTED"
+  },
+  "productionStatus": "PROFILE_SPEC_READY_ANIMATION_ASSETS_PENDING",
+  "visualUE58ReviewRequired": true,
+  "femaleBMeshVisualGripQA": "PENDING_CHARACTER_MESH"
+}

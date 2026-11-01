@@ -1,0 +1,16 @@
+action,damage_kind,base_damage,poise_damage,block_stamina_damage,armor_penetration,reaction_strength
+KnifeLight1,Slash,18,10,12,0.10,0.65
+KnifeLight2,Slash,20,11,13,0.10,0.70
+KnifeHeavy,Pierce,34,20,24,0.28,1.10
+SwordLight1,Slash,28,22,20,0.12,0.90
+SwordLight2,Slash,30,24,22,0.12,0.95
+SwordHeavy,Slash,50,42,38,0.20,1.35
+AxeLight,Chop,38,36,30,0.15,1.15
+AxeHeavy,Chop,64,66,52,0.25,1.60
+AxeChopWood,Chop,30,30,24,0.18,1.15
+PickaxeMine,Mining,24,58,44,0.38,1.30
+PickaxeCombat,Blunt,42,52,42,0.32,1.35
+SpearThrust1,Pierce,30,22,20,0.32,0.90
+SpearThrust2,Pierce,32,24,22,0.34,0.95
+SpearHeavyThrust,Pierce,54,46,40,0.46,1.45
+SpearSweep,Slash,36,32,28,0.14,1.05

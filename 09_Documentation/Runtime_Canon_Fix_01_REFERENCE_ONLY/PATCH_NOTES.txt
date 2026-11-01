@@ -1,0 +1,35 @@
+IronOath V213 RUNTIME CANON FIX 01 — SAFE
+=============================================
+
+A) Source/IronOath/Private/IONameWidget.cpp
+-------------------------------------------
+Fix MSVC C4458 (local variable shadows UWidget::Slot):
+
+- if (UCanvasPanelSlot* Slot=Cast<UCanvasPanelSlot>(CharacterNameBox->Slot))
++ if (UCanvasPanelSlot* CharacterNameSlot=Cast<UCanvasPanelSlot>(CharacterNameBox->Slot))
+
+Inside that block:
+- Slot->
++ CharacterNameSlot->
+
+- if (UCanvasPanelSlot* Slot=Cast<UCanvasPanelSlot>(GuildNameBox->Slot))
++ if (UCanvasPanelSlot* GuildNameSlot=Cast<UCanvasPanelSlot>(GuildNameBox->Slot))
+
+Inside that block:
+- Slot->
++ GuildNameSlot->
+
+B) Source/IronOath/Private/IOResourceActor.cpp
+----------------------------------------------
+All ore checks:
+- TEXT("Bronze")
++ TEXT("Tin")
+
+Bronze remains a craftable alloy concept; it is NOT a mineable ore.
+
+NOT INCLUDED IN THIS SAFE PATCH
+-------------------------------
+16x9 km runtime conversion and true Snow biome are intentionally deferred to FIX_02.
+Reason: they require synchronized edits across IOHeightfield implementation,
+IOTerrainActor headers/implementation, world generation and save/world bounds.
+Applying only part of that conversion would be unsafe.

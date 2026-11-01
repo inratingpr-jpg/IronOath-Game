@@ -1,0 +1,107 @@
+{
+  "version": "V188",
+  "system": "IronOath.FemaleB.FingerGrip",
+  "engine": "Unreal Engine 5.8",
+  "base": "V187",
+  "skeletonTopologyChanged": false,
+  "goal": "Procedural 30-bone finger pose layer driven by the existing V150 hand-pose library and automatically mapped from V187 equipment grip modes, with manual gesture override and per-hand blending.",
+  "sourceLibrary": "04_Equipment_Environment/02_Hand_Poses/HAND_POSE_LIBRARY_V150.json",
+  "sourcePoseCount": 27,
+  "derivedPoseCount": 28,
+  "newProfile": [
+    "knife1H"
+  ],
+  "bones": [
+    "thumb_01_l",
+    "thumb_02_l",
+    "thumb_03_l",
+    "index_01_l",
+    "index_02_l",
+    "index_03_l",
+    "middle_01_l",
+    "middle_02_l",
+    "middle_03_l",
+    "ring_01_l",
+    "ring_02_l",
+    "ring_03_l",
+    "pinky_01_l",
+    "pinky_02_l",
+    "pinky_03_l",
+    "thumb_01_r",
+    "thumb_02_r",
+    "thumb_03_r",
+    "index_01_r",
+    "index_02_r",
+    "index_03_r",
+    "middle_01_r",
+    "middle_02_r",
+    "middle_03_r",
+    "ring_01_r",
+    "ring_02_r",
+    "ring_03_r",
+    "pinky_01_r",
+    "pinky_02_r",
+    "pinky_03_r"
+  ],
+  "runtimeOutputs": [
+    "LeftFingerChannels",
+    "RightFingerChannels",
+    "LeftFingerPoseAlpha",
+    "RightFingerPoseAlpha",
+    "LeftFingerPoseActive",
+    "RightFingerPoseActive",
+    "LeftFingerPoseResolved",
+    "RightFingerPoseResolved"
+  ],
+  "channels": {
+    "ThumbCurl": "0..1",
+    "IndexCurl": "0..1",
+    "MiddleCurl": "0..1",
+    "RingCurl": "0..1",
+    "PinkyCurl": "0..1",
+    "Spread": "-1..1",
+    "ThumbOpposition": "0..1"
+  },
+  "automaticGripMapping": {
+    "None": {
+      "left": "relaxed",
+      "right": "relaxed"
+    },
+    "Knife": {
+      "left": "relaxed",
+      "right": "knife1H"
+    },
+    "Sword": {
+      "left": "relaxed",
+      "right": "sword1H"
+    },
+    "Axe": {
+      "left": "twoHandSupport",
+      "right": "axe1H"
+    },
+    "Pickaxe": {
+      "left": "pickaxeSupport",
+      "right": "pickaxePrimary"
+    },
+    "Spear": {
+      "left": "spearSupport",
+      "right": "spearPrimary"
+    },
+    "CustomOneHand": {
+      "left": "relaxed",
+      "right": "twoHandPrimary"
+    },
+    "CustomTwoHand": {
+      "left": "twoHandSupport",
+      "right": "twoHandPrimary"
+    }
+  },
+  "layerOrder": [
+    "V185 locomotion",
+    "V186 upper-body aim/look",
+    "V187 recoil/tool impulse",
+    "V187 arm Hand IK",
+    "V188 finger pose Control Rig LAST"
+  ],
+  "important": "Finger rotations are intentionally expressed as normalized anatomical channels. The exact local flexion/spread axes are skeleton-specific and must be calibrated once in UE5.8 Control Rig; V188 does not guess axes and does not alter the skeleton."
+}

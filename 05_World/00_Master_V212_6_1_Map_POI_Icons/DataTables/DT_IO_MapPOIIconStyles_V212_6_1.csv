@@ -1,0 +1,9 @@
+﻿poi_kind,icon_id,base_size_px,default_visibility,allowed_states,notes
+resource_mine,mine,64,HIDDEN,DISCOVERED_MEMORY|CHARTED_PERSONAL|SHE_SHARED|DIRECT_SHARED_COPY,ore badge only after resource identification
+natural_cave,cave,64,HIDDEN,DISCOVERED_MEMORY|CHARTED_PERSONAL|SHE_SHARED|DIRECT_SHARED_COPY,danger badge if known dangerous; subtype optional
+campfire_temp,campfire,52,DYNAMIC_PERSONAL,PERSONAL,exists only while structure exists
+home_hearth,home,64,PERSISTENT_PERSONAL,PERSONAL|DIRECT_SHARED_COPY,base anchor
+she_hearth,she,72,COMMUNITY,SHE_SHARED,community settlement anchor
+player_coord_snapshot,coord,54,MANUAL_SHARE,DIRECT_SHARED_COPY,timestamped snapshot; never tracks player
+manual_pin,pin,52,MANUAL_PERSONAL,PERSONAL|DIRECT_SHARED_COPY,user annotation
+mountain_pass,pass,48,BASE_CHART,BASE_CHART,public landmark

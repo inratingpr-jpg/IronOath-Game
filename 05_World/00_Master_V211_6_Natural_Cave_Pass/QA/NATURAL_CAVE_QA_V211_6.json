@@ -1,0 +1,20 @@
+{
+  "version": "V211_6",
+  "cave_count": 5,
+  "all_natural_caves": true,
+  "metal_ore_nodes_total": 0,
+  "unique_cave_types": 5,
+  "ridge_biome_only": true,
+  "minimum_mine_clearance_m": 630.0,
+  "minimum_road_distance_m": 156.2,
+  "minimum_water_clearance_m": 133.0,
+  "settlement_capable_count": 2,
+  "issues": [],
+  "status": "PASS",
+  "limitations": [
+    "Validated against accessible V208/V204 terrain, roads and exact-water geometry; recovered V209/V210 archives remain unavailable.",
+    "GLB/OBJ cave geometry is a planning/placement proxy, not final sculpted cave art.",
+    "Terrain is not boolean-cut in this static pass; Blender/UE5 mouth integration and visibility masking remain required.",
+    "Wildlife/NPC occupancy is a gameplay hook only; no autonomous spawn runtime is added by this static pass."
+  ]
+}

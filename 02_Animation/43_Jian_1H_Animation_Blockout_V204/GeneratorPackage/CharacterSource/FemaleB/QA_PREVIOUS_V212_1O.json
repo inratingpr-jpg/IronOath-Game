@@ -1,0 +1,128 @@
+{
+  "version": "v212.1O",
+  "stage": "LIMB_HAND_FOOT_FINAL_CLEANUP_SAFE",
+  "status": "PASS",
+  "source": "IronOath_Female_B_v212_1N_BODY_SHAPE_POLISH_SAFE.fbx",
+  "output": "IronOath_Female_B_v212_1O_LIMB_HAND_FOOT_FINAL_CLEANUP_SAFE.fbx",
+  "sha256": "a8ac1acb5f258ee18f4904947d943e8d3fcdc22b2c5fc12eb3cf90f69291e52a",
+  "vertex_count": 38012,
+  "shape_geometry_count": 87,
+  "skin_cluster_count": 60,
+  "limbnode_count": 61,
+  "moved_vertices": 3868,
+  "applied_pairs": 1934,
+  "max_vertex_move_mm": 0.04999524542369365,
+  "edge_qa": {
+    "touched_edges": 10002,
+    "ratio_min": 0.9866627149965955,
+    "ratio_max": 1.0287938413954265,
+    "pass": true
+  },
+  "regions": {
+    "thumb": {
+      "candidate_pairs": 178,
+      "applied_pairs": 178,
+      "vertices_moved": 356,
+      "median_mirror_error_mm_before": 1.4793338626282506,
+      "max_mirror_error_mm_before": 2.4972444206310556,
+      "max_vertex_move_mm": 0.0499448884126225,
+      "alpha": 0.04000000000000001
+    },
+    "index": {
+      "candidate_pairs": 75,
+      "applied_pairs": 74,
+      "vertices_moved": 148,
+      "median_mirror_error_mm_before": 1.6920925143215868,
+      "max_mirror_error_mm_before": 2.499203210488752,
+      "max_vertex_move_mm": 0.04998406420977511,
+      "alpha": 0.04000000000000001
+    },
+    "middle": {
+      "candidate_pairs": 192,
+      "applied_pairs": 181,
+      "vertices_moved": 362,
+      "median_mirror_error_mm_before": 1.7871124204037592,
+      "max_mirror_error_mm_before": 2.499762271184678,
+      "max_vertex_move_mm": 0.04999524542369365,
+      "alpha": 0.04000000000000001
+    },
+    "ring": {
+      "candidate_pairs": 136,
+      "applied_pairs": 120,
+      "vertices_moved": 240,
+      "median_mirror_error_mm_before": 1.6981127267640703,
+      "max_mirror_error_mm_before": 2.4859321183151746,
+      "max_vertex_move_mm": 0.04971864236630436,
+      "alpha": 0.04000000000000001
+    },
+    "pinky": {
+      "candidate_pairs": 139,
+      "applied_pairs": 129,
+      "vertices_moved": 258,
+      "median_mirror_error_mm_before": 1.3256781308467036,
+      "max_mirror_error_mm_before": 2.4748958905925185,
+      "max_vertex_move_mm": 0.049497917811852275,
+      "alpha": 0.04000000000000001
+    },
+    "palm": {
+      "candidate_pairs": 62,
+      "applied_pairs": 27,
+      "vertices_moved": 54,
+      "median_mirror_error_mm_before": 2.1094657616011663,
+      "max_mirror_error_mm_before": 2.4934756550144175,
+      "max_vertex_move_mm": 0.0498695131002895,
+      "alpha": 0.04000000000000001
+    },
+    "forearm": {
+      "candidate_pairs": 66,
+      "applied_pairs": 65,
+      "vertices_moved": 130,
+      "median_mirror_error_mm_before": 2.314900647834728,
+      "max_mirror_error_mm_before": 2.4966222847057686,
+      "max_vertex_move_mm": 0.03994595655529283,
+      "alpha": 0.032
+    },
+    "upperarm": {
+      "candidate_pairs": 888,
+      "applied_pairs": 880,
+      "vertices_moved": 1760,
+      "median_mirror_error_mm_before": 1.6136740611702427,
+      "max_mirror_error_mm_before": 2.4979677013947668,
+      "max_vertex_move_mm": 0.039967483222316955,
+      "alpha": 0.032
+    },
+    "foot": {
+      "candidate_pairs": 280,
+      "applied_pairs": 280,
+      "vertices_moved": 560,
+      "median_mirror_error_mm_before": 1.743248812286006,
+      "max_mirror_error_mm_before": 2.4831456971748147,
+      "max_vertex_move_mm": 0.04966291394349643,
+      "alpha": 0.04000000000000001
+    },
+    "calf": {
+      "candidate_pairs": 0,
+      "applied_pairs": 0,
+      "vertices_moved": 0,
+      "median_mirror_error_mm_before": 0.0,
+      "max_mirror_error_mm_before": 0.0,
+      "max_vertex_move_mm": 0.0,
+      "alpha": 0.032
+    }
+  },
+  "invariants": {
+    "topology": "unchanged",
+    "vertex_order": "unchanged",
+    "uv": "unchanged",
+    "normals": "unchanged",
+    "skin_weights": "unchanged",
+    "morph_shapes": "unchanged",
+    "materials": "unchanged_from_v212.1N",
+    "underwear_clearance": "preserved_from_v212.1L",
+    "skin_material": "preserved_from_v212.1M"
+  },
+  "notes": [
+    "No thigh sculpt was forced because no new mutually verified pair set was needed/safe under the strict filter.",
+    "Finger groups were paired separately to prevent cross-finger matching."
+  ]
+}

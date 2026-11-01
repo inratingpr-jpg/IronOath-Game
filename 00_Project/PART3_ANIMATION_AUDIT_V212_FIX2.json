@@ -1,0 +1,22 @@
+{
+  "part": "IronOath_v212_PART_3_ANIMATION_UE5",
+  "fix": "FIX2",
+  "animationSystemVersion": "v181",
+  "baseFix": "FIX1 / V180",
+  "createdFiles": [
+    "02_Animation/20_Female_B_Locomotion_System_V181",
+    "06_Tools/Unreal_5_8/Female_B_LocomotionSystem_V181",
+    "README_PART3_FIX2_LOCOMOTION_RU.txt"
+  ],
+  "automaticInUE58": [
+    "BS_FemaleB_Grounded",
+    "BS_FemaleB_Crouch",
+    "ABP_FemaleB shell",
+    "runtime variables when optional plugin is enabled"
+  ],
+  "requiresUEEditor": [
+    "generation of .uasset files",
+    "final AnimGraph/LocomotionSM graph wiring and compilation"
+  ],
+  "nextRecommended": "FIX3 Foot IK / pelvis adjustment after FIX2 passes in PIE"
+}

@@ -1,0 +1,38 @@
+{
+  "version": "V212",
+  "world_size_m": [
+    16000,
+    9000
+  ],
+  "coordinate_system": "05_World/00_Master_V212_World_Geography_Core/Geography/WORLD_COORDINATE_SYSTEM_V212.json",
+  "layers": {
+    "elevation_f32": "Terrain_Master/IronOath_V212_MASTER_ELEVATION_4033x2269_F32.raw",
+    "biomes": "Cartography/Vectors/BIOME_POLYGONS_LOCAL_M_V212.geojson",
+    "water": "Cartography/Vectors/WATER_POLYGONS_LOCAL_M_V212.geojson",
+    "roads": "Cartography/Vectors/ROADS_LOCAL_M_V212.geojson",
+    "contours": "Cartography/Vectors/TOPO_CONTOURS_100M_LOCAL_M_V212.geojson",
+    "pois": "Geography/WORLD_POI_REGISTRY_V212.json"
+  },
+  "map_runtime": {
+    "render_model": "DATA_DRIVEN_NOT_STATIC_PNG",
+    "base_layers": [
+      "hillshade",
+      "contours",
+      "water",
+      "roads",
+      "known_landmarks"
+    ],
+    "discovery_grid_m": 125,
+    "world_partition_sector_m": 500,
+    "exact_player_marker_default": false,
+    "unknown_mines_caves_hidden_by_default": true
+  },
+  "future_layers_pending": [
+    "settlements",
+    "bridges_fords",
+    "named_regions",
+    "hand_sculpted_gullies",
+    "final_river_centerline_flow_graph",
+    "player/guild cartographic knowledge persistence"
+  ]
+}

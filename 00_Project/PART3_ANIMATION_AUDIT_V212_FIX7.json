@@ -1,0 +1,17 @@
+{
+  "version": "V186",
+  "result": "prepared",
+  "newAssetsAtRuntime": {
+    "AnimSequence": 9,
+    "AimOffsetBlendSpace": 1
+  },
+  "newRuntimeOutputs": 17,
+  "preserved": [
+    "V182 Foot IK",
+    "V183 Anti-Slide/Foot Lock",
+    "V184 Start/Stop/Pivot",
+    "V185 8-Way Directional Locomotion"
+  ],
+  "knownConstraint": "Weapon-specific hand IK, weapon pose layers and recoil are not part of V186; V186 owns camera look/aim torso only.",
+  "validation": "Static package checks pass outside UE; run V186 Python scripts, compile runtime and test ABP wiring in UE5.8."
+}

@@ -1,0 +1,10 @@
+{
+  "project": "IronOath v212",
+  "part": "PART 4 — WORLD / MAP / BIOMES",
+  "version": "V204_TERRAIN_RECOVERY",
+  "archiveLabel": "IronOath_v212_PART_4_WORLD_MAP_V204_TERRAIN_RECOVERY",
+  "inherits": "V203_WORLD_MAP_BLENDER_PREP",
+  "source": "08_WebPreview.zip uploaded by user",
+  "canonicalWorld": "05_World/00_Master_V204_Terrain_Recovery",
+  "status": "BLENDER_READY_STATIC_RECOVERY"
+}

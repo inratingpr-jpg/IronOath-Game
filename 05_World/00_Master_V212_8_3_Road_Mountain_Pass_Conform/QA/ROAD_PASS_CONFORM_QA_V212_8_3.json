@@ -1,0 +1,29 @@
+{
+  "version": "V212.8.3",
+  "status": "PASS",
+  "roads_total": 43,
+  "roads_pass": 43,
+  "roads_review": 0,
+  "road_classes": {
+    "cart_road": 16,
+    "mountain_road": 7,
+    "steep_pack_trail": 13,
+    "pack_trail": 7
+  },
+  "mountain_passes": 6,
+  "legacy_pass_z_used": false,
+  "broad_saddle_sculpt_only": true,
+  "linear_road_trench_sculpt": false,
+  "water_crossing_created": false,
+  "terrain_min_m": -2.0,
+  "terrain_max_m": 1608.0,
+  "slope_gt60_fraction": 0.000685,
+  "max_route_length_ratio": 2.516,
+  "max_route_departure_m": 572.7,
+  "max_design_grade_deg": 28.0,
+  "max_surface_micrograde_deg": 35.21,
+  "max_microconform_abs_m": 3.5,
+  "three_oases_preserved": true,
+  "22_mines_5_caves_preserved": true,
+  "ue5_uassets_generated": false
+}

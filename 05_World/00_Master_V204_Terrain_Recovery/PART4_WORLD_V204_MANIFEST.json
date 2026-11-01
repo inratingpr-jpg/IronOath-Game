@@ -1,0 +1,58 @@
+{
+  "project": "IronOath v212",
+  "part": "PART 4 — WORLD / MAP / BIOMES",
+  "version": "V204_TERRAIN_RECOVERY",
+  "sourceRuntimeVersion": "webgl-v107-female-body-skeleton-final",
+  "source": "08_WebPreview/world_data.js + webgl_game.js",
+  "world": {
+    "width_m": 16000,
+    "height_m": 9000,
+    "bounds_m": {
+      "x": [
+        -8000,
+        8000
+      ],
+      "y": [
+        -4500,
+        4500
+      ]
+    },
+    "grid": [
+      837,
+      471
+    ],
+    "grid_step_m": [
+      19.138755980861244,
+      19.148936170212767
+    ],
+    "final_min_z_m": 2.5,
+    "final_max_z_m": 2060.57470703125
+  },
+  "terrain": {
+    "final_vertices": 394227,
+    "final_triangles": 785840,
+    "base_heightfield_vertices": 394227,
+    "base_heightfield_triangles": 785840,
+    "base_invalid_samples": 0,
+    "legacyColliderStatsFromWorldData": 64626
+  },
+  "water": {
+    "mesh_vertices": 30079,
+    "mesh_triangles": 55458,
+    "mask": [
+      1672,
+      941
+    ],
+    "waterfallCount": 7
+  },
+  "roads": {
+    "count": 43,
+    "source": "webgl_game.js RIDGE_TRAIL_NETWORK; Z resampled from final V204 surface"
+  },
+  "status": "RECOVERED_FROM_ACTUAL_WEBPREVIEW_RUNTIME; BLENDER_READY; UE5_IMPORT_NOT_YET_VALIDATED",
+  "notes": [
+    "Final terrain reproduces WebPreview visualVertexZ surface after mountain expansion, roads, shoreline/valley/bank repairs and shallow-water lip.",
+    "Current world_data heights are a fully populated 837x471 base heightfield; legacy collider vertex/triangle stats are stale metadata and are not used as active V204 geometry.",
+    "World units are metres."
+  ]
+}

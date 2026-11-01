@@ -1,0 +1,15 @@
+{
+  "schema_version": "v212.1F7-template",
+  "status": "PENDING_FINAL_EXPORT_FROM_BLENDER",
+  "active_blend": "01_Character/01_Models/Female_B/GameMesh_v212_1F7_TARGETED_CLEANUP/IronOath_Female_B_v212_1F7.blend",
+  "active_fbx": "01_Character/01_Models/Female_B/GameMesh_v212_1F7_TARGETED_CLEANUP/IronOath_Female_B_v212_1F7_TARGETED_CLEANUP.fbx",
+  "base_source": "v212.1E",
+  "patch_chain": [
+    "v212.1F3",
+    "v212.1F4",
+    "v212.1F5",
+    "v212.1F6",
+    "v212.1F7"
+  ],
+  "note_ru": "Не переименовывать в ACTIVE до фактического сохранения/экспорта F7 из Blender."
+}

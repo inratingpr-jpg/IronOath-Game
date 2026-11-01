@@ -1,0 +1,10 @@
+IRONOATH v212 / PART 4 / V204
+Canonical recovered browser source is preserved unchanged at project root:
+08_WebPreview/
+
+Terrain source of truth for V204 extraction:
+- 08_WebPreview/world_data.js
+- 08_WebPreview/webgl_game.js
+- 08_WebPreview/map_exact.png
+- 08_WebPreview/map_concept.png
+- 08_WebPreview/collider_mask.png (legacy blank mask; not used as active terrain geometry)

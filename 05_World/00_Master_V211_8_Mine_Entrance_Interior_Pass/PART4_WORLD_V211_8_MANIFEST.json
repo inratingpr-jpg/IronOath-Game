@@ -1,0 +1,18 @@
+{
+  "project": "IronOath v212",
+  "part": "PART 4 — WORLD",
+  "version": "V211_8",
+  "title": "22_MINE_ENTRANCE_INTERIOR_STRUCTURAL_PASS",
+  "base": "V211_7",
+  "mine_count": 22,
+  "natural_cave_count": 5,
+  "status": "PASS",
+  "key_files": [
+    "MINE_ENTRANCE_INTERIOR_RULES_V211_8.json",
+    "MINE_ENTRANCE_INTERIOR_PROFILES_V211_8.json",
+    "UE5_8_MINE_IMPLEMENTATION_GUIDE_V211_8.json",
+    "Assets/IronOath_V211_8_22_MINE_ENTRANCE_INTERIOR_PROXIES.glb",
+    "Assets/IronOath_V211_8_22_MINE_TERRAIN_CUT_GUIDES.glb",
+    "QA/MINE_ENTRANCE_INTERIOR_QA_V211_8.json"
+  ]
+}

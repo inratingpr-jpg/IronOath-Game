@@ -1,0 +1,25 @@
+{
+  "version": "V211_10",
+  "status": "PASS",
+  "issues": [],
+  "mine_count": 22,
+  "natural_cave_count": 5,
+  "ore_counts": {
+    "copper": 6,
+    "tin": 4,
+    "iron": 4,
+    "silver": 3,
+    "lead": 2,
+    "gold": 3
+  },
+  "support_frames_proxy_total": 323,
+  "ore_workface_marker_total": 66,
+  "environment_hazard_marker_total": 45,
+  "coordinates_changed_count": 0,
+  "surface_ore_nodes_total": 0,
+  "secondary_ore_assignments_total": 0,
+  "rope_required_count": 0,
+  "electric_mine_light_count": 0,
+  "new_damage_systems_added": 0,
+  "note": "V211.10 is an art/environment identity pass. Final UE materials and sculpted rock/timber assets still require editor visual review."
+}

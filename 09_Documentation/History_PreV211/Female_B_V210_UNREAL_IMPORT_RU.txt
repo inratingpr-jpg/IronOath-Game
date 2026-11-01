@@ -1,0 +1,34 @@
+IRON OATH v210 — FEMALE B / UNREAL ENGINE 5 IMPORT
+
+АКТИВНЫЙ SOURCE:
+01_Character/01_Models/Female_B/GameMesh_v210_UE5_SOURCE/IronOath_Female_B_v210_UE5_SOURCE.fbx
+
+НЕ ИМПОРТИРОВАТЬ:
+- GameMesh_v11_HAIR_CLEANUP — удалён из v210; был visual candidate 37 443 verts / 2 Shape Keys.
+- WebPreview — процедурный диагностический proxy, не Skeletal Mesh.
+- HighPoly_Source_v02 — только источник для bake, не runtime asset.
+
+SOURCE QA:
+- Vertices: 38 012
+- Triangles: 75 475
+- Skeleton bones: 61
+- Unweighted vertices: 0
+- Max skin influences: 4
+- Embedded Morph Targets сейчас: 0
+
+PRODUCTION MORPH PIPELINE:
+1) 03_BUILD_PRODUCTION_CANDIDATE_CURRENT.py -> 74 base morphs.
+2) 04_AUTHOR_13_CORRECTIVES_CURRENT.py -> +13 correctives.
+3) 05_REIMPORT_VALIDATE_CORRECTIVES_CURRENT.py -> reimport gate.
+4) v184 neutral-default gate -> все 87 non-Basis = 0.
+5) v185-v194 -> surface/mesh/component/material/atlas/UV QA и безопасные repair stages.
+Ожидаемый финальный контракт: 88 Shape Keys включая Basis.
+
+UE5 после генерации финального candidate:
+- Skeletal Mesh: import ON
+- Import Morph Targets: ON
+- Import Animations: OFF для базового mesh
+- Use T0As Ref Pose: OFF, если отдельный retarget test не требует обратного
+- Preserve Smoothing Groups / Normals: использовать экспортированные нормали, затем визуально проверить seams
+- Skeleton: использовать master Female B skeleton; не создавать второй скелет без необходимости
+- Проверить: wrists/fingers, shoulders, pelvis/groin, knees, feet, extreme body presets, 13 correctives.

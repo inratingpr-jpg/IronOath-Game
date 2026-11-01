@@ -1,0 +1,24 @@
+{
+  "footprintCm": [
+    300,
+    300
+  ],
+  "thicknessCm": 20,
+  "terrainProbeGrid": "5x5 / 25 probes",
+  "connectedSnapCm": 300,
+  "connectedElevation": "inherits adjacent foundation Z; multiple neighbors must match within 3.5 cm",
+  "maxTerrainIntrusionCm": 3,
+  "maxConnectedSupportGapCm": 45,
+  "maxStandaloneReliefCm": 42,
+  "maxGroundSlopeDeg": 18,
+  "standalonePlacement": "bottom is placed 1.5 cm above highest terrain probe so landscape never visually cuts through the slab",
+  "collisionChecks": [
+    "landscape heightfield",
+    "water",
+    "world boundary",
+    "existing foundations OBB",
+    "tree trunks",
+    "rocks and ore"
+  ],
+  "invalidConnectedPlacement": "reject; do not auto-force foundation into mountain or steep terrain"
+}

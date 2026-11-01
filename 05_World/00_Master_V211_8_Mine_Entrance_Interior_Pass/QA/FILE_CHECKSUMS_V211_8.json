@@ -1,0 +1,75 @@
+{
+  "version": "V211_8",
+  "files": [
+    {
+      "path": "05_World/00_Master_V211_8_Mine_Entrance_Interior_Pass/Assets/IronOath_V211_8_22_MINE_ENTRANCE_INTERIOR_PROXIES.glb",
+      "sha256": "2f2213df79faef128a9b92421b08041212a01de169dd0a328a8af64af2321ccd",
+      "size_bytes": 148488
+    },
+    {
+      "path": "05_World/00_Master_V211_8_Mine_Entrance_Interior_Pass/Assets/IronOath_V211_8_22_MINE_ENTRANCE_INTERIOR_PROXIES.obj",
+      "sha256": "a9ce5384021b3a650e479e5311c300ff3be2f9ba0966b2be813b28b523cf62f9",
+      "size_bytes": 146893
+    },
+    {
+      "path": "05_World/00_Master_V211_8_Mine_Entrance_Interior_Pass/Assets/IronOath_V211_8_22_MINE_TERRAIN_CUT_GUIDES.glb",
+      "sha256": "fd10caa2b239868cd8002a7c9517152b9eb0f55534d03b865dab46e104a2f393",
+      "size_bytes": 13936
+    },
+    {
+      "path": "05_World/00_Master_V211_8_Mine_Entrance_Interior_Pass/Assets/IronOath_V211_8_22_MINE_TERRAIN_CUT_GUIDES.obj",
+      "sha256": "c41fea400671c65c1a89f74ba6da0d55669fc646f38fbd70b1cc3a5b1323e75a",
+      "size_bytes": 12121
+    },
+    {
+      "path": "05_World/00_Master_V211_8_Mine_Entrance_Interior_Pass/Blender_Prep/MINE_ENTRANCES_V211_8.json",
+      "sha256": "3edcb7e1b4e357e790cd67f96958252e5b09430f6595d29fdbfeef51c54c2a19",
+      "size_bytes": 18070
+    },
+    {
+      "path": "05_World/00_Master_V211_8_Mine_Entrance_Interior_Pass/Blender_Prep/MINE_LAYOUT_SUMMARY_V211_8.csv",
+      "sha256": "3b6c144ad51df3a57cf80313bd602f560c7892880cb400b42db84d04142c2094",
+      "size_bytes": 2689
+    },
+    {
+      "path": "05_World/00_Master_V211_8_Mine_Entrance_Interior_Pass/Blender_Prep/OPEN_IRONOATH_PART4_V211_8_MINES_IN_BLENDER.py",
+      "sha256": "25fa35d01c60bdc2d870561472c6638db2d8c474516e847d9c77a9b4719964ff",
+      "size_bytes": 733
+    },
+    {
+      "path": "05_World/00_Master_V211_8_Mine_Entrance_Interior_Pass/MINE_ENTRANCE_INTERIOR_PROFILES_V211_8.json",
+      "sha256": "28f41e12c8038dc00bb4b09aec0f2ef43d10fffb09d5953609b85bb38b1330ec",
+      "size_bytes": 72330
+    },
+    {
+      "path": "05_World/00_Master_V211_8_Mine_Entrance_Interior_Pass/MINE_ENTRANCE_INTERIOR_RULES_V211_8.json",
+      "sha256": "52892a2ee648bd919bd8f00ebec181c2e6d1a59c1de894ce6c46c6a21b78f63c",
+      "size_bytes": 1475
+    },
+    {
+      "path": "05_World/00_Master_V211_8_Mine_Entrance_Interior_Pass/PART4_WORLD_V211_8_MANIFEST.json",
+      "sha256": "80fcc2a374d1bd873d4ea8f0a66b7dc0d3896fa282080a8607a6327455d0f534",
+      "size_bytes": 576
+    },
+    {
+      "path": "05_World/00_Master_V211_8_Mine_Entrance_Interior_Pass/QA/MINE_ENTRANCE_INTERIOR_QA_V211_8.json",
+      "sha256": "617d9db31fb771b5a3dde7d25740ef33cba92e28de502cc24ab19648cdf4cea9",
+      "size_bytes": 921
+    },
+    {
+      "path": "05_World/00_Master_V211_8_Mine_Entrance_Interior_Pass/QA/VALIDATE_MINE_ENTRANCE_INTERIORS_V211_8.py",
+      "sha256": "e87daf3086bda1f93b73518c7ffc48e98c409fe0dea305e2d7a338784bdfe500",
+      "size_bytes": 286
+    },
+    {
+      "path": "05_World/00_Master_V211_8_Mine_Entrance_Interior_Pass/README_PART4_V211_8_MINE_INTERIORS_RU.txt",
+      "sha256": "c21382979fadfb5021975d9c8a26f54e8db19a048fa589d14b573c38a6c5fb85",
+      "size_bytes": 2497
+    },
+    {
+      "path": "05_World/00_Master_V211_8_Mine_Entrance_Interior_Pass/UE5_8_MINE_IMPLEMENTATION_GUIDE_V211_8.json",
+      "sha256": "646ac2969900771a08e11d7ce67a1d8752ceb4b88a2724cc9e0f84844dd0e162",
+      "size_bytes": 933
+    }
+  ]
+}

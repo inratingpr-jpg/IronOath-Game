@@ -1,0 +1,25 @@
+{
+  "version": "v184",
+  "requiredClipCount": 12,
+  "requiredBlendSpaces": 3,
+  "requiredCurvesOnStops": [
+    "DistanceToStop"
+  ],
+  "runtimeChecks": [
+    "bIsStarting",
+    "bIsStopping",
+    "bIsPivoting",
+    "PivotAngle",
+    "StopDistancePredicted",
+    "DesiredDirection"
+  ],
+  "editorTests": [
+    "Start from idle in F/B/L/R",
+    "Release input from walk/run/sprint",
+    "Reverse input at run speed for 180 pivot",
+    "90-degree input change must not trigger pivot with default 100-degree threshold",
+    "jump during start/stop/pivot must clear transition flags",
+    "verify FIX4 foot lock releases during pivot"
+  ],
+  "status": "requires UE5.8 compile + PIE visual QA"
+}

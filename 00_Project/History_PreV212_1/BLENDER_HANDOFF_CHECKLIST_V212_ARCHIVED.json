@@ -1,0 +1,24 @@
+{
+  "version": "v212",
+  "stage": "NEXT_AFTER_THIS_BUILD",
+  "fbx": "01_Character/01_Models/Female_B/GameMesh_v212_FINAL_CHARACTER_POLISH/IronOath_Female_B_v212_FINAL_CHARACTER_POLISH.fbx",
+  "mustCheck": [
+    "front/side/back silhouette",
+    "face symmetry and eyelids",
+    "eyes/lips/nose at safe slider extremes",
+    "bra and briefs clearance in neutral + body presets",
+    "hairline/scalp/ears/neck intersections",
+    "hands/fingers/feet",
+    "all four body presets",
+    "all five face presets",
+    "13 corrective morphs under pose"
+  ],
+  "doNotDo": [
+    "do not retopologize",
+    "do not delete/reorder vertices",
+    "do not rename bones",
+    "do not apply destructive decimation",
+    "do not create a second skeleton"
+  ],
+  "productionLockAfterBlender": "v213"
+}

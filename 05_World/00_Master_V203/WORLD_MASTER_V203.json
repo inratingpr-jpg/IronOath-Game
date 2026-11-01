@@ -1,0 +1,64 @@
+{
+  "version": "V203",
+  "project": "IronOath v212",
+  "scope": "PART 4 WORLD / MAP / BIOMES / BLENDER PREP",
+  "canonical_world_size_m": [
+    16000,
+    9000
+  ],
+  "world_bounds_m": {
+    "x": [
+      -8000,
+      8000
+    ],
+    "y": [
+      -4500,
+      4500
+    ]
+  },
+  "historical_setting": "China, 12th century survival",
+  "biomes": [
+    "Jungle",
+    "Snow Mountains",
+    "Desert",
+    "Mountain Ridge / transition"
+  ],
+  "source_truth": {
+    "world_size": "05_World/03_Jungle/JUNGLE_RELIEF_AUDIT.json",
+    "roads": "05_World/01_Roads/MASTER_FULL_ROAD_CONTROL_POINTS.json",
+    "water_reference": "05_World/02_Water/WATER_FINAL_REFERENCE.png",
+    "latest_visual_map": "05_World/00_Master_V203/References/IronOath_map_16x9_latest.png",
+    "exact_geometry_visual_reference": "05_World/00_Master_V203/References/IronOath_map_exact_geometry_1600x900.png"
+  },
+  "confirmed": {
+    "road_count": 43,
+    "jungle_area_km2": 67.89,
+    "jungle_height_m": [
+      2.5,
+      814.3
+    ],
+    "jungle_ravines": 16,
+    "jungle_karst_massifs": 24,
+    "jungle_passes": 2,
+    "jungle_waterfall_basins": 5
+  },
+  "missing_physical_sources": [
+    "canonical 16x9 km heightmap (16-bit RAW/R16/PNG)",
+    "canonical 16x9 km terrain mesh (OBJ/FBX/GLB)",
+    "canonical UE5 Landscape export / World Partition landscape data",
+    "explicit final biome masks for all 4 biomes",
+    "clean final water/river/lake mask in world coordinates"
+  ],
+  "rejected_as_stale": [
+    "IronOath_World_10km_Collider.obj",
+    "IronOath_World_10km_Collider_UE58_FIXED.obj",
+    "old IOHeightfield HalfExtent=500000cm"
+  ],
+  "blender_status": {
+    "layout_scale_check": "READY",
+    "road_alignment_check": "READY",
+    "visual_reference_check": "READY",
+    "relief_geometry_check": "BLOCKED_BY_MISSING_CANONICAL_16x9_TERRAIN_SOURCE",
+    "final_export_to_UE5": "NOT_READY"
+  }
+}

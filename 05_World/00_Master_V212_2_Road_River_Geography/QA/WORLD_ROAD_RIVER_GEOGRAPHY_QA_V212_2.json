@@ -1,0 +1,103 @@
+{
+  "version": "V212.2",
+  "status": "PASS_WITH_5_GRADE_TOLERANCE_AND_2_RIVER_BED_REVIEWS",
+  "world_size_m": [
+    16000,
+    9000
+  ],
+  "master_grid": [
+    4033,
+    2269
+  ],
+  "road_count": 43,
+  "roads_xy_changed_count": 27,
+  "roads_xy_preserved_count": 16,
+  "rerouted_roads": [
+    "road_03",
+    "road_05",
+    "road_06",
+    "road_07",
+    "road_09",
+    "road_10",
+    "road_11",
+    "road_14",
+    "road_15",
+    "road_16",
+    "road_17",
+    "road_18",
+    "road_19",
+    "road_20",
+    "road_21",
+    "road_22",
+    "road_25",
+    "road_26",
+    "road_28",
+    "road_29",
+    "road_31",
+    "road_32",
+    "road_35",
+    "road_38",
+    "road_40",
+    "road_41",
+    "road_42"
+  ],
+  "road_final_status_counts": {
+    "PASS": 38,
+    "REVIEW": 5,
+    "MANUAL_REVIEW": 0
+  },
+  "max_design_road_grade_deg": 14.24,
+  "max_road_cut_fill_m": 6.25,
+  "terrain_delta_from_v212_1_m": {
+    "mean_abs": 0.006,
+    "p95_abs": 0.0,
+    "max_abs": 8.947
+  },
+  "road_water_crossing_count": 0,
+  "crossing_type_counts": {},
+  "river_flow": {
+    "method": "D8_DIAGNOSTIC_NO_SINK_FILL + EXISTING_WATER_SKELETON_FLOW",
+    "drainage_grid": [
+      1009,
+      568
+    ],
+    "candidate_channel_cells": 1432,
+    "candidate_overlap_existing_water_cells": 496,
+    "overlap_rate": 0.3464,
+    "river_centerline_segments": 39,
+    "river_flow_status_counts": {
+      "FLOW_ALIGNED": 37,
+      "BED_PROFILE_REVIEW": 2
+    },
+    "existing_water_xy_changed": false,
+    "note": "River centerlines are planning splines derived from the existing water footprint. Water surface Z/depth still requires UE5 WaterBody validation."
+  },
+  "water_xy_changed": false,
+  "mine_cave_xy_changed": false,
+  "random_noise_added": false,
+  "notes": [
+    "Road design Z is authoritative for road splines; supporting terrain roadbed is blended narrowly and never fills water polygons.",
+    "FORD_CANDIDATE requires later authoritative water depth validation.",
+    "River centerlines define flow direction/XY planning only; UE5 WaterBody surface Z and depth remain to validate.",
+    "The 43 active roads currently form 5 connected components. Four planned connector corridors are provided but are NOT activated; two of them require major water crossings."
+  ],
+  "road_network_connectivity": {
+    "active_road_components": 5,
+    "component_road_counts": [
+      25,
+      10,
+      1,
+      6,
+      1
+    ],
+    "planned_connectors_required_for_single_network": 4,
+    "planned_connector_types": {
+      "DRY_CONNECTOR": 2,
+      "MAJOR_BRIDGE_CORRIDOR": 1,
+      "BRIDGE_OR_FERRY_CORRIDOR": 1
+    },
+    "network_components_if_all_planned_links_built": 1,
+    "policy": "Proposals are not active roads. Existing 43-road canon remains unchanged until UE5 visual approval."
+  },
+  "road_grade_tolerance_review_count": 5
+}

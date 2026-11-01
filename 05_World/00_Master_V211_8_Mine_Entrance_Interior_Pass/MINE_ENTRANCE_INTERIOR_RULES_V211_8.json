@@ -1,0 +1,52 @@
+{
+  "project": "IronOath v212",
+  "version": "V211_8",
+  "system": "MINE_ENTRANCE_INTERIOR_CANON",
+  "base_version": "V211_7",
+  "world_size_m": [
+    16000,
+    9000
+  ],
+  "mine_count": 22,
+  "natural_cave_count": 5,
+  "hard_rules": {
+    "one_mine_one_ore": true,
+    "mixed_ore_mines_forbidden": true,
+    "bronze_ore_exists": false,
+    "bronze_recipe": "copper + tin",
+    "surface_global_ore_fields": false,
+    "surface_metal_ore_gathering": false,
+    "resource_veins_live_inside_assigned_mine": true,
+    "natural_caves_are_separate_system": true,
+    "player_base_building_inside_resource_mines": false,
+    "rope_mechanic_available": false
+  },
+  "ore_counts": {
+    "copper": 6,
+    "tin": 4,
+    "iron": 4,
+    "silver": 3,
+    "lead": 2,
+    "gold": 3
+  },
+  "interior_rules": {
+    "all_mines_walkable_without_rope": true,
+    "vertical_access_shafts_for_gameplay": false,
+    "mandatory_ladders": false,
+    "main_gallery_width_range_m": [
+      1.8,
+      2.4
+    ],
+    "main_gallery_height_range_m": [
+      2.0,
+      2.4
+    ],
+    "side_workings_narrower_than_main": true,
+    "period_timber_supports_only_where_needed": true,
+    "modern_industrial_mining_visuals_forbidden": true,
+    "player_base_building_inside_resource_mines": false,
+    "terrain_visibility_cut_required_at_every_entrance": true,
+    "surface_metal_ore_nodes": 0
+  },
+  "art_status": "STRUCTURAL_PROXY_READY; FINAL ROCK SCULPT/TEXTURES/UE5 LANDSCAPE VISIBILITY NOT YET APPLIED"
+}

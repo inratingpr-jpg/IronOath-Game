@@ -1,0 +1,4 @@
+Компонент: UIronOathLedgeComponent.
+Grab: TryGrabLedge(). Shimmy: SetShimmyInput(-1..1). Подтянуться: TryClimbUp(). Отпустить: DropFromLedge().
+По умолчанию auto-grab выключен, чтобы персонажа случайно не приклеивало к каждой стене; его можно включить bAutoGrabWhileFalling.
+Corner shimmy по умолчанию выключен — V199 поддерживает прямые/плавно меняющиеся края, не автоматический обход 90° углов.

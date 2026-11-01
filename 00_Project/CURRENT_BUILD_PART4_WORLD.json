@@ -1,0 +1,51 @@
+{
+  "current_part4_world": "V214_3_ACCESS_ROAD_REPROFILE",
+  "path": "05_World/00_Master_V214_3_Access_Road_Reprofile",
+  "base_location_foundation": "V214_0_LOCATION_FOUNDATION",
+  "terrain_authority": "V212.9.1_TRANSITION_FIXED",
+  "road_authority": "V214.3_TRAVERSAL_CANON_OVER_V212.9.2_GEOMETRY",
+  "map_size_km": [
+    16,
+    9
+  ],
+  "preblender_ready": false,
+  "ue5_compile_pie": "NOT_RUN",
+  "resource_canon": "BRONZE_ORE_FORBIDDEN; LEAD_INACTIVE",
+  "npc_faction_foundation": {
+    "factions": 8,
+    "settlements": 6,
+    "boss_complexes": 4,
+    "forts": 9,
+    "ruins_no_peaceful_npc": 8,
+    "ordinary_mines_with_security": 22,
+    "deep_lodes": 28,
+    "rich_lodes": 10
+  },
+  "base_npc_faction_foundation": "V214_1_NPC_FACTION_TERRITORY",
+  "road_widths_m": {
+    "cart_road": 4.0,
+    "mountain_road": 3.0,
+    "pack_trail": 2.1,
+    "steep_pack_trail": 1.6
+  },
+  "world_interest": {
+    "watchtower": 12,
+    "caravan_camp": 8,
+    "bridge_crossing": 5
+  },
+  "map_icons": "V214.2_READY",
+  "access_review_required": 0,
+  "bridge_structures_reserved": 3,
+  "main_road_traversal_overrides": {
+    "road_35": {
+      "from": "cart_road",
+      "to": "mountain_road",
+      "reason": "15.15deg max grade; remove wagon expectation"
+    },
+    "road_41": {
+      "from": "cart_road",
+      "to": "mountain_road",
+      "reason": "16.24deg max grade; remove wagon expectation"
+    }
+  }
+}

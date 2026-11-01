@@ -1,0 +1,11 @@
+{
+  "version": "V214.5_JIAN_DRAW_SHEATH_FOUNDATION",
+  "previous": "PART3_V204_JIAN1H_ANIMATION_BLOCKOUT",
+  "folder": "02_Animation/45_Jian_Draw_Sheath_V214_5",
+  "femaleB": "v212.1P Production Ready source reused by Blender generator",
+  "weapon": "SM_IO_Chinese_Jian_01 Grip V2 + real scabbard source",
+  "coverage": "Existing V204 combat blockout + 4 new draw/sheath generator clips",
+  "equipUnequip": "GENERATOR_READY_NOT_EXECUTED",
+  "runtime": "UIronOathWeaponEquipComponent + UAnimNotify_IronOathWeaponAttach",
+  "status": "SOURCE_READY_BLENDER_VISUAL_QA_REQUIRED"
+}

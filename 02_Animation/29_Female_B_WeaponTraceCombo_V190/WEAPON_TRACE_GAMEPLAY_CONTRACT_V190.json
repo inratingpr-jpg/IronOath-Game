@@ -1,0 +1,25 @@
+{
+  "RequiredWeaponSockets": [
+    "Trace_Base",
+    "Trace_Tip",
+    "Grip_R",
+    "Grip_L (two-hand items)"
+  ],
+  "RecommendedComponentTags": [
+    "IronOathWeaponTraceSource"
+  ],
+  "RuntimeFlow": [
+    "V189 montage enters IronOath Hit Window notify state.",
+    "Notify opens bHitWindowOpen and calls UIronOathWeaponTraceComponent::BeginWeaponTrace().",
+    "Component sweeps prior->current sampled positions along weapon length every tick.",
+    "First hit on an Actor in this swing broadcasts OnWeaponTraceHit; duplicates are discarded.",
+    "Notify end calls EndWeaponTrace() and closes the hit window.",
+    "UIronOathCombatComboComponent buffers light/heavy input and consumes it only in bComboWindowOpen.",
+    "Gameplay/server receives OnWeaponTraceHit and decides damage, block/parry, resource hit, FX and replication."
+  ],
+  "DoNotDo": [
+    "Do not apply damage in AnimNotify.",
+    "Do not use overlap-only weapon collision as the sole fast-swing detector.",
+    "Do not add hit actors twice in one swing."
+  ]
+}

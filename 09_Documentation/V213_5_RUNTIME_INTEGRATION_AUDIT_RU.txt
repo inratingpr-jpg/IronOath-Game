@@ -1,0 +1,31 @@
+IronOath V213.5 — ИНТЕГРАЦИОННЫЙ АУДИТ И RUNTIME ACTIVATION
+
+БАЗА
+- Каноническая основа: IronOath_v213_4_FULL_INTEGRATION_MASTER.zip.
+- Структура проекта сохранена: build/.
+- IronOath.uproject: EngineAssociation 5.8.
+
+ЧТО ИСПРАВЛЕНО В V213.5
+1. V202 IronOathAnimationRuntime перенесён из 06_Tools/.../PluginSource в реальный проектный путь:
+   build/Plugins/IronOathAnimationRuntime
+2. IronOathAnimationRuntime включён в IronOath.uproject.
+3. Исторические Tool-копии НЕ удалялись и не перезаписывались.
+4. Добавлен V213.5 static QA, проверяющий структуру, JSON/CSV, plugin activation, generated-header ordering и отсутствие fake .uasset/nested ZIP.
+
+ФАКТИЧЕСКИЙ СТАТУС СИСТЕМ
+- Source/IronOath: реальный C++ game module.
+- IOCharacter: движение, 1/3 лицо, sprint/crouch, interaction, save/load, Jian input.
+- Inventory / Health-Stamina / Progression / BuildingPlacement: C++ runtime присутствует.
+- Jian: C++ weapon actor и server-authoritative damage window присутствуют.
+- Mining: основной C++ runtime в Source/IronOath присутствует; старый отдельный MiningRuntime plugin оставлен в Tools и не включён, чтобы не создавать вторую параллельную mining-систему.
+- Animation V202: теперь реальный project plugin и будет участвовать в UBT build.
+- Wildlife V213.1–V213.4: таблицы, правила, import pipeline и simulation contracts присутствуют, но отдельного root runtime module/actor, который исполняет всю ecology/population/family simulation в игре, пока нет. Это следующий безопасный этап, а не повод создавать fake assets.
+- Content/*.uasset и *.umap в Master отсутствуют. Это соответствует политике «не создавать fake .uasset», но означает, что визуальные UE assets должны быть реально импортированы/созданы в UE5.8 до полноценного PIE мира.
+
+ЧТО НЕ ЗАЯВЛЯЕТСЯ ПРОВЕРЕННЫМ
+- UE5.8 UBT compile не запускался в этой среде.
+- UE5.8 Editor/PIE не запускался.
+- Реальные skeletal meshes / animation montages / maps требуют проверки после импорта в UE.
+
+СЛЕДУЮЩИЙ ТЕХНИЧЕСКИЙ ЭТАП
+После первого успешного UE5.8 compile: подключить V213.x wildlife simulation как отдельный runtime module к реальной карте, не смешивая virtual population с бесконечными spawn points.

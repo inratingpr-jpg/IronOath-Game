@@ -1,0 +1,24 @@
+{
+  "version": "V214.5",
+  "added": [
+    "Jian draw/sheath Blender generator",
+    "4 animation action definitions",
+    "notify timing plan",
+    "Jian weapon profile V4",
+    "scabbard fit profile V214.5",
+    "IronOathWeaponEquipComponent source",
+    "AnimNotify_IronOathWeaponAttach source",
+    "CURRENT_JIAN_BUILD pointer"
+  ],
+  "changed": [
+    "Jian canonical storage side from right hip to left hip for draw/sheath foundation"
+  ],
+  "deferred": [
+    "execute Blender generator",
+    "visual scabbard mouth/guard fit QA",
+    "export generated FBX clips",
+    "UE5.8 import",
+    "plugin compile",
+    "PIE/network validation"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "version": "v146",
+  "purpose": "Genre-level coverage audit only; no third-party motion data is used.",
+  "sources": {
+    "Soulsmask": "tribe roles, production automation, farming/beekeeping/weaving/leatherworking/smelting and broad weapon-class coverage",
+    "ARK Survival Ascended": "bow/crossbow ammo handling, portable torch utility, tame/mounted utility",
+    "Valheim": "boats/sailing plus workbench/refining/building breadth",
+    "Once Human": "crossbow/bow differentiation, fishing/ship/build/repair breadth",
+    "Conan Exiles": "restraint/bindings and siege/building functional classes only"
+  },
+  "copyrightFirewall": {
+    "copyAssets": false,
+    "copyAnimations": false,
+    "copyKeyframes": false,
+    "copyMocap": false,
+    "copyExactPoses": false,
+    "copyTimings": false,
+    "copyNames": false,
+    "copyUI": false,
+    "copySounds": false,
+    "allowed": "abstract genre requirements and independently authored IronOath state names/contracts",
+    "rule": "Final animation clips must be original, commissioned, self-authored, or separately licensed for IronOath."
+  },
+  "designDecisions": {
+    "heavyCarryOnLadder": "DISALLOWED. Heavy/two-hand carry must be stowed, dropped or transferred before ladder/climb traversal.",
+    "pairedInteractions": "paired state contracts synchronize roles through server-authoritative interaction anchors; no reference-game choreography is copied.",
+    "siege": "operator animations are generic IronOath contracts; machine geometry/timing determines IK targets later.",
+    "boats": "row/paddle/rudder are generic locomotor actions; vessel implementation remains independent."
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "project": "IronOath_v212_PART_3_ANIMATION_UE5",
+  "current_fix": 15,
+  "current_version": "V194-ANIMATION",
+  "runtime": "1.13.0",
+  "base_fix": 14,
+  "ue": "5.8",
+  "rule": "very high fall is lethal and cannot recover"
+}

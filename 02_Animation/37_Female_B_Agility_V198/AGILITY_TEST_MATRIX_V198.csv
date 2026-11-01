@@ -1,0 +1,10 @@
+case,height_cm,depth_cm,speed_cm_s,expected
+1,80,60,520,SprintVault
+2,105,80,480,SprintVault
+3,105,80,400,HighVault
+4,90,80,200,LowVault
+5,130,80,520,HighVault
+6,145,120,100,MantleLow
+7,185,120,100,MantleHigh
+8,220,70,100,ClimbOver
+9,260,70,700,None

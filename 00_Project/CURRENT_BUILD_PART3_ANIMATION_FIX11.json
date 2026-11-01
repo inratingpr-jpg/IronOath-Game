@@ -1,0 +1,25 @@
+{
+  "build": "IronOath_v212_PART_3_ANIMATION_UE5_FIX11",
+  "fix": "FIX11",
+  "version": "V190",
+  "runtime": "1.9.0",
+  "date": "2026-10-29",
+  "base": "FIX10 V189",
+  "adds": [
+    "authority-safe swept weapon trace",
+    "per-swing actor dedupe",
+    "automatic HitWindow integration",
+    "buffered light/heavy combo controller",
+    "hit confirmation + recommended hit-stop hook"
+  ],
+  "skeleton_changed": false,
+  "damage_applied_in_animation": false,
+  "repairs": [
+    "V189 IronOathFemaleBAnimInstance.cpp literal-newline packaging artifact repaired in V190 plugin copy"
+  ],
+  "primary_files": [
+    "IronOathWeaponTraceComponent.h/.cpp",
+    "IronOathCombatComboComponent.h/.cpp",
+    "modified AnimNotifyState_IronOathHitWindow.cpp"
+  ]
+}

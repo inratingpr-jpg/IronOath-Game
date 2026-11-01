@@ -1,0 +1,21 @@
+{
+  "fix": "FIX14",
+  "version": "V193",
+  "checks": {
+    "new_cpp_recovery_runtime_present": true,
+    "python_syntax": "passed",
+    "json_valid": "passed",
+    "cpp_structure": "passed",
+    "snapshot_api_verified_ue58": "passed",
+    "zip_integrity": "passed",
+    "ue_compile": "not executable outside Unreal build environment",
+    "skeleton_topology_changed": false
+  },
+  "notes": [
+    "Recovery uses UAnimInstance::SavePoseSnapshot before local ragdoll physics is disabled.",
+    "Live knockdown and death ragdoll are separate purposes; death cannot recover.",
+    "Capsule recovery requires ground below pelvis and a non-blocked capsule volume.",
+    "4 get-up animations are technical scaffold assets for pipeline validation, not final mocap.",
+    "FullBodyRecovery Slot and Pose Snapshot node must be wired in ABP_FemaleB."
+  ]
+}

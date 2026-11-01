@@ -1,0 +1,166 @@
+{
+  "version": "v179",
+  "fps": 30,
+  "targetMesh": "/Game/IronOath/Characters/Female/SKM_IronOath_Female_B",
+  "outputPath": "/Game/IronOath/Characters/Female/Animations/RealCore",
+  "principle": "Preferred source = actual Manny AnimationSequence retarget. Missing states = actual UAnimSequence generated on Female B Skeleton with per-frame bone keys.",
+  "clips": [
+    {
+      "state": "idle",
+      "asset": "A_FemaleB_Idle",
+      "frames": 120,
+      "duration": 4.0,
+      "loop": true,
+      "policy": "retarget_or_generate"
+    },
+    {
+      "state": "walkFwd",
+      "asset": "A_FemaleB_Walk_Fwd",
+      "frames": 30,
+      "duration": 1.0,
+      "loop": true,
+      "policy": "retarget_or_generate"
+    },
+    {
+      "state": "walkBack",
+      "asset": "A_FemaleB_Walk_Back",
+      "frames": 30,
+      "duration": 1.0,
+      "loop": true,
+      "policy": "generate"
+    },
+    {
+      "state": "runFwd",
+      "asset": "A_FemaleB_Run_Fwd",
+      "frames": 24,
+      "duration": 0.8,
+      "loop": true,
+      "policy": "retarget_or_generate"
+    },
+    {
+      "state": "sprintFwd",
+      "asset": "A_FemaleB_Sprint_Fwd",
+      "frames": 18,
+      "duration": 0.6,
+      "loop": true,
+      "policy": "retarget_or_generate"
+    },
+    {
+      "state": "strafeLeft",
+      "asset": "A_FemaleB_Strafe_L",
+      "frames": 24,
+      "duration": 0.8,
+      "loop": true,
+      "policy": "generate"
+    },
+    {
+      "state": "strafeRight",
+      "asset": "A_FemaleB_Strafe_R",
+      "frames": 24,
+      "duration": 0.8,
+      "loop": true,
+      "policy": "generate"
+    },
+    {
+      "state": "jumpStart",
+      "asset": "A_FemaleB_Jump_Start",
+      "frames": 15,
+      "duration": 0.5,
+      "loop": false,
+      "policy": "retarget_or_generate"
+    },
+    {
+      "state": "fallLoop",
+      "asset": "A_FemaleB_Fall_Loop",
+      "frames": 30,
+      "duration": 1.0,
+      "loop": true,
+      "policy": "retarget_or_generate"
+    },
+    {
+      "state": "landSoft",
+      "asset": "A_FemaleB_Land_Soft",
+      "frames": 15,
+      "duration": 0.5,
+      "loop": false,
+      "policy": "retarget_or_generate"
+    },
+    {
+      "state": "crouchIdle",
+      "asset": "A_FemaleB_Crouch_Idle",
+      "frames": 60,
+      "duration": 2.0,
+      "loop": true,
+      "policy": "generate"
+    },
+    {
+      "state": "crouchWalk",
+      "asset": "A_FemaleB_Crouch_Walk",
+      "frames": 36,
+      "duration": 1.2,
+      "loop": true,
+      "policy": "generate"
+    },
+    {
+      "state": "turnLeft90",
+      "asset": "A_FemaleB_Turn_L_90",
+      "frames": 21,
+      "duration": 0.7,
+      "loop": false,
+      "policy": "generate"
+    },
+    {
+      "state": "turnRight90",
+      "asset": "A_FemaleB_Turn_R_90",
+      "frames": 21,
+      "duration": 0.7,
+      "loop": false,
+      "policy": "generate"
+    }
+  ],
+  "animatedBones": [
+    "root",
+    "pelvis",
+    "spine_01",
+    "spine_02",
+    "spine_03",
+    "clavicle_l",
+    "clavicle_r",
+    "upperarm_l",
+    "upperarm_r",
+    "lowerarm_l",
+    "lowerarm_r",
+    "thigh_l",
+    "thigh_r",
+    "calf_l",
+    "calf_r",
+    "foot_l",
+    "foot_r"
+  ],
+  "rootMotion": "in-place for initial locomotion; actor movement remains CharacterMovement-driven; turn clips use pose rotation, not translational root motion",
+  "qa": {
+    "minTrackCount": 5,
+    "requiredStates": [
+      "idle",
+      "walkFwd",
+      "walkBack",
+      "runFwd",
+      "sprintFwd",
+      "strafeLeft",
+      "strafeRight",
+      "jumpStart",
+      "fallLoop",
+      "landSoft",
+      "crouchIdle",
+      "crouchWalk",
+      "turnLeft90",
+      "turnRight90"
+    ],
+    "requireNonZeroRotation": [
+      "walkFwd",
+      "runFwd",
+      "sprintFwd",
+      "crouchWalk"
+    ]
+  }
+}

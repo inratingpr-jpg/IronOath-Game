@@ -1,0 +1,47 @@
+{
+  "version": "V214.4",
+  "asset": "SM_IO_Chinese_Jian_Scabbard_01",
+  "sourceArchiveSha256": "ff9f9d8e6df7700d0607c3db2aee39cfd5362a0af326e9f2a5ad645a6c45f0c7",
+  "fbx": {
+    "binaryVersion": 7400,
+    "sizeBytes": 282048,
+    "sha256": "ffdc48411c3780d17105e3aa15b0fc674b1e0109d8f14c7f2835464463f88dbb",
+    "meshCount": 1,
+    "vertexCount": 4875,
+    "triangleCount": 9754,
+    "materialCount": 1,
+    "unitScaleFactor": 100.0,
+    "sourceUnits": "meter",
+    "longAxis": "Y",
+    "boundsCm": {
+      "x": 6.8359375,
+      "y": 99.8046875,
+      "z": 10.742189735174179
+    },
+    "boundaryEdges": 130,
+    "nonManifoldEdges": 19
+  },
+  "textures": {
+    "baseColor": {
+      "file": "SM_IO_Chinese_Jian_Scabbard_01_basecolor.jpg",
+      "size": "4096x4096",
+      "sha256": "c87c09386c1f5925cfad6b2c1f6d8abb5f6cd37332e027bf45569268eb6cce04"
+    },
+    "normal": {
+      "file": "SM_IO_Chinese_Jian_Scabbard_01_normal.jpg",
+      "size": "2048x2048",
+      "sha256": "74ea679d2e33c5aed76e4d7d88772ebd4374a0cfe9d6005f47ed2ecf3a533ccb"
+    },
+    "rm": {
+      "file": "SM_IO_Chinese_Jian_Scabbard_01_rm.png",
+      "size": "2048x2048",
+      "sha256": "e0e2dedf1a836c40fb68393c568be2a126d79c07d31c8f691345b708de1444b3"
+    }
+  },
+  "staticQa": "PASS_WITH_WARNINGS",
+  "warnings": [
+    "Source scabbard is ~99.80 cm long; Jian Sheath_Mouth marker is at ~70.4 cm from the sword tip axis. Source is too long for final blade-only fit.",
+    "Mesh has boundary/non-manifold topology edges; visual/topology QA in Blender required before game-ready export.",
+    "Mouth is geometrically near source +Y end, but actual blade insertion/opening must be visually verified."
+  ]
+}

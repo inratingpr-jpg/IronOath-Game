@@ -1,0 +1,6 @@
+﻿id,legacy_id,type,type_ru,biome,x,y,z,slope_deg,nearest_road,road_distance_m,water_clearance_m,nearest_mine,mine_clearance_m,depth_m,chambers,risk,initial_state,buildable_after_stabilization,settlement_capable,status
+ridge_shelter_cave_01,ridge_iron_cave_01_existing,dry_rock_shelter,сухая пещера-убежище,ridge,1000.0,-500.0,787.11,17.32,road_20,157.0,1827.6,ridge_iron_mine_01,630.0,34,1,low,wild,True,True,CANONICAL_V211_6
+ridge_predator_den_02,ridge_cave_target_02,predator_den,логово горного хищника,ridge,1250.0,1440.0,618.69,18.86,road_15,156.2,673.4,snow_silver_mine_01,778.1,58,2,high,occupied,False,False,CANONICAL_V211_6
+ridge_fissure_cave_03,ridge_cave_target_03,deep_fissure,глубокая трещинная пещера,ridge,950.0,-2160.0,761.22,16.72,road_10,159.3,2127.1,ridge_iron_mine_01,1032.2,112,3,very_high,wild,False,False,CANONICAL_V211_6
+ridge_spring_cave_04,ridge_cave_target_04,underground_spring,влажная пещера с подземным источником,ridge,-850.0,3000.0,370.29,17.15,road_25,164.9,133.0,jungle_copper_mine_01,1184.2,76,2,medium,wild,False,False,CANONICAL_V211_6
+ridge_collapsed_cave_05,ridge_cave_target_05,collapsed_multi_chamber,обвальная многокамерная пещера,ridge,650.0,-4200.0,271.65,21.13,road_23,165.5,3165.6,desert_gold_mine_01,2353.1,88,3,high,wild,True,True,CANONICAL_V211_6

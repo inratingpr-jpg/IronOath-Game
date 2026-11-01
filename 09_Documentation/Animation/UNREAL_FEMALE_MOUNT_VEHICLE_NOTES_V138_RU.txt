@@ -1,0 +1,11 @@
+v138 — MOUNT / VEHICLE READY
+
+1. Не добавлять новые кости в женский скелет v115.
+2. При посадке использовать Motion Warping к MountApproachAnchor / MountSeatAnchor или VehicleSeatAnchor.
+3. После attachment мировой transform персонажа принадлежит маунту/транспорту; Root Motion райдера внутри seated-состояний не двигает мир.
+4. Руки: MountReinL/R или VehicleSteeringL/R через Hand IK.
+5. Ноги: MountStirrupL/R — виртуальные IK targets, не новые кости.
+6. Mounted combat в v138 — только animation hooks. Gameplay hit windows, damage и replication остаются в combat/gameplay system.
+7. Сервер авторитетно реплицирует entityId, seatId, phase, gait/state и время старта.
+8. Foot Placement v134 отключать пока райдер attached к seat.
+9. Финальная проверка требуется после появления реального horse/vehicle Skeletal Mesh.

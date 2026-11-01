@@ -1,0 +1,25 @@
+{
+  "part": "PART4",
+  "version": "V212.1",
+  "title": "WORLD_GEOGRAPHY_SCULPT",
+  "base_world": "V212_WORLD_GEOGRAPHY_CORE",
+  "status": "GEOGRAPHY_SCULPT_QA_PASS_WITH_ROUTE_REVIEWS",
+  "world_size_m": [
+    16000,
+    9000
+  ],
+  "master_grid": [
+    4033,
+    2269
+  ],
+  "geosectors": [
+    32,
+    18
+  ],
+  "mine_count": 22,
+  "natural_cave_count": 5,
+  "road_count": 43,
+  "mountain_pass_count": 6,
+  "authoritative_terrain": "Terrain_Master/IronOath_V212_1_SCULPTED_ELEVATION_4033x2269_F32.raw",
+  "qa": "QA/WORLD_GEOGRAPHY_SCULPT_QA_V212_1.json"
+}

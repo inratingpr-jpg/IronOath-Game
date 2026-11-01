@@ -1,0 +1,604 @@
+{
+  "version": "V212.6.1",
+  "counts": {
+    "mines": 22,
+    "caves": 5,
+    "passes": 6
+  },
+  "pois": [
+    {
+      "id": "jungle_copper_mine_01",
+      "kind": "resource_mine",
+      "subtype": "copper",
+      "world": [
+        -1990.4,
+        2680.9,
+        567.97
+      ],
+      "sector_id": "S03_12",
+      "base_icon": "mine",
+      "default_visibility": "HIDDEN",
+      "discovery_radius_m": 60.0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false,
+      "resource_badge_rule": "HIDDEN_UNTIL_RESOURCE_IDENTIFIED",
+      "danger_badge_rule": null
+    },
+    {
+      "id": "jungle_copper_mine_02",
+      "kind": "resource_mine",
+      "subtype": "copper",
+      "world": [
+        -3177.0,
+        -3236.2,
+        253.05
+      ],
+      "sector_id": "S15_09",
+      "base_icon": "mine",
+      "default_visibility": "HIDDEN",
+      "discovery_radius_m": 60.0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false,
+      "resource_badge_rule": "HIDDEN_UNTIL_RESOURCE_IDENTIFIED",
+      "danger_badge_rule": null
+    },
+    {
+      "id": "jungle_copper_mine_03",
+      "kind": "resource_mine",
+      "subtype": "copper",
+      "world": [
+        -6698.6,
+        1321.3,
+        356.98
+      ],
+      "sector_id": "S06_02",
+      "base_icon": "mine",
+      "default_visibility": "HIDDEN",
+      "discovery_radius_m": 60.0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false,
+      "resource_badge_rule": "HIDDEN_UNTIL_RESOURCE_IDENTIFIED",
+      "danger_badge_rule": null
+    },
+    {
+      "id": "jungle_copper_mine_04",
+      "kind": "resource_mine",
+      "subtype": "copper",
+      "world": [
+        -880.4,
+        -3810.6,
+        373.15
+      ],
+      "sector_id": "S16_14",
+      "base_icon": "mine",
+      "default_visibility": "HIDDEN",
+      "discovery_radius_m": 60.0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false,
+      "resource_badge_rule": "HIDDEN_UNTIL_RESOURCE_IDENTIFIED",
+      "danger_badge_rule": null
+    },
+    {
+      "id": "jungle_copper_mine_05",
+      "kind": "resource_mine",
+      "subtype": "copper",
+      "world": [
+        -1492.8,
+        248.9,
+        206.23
+      ],
+      "sector_id": "S08_13",
+      "base_icon": "mine",
+      "default_visibility": "HIDDEN",
+      "discovery_radius_m": 60.0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false,
+      "resource_badge_rule": "HIDDEN_UNTIL_RESOURCE_IDENTIFIED",
+      "danger_badge_rule": null
+    },
+    {
+      "id": "jungle_copper_mine_06",
+      "kind": "resource_mine",
+      "subtype": "copper",
+      "world": [
+        -3980.9,
+        3427.7,
+        337.73
+      ],
+      "sector_id": "S02_08",
+      "base_icon": "mine",
+      "default_visibility": "HIDDEN",
+      "discovery_radius_m": 60.0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false,
+      "resource_badge_rule": "HIDDEN_UNTIL_RESOURCE_IDENTIFIED",
+      "danger_badge_rule": null
+    },
+    {
+      "id": "jungle_tin_mine_01",
+      "kind": "resource_mine",
+      "subtype": "tin",
+      "world": [
+        -4593.3,
+        593.6,
+        112.03
+      ],
+      "sector_id": "S07_06",
+      "base_icon": "mine",
+      "default_visibility": "HIDDEN",
+      "discovery_radius_m": 60.0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false,
+      "resource_badge_rule": "HIDDEN_UNTIL_RESOURCE_IDENTIFIED",
+      "danger_badge_rule": null
+    },
+    {
+      "id": "jungle_tin_mine_02",
+      "kind": "resource_mine",
+      "subtype": "tin",
+      "world": [
+        -842.1,
+        -1819.1,
+        296.62
+      ],
+      "sector_id": "S12_14",
+      "base_icon": "mine",
+      "default_visibility": "HIDDEN",
+      "discovery_radius_m": 60.0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false,
+      "resource_badge_rule": "HIDDEN_UNTIL_RESOURCE_IDENTIFIED",
+      "danger_badge_rule": null
+    },
+    {
+      "id": "jungle_tin_mine_03",
+      "kind": "resource_mine",
+      "subtype": "tin",
+      "world": [
+        -4555.0,
+        -2853.2,
+        368.62
+      ],
+      "sector_id": "S14_06",
+      "base_icon": "mine",
+      "default_visibility": "HIDDEN",
+      "discovery_radius_m": 60.0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false,
+      "resource_badge_rule": "HIDDEN_UNTIL_RESOURCE_IDENTIFIED",
+      "danger_badge_rule": null
+    },
+    {
+      "id": "jungle_tin_mine_04",
+      "kind": "resource_mine",
+      "subtype": "tin",
+      "world": [
+        -2756.0,
+        3695.7,
+        428.5
+      ],
+      "sector_id": "S01_10",
+      "base_icon": "mine",
+      "default_visibility": "HIDDEN",
+      "discovery_radius_m": 60.0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false,
+      "resource_badge_rule": "HIDDEN_UNTIL_RESOURCE_IDENTIFIED",
+      "danger_badge_rule": null
+    },
+    {
+      "id": "ridge_iron_mine_01",
+      "kind": "resource_mine",
+      "subtype": "iron",
+      "world": [
+        1014.4,
+        -1129.8,
+        811.35
+      ],
+      "sector_id": "S11_18",
+      "base_icon": "mine",
+      "default_visibility": "HIDDEN",
+      "discovery_radius_m": 60.0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false,
+      "resource_badge_rule": "HIDDEN_UNTIL_RESOURCE_IDENTIFIED",
+      "danger_badge_rule": null
+    },
+    {
+      "id": "ridge_iron_mine_02",
+      "kind": "resource_mine",
+      "subtype": "iron",
+      "world": [
+        153.1,
+        3772.3,
+        853.61
+      ],
+      "sector_id": "S01_16",
+      "base_icon": "mine",
+      "default_visibility": "HIDDEN",
+      "discovery_radius_m": 60.0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false,
+      "resource_badge_rule": "HIDDEN_UNTIL_RESOURCE_IDENTIFIED",
+      "danger_badge_rule": null
+    },
+    {
+      "id": "ridge_iron_mine_03",
+      "kind": "resource_mine",
+      "subtype": "iron",
+      "world": [
+        995.2,
+        -3848.9,
+        575.45
+      ],
+      "sector_id": "S16_17",
+      "base_icon": "mine",
+      "default_visibility": "HIDDEN",
+      "discovery_radius_m": 60.0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false,
+      "resource_badge_rule": "HIDDEN_UNTIL_RESOURCE_IDENTIFIED",
+      "danger_badge_rule": null
+    },
+    {
+      "id": "ridge_iron_mine_04",
+      "kind": "resource_mine",
+      "subtype": "iron",
+      "world": [
+        153.1,
+        1206.4,
+        394.83
+      ],
+      "sector_id": "S06_16",
+      "base_icon": "mine",
+      "default_visibility": "HIDDEN",
+      "discovery_radius_m": 60.0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false,
+      "resource_badge_rule": "HIDDEN_UNTIL_RESOURCE_IDENTIFIED",
+      "danger_badge_rule": null
+    },
+    {
+      "id": "snow_silver_mine_01",
+      "kind": "resource_mine",
+      "subtype": "silver",
+      "world": [
+        2009.6,
+        1608.5,
+        690.72
+      ],
+      "sector_id": "S05_20",
+      "base_icon": "mine",
+      "default_visibility": "HIDDEN",
+      "discovery_radius_m": 60.0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false,
+      "resource_badge_rule": "HIDDEN_UNTIL_RESOURCE_IDENTIFIED",
+      "danger_badge_rule": null
+    },
+    {
+      "id": "snow_silver_mine_02",
+      "kind": "resource_mine",
+      "subtype": "silver",
+      "world": [
+        4784.7,
+        1053.2,
+        415.17
+      ],
+      "sector_id": "S06_25",
+      "base_icon": "mine",
+      "default_visibility": "HIDDEN",
+      "discovery_radius_m": 60.0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false,
+      "resource_badge_rule": "HIDDEN_UNTIL_RESOURCE_IDENTIFIED",
+      "danger_badge_rule": null
+    },
+    {
+      "id": "snow_silver_mine_03",
+      "kind": "resource_mine",
+      "subtype": "silver",
+      "world": [
+        2373.2,
+        3772.3,
+        431.18
+      ],
+      "sector_id": "S01_20",
+      "base_icon": "mine",
+      "default_visibility": "HIDDEN",
+      "discovery_radius_m": 60.0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false,
+      "resource_badge_rule": "HIDDEN_UNTIL_RESOURCE_IDENTIFIED",
+      "danger_badge_rule": null
+    },
+    {
+      "id": "snow_lead_mine_01",
+      "kind": "resource_mine",
+      "subtype": "lead",
+      "world": [
+        3406.7,
+        1283.0,
+        638.98
+      ],
+      "sector_id": "S06_22",
+      "base_icon": "mine",
+      "default_visibility": "HIDDEN",
+      "discovery_radius_m": 60.0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false,
+      "resource_badge_rule": "HIDDEN_UNTIL_RESOURCE_IDENTIFIED",
+      "danger_badge_rule": null
+    },
+    {
+      "id": "snow_lead_mine_02",
+      "kind": "resource_mine",
+      "subtype": "lead",
+      "world": [
+        1263.2,
+        3848.9,
+        907.86
+      ],
+      "sector_id": "S01_18",
+      "base_icon": "mine",
+      "default_visibility": "HIDDEN",
+      "discovery_radius_m": 60.0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false,
+      "resource_badge_rule": "HIDDEN_UNTIL_RESOURCE_IDENTIFIED",
+      "danger_badge_rule": null
+    },
+    {
+      "id": "desert_gold_mine_01",
+      "kind": "resource_mine",
+      "subtype": "gold",
+      "world": [
+        2430.6,
+        -2661.7,
+        178.62
+      ],
+      "sector_id": "S14_20",
+      "base_icon": "mine",
+      "default_visibility": "HIDDEN",
+      "discovery_radius_m": 60.0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false,
+      "resource_badge_rule": "HIDDEN_UNTIL_RESOURCE_IDENTIFIED",
+      "danger_badge_rule": null
+    },
+    {
+      "id": "desert_gold_mine_02",
+      "kind": "resource_mine",
+      "subtype": "gold",
+      "world": [
+        5550.2,
+        -3657.4,
+        142.05
+      ],
+      "sector_id": "S16_27",
+      "base_icon": "mine",
+      "default_visibility": "HIDDEN",
+      "discovery_radius_m": 60.0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false,
+      "resource_badge_rule": "HIDDEN_UNTIL_RESOURCE_IDENTIFIED",
+      "danger_badge_rule": null
+    },
+    {
+      "id": "desert_gold_mine_03",
+      "kind": "resource_mine",
+      "subtype": "gold",
+      "world": [
+        5052.6,
+        -1014.9,
+        177.4
+      ],
+      "sector_id": "S11_26",
+      "base_icon": "mine",
+      "default_visibility": "HIDDEN",
+      "discovery_radius_m": 60.0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false,
+      "resource_badge_rule": "HIDDEN_UNTIL_RESOURCE_IDENTIFIED",
+      "danger_badge_rule": null
+    },
+    {
+      "id": "ridge_shelter_cave_01",
+      "kind": "natural_cave",
+      "subtype": "dry_rock_shelter",
+      "world": [
+        1000.0,
+        -500.0,
+        787.11
+      ],
+      "sector_id": "S10_18",
+      "base_icon": "cave",
+      "default_visibility": "HIDDEN",
+      "discovery_radius_m": 45.0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false,
+      "resource_badge_rule": null,
+      "danger_badge_rule": "SHOW_IF_DANGER_KNOWN"
+    },
+    {
+      "id": "ridge_predator_den_02",
+      "kind": "natural_cave",
+      "subtype": "predator_den",
+      "world": [
+        1250.0,
+        1440.0,
+        618.69
+      ],
+      "sector_id": "S06_18",
+      "base_icon": "cave",
+      "default_visibility": "HIDDEN",
+      "discovery_radius_m": 45.0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false,
+      "resource_badge_rule": null,
+      "danger_badge_rule": "SHOW_IF_DANGER_KNOWN"
+    },
+    {
+      "id": "ridge_fissure_cave_03",
+      "kind": "natural_cave",
+      "subtype": "deep_fissure",
+      "world": [
+        950.0,
+        -2160.0,
+        761.22
+      ],
+      "sector_id": "S13_17",
+      "base_icon": "cave",
+      "default_visibility": "HIDDEN",
+      "discovery_radius_m": 45.0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false,
+      "resource_badge_rule": null,
+      "danger_badge_rule": "SHOW_IF_DANGER_KNOWN"
+    },
+    {
+      "id": "ridge_spring_cave_04",
+      "kind": "natural_cave",
+      "subtype": "underground_spring",
+      "world": [
+        -850.0,
+        3000.0,
+        370.29
+      ],
+      "sector_id": "S03_14",
+      "base_icon": "cave",
+      "default_visibility": "HIDDEN",
+      "discovery_radius_m": 45.0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false,
+      "resource_badge_rule": null,
+      "danger_badge_rule": "SHOW_IF_DANGER_KNOWN"
+    },
+    {
+      "id": "ridge_collapsed_cave_05",
+      "kind": "natural_cave",
+      "subtype": "collapsed_multi_chamber",
+      "world": [
+        650.0,
+        -4200.0,
+        271.65
+      ],
+      "sector_id": "S17_17",
+      "base_icon": "cave",
+      "default_visibility": "HIDDEN",
+      "discovery_radius_m": 45.0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false,
+      "resource_badge_rule": null,
+      "danger_badge_rule": "SHOW_IF_DANGER_KNOWN"
+    },
+    {
+      "id": "mountain_pass_01",
+      "kind": "mountain_pass",
+      "subtype": null,
+      "world": [
+        -500.0,
+        -4058.6,
+        242.67
+      ],
+      "sector_id": "S17_15",
+      "base_icon": "pass",
+      "default_visibility": "BASE_CHART",
+      "discovery_radius_m": 0.0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": true,
+      "resource_badge_rule": null,
+      "danger_badge_rule": null
+    },
+    {
+      "id": "mountain_pass_02",
+      "kind": "mountain_pass",
+      "subtype": null,
+      "world": [
+        -890.0,
+        2840.0,
+        239.33
+      ],
+      "sector_id": "S03_14",
+      "base_icon": "pass",
+      "default_visibility": "BASE_CHART",
+      "discovery_radius_m": 0.0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": true,
+      "resource_badge_rule": null,
+      "danger_badge_rule": null
+    },
+    {
+      "id": "mountain_pass_03",
+      "kind": "mountain_pass",
+      "subtype": null,
+      "world": [
+        -237.3,
+        -3183.6,
+        248.32
+      ],
+      "sector_id": "S15_15",
+      "base_icon": "pass",
+      "default_visibility": "BASE_CHART",
+      "discovery_radius_m": 0.0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": true,
+      "resource_badge_rule": null,
+      "danger_badge_rule": null
+    },
+    {
+      "id": "mountain_pass_04",
+      "kind": "mountain_pass",
+      "subtype": null,
+      "world": [
+        107.3,
+        -2296.4,
+        388.96
+      ],
+      "sector_id": "S13_16",
+      "base_icon": "pass",
+      "default_visibility": "BASE_CHART",
+      "discovery_radius_m": 0.0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": true,
+      "resource_badge_rule": null,
+      "danger_badge_rule": null
+    },
+    {
+      "id": "mountain_pass_05",
+      "kind": "mountain_pass",
+      "subtype": null,
+      "world": [
+        1050.0,
+        -708.0,
+        629.0
+      ],
+      "sector_id": "S10_18",
+      "base_icon": "pass",
+      "default_visibility": "BASE_CHART",
+      "discovery_radius_m": 0.0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": true,
+      "resource_badge_rule": null,
+      "danger_badge_rule": null
+    },
+    {
+      "id": "mountain_pass_06",
+      "kind": "mountain_pass",
+      "subtype": null,
+      "world": [
+        340.0,
+        1606.7,
+        204.51
+      ],
+      "sector_id": "S05_16",
+      "base_icon": "pass",
+      "default_visibility": "BASE_CHART",
+      "discovery_radius_m": 0.0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": true,
+      "resource_badge_rule": null,
+      "danger_badge_rule": null
+    }
+  ]
+}

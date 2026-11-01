@@ -1,0 +1,19 @@
+{
+  "version": "V213.9",
+  "changed_files": [
+    "build/Source/IronOath/Public/IOMineFaceActor.h",
+    "build/Source/IronOath/Private/IOMineFaceActor.cpp",
+    "build/00_Project/CANON_RULES_V213.json",
+    "build/00_Project/IRONOATH_GAMEPLAY_CONSTRAINTS_CURRENT.json",
+    "build/README_FIRST_RU.txt",
+    "build/00_Project/CURRENT_BUILD_PART4_WORLD.json",
+    "build/05_World/CURRENT_WORLD_BUILD.json"
+  ],
+  "added_world_overlay": "05_World/00_Master_V213_9_World_Canon_Fix",
+  "added_blender_loader": "06_Tools/Blender/IronOath_World_V213_9",
+  "id_migrations": {
+    "snow_lead_mine_01": "snow_silver_mine_04",
+    "snow_lead_mine_02": "snow_silver_mine_05"
+  },
+  "compile_pie": "NOT_RUN"
+}

@@ -1,0 +1,8 @@
+action,duration_s,loop,state,fps
+A_Female_Map_Equip,0.55,0,MAP_EQUIP,30
+A_Female_Map_Unfold,1.15,0,MAP_UNFOLD,30
+A_Female_Map_Hold_Idle,2.4,1,MAP_HOLD,30
+A_Female_Map_Inspect,0.45,0,MAP_INSPECT,30
+A_Female_Map_Annotate,1.4,0,MAP_ANNOTATE_LEFT_HAND,30
+A_Female_Map_Fold,1.05,0,MAP_FOLD,30
+A_Female_Map_Unequip,0.5,0,MAP_UNEQUIP,30

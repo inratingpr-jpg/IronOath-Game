@@ -1,0 +1,38 @@
+{
+  "version": "V202",
+  "runtime": "1.21.0",
+  "setting": "China XII century survival (Song/Jin baseline)",
+  "hard_rules": [
+    "No rope/vine traversal gameplay.",
+    "No voluntary dive-roll, crouch-slide, sprint-vault or arcade dodge/i-frame actions.",
+    "Rock traversal is stamina-driven, limited and can fail; a valid ledge trace does not guarantee a catch.",
+    "Large cliff falls are lethal and cannot transition into Get-Up.",
+    "Formal social greeting uses gongshou/chashou/bow rather than handshake or modern salute.",
+    "Generic western weapon choreography is blocked until dao/jian/Chinese polearm-specific replacement exists.",
+    "Siege baseline uses bed crossbow crews and traction trebuchet crews; no generic ballista/counterweight-trebuchet baseline.",
+    "Medical actions are physical care/decoctions/powders/salves; no instant RPG potion healing.",
+    "Clothing/armor silhouettes must constrain stride, kick height and extreme body poses."
+  ],
+  "production_status_meaning": {
+    "KEEP": "Concept approved; still requires UE5.8 visual verification.",
+    "POLISH": "Concept approved but choreography/prop/posture must be period-polished before final visual signoff.",
+    "REPLACE": "Do not approve for production until a period-specific replacement clip/prop is authored.",
+    "REMOVE": "Do not use in XII-century China production baseline."
+  },
+  "counts": {
+    "KEEP": 666,
+    "POLISH": 220,
+    "REPLACE": 49,
+    "REMOVE": 14
+  },
+  "historical_sources": [
+    {
+      "source": "Cambridge Journal of Chinese History — Military Institutions as a Defining Feature of the Song Dynasty",
+      "supports": "Song military baseline includes swords, spears, bows and crossbows."
+    },
+    {
+      "source": "The Metropolitan Museum of Art — The Pipa",
+      "supports": "By the post-Tang/Song period pipa playing had shifted toward upright holding and finger plucking."
+    }
+  ]
+}

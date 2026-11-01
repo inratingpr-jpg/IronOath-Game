@@ -1,0 +1,20 @@
+{
+  "sourceCollisionPresent": false,
+  "productionCollision": {
+    "playerNavigation": "SIMPLE_COLLISION_REQUIRED",
+    "buildingPlacement": "FOOTPRINT_COLLISION_REQUIRED",
+    "projectiles": "SIMPLE_OR_COMPLEX_POLICY_PENDING",
+    "suggestedPrimitives": [
+      "foundation/floor box",
+      "outer wall boxes/convex hulls",
+      "roof/chimney simplified hull",
+      "hearth/work-area blocker only where physically required"
+    ]
+  },
+  "doNotUseSourceComplexAsSimple": true,
+  "navmesh": {
+    "walkableInterior": "VERIFY_AFTER_SCALE",
+    "entranceWidth": "VERIFY_AFTER_SCALE"
+  },
+  "lodCollisionRule": "collision independent of visual LOD"
+}

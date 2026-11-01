@@ -1,0 +1,12 @@
+{
+  "version": "V214.0",
+  "summary": [
+    "Reserved 6 peaceful settlements (2 Jungle, 2 Desert, 2 Snow, 0 Ridge)",
+    "Reserved 4 boss complexes including final mountain citadel",
+    "Reserved 9 military forts/garrisons",
+    "Reserved 8 ruins with no permanent peaceful NPCs",
+    "Added 28 Deep Ore Lodes with 10 Rich Strategic PvP lodes",
+    "Added security reserve plans for all 22 existing mines",
+    "Added 20-player resource pressure design and location QA"
+  ]
+}

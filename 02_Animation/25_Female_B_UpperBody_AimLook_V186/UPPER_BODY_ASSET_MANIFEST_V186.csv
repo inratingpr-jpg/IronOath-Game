@@ -1,0 +1,11 @@
+type,asset,yaw,pitch,notes
+AnimSequence,A_FemaleB_Aim_L_Down_V186,-90,-60,Mesh Space additive; base A_FemaleB_Idle frame 0
+AnimSequence,A_FemaleB_Aim_C_Down_V186,0,-60,Mesh Space additive; base A_FemaleB_Idle frame 0
+AnimSequence,A_FemaleB_Aim_R_Down_V186,90,-60,Mesh Space additive; base A_FemaleB_Idle frame 0
+AnimSequence,A_FemaleB_Aim_L_Center_V186,-90,0,Mesh Space additive; base A_FemaleB_Idle frame 0
+AnimSequence,A_FemaleB_Aim_C_Center_V186,0,0,Mesh Space additive; base A_FemaleB_Idle frame 0
+AnimSequence,A_FemaleB_Aim_R_Center_V186,90,0,Mesh Space additive; base A_FemaleB_Idle frame 0
+AnimSequence,A_FemaleB_Aim_L_Up_V186,-90,60,Mesh Space additive; base A_FemaleB_Idle frame 0
+AnimSequence,A_FemaleB_Aim_C_Up_V186,0,60,Mesh Space additive; base A_FemaleB_Idle frame 0
+AnimSequence,A_FemaleB_Aim_R_Up_V186,90,60,Mesh Space additive; base A_FemaleB_Idle frame 0
+AimOffset,AO_FemaleB_UpperBody_V186,-90..90,-60..60,9-sample 2D Aim Offset

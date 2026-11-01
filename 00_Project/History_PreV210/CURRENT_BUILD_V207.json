@@ -1,0 +1,23 @@
+{
+  "version": "v207",
+  "name": "PROJECT182_LEGACY_PERSISTENCE_SERVER_RULES_CLEAN",
+  "base": "v206 integrated on v182",
+  "integration": "01_Character/17_Legacy_System",
+  "new": [
+    "signed atomic persistence",
+    "server certified active age clock",
+    "death idempotency",
+    "inheritance once",
+    "genetic seed lock",
+    "v206->v207 migration",
+    "client authority rejection"
+  ],
+  "offlineAging": false,
+  "strategySystemsExcluded": [
+    "v201 Settlement AI Director",
+    "politics/strategy branch"
+  ],
+  "unrealCompileClaimed": false,
+  "reason": "Base v182 archive contains no .uproject / Source / Build.cs.",
+  "qa": "07_QA/V207_LEGACY_PERSISTENCE_REPORT.json"
+}

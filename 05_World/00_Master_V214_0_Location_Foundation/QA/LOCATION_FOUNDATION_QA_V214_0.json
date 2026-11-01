@@ -1,0 +1,55 @@
+{
+  "version": "V214.0_LOCATION_FOUNDATION",
+  "status": "PASS",
+  "checks": {
+    "settlements_exact_6": true,
+    "settlements_2_jungle_2_desert_2_snow_0_ridge": true,
+    "boss_complexes_exact_4": true,
+    "forts_exact_9": true,
+    "ruins_exact_8_no_peaceful": true,
+    "deep_lodes_exact_28": true,
+    "ore_distribution_correct": true,
+    "rich_distribution_2_each": true,
+    "site_centers_not_in_water": true,
+    "lode_centers_not_in_water": true,
+    "site_centers_in_declared_biome": true,
+    "lode_centers_in_declared_biome": true,
+    "site_reserve_zones_no_overlap": true,
+    "lode_pvp_conflict_zones_no_overlap": true,
+    "all_lodes_950m_from_peaceful_settlement": true,
+    "rich_lodes_1300m_from_peaceful_settlement": true,
+    "final_citadel_main_shoulder_elevation_gt_1400": true,
+    "final_citadel_summit_elevation_gt_1600": true
+  },
+  "metrics": {
+    "min_lode_center_spacing_m": 901.4,
+    "min_lode_to_peaceful_settlement_m": 952.0,
+    "min_rich_lode_to_peaceful_settlement_m": 1305.0,
+    "intentional_lode_fort_shared_hotzones": [
+      {
+        "lode": "ridge_iron_deep_lode_01",
+        "fort": "fort_ridge_01"
+      },
+      {
+        "lode": "ridge_iron_deep_lode_05",
+        "fort": "fort_ridge_03"
+      },
+      {
+        "lode": "snow_silver_deep_lode_04",
+        "fort": "fort_snow_02"
+      },
+      {
+        "lode": "desert_gold_deep_lode_03",
+        "fort": "fort_desert_02"
+      }
+    ],
+    "site_center_water_conflicts": [],
+    "lode_center_water_conflicts": []
+  },
+  "limitations": [
+    "No final 3D structures created.",
+    "No NPC/faction/capture runtime implemented.",
+    "No UE5.8 Compile/PIE run.",
+    "World-location data are reserved design coordinates; gameplay tuning still required."
+  ]
+}

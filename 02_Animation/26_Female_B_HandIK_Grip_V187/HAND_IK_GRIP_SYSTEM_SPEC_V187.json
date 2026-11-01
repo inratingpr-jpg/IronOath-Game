@@ -1,0 +1,132 @@
+{
+  "version": "V187",
+  "system": "IronOath.FemaleB.HandIKGrip",
+  "engine": "Unreal Engine 5.8",
+  "base": "V186",
+  "skeletonTopologyChanged": false,
+  "goal": "Primary right-hand equipment grip with optional right-arm correction, secondary left-hand IK to item Grip_L, tool/weapon grip modes, recoil and tool-impact upper-body offsets without disturbing lower-body locomotion/Foot IK.",
+  "bones": {
+    "rightArm": [
+      "upperarm_r",
+      "lowerarm_r",
+      "hand_r"
+    ],
+    "leftArm": [
+      "upperarm_l",
+      "lowerarm_l",
+      "hand_l"
+    ],
+    "upperBodyRoot": "spine_01"
+  },
+  "socketConvention": {
+    "characterAttach": "hand_r (existing bone/socket target)",
+    "itemPrimary": "Grip_R",
+    "itemSecondary": "Grip_L",
+    "rule": "Attach the item to the right hand. Grip_L on the item supplies the left-hand target. Grip_R is optional and is used only when right-arm IK correction is deliberately enabled."
+  },
+  "gripModes": [
+    {
+      "name": "None",
+      "twoHand": false,
+      "secondaryWeight": 0.0,
+      "use": "unarmed"
+    },
+    {
+      "name": "Knife",
+      "twoHand": false,
+      "secondaryWeight": 0.0,
+      "use": "one-hand knife"
+    },
+    {
+      "name": "Sword",
+      "twoHand": false,
+      "secondaryWeight": 0.0,
+      "use": "one-hand sword"
+    },
+    {
+      "name": "Axe",
+      "twoHand": true,
+      "secondaryWeight": 1.0,
+      "use": "two-hand axe"
+    },
+    {
+      "name": "Pickaxe",
+      "twoHand": true,
+      "secondaryWeight": 1.0,
+      "use": "two-hand mining pickaxe"
+    },
+    {
+      "name": "Spear",
+      "twoHand": true,
+      "secondaryWeight": 1.0,
+      "use": "two-hand spear"
+    },
+    {
+      "name": "CustomOneHand",
+      "twoHand": false,
+      "secondaryWeight": 0.0,
+      "use": "custom right-hand item"
+    },
+    {
+      "name": "CustomTwoHand",
+      "twoHand": true,
+      "secondaryWeight": 1.0,
+      "use": "custom two-hand item"
+    }
+  ],
+  "runtime": {
+    "externalInputs": [
+      "bHandIKRequested",
+      "GripModeRequested",
+      "bRightHandIKRequested",
+      "SetHandGripTargetsWorldSpace",
+      "SetHandGripTargetsComponentSpace",
+      "TriggerUpperBodyRecoil",
+      "TriggerToolImpact"
+    ],
+    "outputs": [
+      "HandIKAlpha",
+      "LeftHandIKAlpha",
+      "RightHandIKAlpha",
+      "LeftHandGripTargetCS",
+      "RightHandGripTargetCS",
+      "LeftElbowPoleCS",
+      "RightElbowPoleCS",
+      "bTwoHandGripActive",
+      "bHandIKActive",
+      "RecoilAlpha",
+      "ToolImpactAlpha",
+      "UpperBodyImpulseTranslationCS",
+      "UpperBodyImpulseRotation"
+    ],
+    "policy": {
+      "primaryHand": "right",
+      "secondaryHand": "left",
+      "sprintGripWeight": 0.72,
+      "airborneGripWeight": 0.9,
+      "transitionGripWeight": 0.85,
+      "gripInterpSpeed": 14.0,
+      "releaseInterpSpeed": 12.0,
+      "maxRecoilBackCm": 8.0,
+      "maxRecoilPitchDeg": 7.0,
+      "maxToolImpactForwardCm": 5.0,
+      "maxToolImpactPitchDeg": 9.0
+    }
+  },
+  "animGraphOrder": [
+    "V185 locomotion pose",
+    "V186 upper-body Aim/Look layer",
+    "V187 upper-body impulse on spine_03/clavicles (recoil/tool impact)",
+    "Optional right Two Bone IK if RightHandIKAlpha > 0",
+    "Left Two Bone IK to Grip_L using LeftHandGripTargetCS + LeftElbowPoleCS",
+    "Set hand rotations from grip target transforms after positional IK",
+    "V182/V183 Foot IK + foot-lock remain lower-body owners"
+  ],
+  "constraints": [
+    "V187 does not create or alter skeleton bones.",
+    "No helper ik_hand_l/r bones are required.",
+    "Item mesh must provide Grip_L for production-quality two-hand placement.",
+    "Exact grip socket placement must be calibrated on each item mesh in UE5.8.",
+    "Right hand is authored/attachment owner by default; avoid right-arm IK unless an external target is actually valid."
+  ]
+}

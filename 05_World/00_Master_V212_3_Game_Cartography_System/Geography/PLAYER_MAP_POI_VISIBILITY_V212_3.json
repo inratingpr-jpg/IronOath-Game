@@ -1,0 +1,887 @@
+{
+  "version": "V212.3",
+  "pois": [
+    {
+      "id": "jungle_copper_mine_01",
+      "kind": "resource_mine",
+      "subtype": "copper",
+      "x": -1990.4,
+      "y": 2680.9,
+      "z": 567.97,
+      "map_uv": [
+        0.3756,
+        0.2021222
+      ],
+      "sector_id": "S03_12",
+      "default_visibility": "HIDDEN",
+      "discovery_trigger": "ENTER_DISCOVERY_RADIUS",
+      "discovery_radius_m": 60,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false
+    },
+    {
+      "id": "jungle_copper_mine_02",
+      "kind": "resource_mine",
+      "subtype": "copper",
+      "x": -3177.0,
+      "y": -3236.2,
+      "z": 253.05,
+      "map_uv": [
+        0.3014375,
+        0.8595778
+      ],
+      "sector_id": "S15_09",
+      "default_visibility": "HIDDEN",
+      "discovery_trigger": "ENTER_DISCOVERY_RADIUS",
+      "discovery_radius_m": 60,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false
+    },
+    {
+      "id": "jungle_copper_mine_03",
+      "kind": "resource_mine",
+      "subtype": "copper",
+      "x": -6698.6,
+      "y": 1321.3,
+      "z": 356.98,
+      "map_uv": [
+        0.0813375,
+        0.3531889
+      ],
+      "sector_id": "S06_02",
+      "default_visibility": "HIDDEN",
+      "discovery_trigger": "ENTER_DISCOVERY_RADIUS",
+      "discovery_radius_m": 60,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false
+    },
+    {
+      "id": "jungle_copper_mine_04",
+      "kind": "resource_mine",
+      "subtype": "copper",
+      "x": -880.4,
+      "y": -3810.6,
+      "z": 373.15,
+      "map_uv": [
+        0.444975,
+        0.9234
+      ],
+      "sector_id": "S16_14",
+      "default_visibility": "HIDDEN",
+      "discovery_trigger": "ENTER_DISCOVERY_RADIUS",
+      "discovery_radius_m": 60,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false
+    },
+    {
+      "id": "jungle_copper_mine_05",
+      "kind": "resource_mine",
+      "subtype": "copper",
+      "x": -1492.8,
+      "y": 248.9,
+      "z": 206.23,
+      "map_uv": [
+        0.4067,
+        0.4723444
+      ],
+      "sector_id": "S08_13",
+      "default_visibility": "HIDDEN",
+      "discovery_trigger": "ENTER_DISCOVERY_RADIUS",
+      "discovery_radius_m": 60,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false
+    },
+    {
+      "id": "jungle_copper_mine_06",
+      "kind": "resource_mine",
+      "subtype": "copper",
+      "x": -3980.9,
+      "y": 3427.7,
+      "z": 337.73,
+      "map_uv": [
+        0.2511937,
+        0.1191444
+      ],
+      "sector_id": "S02_08",
+      "default_visibility": "HIDDEN",
+      "discovery_trigger": "ENTER_DISCOVERY_RADIUS",
+      "discovery_radius_m": 60,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false
+    },
+    {
+      "id": "jungle_tin_mine_01",
+      "kind": "resource_mine",
+      "subtype": "tin",
+      "x": -4593.3,
+      "y": 593.6,
+      "z": 112.03,
+      "map_uv": [
+        0.2129187,
+        0.4340444
+      ],
+      "sector_id": "S07_06",
+      "default_visibility": "HIDDEN",
+      "discovery_trigger": "ENTER_DISCOVERY_RADIUS",
+      "discovery_radius_m": 60,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false
+    },
+    {
+      "id": "jungle_tin_mine_02",
+      "kind": "resource_mine",
+      "subtype": "tin",
+      "x": -842.1,
+      "y": -1819.1,
+      "z": 296.62,
+      "map_uv": [
+        0.4473687,
+        0.7021222
+      ],
+      "sector_id": "S12_14",
+      "default_visibility": "HIDDEN",
+      "discovery_trigger": "ENTER_DISCOVERY_RADIUS",
+      "discovery_radius_m": 60,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false
+    },
+    {
+      "id": "jungle_tin_mine_03",
+      "kind": "resource_mine",
+      "subtype": "tin",
+      "x": -4555.0,
+      "y": -2853.2,
+      "z": 368.62,
+      "map_uv": [
+        0.2153125,
+        0.8170222
+      ],
+      "sector_id": "S14_06",
+      "default_visibility": "HIDDEN",
+      "discovery_trigger": "ENTER_DISCOVERY_RADIUS",
+      "discovery_radius_m": 60,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false
+    },
+    {
+      "id": "jungle_tin_mine_04",
+      "kind": "resource_mine",
+      "subtype": "tin",
+      "x": -2756.0,
+      "y": 3695.7,
+      "z": 428.5,
+      "map_uv": [
+        0.32775,
+        0.0893667
+      ],
+      "sector_id": "S01_10",
+      "default_visibility": "HIDDEN",
+      "discovery_trigger": "ENTER_DISCOVERY_RADIUS",
+      "discovery_radius_m": 60,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false
+    },
+    {
+      "id": "ridge_iron_mine_01",
+      "kind": "resource_mine",
+      "subtype": "iron",
+      "x": 1014.4,
+      "y": -1129.8,
+      "z": 811.35,
+      "map_uv": [
+        0.5634,
+        0.6255333
+      ],
+      "sector_id": "S11_18",
+      "default_visibility": "HIDDEN",
+      "discovery_trigger": "ENTER_DISCOVERY_RADIUS",
+      "discovery_radius_m": 60,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false
+    },
+    {
+      "id": "ridge_iron_mine_02",
+      "kind": "resource_mine",
+      "subtype": "iron",
+      "x": 153.1,
+      "y": 3772.3,
+      "z": 853.61,
+      "map_uv": [
+        0.5095688,
+        0.0808556
+      ],
+      "sector_id": "S01_16",
+      "default_visibility": "HIDDEN",
+      "discovery_trigger": "ENTER_DISCOVERY_RADIUS",
+      "discovery_radius_m": 60,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false
+    },
+    {
+      "id": "ridge_iron_mine_03",
+      "kind": "resource_mine",
+      "subtype": "iron",
+      "x": 995.2,
+      "y": -3848.9,
+      "z": 575.45,
+      "map_uv": [
+        0.5622,
+        0.9276556
+      ],
+      "sector_id": "S16_17",
+      "default_visibility": "HIDDEN",
+      "discovery_trigger": "ENTER_DISCOVERY_RADIUS",
+      "discovery_radius_m": 60,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false
+    },
+    {
+      "id": "ridge_iron_mine_04",
+      "kind": "resource_mine",
+      "subtype": "iron",
+      "x": 153.1,
+      "y": 1206.4,
+      "z": 394.83,
+      "map_uv": [
+        0.5095688,
+        0.3659556
+      ],
+      "sector_id": "S06_16",
+      "default_visibility": "HIDDEN",
+      "discovery_trigger": "ENTER_DISCOVERY_RADIUS",
+      "discovery_radius_m": 60,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false
+    },
+    {
+      "id": "snow_silver_mine_01",
+      "kind": "resource_mine",
+      "subtype": "silver",
+      "x": 2009.6,
+      "y": 1608.5,
+      "z": 690.72,
+      "map_uv": [
+        0.6256,
+        0.3212778
+      ],
+      "sector_id": "S05_20",
+      "default_visibility": "HIDDEN",
+      "discovery_trigger": "ENTER_DISCOVERY_RADIUS",
+      "discovery_radius_m": 60,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false
+    },
+    {
+      "id": "snow_silver_mine_02",
+      "kind": "resource_mine",
+      "subtype": "silver",
+      "x": 4784.7,
+      "y": 1053.2,
+      "z": 415.17,
+      "map_uv": [
+        0.7990438,
+        0.3829778
+      ],
+      "sector_id": "S06_25",
+      "default_visibility": "HIDDEN",
+      "discovery_trigger": "ENTER_DISCOVERY_RADIUS",
+      "discovery_radius_m": 60,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false
+    },
+    {
+      "id": "snow_silver_mine_03",
+      "kind": "resource_mine",
+      "subtype": "silver",
+      "x": 2373.2,
+      "y": 3772.3,
+      "z": 431.18,
+      "map_uv": [
+        0.648325,
+        0.0808556
+      ],
+      "sector_id": "S01_20",
+      "default_visibility": "HIDDEN",
+      "discovery_trigger": "ENTER_DISCOVERY_RADIUS",
+      "discovery_radius_m": 60,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false
+    },
+    {
+      "id": "snow_lead_mine_01",
+      "kind": "resource_mine",
+      "subtype": "lead",
+      "x": 3406.7,
+      "y": 1283.0,
+      "z": 638.98,
+      "map_uv": [
+        0.7129188,
+        0.3574444
+      ],
+      "sector_id": "S06_22",
+      "default_visibility": "HIDDEN",
+      "discovery_trigger": "ENTER_DISCOVERY_RADIUS",
+      "discovery_radius_m": 60,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false
+    },
+    {
+      "id": "snow_lead_mine_02",
+      "kind": "resource_mine",
+      "subtype": "lead",
+      "x": 1263.2,
+      "y": 3848.9,
+      "z": 907.86,
+      "map_uv": [
+        0.57895,
+        0.0723444
+      ],
+      "sector_id": "S01_18",
+      "default_visibility": "HIDDEN",
+      "discovery_trigger": "ENTER_DISCOVERY_RADIUS",
+      "discovery_radius_m": 60,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false
+    },
+    {
+      "id": "desert_gold_mine_01",
+      "kind": "resource_mine",
+      "subtype": "gold",
+      "x": 2430.6,
+      "y": -2661.7,
+      "z": 178.62,
+      "map_uv": [
+        0.6519125,
+        0.7957444
+      ],
+      "sector_id": "S14_20",
+      "default_visibility": "HIDDEN",
+      "discovery_trigger": "ENTER_DISCOVERY_RADIUS",
+      "discovery_radius_m": 60,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false
+    },
+    {
+      "id": "desert_gold_mine_02",
+      "kind": "resource_mine",
+      "subtype": "gold",
+      "x": 5550.2,
+      "y": -3657.4,
+      "z": 142.05,
+      "map_uv": [
+        0.8468875,
+        0.9063778
+      ],
+      "sector_id": "S16_27",
+      "default_visibility": "HIDDEN",
+      "discovery_trigger": "ENTER_DISCOVERY_RADIUS",
+      "discovery_radius_m": 60,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false
+    },
+    {
+      "id": "desert_gold_mine_03",
+      "kind": "resource_mine",
+      "subtype": "gold",
+      "x": 5052.6,
+      "y": -1014.9,
+      "z": 177.4,
+      "map_uv": [
+        0.8157875,
+        0.6127667
+      ],
+      "sector_id": "S11_26",
+      "default_visibility": "HIDDEN",
+      "discovery_trigger": "ENTER_DISCOVERY_RADIUS",
+      "discovery_radius_m": 60,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false
+    },
+    {
+      "id": "ridge_shelter_cave_01",
+      "kind": "natural_cave",
+      "subtype": "dry_rock_shelter",
+      "x": 1000.0,
+      "y": -500.0,
+      "z": 787.11,
+      "map_uv": [
+        0.5625,
+        0.5555556
+      ],
+      "sector_id": "S10_18",
+      "default_visibility": "HIDDEN",
+      "discovery_trigger": "ENTER_DISCOVERY_RADIUS",
+      "discovery_radius_m": 45,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false
+    },
+    {
+      "id": "ridge_predator_den_02",
+      "kind": "natural_cave",
+      "subtype": "predator_den",
+      "x": 1250.0,
+      "y": 1440.0,
+      "z": 618.69,
+      "map_uv": [
+        0.578125,
+        0.34
+      ],
+      "sector_id": "S06_18",
+      "default_visibility": "HIDDEN",
+      "discovery_trigger": "ENTER_DISCOVERY_RADIUS",
+      "discovery_radius_m": 45,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false
+    },
+    {
+      "id": "ridge_fissure_cave_03",
+      "kind": "natural_cave",
+      "subtype": "deep_fissure",
+      "x": 950.0,
+      "y": -2160.0,
+      "z": 761.22,
+      "map_uv": [
+        0.559375,
+        0.74
+      ],
+      "sector_id": "S13_17",
+      "default_visibility": "HIDDEN",
+      "discovery_trigger": "ENTER_DISCOVERY_RADIUS",
+      "discovery_radius_m": 45,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false
+    },
+    {
+      "id": "ridge_spring_cave_04",
+      "kind": "natural_cave",
+      "subtype": "underground_spring",
+      "x": -850.0,
+      "y": 3000.0,
+      "z": 370.29,
+      "map_uv": [
+        0.446875,
+        0.1666667
+      ],
+      "sector_id": "S03_14",
+      "default_visibility": "HIDDEN",
+      "discovery_trigger": "ENTER_DISCOVERY_RADIUS",
+      "discovery_radius_m": 45,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false
+    },
+    {
+      "id": "ridge_collapsed_cave_05",
+      "kind": "natural_cave",
+      "subtype": "collapsed_multi_chamber",
+      "x": 650.0,
+      "y": -4200.0,
+      "z": 271.65,
+      "map_uv": [
+        0.540625,
+        0.9666667
+      ],
+      "sector_id": "S17_17",
+      "default_visibility": "HIDDEN",
+      "discovery_trigger": "ENTER_DISCOVERY_RADIUS",
+      "discovery_radius_m": 45,
+      "shareable_after_discovery": true,
+      "base_chart_visible": false
+    },
+    {
+      "id": "mountain_pass_01",
+      "kind": "mountain_pass",
+      "subtype": "",
+      "x": -500.0,
+      "y": -4058.6,
+      "z": 242.67,
+      "map_uv": [
+        0.46875,
+        0.9509556
+      ],
+      "sector_id": "S17_15",
+      "default_visibility": "BASE_CHART",
+      "discovery_trigger": "PUBLIC_LANDMARK",
+      "discovery_radius_m": 0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": true
+    },
+    {
+      "id": "mountain_pass_02",
+      "kind": "mountain_pass",
+      "subtype": "",
+      "x": -890.0,
+      "y": 2840.0,
+      "z": 239.33,
+      "map_uv": [
+        0.444375,
+        0.1844444
+      ],
+      "sector_id": "S03_14",
+      "default_visibility": "BASE_CHART",
+      "discovery_trigger": "PUBLIC_LANDMARK",
+      "discovery_radius_m": 0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": true
+    },
+    {
+      "id": "mountain_pass_03",
+      "kind": "mountain_pass",
+      "subtype": "",
+      "x": -237.3,
+      "y": -3183.6,
+      "z": 248.32,
+      "map_uv": [
+        0.4851687,
+        0.8537333
+      ],
+      "sector_id": "S15_15",
+      "default_visibility": "BASE_CHART",
+      "discovery_trigger": "PUBLIC_LANDMARK",
+      "discovery_radius_m": 0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": true
+    },
+    {
+      "id": "mountain_pass_04",
+      "kind": "mountain_pass",
+      "subtype": "",
+      "x": 107.3,
+      "y": -2296.4,
+      "z": 388.96,
+      "map_uv": [
+        0.5067063,
+        0.7551556
+      ],
+      "sector_id": "S13_16",
+      "default_visibility": "BASE_CHART",
+      "discovery_trigger": "PUBLIC_LANDMARK",
+      "discovery_radius_m": 0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": true
+    },
+    {
+      "id": "mountain_pass_05",
+      "kind": "mountain_pass",
+      "subtype": "",
+      "x": 1050.0,
+      "y": -708.0,
+      "z": 629.0,
+      "map_uv": [
+        0.565625,
+        0.5786667
+      ],
+      "sector_id": "S10_18",
+      "default_visibility": "BASE_CHART",
+      "discovery_trigger": "PUBLIC_LANDMARK",
+      "discovery_radius_m": 0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": true
+    },
+    {
+      "id": "mountain_pass_06",
+      "kind": "mountain_pass",
+      "subtype": "",
+      "x": 340.0,
+      "y": 1606.7,
+      "z": 204.51,
+      "map_uv": [
+        0.52125,
+        0.3214778
+      ],
+      "sector_id": "S05_16",
+      "default_visibility": "BASE_CHART",
+      "discovery_trigger": "PUBLIC_LANDMARK",
+      "discovery_radius_m": 0,
+      "shareable_after_discovery": true,
+      "base_chart_visible": true
+    },
+    {
+      "id": "ridge_accent_01",
+      "kind": "ridge_accent_target",
+      "subtype": "",
+      "x": -70.0,
+      "y": 360.0,
+      "z": 728.95,
+      "map_uv": [
+        0.495625,
+        0.46
+      ],
+      "sector_id": "S08_15",
+      "default_visibility": "INTERNAL_HIDDEN",
+      "discovery_trigger": "NONE",
+      "discovery_radius_m": 0,
+      "shareable_after_discovery": false,
+      "base_chart_visible": false
+    },
+    {
+      "id": "ridge_accent_02",
+      "kind": "ridge_accent_target",
+      "subtype": "",
+      "x": 1130.0,
+      "y": -3320.0,
+      "z": 668.68,
+      "map_uv": [
+        0.570625,
+        0.8688889
+      ],
+      "sector_id": "S15_18",
+      "default_visibility": "INTERNAL_HIDDEN",
+      "discovery_trigger": "NONE",
+      "discovery_radius_m": 0,
+      "shareable_after_discovery": false,
+      "base_chart_visible": false
+    },
+    {
+      "id": "ridge_accent_03",
+      "kind": "ridge_accent_target",
+      "subtype": "",
+      "x": 1130.0,
+      "y": 520.0,
+      "z": 708.85,
+      "map_uv": [
+        0.570625,
+        0.4422222
+      ],
+      "sector_id": "S07_18",
+      "default_visibility": "INTERNAL_HIDDEN",
+      "discovery_trigger": "NONE",
+      "discovery_radius_m": 0,
+      "shareable_after_discovery": false,
+      "base_chart_visible": false
+    },
+    {
+      "id": "ridge_accent_04",
+      "kind": "ridge_accent_target",
+      "subtype": "",
+      "x": 1610.0,
+      "y": -2840.0,
+      "z": 608.14,
+      "map_uv": [
+        0.600625,
+        0.8155556
+      ],
+      "sector_id": "S14_19",
+      "default_visibility": "INTERNAL_HIDDEN",
+      "discovery_trigger": "NONE",
+      "discovery_radius_m": 0,
+      "shareable_after_discovery": false,
+      "base_chart_visible": false
+    },
+    {
+      "id": "ridge_accent_05",
+      "kind": "ridge_accent_target",
+      "subtype": "",
+      "x": 50.0,
+      "y": -760.0,
+      "z": 574.82,
+      "map_uv": [
+        0.503125,
+        0.5844444
+      ],
+      "sector_id": "S10_16",
+      "default_visibility": "INTERNAL_HIDDEN",
+      "discovery_trigger": "NONE",
+      "discovery_radius_m": 0,
+      "shareable_after_discovery": false,
+      "base_chart_visible": false
+    },
+    {
+      "id": "ridge_accent_06",
+      "kind": "ridge_accent_target",
+      "subtype": "",
+      "x": 1370.0,
+      "y": 1320.0,
+      "z": 653.63,
+      "map_uv": [
+        0.585625,
+        0.3533333
+      ],
+      "sector_id": "S06_18",
+      "default_visibility": "INTERNAL_HIDDEN",
+      "discovery_trigger": "NONE",
+      "discovery_radius_m": 0,
+      "shareable_after_discovery": false,
+      "base_chart_visible": false
+    },
+    {
+      "id": "ridge_accent_07",
+      "kind": "ridge_accent_target",
+      "subtype": "",
+      "x": -70.0,
+      "y": 3080.0,
+      "z": 421.09,
+      "map_uv": [
+        0.495625,
+        0.1577778
+      ],
+      "sector_id": "S02_15",
+      "default_visibility": "INTERNAL_HIDDEN",
+      "discovery_trigger": "NONE",
+      "discovery_radius_m": 0,
+      "shareable_after_discovery": false,
+      "base_chart_visible": false
+    },
+    {
+      "id": "ridge_accent_08",
+      "kind": "ridge_accent_target",
+      "subtype": "",
+      "x": 290.0,
+      "y": -2520.0,
+      "z": 413.71,
+      "map_uv": [
+        0.518125,
+        0.78
+      ],
+      "sector_id": "S14_16",
+      "default_visibility": "INTERNAL_HIDDEN",
+      "discovery_trigger": "NONE",
+      "discovery_radius_m": 0,
+      "shareable_after_discovery": false,
+      "base_chart_visible": false
+    },
+    {
+      "id": "ridge_accent_09",
+      "kind": "ridge_accent_target",
+      "subtype": "",
+      "x": 530.0,
+      "y": 1000.0,
+      "z": 512.31,
+      "map_uv": [
+        0.533125,
+        0.3888889
+      ],
+      "sector_id": "S07_17",
+      "default_visibility": "INTERNAL_HIDDEN",
+      "discovery_trigger": "NONE",
+      "discovery_radius_m": 0,
+      "shareable_after_discovery": false,
+      "base_chart_visible": false
+    },
+    {
+      "id": "ridge_accent_10",
+      "kind": "ridge_accent_target",
+      "subtype": "",
+      "x": -1030.0,
+      "y": 3240.0,
+      "z": 373.28,
+      "map_uv": [
+        0.435625,
+        0.14
+      ],
+      "sector_id": "S02_13",
+      "default_visibility": "INTERNAL_HIDDEN",
+      "discovery_trigger": "NONE",
+      "discovery_radius_m": 0,
+      "shareable_after_discovery": false,
+      "base_chart_visible": false
+    },
+    {
+      "id": "ridge_accent_11",
+      "kind": "ridge_accent_target",
+      "subtype": "",
+      "x": 1730.0,
+      "y": -1080.0,
+      "z": 386.09,
+      "map_uv": [
+        0.608125,
+        0.62
+      ],
+      "sector_id": "S11_19",
+      "default_visibility": "INTERNAL_HIDDEN",
+      "discovery_trigger": "NONE",
+      "discovery_radius_m": 0,
+      "shareable_after_discovery": false,
+      "base_chart_visible": false
+    },
+    {
+      "id": "ridge_accent_12",
+      "kind": "ridge_accent_target",
+      "subtype": "",
+      "x": 890.0,
+      "y": 2120.0,
+      "z": 285.14,
+      "map_uv": [
+        0.555625,
+        0.2644444
+      ],
+      "sector_id": "S04_17",
+      "default_visibility": "INTERNAL_HIDDEN",
+      "discovery_trigger": "NONE",
+      "discovery_radius_m": 0,
+      "shareable_after_discovery": false,
+      "base_chart_visible": false
+    },
+    {
+      "id": "ridge_accent_13",
+      "kind": "ridge_accent_target",
+      "subtype": "",
+      "x": -70.0,
+      "y": 1640.0,
+      "z": 183.11,
+      "map_uv": [
+        0.495625,
+        0.3177778
+      ],
+      "sector_id": "S05_15",
+      "default_visibility": "INTERNAL_HIDDEN",
+      "discovery_trigger": "NONE",
+      "discovery_radius_m": 0,
+      "shareable_after_discovery": false,
+      "base_chart_visible": false
+    },
+    {
+      "id": "ridge_accent_14",
+      "kind": "ridge_accent_target",
+      "subtype": "",
+      "x": 1130.0,
+      "y": -3640.0,
+      "z": 630.65,
+      "map_uv": [
+        0.570625,
+        0.9044444
+      ],
+      "sector_id": "S16_18",
+      "default_visibility": "INTERNAL_HIDDEN",
+      "discovery_trigger": "NONE",
+      "discovery_radius_m": 0,
+      "shareable_after_discovery": false,
+      "base_chart_visible": false
+    },
+    {
+      "id": "ridge_accent_15",
+      "kind": "ridge_accent_target",
+      "subtype": "",
+      "x": -1150.0,
+      "y": 3560.0,
+      "z": 383.87,
+      "map_uv": [
+        0.428125,
+        0.1044444
+      ],
+      "sector_id": "S01_13",
+      "default_visibility": "INTERNAL_HIDDEN",
+      "discovery_trigger": "NONE",
+      "discovery_radius_m": 0,
+      "shareable_after_discovery": false,
+      "base_chart_visible": false
+    },
+    {
+      "id": "ridge_accent_16",
+      "kind": "ridge_accent_target",
+      "subtype": "",
+      "x": 410.0,
+      "y": 1320.0,
+      "z": 297.17,
+      "map_uv": [
+        0.525625,
+        0.3533333
+      ],
+      "sector_id": "S06_16",
+      "default_visibility": "INTERNAL_HIDDEN",
+      "discovery_trigger": "NONE",
+      "discovery_radius_m": 0,
+      "shareable_after_discovery": false,
+      "base_chart_visible": false
+    }
+  ]
+}

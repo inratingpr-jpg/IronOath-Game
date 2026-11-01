@@ -1,0 +1,55 @@
+{
+  "assetId": "Building.Forge.Workshop.01",
+  "displayName": "Forge Workshop 01",
+  "category": "Building.Crafting.Forge",
+  "build": "v152",
+  "sourceAsset": "01_Source/Forge_version_1_SOURCE.fbx",
+  "productionStatus": "SOURCE_INTEGRATED_RETOPO_REQUIRED",
+  "gameplayTags": [
+    "Building.Placeable",
+    "Building.Crafting",
+    "Building.Forge",
+    "Building.HeatSource",
+    "Building.SmokeSource",
+    "Building.Repairable"
+  ],
+  "functions": [
+    "smelting",
+    "forging",
+    "repair",
+    "fuel_storage",
+    "crafting_interaction"
+  ],
+  "scalePolicy": {
+    "mode": "CALIBRATE_BY_CHARACTER_AND_DOOR",
+    "sourceDimensionsSceneUnits": [
+      0.9794921875,
+      0.90185546875,
+      0.7151488065719604
+    ],
+    "finalScaleFactor": null,
+    "doorClearHeightTargetM": 2.15,
+    "note": "Do not freeze scale until doorway/interior is measured against the final default character."
+  },
+  "placement": {
+    "requiresGroundSupport": true,
+    "allowSlope": false,
+    "foundationContactRequired": true,
+    "gridFootprint": "PENDING_AFTER_SCALE_CALIBRATION",
+    "rotationStepDegrees": 15,
+    "serverAuthoritativePlacement": true
+  },
+  "runtime": {
+    "damageable": true,
+    "repairable": true,
+    "flammable": "DESIGN_PENDING",
+    "heatGameplay": "DESIGN_PENDING",
+    "smokeVfx": true,
+    "fireVfx": true
+  },
+  "copyright": {
+    "sourceProvidedByUser": true,
+    "thirdPartyGameAssetsCopied": false,
+    "notes": "Treat source/license provenance separately before commercial release."
+  }
+}

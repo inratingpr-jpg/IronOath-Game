@@ -1,0 +1,38 @@
+{
+  "version": "V214.4_SOURCE_PAIRING",
+  "swordAsset": "SM_IO_Chinese_Jian_01",
+  "scabbardAsset": "SM_IO_Chinese_Jian_Scabbard_01",
+  "swordOverallLengthCm": 98.605347,
+  "swordTraceTipCm": 0.8,
+  "swordSheathMouthMarkerCm": 70.4,
+  "effectiveBladeInsertionSpanCm": 69.6,
+  "scabbardSourceLengthCm": 99.8046875,
+  "sourceLengthVsBladeSpanRatio": 1.434,
+  "status": "SOURCE_RECEIVED_LENGTH_CORRECTION_REQUIRED",
+  "orientation": {
+    "swordImportedLongAxis": "Y",
+    "scabbardSourceLongAxis": "Y",
+    "scabbardTipCandidateLocalYcm": 0.0,
+    "scabbardMouthCandidateLocalYcm": 99.8046875
+  },
+  "blenderCorrection": {
+    "policy": "LONG_AXIS_ONLY; DO_NOT_UNIFORMLY_SCALE CROSS_SECTION",
+    "recommendedExternalLengthRangeCm": [
+      73.0,
+      76.0
+    ],
+    "provisionalExternalLengthCm": 75.0,
+    "provisionalYScale": 0.751468,
+    "applyAutomatically": false,
+    "reason": "Keep opening/cross-section large enough for the existing blade while shortening the sheath to blade length."
+  },
+  "requiredVisualQA": [
+    "Confirm scabbard mouth end and opening",
+    "Check blade width/thickness clearance",
+    "Check guard does not enter scabbard",
+    "Check hip placement on Female B",
+    "Check draw/sheath animation path without clipping",
+    "Inspect topology/non-manifold areas"
+  ],
+  "ueRuntimeStatus": "NOT_FINAL; SOURCE ASSET ONLY UNTIL BLENDER QA"
+}

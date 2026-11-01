@@ -1,0 +1,8 @@
+﻿marker_id,label_ru,creation,persistence,lifetime,visibility,icon
+CAMPFIRE_TEMP,Костёр,AUTO_PERSONAL,dynamic,while structure exists,owner only by default,fire
+HOME_HEARTH,Домашний очаг,AUTO_PERSONAL,persistent,while base anchor exists,owner + explicitly shared,home
+SHE_HEARTH,Очаг общины,COMMUNITY,persistent,while community exists,members after map sync,banner
+PLAYER_COORD_SNAPSHOT,Координата игрока,MANUAL_SHARE,snapshot,"timestamped, never tracks player",any selected recipient,crosshair
+MANUAL_PIN,Личная отметка,MANUAL_PERSONAL,persistent,until removed,owner; optionally share copy,pin
+DISCOVERED_MINE,Найденная шахта,DISCOVERY,knowledge,until forgotten/reset policy,owner; community after contribution,mine
+DISCOVERED_CAVE,Найденная пещера,DISCOVERY,knowledge,until forgotten/reset policy,owner; community after contribution,cave

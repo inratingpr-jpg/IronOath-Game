@@ -1,0 +1,8 @@
+{
+  "version": "V212.5",
+  "title": "PHYSICAL_MAP_CHARACTER_INTEGRATION",
+  "base": "V212.4",
+  "part3_dependency": "V205",
+  "status": "CHARACTER_BLOCKOUT_GENERATOR_READY; BLENDER_QA_REQUIRED; UE5_UASSETS_NOT_GENERATED",
+  "notes": "Reconstructed integration manifest from the canonical V212.5 full-merge contract after container reset. No gameplay/world geometry is invented here."
+}

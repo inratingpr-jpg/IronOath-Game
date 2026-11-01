@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 324" width="1152" height="648">
+<rect width="576" height="324" fill="#dbc798" stroke="#6b5234" stroke-width="4"/>
+<path d="M192 0V324M384 0V324M0 162H576" stroke="#806647" stroke-width="2" stroke-dasharray="10 8"/>
+<g font-family="sans-serif" font-size="18" fill="#5b442b" text-anchor="middle">
+<text x="96" y="86">TL</text><text x="288" y="86">TC</text><text x="480" y="86">TR</text>
+<text x="96" y="248">BL</text><text x="288" y="248">BC</text><text x="480" y="248">BR</text>
+</g></svg>

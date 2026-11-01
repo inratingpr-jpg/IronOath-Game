@@ -1,0 +1,38 @@
+{
+  "version": "V212.6",
+  "pass": true,
+  "checks": {
+    "cell_count": 9216,
+    "sector_count": 576,
+    "subzone_count_present": 14,
+    "expected_subzone_count": 14,
+    "min_level": 1,
+    "max_level": 70,
+    "all_cells_assigned": true,
+    "community_player_cap": 10,
+    "resident_npc_cap": 20,
+    "field_npc_cap": 6,
+    "follower_per_player": 1,
+    "live_gps_enabled": false,
+    "coordinate_accuracy_m": 125,
+    "biome_colors_distinct": true,
+    "one_mine_one_ore_unchanged": true,
+    "no_rope_unchanged": true
+  },
+  "zone_cell_counts": {
+    "J4_DEEP_JUNGLE": 1080,
+    "J3_DENSE_JUNGLE": 1086,
+    "J2_RIVER_GREEN": 1082,
+    "J1_OUTER_JUNGLE": 1085,
+    "R1_LOWER_RIDGE": 274,
+    "S2_FROZEN_VALLEYS": 572,
+    "S3_HIGH_SNOW": 564,
+    "R2_MOUNTAIN_PASSES": 264,
+    "R3_HIGH_RIDGE": 272,
+    "S1_SNOW_FOOTHILLS": 559,
+    "R4_SUMMIT_WILDS": 274,
+    "D1_OASIS_MARGIN": 707,
+    "D2_DRY_WADI": 694,
+    "D3_DEEP_DESERT": 703
+  }
+}

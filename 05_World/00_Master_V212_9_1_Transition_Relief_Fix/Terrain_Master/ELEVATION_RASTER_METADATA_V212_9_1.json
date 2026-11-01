@@ -1,0 +1,32 @@
+{
+  "format": "IronOath Transition Relief Fix V212.9.1",
+  "world_bounds_m": {
+    "xmin": -8000.0,
+    "xmax": 8000.0,
+    "ymin": -4500.0,
+    "ymax": 4500.0
+  },
+  "grid": [
+    4033,
+    2269
+  ],
+  "pixel_spacing_m": [
+    3.9682539682539684,
+    3.9682539682539684
+  ],
+  "raw_orientation": "row0=south; columns west_to_east",
+  "heightmap_png_orientation": "north-up",
+  "authoritative_elevation": "Terrain_Master/IronOath_V212_9_1_TRANSITION_FIXED_ELEVATION_4033x2269_F32.raw",
+  "height_encoding_u16": {
+    "min_m": -10.0,
+    "max_m": 1630.0
+  },
+  "transition_bands_m": {
+    "jungle_ridge": 1000,
+    "desert_ridge": 950,
+    "snow_ridge": 550
+  },
+  "water_protection_halo_m": 120,
+  "summit_protection": "starts 1350m; zero modification at 1600m",
+  "orientation_bug_corrected_from_v212_9_validation": true
+}

@@ -1,0 +1,16 @@
+{
+  "package": "IronOath_v213_RUNTIME_CANON_FIX_01_SAFE",
+  "base": "V212.9.1 runtime source",
+  "changes": [
+    "IONameWidget.cpp C4458 Slot shadowing fix (automatic script)",
+    "IOResourceActor.cpp Bronze->Tin mineable ore canonical correction"
+  ],
+  "deferred": [
+    "16x9 km rectangular runtime world",
+    "true Snow biome",
+    "world/save bounds migration"
+  ],
+  "resource_actor_bronze_occurrences_before": 3,
+  "resource_actor_bronze_occurrences_after": 0,
+  "resource_actor_tin_occurrences_after": 3
+}

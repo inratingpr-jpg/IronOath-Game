@@ -1,0 +1,37 @@
+{
+  "version": "V196",
+  "runtime": "1.15.0",
+  "system": "Female B Ladder Climbing",
+  "movement_mode": "MOVE_Flying while attached (scaffold; isolated from grounded/swimming states)",
+  "priority": [
+    "Death/Ragdoll",
+    "RagdollRecovery",
+    "Climbing",
+    "Swimming",
+    "FallLanding",
+    "GroundLocomotion"
+  ],
+  "states": [
+    "EnterBottom",
+    "EnterTop",
+    "Paused",
+    "Climbing",
+    "ExitBottom",
+    "ExitTop"
+  ],
+  "ladder_convention": "+X points away from wall toward climber; +Z is ladder up",
+  "rung_ik": {
+    "hands": [
+      "hand_l",
+      "hand_r"
+    ],
+    "feet": [
+      "foot_l",
+      "foot_r"
+    ],
+    "targets": "computed from UIronOathLadderComponent rung spacing",
+    "animgraph": "TwoBoneIK/ControlRig after ladder base pose"
+  },
+  "network": "server validates begin/end; input replicated; authority plus autonomous proxy drive alignment scaffold",
+  "motion_warping": "recommended for production EnterTop/ExitTop root-motion montages; optional in V196 scaffold"
+}

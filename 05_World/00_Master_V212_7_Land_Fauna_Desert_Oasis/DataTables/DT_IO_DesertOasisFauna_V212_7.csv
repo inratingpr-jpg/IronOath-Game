@@ -1,0 +1,7 @@
+﻿species_id,relative_presence,time_window,behaviour
+goitered_gazelle,1.0,DAWN_DUSK,DRINK_GRAZE
+kulan,0.65,DAWN_DUSK,DRINK_PASS_THROUGH
+wild_bactrian_camel,0.3,DAY_DUSK,RARE_WATER_VISIT
+corsac_fox,0.55,NIGHT,HUNT_EDGE
+desert_wolf,0.25,DUSK_NIGHT,PREDATOR_VISIT
+jerboa,1.0,NIGHT,LOCAL_RESIDENT

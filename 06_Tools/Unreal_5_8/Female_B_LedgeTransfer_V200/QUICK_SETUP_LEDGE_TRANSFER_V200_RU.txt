@@ -1,0 +1,3 @@
+Corner: TryCornerTurn(-1) = влево, TryCornerTurn(+1) = вправо. По умолчанию bAutoCornerFromShimmy=true — blocked shimmy пробует безопасный corner turn.
+Transfer: TryLedgeTransfer(Side, Vertical). Примеры: (-1,0) слева, (1,0) справа, (0,1) выше, (0,-1) ниже.
+Перед запуском сервер ищет цель, проверяет диапазон и capsule arc. При физическом прерывании во время перехода — MOVE_Falling.

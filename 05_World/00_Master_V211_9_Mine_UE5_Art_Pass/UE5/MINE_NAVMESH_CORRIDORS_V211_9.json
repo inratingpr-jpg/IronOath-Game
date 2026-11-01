@@ -1,0 +1,1467 @@
+{
+  "version": "V211_9",
+  "agent": "human",
+  "mine_count": 22,
+  "mines": [
+    {
+      "mine_id": "jungle_copper_mine_01",
+      "segments": [
+        {
+          "segment": 0,
+          "start_world_m": [
+            -1990.4,
+            2680.9,
+            567.97
+          ],
+          "end_world_m": [
+            -1968.952,
+            2663.593,
+            565.89
+          ],
+          "length_xy_m": 27.56,
+          "yaw_deg": -38.9,
+          "walk_width_m": 1.624
+        },
+        {
+          "segment": 1,
+          "start_world_m": [
+            -1968.952,
+            2663.593,
+            565.89
+          ],
+          "end_world_m": [
+            -1945.304,
+            2642.739,
+            562.94
+          ],
+          "length_xy_m": 31.53,
+          "yaw_deg": -41.408,
+          "walk_width_m": 1.624
+        },
+        {
+          "segment": 2,
+          "start_world_m": [
+            -1945.304,
+            2642.739,
+            562.94
+          ],
+          "end_world_m": [
+            -1913.798,
+            2619.09,
+            559.29
+          ],
+          "length_xy_m": 39.394,
+          "yaw_deg": -36.892,
+          "walk_width_m": 1.624
+        }
+      ],
+      "agent_notes": "human capsule; no rope/ladders; keep NavMesh walkable only on gallery floor"
+    },
+    {
+      "mine_id": "jungle_copper_mine_02",
+      "segments": [
+        {
+          "segment": 0,
+          "start_world_m": [
+            -3177.0,
+            -3236.2,
+            253.05
+          ],
+          "end_world_m": [
+            -3200.823,
+            -3239.421,
+            250.82
+          ],
+          "length_xy_m": 24.04,
+          "yaw_deg": -172.3,
+          "walk_width_m": 1.583
+        },
+        {
+          "segment": 1,
+          "start_world_m": [
+            -3200.823,
+            -3239.421,
+            250.82
+          ],
+          "end_world_m": [
+            -3224.265,
+            -3245.466,
+            248.21
+          ],
+          "length_xy_m": 24.208,
+          "yaw_deg": -165.539,
+          "walk_width_m": 1.583
+        },
+        {
+          "segment": 2,
+          "start_world_m": [
+            -3224.265,
+            -3245.466,
+            248.21
+          ],
+          "end_world_m": [
+            -3246.554,
+            -3252.789,
+            246.08
+          ],
+          "length_xy_m": 23.462,
+          "yaw_deg": -161.814,
+          "walk_width_m": 1.583
+        },
+        {
+          "segment": 3,
+          "start_world_m": [
+            -3246.554,
+            -3252.789,
+            246.08
+          ],
+          "end_world_m": [
+            -3271.549,
+            -3254.584,
+            243.37
+          ],
+          "length_xy_m": 25.059,
+          "yaw_deg": -175.892,
+          "walk_width_m": 1.583
+        }
+      ],
+      "agent_notes": "human capsule; no rope/ladders; keep NavMesh walkable only on gallery floor"
+    },
+    {
+      "mine_id": "jungle_copper_mine_03",
+      "segments": [
+        {
+          "segment": 0,
+          "start_world_m": [
+            -6698.6,
+            1321.3,
+            356.98
+          ],
+          "end_world_m": [
+            -6697.957,
+            1305.349,
+            355.68
+          ],
+          "length_xy_m": 15.964,
+          "yaw_deg": -87.693,
+          "walk_width_m": 1.755
+        },
+        {
+          "segment": 1,
+          "start_world_m": [
+            -6697.957,
+            1305.349,
+            355.68
+          ],
+          "end_world_m": [
+            -6705.588,
+            1289.745,
+            353.98
+          ],
+          "length_xy_m": 17.37,
+          "yaw_deg": -116.058,
+          "walk_width_m": 1.755
+        },
+        {
+          "segment": 2,
+          "start_world_m": [
+            -6705.588,
+            1289.745,
+            353.98
+          ],
+          "end_world_m": [
+            -6696.243,
+            1273.419,
+            352.22
+          ],
+          "length_xy_m": 18.811,
+          "yaw_deg": -60.214,
+          "walk_width_m": 1.755
+        },
+        {
+          "segment": 3,
+          "start_world_m": [
+            -6696.243,
+            1273.419,
+            352.22
+          ],
+          "end_world_m": [
+            -6700.507,
+            1255.022,
+            350.46
+          ],
+          "length_xy_m": 18.885,
+          "yaw_deg": -103.049,
+          "walk_width_m": 1.755
+        }
+      ],
+      "agent_notes": "human capsule; no rope/ladders; keep NavMesh walkable only on gallery floor"
+    },
+    {
+      "mine_id": "jungle_copper_mine_04",
+      "segments": [
+        {
+          "segment": 0,
+          "start_world_m": [
+            -880.4,
+            -3810.6,
+            373.15
+          ],
+          "end_world_m": [
+            -879.394,
+            -3780.267,
+            370.58
+          ],
+          "length_xy_m": 30.35,
+          "yaw_deg": 88.1,
+          "walk_width_m": 1.665
+        },
+        {
+          "segment": 1,
+          "start_world_m": [
+            -879.394,
+            -3780.267,
+            370.58
+          ],
+          "end_world_m": [
+            -883.382,
+            -3751.789,
+            368.01
+          ],
+          "length_xy_m": 28.756,
+          "yaw_deg": 97.972,
+          "walk_width_m": 1.665
+        },
+        {
+          "segment": 2,
+          "start_world_m": [
+            -883.382,
+            -3751.789,
+            368.01
+          ],
+          "end_world_m": [
+            -879.888,
+            -3727.611,
+            365.81
+          ],
+          "length_xy_m": 24.429,
+          "yaw_deg": 81.778,
+          "walk_width_m": 1.665
+        },
+        {
+          "segment": 3,
+          "start_world_m": [
+            -879.888,
+            -3727.611,
+            365.81
+          ],
+          "end_world_m": [
+            -877.046,
+            -3709.486,
+            363.98
+          ],
+          "length_xy_m": 18.347,
+          "yaw_deg": 81.087,
+          "walk_width_m": 1.665
+        }
+      ],
+      "agent_notes": "human capsule; no rope/ladders; keep NavMesh walkable only on gallery floor"
+    },
+    {
+      "mine_id": "jungle_copper_mine_05",
+      "segments": [
+        {
+          "segment": 0,
+          "start_world_m": [
+            -1492.8,
+            248.9,
+            206.23
+          ],
+          "end_world_m": [
+            -1468.508,
+            234.13,
+            204.69
+          ],
+          "length_xy_m": 28.43,
+          "yaw_deg": -31.3,
+          "walk_width_m": 1.804
+        },
+        {
+          "segment": 1,
+          "start_world_m": [
+            -1468.508,
+            234.13,
+            204.69
+          ],
+          "end_world_m": [
+            -1437.231,
+            224.745,
+            200.99
+          ],
+          "length_xy_m": 32.654,
+          "yaw_deg": -16.702,
+          "walk_width_m": 1.804
+        },
+        {
+          "segment": 2,
+          "start_world_m": [
+            -1437.231,
+            224.745,
+            200.99
+          ],
+          "end_world_m": [
+            -1412.805,
+            204.113,
+            197.75
+          ],
+          "length_xy_m": 31.974,
+          "yaw_deg": -40.188,
+          "walk_width_m": 1.804
+        },
+        {
+          "segment": 3,
+          "start_world_m": [
+            -1412.805,
+            204.113,
+            197.75
+          ],
+          "end_world_m": [
+            -1389.876,
+            181.019,
+            194.35
+          ],
+          "length_xy_m": 32.544,
+          "yaw_deg": -45.204,
+          "walk_width_m": 1.804
+        },
+        {
+          "segment": 4,
+          "start_world_m": [
+            -1389.876,
+            181.019,
+            194.35
+          ],
+          "end_world_m": [
+            -1357.83,
+            166.837,
+            190.81
+          ],
+          "length_xy_m": 35.044,
+          "yaw_deg": -23.873,
+          "walk_width_m": 1.804
+        }
+      ],
+      "agent_notes": "human capsule; no rope/ladders; keep NavMesh walkable only on gallery floor"
+    },
+    {
+      "mine_id": "jungle_copper_mine_06",
+      "segments": [
+        {
+          "segment": 0,
+          "start_world_m": [
+            -3980.9,
+            3427.7,
+            337.73
+          ],
+          "end_world_m": [
+            -3963.131,
+            3427.886,
+            336.23
+          ],
+          "length_xy_m": 17.77,
+          "yaw_deg": 0.6,
+          "walk_width_m": 1.574
+        },
+        {
+          "segment": 1,
+          "start_world_m": [
+            -3963.131,
+            3427.886,
+            336.23
+          ],
+          "end_world_m": [
+            -3946.614,
+            3433.959,
+            334.73
+          ],
+          "length_xy_m": 17.598,
+          "yaw_deg": 20.188,
+          "walk_width_m": 1.574
+        },
+        {
+          "segment": 2,
+          "start_world_m": [
+            -3946.614,
+            3433.959,
+            334.73
+          ],
+          "end_world_m": [
+            -3932.371,
+            3430.888,
+            333.44
+          ],
+          "length_xy_m": 14.57,
+          "yaw_deg": -12.168,
+          "walk_width_m": 1.574
+        },
+        {
+          "segment": 3,
+          "start_world_m": [
+            -3932.371,
+            3430.888,
+            333.44
+          ],
+          "end_world_m": [
+            -3921.683,
+            3428.32,
+            332.37
+          ],
+          "length_xy_m": 10.992,
+          "yaw_deg": -13.512,
+          "walk_width_m": 1.574
+        }
+      ],
+      "agent_notes": "human capsule; no rope/ladders; keep NavMesh walkable only on gallery floor"
+    },
+    {
+      "mine_id": "jungle_tin_mine_01",
+      "segments": [
+        {
+          "segment": 0,
+          "start_world_m": [
+            -4593.3,
+            593.6,
+            112.03
+          ],
+          "end_world_m": [
+            -4571.071,
+            595.482,
+            110.04
+          ],
+          "length_xy_m": 22.308,
+          "yaw_deg": 4.839,
+          "walk_width_m": 1.525
+        },
+        {
+          "segment": 1,
+          "start_world_m": [
+            -4571.071,
+            595.482,
+            110.04
+          ],
+          "end_world_m": [
+            -4548.718,
+            587.154,
+            107.44
+          ],
+          "length_xy_m": 23.854,
+          "yaw_deg": -20.432,
+          "walk_width_m": 1.525
+        },
+        {
+          "segment": 2,
+          "start_world_m": [
+            -4548.718,
+            587.154,
+            107.44
+          ],
+          "end_world_m": [
+            -4526.621,
+            599.785,
+            104.75
+          ],
+          "length_xy_m": 25.453,
+          "yaw_deg": 29.752,
+          "walk_width_m": 1.525
+        },
+        {
+          "segment": 3,
+          "start_world_m": [
+            -4526.621,
+            599.785,
+            104.75
+          ],
+          "end_world_m": [
+            -4500.62,
+            595.802,
+            102.06
+          ],
+          "length_xy_m": 26.304,
+          "yaw_deg": -8.709,
+          "walk_width_m": 1.525
+        }
+      ],
+      "agent_notes": "human capsule; no rope/ladders; keep NavMesh walkable only on gallery floor"
+    },
+    {
+      "mine_id": "jungle_tin_mine_02",
+      "segments": [
+        {
+          "segment": 0,
+          "start_world_m": [
+            -842.1,
+            -1819.1,
+            296.62
+          ],
+          "end_world_m": [
+            -820.055,
+            -1812.459,
+            295.02
+          ],
+          "length_xy_m": 23.023,
+          "yaw_deg": 16.764,
+          "walk_width_m": 1.583
+        },
+        {
+          "segment": 1,
+          "start_world_m": [
+            -820.055,
+            -1812.459,
+            295.02
+          ],
+          "end_world_m": [
+            -796.411,
+            -1812.14,
+            292.93
+          ],
+          "length_xy_m": 23.646,
+          "yaw_deg": 0.775,
+          "walk_width_m": 1.583
+        },
+        {
+          "segment": 2,
+          "start_world_m": [
+            -796.411,
+            -1812.14,
+            292.93
+          ],
+          "end_world_m": [
+            -776.05,
+            -1798.849,
+            290.76
+          ],
+          "length_xy_m": 24.316,
+          "yaw_deg": 33.134,
+          "walk_width_m": 1.583
+        },
+        {
+          "segment": 3,
+          "start_world_m": [
+            -776.05,
+            -1798.849,
+            290.76
+          ],
+          "end_world_m": [
+            -749.358,
+            -1794.921,
+            288.6
+          ],
+          "length_xy_m": 26.979,
+          "yaw_deg": 8.371,
+          "walk_width_m": 1.583
+        }
+      ],
+      "agent_notes": "human capsule; no rope/ladders; keep NavMesh walkable only on gallery floor"
+    },
+    {
+      "mine_id": "jungle_tin_mine_03",
+      "segments": [
+        {
+          "segment": 0,
+          "start_world_m": [
+            -4555.0,
+            -2853.2,
+            368.62
+          ],
+          "end_world_m": [
+            -4540.069,
+            -2857.822,
+            367.49
+          ],
+          "length_xy_m": 15.63,
+          "yaw_deg": -17.2,
+          "walk_width_m": 1.656
+        },
+        {
+          "segment": 1,
+          "start_world_m": [
+            -4540.069,
+            -2857.822,
+            367.49
+          ],
+          "end_world_m": [
+            -4526.152,
+            -2865.72,
+            366.16
+          ],
+          "length_xy_m": 16.002,
+          "yaw_deg": -29.577,
+          "walk_width_m": 1.656
+        },
+        {
+          "segment": 2,
+          "start_world_m": [
+            -4526.152,
+            -2865.72,
+            366.16
+          ],
+          "end_world_m": [
+            -4513.333,
+            -2875.069,
+            365.08
+          ],
+          "length_xy_m": 15.866,
+          "yaw_deg": -36.103,
+          "walk_width_m": 1.656
+        },
+        {
+          "segment": 3,
+          "start_world_m": [
+            -4513.333,
+            -2875.069,
+            365.08
+          ],
+          "end_world_m": [
+            -4497.245,
+            -2878.081,
+            363.71
+          ],
+          "length_xy_m": 16.368,
+          "yaw_deg": -10.605,
+          "walk_width_m": 1.656
+        }
+      ],
+      "agent_notes": "human capsule; no rope/ladders; keep NavMesh walkable only on gallery floor"
+    },
+    {
+      "mine_id": "jungle_tin_mine_04",
+      "segments": [
+        {
+          "segment": 0,
+          "start_world_m": [
+            -2756.0,
+            3695.7,
+            428.5
+          ],
+          "end_world_m": [
+            -2740.612,
+            3667.825,
+            426.49
+          ],
+          "length_xy_m": 31.84,
+          "yaw_deg": -61.1,
+          "walk_width_m": 1.747
+        },
+        {
+          "segment": 1,
+          "start_world_m": [
+            -2740.612,
+            3667.825,
+            426.49
+          ],
+          "end_world_m": [
+            -2722.367,
+            3643.961,
+            424.47
+          ],
+          "length_xy_m": 30.04,
+          "yaw_deg": -52.6,
+          "walk_width_m": 1.747
+        },
+        {
+          "segment": 2,
+          "start_world_m": [
+            -2722.367,
+            3643.961,
+            424.47
+          ],
+          "end_world_m": [
+            -2712.176,
+            3620.493,
+            422.75
+          ],
+          "length_xy_m": 25.585,
+          "yaw_deg": -66.528,
+          "walk_width_m": 1.747
+        },
+        {
+          "segment": 3,
+          "start_world_m": [
+            -2712.176,
+            3620.493,
+            422.75
+          ],
+          "end_world_m": [
+            -2704.709,
+            3602.787,
+            421.31
+          ],
+          "length_xy_m": 19.216,
+          "yaw_deg": -67.134,
+          "walk_width_m": 1.747
+        }
+      ],
+      "agent_notes": "human capsule; no rope/ladders; keep NavMesh walkable only on gallery floor"
+    },
+    {
+      "mine_id": "ridge_iron_mine_01",
+      "segments": [
+        {
+          "segment": 0,
+          "start_world_m": [
+            1014.4,
+            -1129.8,
+            811.35
+          ],
+          "end_world_m": [
+            1021.235,
+            -1103.37,
+            809.6
+          ],
+          "length_xy_m": 27.3,
+          "yaw_deg": 75.5,
+          "walk_width_m": 1.673
+        },
+        {
+          "segment": 1,
+          "start_world_m": [
+            1021.235,
+            -1103.37,
+            809.6
+          ],
+          "end_world_m": [
+            1028.851,
+            -1073.123,
+            807.12
+          ],
+          "length_xy_m": 31.191,
+          "yaw_deg": 75.867,
+          "walk_width_m": 1.673
+        },
+        {
+          "segment": 2,
+          "start_world_m": [
+            1028.851,
+            -1073.123,
+            807.12
+          ],
+          "end_world_m": [
+            1038.807,
+            -1035.425,
+            804.06
+          ],
+          "length_xy_m": 38.991,
+          "yaw_deg": 75.206,
+          "walk_width_m": 1.673
+        }
+      ],
+      "agent_notes": "human capsule; no rope/ladders; keep NavMesh walkable only on gallery floor"
+    },
+    {
+      "mine_id": "ridge_iron_mine_02",
+      "segments": [
+        {
+          "segment": 0,
+          "start_world_m": [
+            153.1,
+            3772.3,
+            853.61
+          ],
+          "end_world_m": [
+            129.831,
+            3762.294,
+            851.54
+          ],
+          "length_xy_m": 25.329,
+          "yaw_deg": -156.731,
+          "walk_width_m": 1.804
+        },
+        {
+          "segment": 1,
+          "start_world_m": [
+            129.831,
+            3762.294,
+            851.54
+          ],
+          "end_world_m": [
+            103.524,
+            3760.621,
+            848.85
+          ],
+          "length_xy_m": 26.361,
+          "yaw_deg": -176.362,
+          "walk_width_m": 1.804
+        },
+        {
+          "segment": 2,
+          "start_world_m": [
+            103.524,
+            3760.621,
+            848.85
+          ],
+          "end_world_m": [
+            83.465,
+            3741.844,
+            846.06
+          ],
+          "length_xy_m": 27.476,
+          "yaw_deg": -136.89,
+          "walk_width_m": 1.804
+        },
+        {
+          "segment": 3,
+          "start_world_m": [
+            83.465,
+            3741.844,
+            846.06
+          ],
+          "end_world_m": [
+            54.477,
+            3735.219,
+            843.27
+          ],
+          "length_xy_m": 29.736,
+          "yaw_deg": -167.125,
+          "walk_width_m": 1.804
+        }
+      ],
+      "agent_notes": "human capsule; no rope/ladders; keep NavMesh walkable only on gallery floor"
+    },
+    {
+      "mine_id": "ridge_iron_mine_03",
+      "segments": [
+        {
+          "segment": 0,
+          "start_world_m": [
+            995.2,
+            -3848.9,
+            575.45
+          ],
+          "end_world_m": [
+            998.602,
+            -3834.62,
+            574.66
+          ],
+          "length_xy_m": 14.68,
+          "yaw_deg": 76.6,
+          "walk_width_m": 1.829
+        },
+        {
+          "segment": 1,
+          "start_world_m": [
+            998.602,
+            -3834.62,
+            574.66
+          ],
+          "end_world_m": [
+            995.411,
+            -3818.758,
+            573.6
+          ],
+          "length_xy_m": 16.179,
+          "yaw_deg": 101.375,
+          "walk_width_m": 1.829
+        },
+        {
+          "segment": 2,
+          "start_world_m": [
+            995.411,
+            -3818.758,
+            573.6
+          ],
+          "end_world_m": [
+            1008.686,
+            -3805.453,
+            572.36
+          ],
+          "length_xy_m": 18.795,
+          "yaw_deg": 45.066,
+          "walk_width_m": 1.829
+        },
+        {
+          "segment": 3,
+          "start_world_m": [
+            1008.686,
+            -3805.453,
+            572.36
+          ],
+          "end_world_m": [
+            1010.669,
+            -3783.967,
+            571.04
+          ],
+          "length_xy_m": 21.577,
+          "yaw_deg": 84.726,
+          "walk_width_m": 1.829
+        }
+      ],
+      "agent_notes": "human capsule; no rope/ladders; keep NavMesh walkable only on gallery floor"
+    },
+    {
+      "mine_id": "ridge_iron_mine_04",
+      "segments": [
+        {
+          "segment": 0,
+          "start_world_m": [
+            153.1,
+            1206.4,
+            394.83
+          ],
+          "end_world_m": [
+            130.964,
+            1190.958,
+            392.77
+          ],
+          "length_xy_m": 26.99,
+          "yaw_deg": -145.1,
+          "walk_width_m": 1.656
+        },
+        {
+          "segment": 1,
+          "start_world_m": [
+            130.964,
+            1190.958,
+            392.77
+          ],
+          "end_world_m": [
+            104.51,
+            1174.942,
+            389.85
+          ],
+          "length_xy_m": 30.925,
+          "yaw_deg": -148.808,
+          "walk_width_m": 1.656
+        },
+        {
+          "segment": 2,
+          "start_world_m": [
+            104.51,
+            1174.942,
+            389.85
+          ],
+          "end_world_m": [
+            74.029,
+            1151.239,
+            386.24
+          ],
+          "length_xy_m": 38.612,
+          "yaw_deg": -142.131,
+          "walk_width_m": 1.656
+        }
+      ],
+      "agent_notes": "human capsule; no rope/ladders; keep NavMesh walkable only on gallery floor"
+    },
+    {
+      "mine_id": "snow_silver_mine_01",
+      "segments": [
+        {
+          "segment": 0,
+          "start_world_m": [
+            2009.6,
+            1608.5,
+            690.72
+          ],
+          "end_world_m": [
+            2015.604,
+            1634.301,
+            688.73
+          ],
+          "length_xy_m": 26.49,
+          "yaw_deg": 76.9,
+          "walk_width_m": 1.747
+        },
+        {
+          "segment": 1,
+          "start_world_m": [
+            2015.604,
+            1634.301,
+            688.73
+          ],
+          "end_world_m": [
+            2016.916,
+            1661.203,
+            686.39
+          ],
+          "length_xy_m": 26.935,
+          "yaw_deg": 87.209,
+          "walk_width_m": 1.747
+        },
+        {
+          "segment": 2,
+          "start_world_m": [
+            2016.916,
+            1661.203,
+            686.39
+          ],
+          "end_world_m": [
+            2015.638,
+            1687.61,
+            684.49
+          ],
+          "length_xy_m": 26.438,
+          "yaw_deg": 92.771,
+          "walk_width_m": 1.747
+        },
+        {
+          "segment": 3,
+          "start_world_m": [
+            2015.638,
+            1687.61,
+            684.49
+          ],
+          "end_world_m": [
+            2024.463,
+            1713.843,
+            682.07
+          ],
+          "length_xy_m": 27.677,
+          "yaw_deg": 71.406,
+          "walk_width_m": 1.747
+        }
+      ],
+      "agent_notes": "human capsule; no rope/ladders; keep NavMesh walkable only on gallery floor"
+    },
+    {
+      "mine_id": "snow_silver_mine_02",
+      "segments": [
+        {
+          "segment": 0,
+          "start_world_m": [
+            4784.7,
+            1053.2,
+            415.17
+          ],
+          "end_world_m": [
+            4778.228,
+            1078.743,
+            413.19
+          ],
+          "length_xy_m": 26.35,
+          "yaw_deg": 104.218,
+          "walk_width_m": 1.804
+        },
+        {
+          "segment": 1,
+          "start_world_m": [
+            4778.228,
+            1078.743,
+            413.19
+          ],
+          "end_world_m": [
+            4778.057,
+            1105.614,
+            410.63
+          ],
+          "length_xy_m": 26.872,
+          "yaw_deg": 90.364,
+          "walk_width_m": 1.804
+        },
+        {
+          "segment": 2,
+          "start_world_m": [
+            4778.057,
+            1105.614,
+            410.63
+          ],
+          "end_world_m": [
+            4764.973,
+            1129.751,
+            407.96
+          ],
+          "length_xy_m": 27.455,
+          "yaw_deg": 118.461,
+          "walk_width_m": 1.804
+        },
+        {
+          "segment": 3,
+          "start_world_m": [
+            4764.973,
+            1129.751,
+            407.96
+          ],
+          "end_world_m": [
+            4761.229,
+            1160.352,
+            405.29
+          ],
+          "length_xy_m": 30.828,
+          "yaw_deg": 96.976,
+          "walk_width_m": 1.804
+        }
+      ],
+      "agent_notes": "human capsule; no rope/ladders; keep NavMesh walkable only on gallery floor"
+    },
+    {
+      "mine_id": "snow_silver_mine_03",
+      "segments": [
+        {
+          "segment": 0,
+          "start_world_m": [
+            2373.2,
+            3772.3,
+            431.18
+          ],
+          "end_world_m": [
+            2375.15,
+            3786.002,
+            430.15
+          ],
+          "length_xy_m": 13.84,
+          "yaw_deg": 81.9,
+          "walk_width_m": 1.665
+        },
+        {
+          "segment": 1,
+          "start_world_m": [
+            2375.15,
+            3786.002,
+            430.15
+          ],
+          "end_world_m": [
+            2371.327,
+            3800.515,
+            428.77
+          ],
+          "length_xy_m": 15.009,
+          "yaw_deg": 104.758,
+          "walk_width_m": 1.665
+        },
+        {
+          "segment": 2,
+          "start_world_m": [
+            2371.327,
+            3800.515,
+            428.77
+          ],
+          "end_world_m": [
+            2381.819,
+            3814.264,
+            427.16
+          ],
+          "length_xy_m": 17.295,
+          "yaw_deg": 52.652,
+          "walk_width_m": 1.665
+        },
+        {
+          "segment": 3,
+          "start_world_m": [
+            2381.819,
+            3814.264,
+            427.16
+          ],
+          "end_world_m": [
+            2382.061,
+            3834.563,
+            425.43
+          ],
+          "length_xy_m": 20.3,
+          "yaw_deg": 89.316,
+          "walk_width_m": 1.665
+        }
+      ],
+      "agent_notes": "human capsule; no rope/ladders; keep NavMesh walkable only on gallery floor"
+    },
+    {
+      "mine_id": "snow_lead_mine_01",
+      "segments": [
+        {
+          "segment": 0,
+          "start_world_m": [
+            3406.7,
+            1283.0,
+            638.98
+          ],
+          "end_world_m": [
+            3404.48,
+            1307.389,
+            636.57
+          ],
+          "length_xy_m": 24.49,
+          "yaw_deg": 95.2,
+          "walk_width_m": 1.615
+        },
+        {
+          "segment": 1,
+          "start_world_m": [
+            3404.48,
+            1307.389,
+            636.57
+          ],
+          "end_world_m": [
+            3399.442,
+            1331.522,
+            633.75
+          ],
+          "length_xy_m": 24.653,
+          "yaw_deg": 101.792,
+          "walk_width_m": 1.615
+        },
+        {
+          "segment": 2,
+          "start_world_m": [
+            3399.442,
+            1331.522,
+            633.75
+          ],
+          "end_world_m": [
+            3393.079,
+            1354.55,
+            631.44
+          ],
+          "length_xy_m": 23.891,
+          "yaw_deg": 105.447,
+          "walk_width_m": 1.615
+        },
+        {
+          "segment": 3,
+          "start_world_m": [
+            3393.079,
+            1354.55,
+            631.44
+          ],
+          "end_world_m": [
+            3392.323,
+            1380.067,
+            628.51
+          ],
+          "length_xy_m": 25.528,
+          "yaw_deg": 91.696,
+          "walk_width_m": 1.615
+        }
+      ],
+      "agent_notes": "human capsule; no rope/ladders; keep NavMesh walkable only on gallery floor"
+    },
+    {
+      "mine_id": "snow_lead_mine_02",
+      "segments": [
+        {
+          "segment": 0,
+          "start_world_m": [
+            1263.2,
+            3848.9,
+            907.86
+          ],
+          "end_world_m": [
+            1287.423,
+            3853.557,
+            906.0
+          ],
+          "length_xy_m": 24.667,
+          "yaw_deg": 10.882,
+          "walk_width_m": 1.689
+        },
+        {
+          "segment": 1,
+          "start_world_m": [
+            1287.423,
+            3853.557,
+            906.0
+          ],
+          "end_world_m": [
+            1312.923,
+            3847.731,
+            903.57
+          ],
+          "length_xy_m": 26.157,
+          "yaw_deg": -12.869,
+          "walk_width_m": 1.689
+        },
+        {
+          "segment": 2,
+          "start_world_m": [
+            1312.923,
+            3847.731,
+            903.57
+          ],
+          "end_world_m": [
+            1335.793,
+            3863.405,
+            901.05
+          ],
+          "length_xy_m": 27.726,
+          "yaw_deg": 34.425,
+          "walk_width_m": 1.689
+        },
+        {
+          "segment": 3,
+          "start_world_m": [
+            1335.793,
+            3863.405,
+            901.05
+          ],
+          "end_world_m": [
+            1364.83,
+            3862.497,
+            898.54
+          ],
+          "length_xy_m": 29.051,
+          "yaw_deg": -1.791,
+          "walk_width_m": 1.689
+        }
+      ],
+      "agent_notes": "human capsule; no rope/ladders; keep NavMesh walkable only on gallery floor"
+    },
+    {
+      "mine_id": "desert_gold_mine_01",
+      "segments": [
+        {
+          "segment": 0,
+          "start_world_m": [
+            2430.6,
+            -2661.7,
+            178.62
+          ],
+          "end_world_m": [
+            2405.806,
+            -2676.015,
+            176.76
+          ],
+          "length_xy_m": 28.63,
+          "yaw_deg": -150.0,
+          "walk_width_m": 1.681
+        },
+        {
+          "segment": 1,
+          "start_world_m": [
+            2405.806,
+            -2676.015,
+            176.76
+          ],
+          "end_world_m": [
+            2378.853,
+            -2694.752,
+            174.14
+          ],
+          "length_xy_m": 32.825,
+          "yaw_deg": -145.194,
+          "walk_width_m": 1.681
+        },
+        {
+          "segment": 2,
+          "start_world_m": [
+            2378.853,
+            -2694.752,
+            174.14
+          ],
+          "end_world_m": [
+            2342.058,
+            -2712.82,
+            170.89
+          ],
+          "length_xy_m": 40.992,
+          "yaw_deg": -153.847,
+          "walk_width_m": 1.681
+        }
+      ],
+      "agent_notes": "human capsule; no rope/ladders; keep NavMesh walkable only on gallery floor"
+    },
+    {
+      "mine_id": "desert_gold_mine_02",
+      "segments": [
+        {
+          "segment": 0,
+          "start_world_m": [
+            5550.2,
+            -3657.4,
+            142.05
+          ],
+          "end_world_m": [
+            5522.32,
+            -3657.4,
+            140.18
+          ],
+          "length_xy_m": 27.88,
+          "yaw_deg": 180.0,
+          "walk_width_m": 1.64
+        },
+        {
+          "segment": 1,
+          "start_world_m": [
+            5522.32,
+            -3657.4,
+            140.18
+          ],
+          "end_world_m": [
+            5490.46,
+            -3655.32,
+            137.54
+          ],
+          "length_xy_m": 31.928,
+          "yaw_deg": 176.265,
+          "walk_width_m": 1.64
+        },
+        {
+          "segment": 2,
+          "start_world_m": [
+            5490.46,
+            -3655.32,
+            137.54
+          ],
+          "end_world_m": [
+            5450.63,
+            -3657.4,
+            134.27
+          ],
+          "length_xy_m": 39.884,
+          "yaw_deg": -177.011,
+          "walk_width_m": 1.64
+        }
+      ],
+      "agent_notes": "human capsule; no rope/ladders; keep NavMesh walkable only on gallery floor"
+    },
+    {
+      "mine_id": "desert_gold_mine_03",
+      "segments": [
+        {
+          "segment": 0,
+          "start_world_m": [
+            5052.6,
+            -1014.9,
+            177.4
+          ],
+          "end_world_m": [
+            5036.414,
+            -1007.761,
+            176.12
+          ],
+          "length_xy_m": 17.69,
+          "yaw_deg": 156.2,
+          "walk_width_m": 1.673
+        },
+        {
+          "segment": 1,
+          "start_world_m": [
+            5036.414,
+            -1007.761,
+            176.12
+          ],
+          "end_world_m": [
+            5017.656,
+            -1000.187,
+            174.3
+          ],
+          "length_xy_m": 20.23,
+          "yaw_deg": 158.013,
+          "walk_width_m": 1.673
+        },
+        {
+          "segment": 2,
+          "start_world_m": [
+            5017.656,
+            -1000.187,
+            174.3
+          ],
+          "end_world_m": [
+            4994.793,
+            -989.404,
+            172.05
+          ],
+          "length_xy_m": 25.278,
+          "yaw_deg": 154.749,
+          "walk_width_m": 1.673
+        }
+      ],
+      "agent_notes": "human capsule; no rope/ladders; keep NavMesh walkable only on gallery floor"
+    }
+  ]
+}

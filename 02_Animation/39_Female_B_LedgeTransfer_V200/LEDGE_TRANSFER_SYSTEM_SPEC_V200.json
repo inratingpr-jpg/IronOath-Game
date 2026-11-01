@@ -1,0 +1,43 @@
+{
+  "version": "V200",
+  "runtime": "1.19.0",
+  "base": "V199",
+  "states_added": [
+    "CornerTurning",
+    "Transferring"
+  ],
+  "corner": {
+    "modes": [
+      "inner_left",
+      "inner_right",
+      "outer_left",
+      "outer_right"
+    ],
+    "angle_deg": [
+      35,
+      120
+    ],
+    "auto_from_blocked_shimmy": true,
+    "top_delta_max_cm": 48
+  },
+  "transfer": {
+    "horizontal_cm": [
+      78,
+      280
+    ],
+    "up_cm": 125,
+    "down_cm": 165,
+    "server_prevalidation": true,
+    "capsule_arc_samples": 9,
+    "failure": "falling"
+  },
+  "slots": [
+    "FullBodyLedge",
+    "FullBodyLedgeTransfer"
+  ],
+  "warp_targets": [
+    "LedgeCornerEnd",
+    "LedgeTransferEnd"
+  ],
+  "skeleton_changed": false
+}

@@ -1,0 +1,2851 @@
+{
+  "version": "V211_8",
+  "mine_count": 22,
+  "profiles": [
+    {
+      "mine_id": "jungle_copper_mine_01",
+      "biome": "jungle",
+      "ore_type": "copper",
+      "mine_scale": "medium",
+      "portal_variant": "J1",
+      "portal_type": "rock_face_timber_lintel",
+      "portal_description": "rough rock-face cut, two timber posts + lintel, shallow drainage groove",
+      "entrance": {
+        "width_m": 2.8,
+        "height_m": 2.5,
+        "approach_apron_length_m": 8.87,
+        "visual_irregularity": 0.4,
+        "terrain_cut_required": true,
+        "terrain_cut_depth_m": 7.97,
+        "timber_frame": "period timber posts/lintel only; no modern framing",
+        "door_or_gate": false
+      },
+      "interior": {
+        "layout_family": "straight_fork",
+        "layout_signature": "straight_fork:medium:J1:135.1m:2b:2c",
+        "main_gallery_width_m": 1.98,
+        "main_gallery_height_m": 2.18,
+        "side_working_width_m": 1.55,
+        "side_working_height_m": 1.94,
+        "total_walkable_gallery_length_m": 135.1,
+        "maximum_walk_grade_deg": 5.35,
+        "vertical_drop_required": false,
+        "rope_required": false,
+        "ladders_required": false,
+        "main_centerline_local_m": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            27.56,
+            0,
+            -2.08
+          ],
+          [
+            59.06,
+            -1.38,
+            -5.03
+          ],
+          [
+            98.43,
+            0,
+            -8.68
+          ]
+        ],
+        "side_workings_local_m": [
+          [
+            [
+              55.12,
+              -1.38,
+              -4.69
+            ],
+            [
+              68.9,
+              11.82,
+              -5.73
+            ]
+          ],
+          [
+            [
+              64.96,
+              0,
+              -5.47
+            ],
+            [
+              78.74,
+              -10.05,
+              -6.51
+            ]
+          ]
+        ],
+        "chambers": [
+          {
+            "center_m": [
+              59.06,
+              -1.38,
+              -5.03
+            ],
+            "length_m": 4.69,
+            "width_m": 3.6,
+            "height_m": 2.78,
+            "role": "working_chamber"
+          },
+          {
+            "center_m": [
+              59.06,
+              -1.38,
+              -5.03
+            ],
+            "length_m": 5.08,
+            "width_m": 4.82,
+            "height_m": 2.39,
+            "role": "terminal_work_face"
+          }
+        ],
+        "support_spacing_target_m": 3.1,
+        "support_density": "moderate_to_heavy",
+        "floor": "hand-cut/packed rock, irregular but walkable",
+        "lighting": "player-carried oil lamp/torch only"
+      },
+      "resource_workings": {
+        "ore": "copper",
+        "secondary_ores": [],
+        "vein_clusters_existing_balance": 15,
+        "visible_work_faces": 3,
+        "proxy_ore_markers": 4,
+        "surface_ore_nodes": 0,
+        "one_mine_one_ore": true
+      },
+      "historical_constraints": {
+        "explosives": false,
+        "rails": false,
+        "mine_carts": false,
+        "electricity": false,
+        "mechanized_drilling": false,
+        "modern_concrete": false,
+        "rope_traversal": false,
+        "fantasy_ore": false
+      }
+    },
+    {
+      "mine_id": "jungle_copper_mine_02",
+      "biome": "jungle",
+      "ore_type": "copper",
+      "mine_scale": "medium",
+      "portal_variant": "J2",
+      "portal_type": "recessed_hillside_adit",
+      "portal_description": "recessed hillside mouth, short timber hood, irregular hand-cut reveal",
+      "entrance": {
+        "width_m": 2.8,
+        "height_m": 2.5,
+        "approach_apron_length_m": 7.08,
+        "visual_irregularity": 0.48,
+        "terrain_cut_required": true,
+        "terrain_cut_depth_m": 8.43,
+        "timber_frame": "period timber posts/lintel only; no modern framing",
+        "door_or_gate": false
+      },
+      "interior": {
+        "layout_family": "dogleg_two_faces",
+        "layout_signature": "dogleg_two_faces:medium:J2:121.5m:2b:3c",
+        "main_gallery_width_m": 1.93,
+        "main_gallery_height_m": 2.25,
+        "side_working_width_m": 1.65,
+        "side_working_height_m": 2.1,
+        "total_walkable_gallery_length_m": 121.5,
+        "maximum_walk_grade_deg": 6.17,
+        "vertical_drop_required": false,
+        "rope_required": false,
+        "ladders_required": false,
+        "main_centerline_local_m": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            24.04,
+            0,
+            -2.23
+          ],
+          [
+            48.08,
+            2.85,
+            -4.84
+          ],
+          [
+            71.15,
+            7.12,
+            -6.97
+          ],
+          [
+            96.16,
+            5.55,
+            -9.68
+          ]
+        ],
+        "side_workings_local_m": [
+          [
+            [
+              46.15,
+              2.49,
+              -4.65
+            ],
+            [
+              58.65,
+              -2.49,
+              -5.81
+            ]
+          ],
+          [
+            [
+              71.15,
+              7.12,
+              -6.97
+            ],
+            [
+              80.77,
+              11.75,
+              -7.74
+            ]
+          ]
+        ],
+        "chambers": [
+          {
+            "center_m": [
+              48.08,
+              2.85,
+              -4.84
+            ],
+            "length_m": 5.15,
+            "width_m": 4.68,
+            "height_m": 2.9,
+            "role": "working_chamber"
+          },
+          {
+            "center_m": [
+              71.15,
+              7.12,
+              -6.97
+            ],
+            "length_m": 6.32,
+            "width_m": 4.74,
+            "height_m": 2.59,
+            "role": "working_chamber"
+          },
+          {
+            "center_m": [
+              96.16,
+              5.55,
+              -9.68
+            ],
+            "length_m": 5.46,
+            "width_m": 3.26,
+            "height_m": 2.48,
+            "role": "terminal_work_face"
+          }
+        ],
+        "support_spacing_target_m": 3.48,
+        "support_density": "moderate_to_heavy",
+        "floor": "hand-cut/packed rock, irregular but walkable",
+        "lighting": "player-carried oil lamp/torch only"
+      },
+      "resource_workings": {
+        "ore": "copper",
+        "secondary_ores": [],
+        "vein_clusters_existing_balance": 18,
+        "visible_work_faces": 3,
+        "proxy_ore_markers": 4,
+        "surface_ore_nodes": 0,
+        "one_mine_one_ore": true
+      },
+      "historical_constraints": {
+        "explosives": false,
+        "rails": false,
+        "mine_carts": false,
+        "electricity": false,
+        "mechanized_drilling": false,
+        "modern_concrete": false,
+        "rope_traversal": false,
+        "fantasy_ore": false
+      }
+    },
+    {
+      "mine_id": "jungle_copper_mine_03",
+      "biome": "jungle",
+      "ore_type": "copper",
+      "mine_scale": "small",
+      "portal_variant": "J3",
+      "portal_type": "stone_lip_timber_frame",
+      "portal_description": "natural stone lip retained around a timbered hand-cut opening",
+      "entrance": {
+        "width_m": 2.8,
+        "height_m": 2.5,
+        "approach_apron_length_m": 5.94,
+        "visual_irregularity": 0.42,
+        "terrain_cut_required": true,
+        "terrain_cut_depth_m": 10.2,
+        "timber_frame": "period timber posts/lintel only; no modern framing",
+        "door_or_gate": false
+      },
+      "interior": {
+        "layout_family": "offset_gallery",
+        "layout_signature": "offset_gallery:small:J3:82.8m:1b:1c",
+        "main_gallery_width_m": 2.14,
+        "main_gallery_height_m": 2.3,
+        "side_working_width_m": 1.78,
+        "side_working_height_m": 2.08,
+        "total_walkable_gallery_length_m": 82.8,
+        "maximum_walk_grade_deg": 5.58,
+        "vertical_drop_required": false,
+        "rope_required": false,
+        "ladders_required": false,
+        "main_centerline_local_m": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            15.91,
+            1.31,
+            -1.3
+          ],
+          [
+            31.82,
+            -5.66,
+            -3.0
+          ],
+          [
+            47.74,
+            4.36,
+            -4.76
+          ],
+          [
+            66.3,
+            0.87,
+            -6.52
+          ]
+        ],
+        "side_workings_local_m": [
+          [
+            [
+              30.5,
+              -5.23,
+              -2.87
+            ],
+            [
+              38.45,
+              -13.51,
+              -3.65
+            ]
+          ]
+        ],
+        "chambers": [
+          {
+            "center_m": [
+              31.82,
+              -5.66,
+              -3.0
+            ],
+            "length_m": 5.35,
+            "width_m": 3.67,
+            "height_m": 3.12,
+            "role": "terminal_work_face"
+          }
+        ],
+        "support_spacing_target_m": 3.06,
+        "support_density": "moderate_to_heavy",
+        "floor": "hand-cut/packed rock, irregular but walkable",
+        "lighting": "player-carried oil lamp/torch only"
+      },
+      "resource_workings": {
+        "ore": "copper",
+        "secondary_ores": [],
+        "vein_clusters_existing_balance": 13,
+        "visible_work_faces": 2,
+        "proxy_ore_markers": 3,
+        "surface_ore_nodes": 0,
+        "one_mine_one_ore": true
+      },
+      "historical_constraints": {
+        "explosives": false,
+        "rails": false,
+        "mine_carts": false,
+        "electricity": false,
+        "mechanized_drilling": false,
+        "modern_concrete": false,
+        "rope_traversal": false,
+        "fantasy_ore": false
+      }
+    },
+    {
+      "mine_id": "jungle_copper_mine_04",
+      "biome": "jungle",
+      "ore_type": "copper",
+      "mine_scale": "medium",
+      "portal_variant": "J4",
+      "portal_type": "weathered_cut_adit",
+      "portal_description": "weathered narrow cut with asymmetric timber reinforcement",
+      "entrance": {
+        "width_m": 2.8,
+        "height_m": 2.5,
+        "approach_apron_length_m": 8.69,
+        "visual_irregularity": 0.46,
+        "terrain_cut_required": true,
+        "terrain_cut_depth_m": 9.88,
+        "timber_frame": "period timber posts/lintel only; no modern framing",
+        "door_or_gate": false
+      },
+      "interior": {
+        "layout_family": "split_return",
+        "layout_signature": "split_return:medium:J4:150.7m:2b:3c",
+        "main_gallery_width_m": 2.03,
+        "main_gallery_height_m": 2.21,
+        "side_working_width_m": 1.72,
+        "side_working_height_m": 2.02,
+        "total_walkable_gallery_length_m": 150.7,
+        "maximum_walk_grade_deg": 5.71,
+        "vertical_drop_required": false,
+        "rope_required": false,
+        "ladders_required": false,
+        "main_centerline_local_m": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            30.35,
+            0,
+            -2.57
+          ],
+          [
+            58.68,
+            4.93,
+            -5.14
+          ],
+          [
+            82.96,
+            2.24,
+            -7.34
+          ],
+          [
+            101.17,
+            0,
+            -9.17
+          ]
+        ],
+        "side_workings_local_m": [
+          [
+            [
+              55.65,
+              4.48,
+              -4.95
+            ],
+            [
+              70.82,
+              -4.93,
+              -6.33
+            ],
+            [
+              87.01,
+              -3.14,
+              -7.7
+            ]
+          ],
+          [
+            [
+              78.92,
+              2.69,
+              -7.06
+            ],
+            [
+              91.06,
+              9.86,
+              -8.16
+            ]
+          ]
+        ],
+        "chambers": [
+          {
+            "center_m": [
+              58.68,
+              4.93,
+              -5.14
+            ],
+            "length_m": 5.39,
+            "width_m": 4.84,
+            "height_m": 2.61,
+            "role": "working_chamber"
+          },
+          {
+            "center_m": [
+              82.96,
+              2.24,
+              -7.34
+            ],
+            "length_m": 4.92,
+            "width_m": 3.32,
+            "height_m": 3.17,
+            "role": "working_chamber"
+          },
+          {
+            "center_m": [
+              101.17,
+              0,
+              -9.17
+            ],
+            "length_m": 6.41,
+            "width_m": 4.46,
+            "height_m": 2.69,
+            "role": "terminal_work_face"
+          }
+        ],
+        "support_spacing_target_m": 3.53,
+        "support_density": "moderate_to_heavy",
+        "floor": "hand-cut/packed rock, irregular but walkable",
+        "lighting": "player-carried oil lamp/torch only"
+      },
+      "resource_workings": {
+        "ore": "copper",
+        "secondary_ores": [],
+        "vein_clusters_existing_balance": 16,
+        "visible_work_faces": 3,
+        "proxy_ore_markers": 4,
+        "surface_ore_nodes": 0,
+        "one_mine_one_ore": true
+      },
+      "historical_constraints": {
+        "explosives": false,
+        "rails": false,
+        "mine_carts": false,
+        "electricity": false,
+        "mechanized_drilling": false,
+        "modern_concrete": false,
+        "rope_traversal": false,
+        "fantasy_ore": false
+      }
+    },
+    {
+      "mine_id": "jungle_copper_mine_05",
+      "biome": "jungle",
+      "ore_type": "copper",
+      "mine_scale": "rich",
+      "portal_variant": "J5",
+      "portal_type": "bench_cut_portal",
+      "portal_description": "small hand-cut bench before the mouth, compact timber frame",
+      "entrance": {
+        "width_m": 2.8,
+        "height_m": 2.5,
+        "approach_apron_length_m": 8.21,
+        "visual_irregularity": 0.59,
+        "terrain_cut_required": true,
+        "terrain_cut_depth_m": 7.57,
+        "timber_frame": "period timber posts/lintel only; no modern framing",
+        "door_or_gate": false
+      },
+      "interior": {
+        "layout_family": "terraced_descent",
+        "layout_signature": "terraced_descent:rich:J5:231.2m:3b:4c",
+        "main_gallery_width_m": 2.2,
+        "main_gallery_height_m": 2.26,
+        "side_working_width_m": 1.76,
+        "side_working_height_m": 2.07,
+        "total_walkable_gallery_length_m": 231.2,
+        "maximum_walk_grade_deg": 6.47,
+        "vertical_drop_required": false,
+        "rope_required": false,
+        "ladders_required": false,
+        "main_centerline_local_m": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            28.43,
+            0,
+            -1.54
+          ],
+          [
+            60.03,
+            8.23,
+            -5.24
+          ],
+          [
+            91.62,
+            3.29,
+            -8.48
+          ],
+          [
+            123.21,
+            -4.53,
+            -11.88
+          ],
+          [
+            157.96,
+            0,
+            -15.42
+          ]
+        ],
+        "side_workings_local_m": [
+          [
+            [
+              60.03,
+              8.23,
+              -5.24
+            ],
+            [
+              78.98,
+              12.75,
+              -6.63
+            ]
+          ],
+          [
+            [
+              120.05,
+              -4.11,
+              -11.57
+            ],
+            [
+              139.01,
+              -11.93,
+              -13.27
+            ]
+          ],
+          [
+            [
+              132.69,
+              -4.53,
+              -12.65
+            ],
+            [
+              148.49,
+              20.57,
+              -14.34
+            ]
+          ]
+        ],
+        "chambers": [
+          {
+            "center_m": [
+              60.03,
+              8.23,
+              -5.24
+            ],
+            "length_m": 5.73,
+            "width_m": 4.58,
+            "height_m": 2.45,
+            "role": "working_chamber"
+          },
+          {
+            "center_m": [
+              123.21,
+              -4.53,
+              -11.88
+            ],
+            "length_m": 6.44,
+            "width_m": 3.77,
+            "height_m": 2.33,
+            "role": "working_chamber"
+          },
+          {
+            "center_m": [
+              157.96,
+              0,
+              -15.42
+            ],
+            "length_m": 5.09,
+            "width_m": 4.89,
+            "height_m": 2.7,
+            "role": "working_chamber"
+          },
+          {
+            "center_m": [
+              78.98,
+              12.75,
+              -6.63
+            ],
+            "length_m": 6.72,
+            "width_m": 4.33,
+            "height_m": 2.83,
+            "role": "terminal_work_face"
+          }
+        ],
+        "support_spacing_target_m": 3.74,
+        "support_density": "moderate_to_heavy",
+        "floor": "hand-cut/packed rock, irregular but walkable",
+        "lighting": "player-carried oil lamp/torch only"
+      },
+      "resource_workings": {
+        "ore": "copper",
+        "secondary_ores": [],
+        "vein_clusters_existing_balance": 19,
+        "visible_work_faces": 4,
+        "proxy_ore_markers": 5,
+        "surface_ore_nodes": 0,
+        "one_mine_one_ore": true
+      },
+      "historical_constraints": {
+        "explosives": false,
+        "rails": false,
+        "mine_carts": false,
+        "electricity": false,
+        "mechanized_drilling": false,
+        "modern_concrete": false,
+        "rope_traversal": false,
+        "fantasy_ore": false
+      }
+    },
+    {
+      "mine_id": "jungle_copper_mine_06",
+      "biome": "jungle",
+      "ore_type": "copper",
+      "mine_scale": "small",
+      "portal_variant": "J1",
+      "portal_type": "rock_face_timber_lintel",
+      "portal_description": "rough rock-face cut, two timber posts + lintel, shallow drainage groove",
+      "entrance": {
+        "width_m": 2.8,
+        "height_m": 2.5,
+        "approach_apron_length_m": 6.52,
+        "visual_irregularity": 0.44,
+        "terrain_cut_required": true,
+        "terrain_cut_depth_m": 10.36,
+        "timber_frame": "period timber posts/lintel only; no modern framing",
+        "door_or_gate": false
+      },
+      "interior": {
+        "layout_family": "split_return",
+        "layout_signature": "split_return:small:J1:85.3m:1b:1c",
+        "main_gallery_width_m": 1.92,
+        "main_gallery_height_m": 2.19,
+        "side_working_width_m": 1.56,
+        "side_working_height_m": 2.01,
+        "total_walkable_gallery_length_m": 85.3,
+        "maximum_walk_grade_deg": 5.57,
+        "vertical_drop_required": false,
+        "rope_required": false,
+        "ladders_required": false,
+        "main_centerline_local_m": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            17.77,
+            0,
+            -1.5
+          ],
+          [
+            34.35,
+            5.9,
+            -3.0
+          ],
+          [
+            48.56,
+            2.68,
+            -4.29
+          ],
+          [
+            59.22,
+            0,
+            -5.36
+          ]
+        ],
+        "side_workings_local_m": [
+          [
+            [
+              32.57,
+              5.36,
+              -2.89
+            ],
+            [
+              41.45,
+              -5.9,
+              -3.7
+            ],
+            [
+              50.93,
+              -3.76,
+              -4.5
+            ]
+          ]
+        ],
+        "chambers": [
+          {
+            "center_m": [
+              34.35,
+              5.9,
+              -3.0
+            ],
+            "length_m": 4.63,
+            "width_m": 4.84,
+            "height_m": 3.16,
+            "role": "terminal_work_face"
+          }
+        ],
+        "support_spacing_target_m": 3.93,
+        "support_density": "moderate_to_heavy",
+        "floor": "hand-cut/packed rock, irregular but walkable",
+        "lighting": "player-carried oil lamp/torch only"
+      },
+      "resource_workings": {
+        "ore": "copper",
+        "secondary_ores": [],
+        "vein_clusters_existing_balance": 14,
+        "visible_work_faces": 2,
+        "proxy_ore_markers": 3,
+        "surface_ore_nodes": 0,
+        "one_mine_one_ore": true
+      },
+      "historical_constraints": {
+        "explosives": false,
+        "rails": false,
+        "mine_carts": false,
+        "electricity": false,
+        "mechanized_drilling": false,
+        "modern_concrete": false,
+        "rope_traversal": false,
+        "fantasy_ore": false
+      }
+    },
+    {
+      "mine_id": "jungle_tin_mine_01",
+      "biome": "jungle",
+      "ore_type": "tin",
+      "mine_scale": "medium",
+      "portal_variant": "J2",
+      "portal_type": "recessed_hillside_adit",
+      "portal_description": "recessed hillside mouth, short timber hood, irregular hand-cut reveal",
+      "entrance": {
+        "width_m": 2.8,
+        "height_m": 2.5,
+        "approach_apron_length_m": 7.75,
+        "visual_irregularity": 0.62,
+        "terrain_cut_required": true,
+        "terrain_cut_depth_m": 9.06,
+        "timber_frame": "period timber posts/lintel only; no modern framing",
+        "door_or_gate": false
+      },
+      "interior": {
+        "layout_family": "offset_gallery",
+        "layout_signature": "offset_gallery:medium:J2:130.1m:2b:2c",
+        "main_gallery_width_m": 1.86,
+        "main_gallery_height_m": 2.27,
+        "side_working_width_m": 1.45,
+        "side_working_height_m": 2.0,
+        "total_walkable_gallery_length_m": 130.1,
+        "maximum_walk_grade_deg": 6.2,
+        "vertical_drop_required": false,
+        "rope_required": false,
+        "ladders_required": false,
+        "main_centerline_local_m": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            22.25,
+            1.61,
+            -1.99
+          ],
+          [
+            44.5,
+            -6.99,
+            -4.59
+          ],
+          [
+            66.75,
+            5.37,
+            -7.28
+          ],
+          [
+            92.7,
+            1.07,
+            -9.97
+          ]
+        ],
+        "side_workings_local_m": [
+          [
+            [
+              42.64,
+              -6.45,
+              -4.39
+            ],
+            [
+              53.77,
+              -16.66,
+              -5.59
+            ]
+          ],
+          [
+            [
+              64.89,
+              4.84,
+              -6.98
+            ],
+            [
+              76.95,
+              16.12,
+              -8.28
+            ]
+          ]
+        ],
+        "chambers": [
+          {
+            "center_m": [
+              44.5,
+              -6.99,
+              -4.59
+            ],
+            "length_m": 4.85,
+            "width_m": 4.38,
+            "height_m": 2.82,
+            "role": "working_chamber"
+          },
+          {
+            "center_m": [
+              66.75,
+              5.37,
+              -7.28
+            ],
+            "length_m": 4.25,
+            "width_m": 4.65,
+            "height_m": 2.37,
+            "role": "terminal_work_face"
+          }
+        ],
+        "support_spacing_target_m": 3.21,
+        "support_density": "moderate_to_heavy",
+        "floor": "hand-cut/packed rock, irregular but walkable",
+        "lighting": "player-carried oil lamp/torch only"
+      },
+      "resource_workings": {
+        "ore": "tin",
+        "secondary_ores": [],
+        "vein_clusters_existing_balance": 11,
+        "visible_work_faces": 3,
+        "proxy_ore_markers": 3,
+        "surface_ore_nodes": 0,
+        "one_mine_one_ore": true
+      },
+      "historical_constraints": {
+        "explosives": false,
+        "rails": false,
+        "mine_carts": false,
+        "electricity": false,
+        "mechanized_drilling": false,
+        "modern_concrete": false,
+        "rope_traversal": false,
+        "fantasy_ore": false
+      }
+    },
+    {
+      "mine_id": "jungle_tin_mine_02",
+      "biome": "jungle",
+      "ore_type": "tin",
+      "mine_scale": "medium",
+      "portal_variant": "J3",
+      "portal_type": "stone_lip_timber_frame",
+      "portal_description": "natural stone lip retained around a timbered hand-cut opening",
+      "entrance": {
+        "width_m": 2.8,
+        "height_m": 2.5,
+        "approach_apron_length_m": 5.62,
+        "visual_irregularity": 0.45,
+        "terrain_cut_required": true,
+        "terrain_cut_depth_m": 9.75,
+        "timber_frame": "period timber posts/lintel only; no modern framing",
+        "door_or_gate": false
+      },
+      "interior": {
+        "layout_family": "offset_gallery",
+        "layout_signature": "offset_gallery:medium:J3:126.0m:2b:2c",
+        "main_gallery_width_m": 1.93,
+        "main_gallery_height_m": 2.13,
+        "side_working_width_m": 1.56,
+        "side_working_height_m": 1.95,
+        "total_walkable_gallery_length_m": 126.0,
+        "maximum_walk_grade_deg": 5.09,
+        "vertical_drop_required": false,
+        "rope_required": false,
+        "ladders_required": false,
+        "main_centerline_local_m": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            23.0,
+            1.03,
+            -1.6
+          ],
+          [
+            46.0,
+            -4.46,
+            -3.69
+          ],
+          [
+            69.0,
+            3.43,
+            -5.86
+          ],
+          [
+            95.84,
+            0.69,
+            -8.02
+          ]
+        ],
+        "side_workings_local_m": [
+          [
+            [
+              44.09,
+              -4.11,
+              -3.53
+            ],
+            [
+              55.59,
+              -10.63,
+              -4.49
+            ]
+          ],
+          [
+            [
+              67.09,
+              3.09,
+              -5.62
+            ],
+            [
+              79.55,
+              10.29,
+              -6.66
+            ]
+          ]
+        ],
+        "chambers": [
+          {
+            "center_m": [
+              46.0,
+              -4.46,
+              -3.69
+            ],
+            "length_m": 5.81,
+            "width_m": 4.77,
+            "height_m": 2.74,
+            "role": "working_chamber"
+          },
+          {
+            "center_m": [
+              69.0,
+              3.43,
+              -5.86
+            ],
+            "length_m": 4.91,
+            "width_m": 4.82,
+            "height_m": 3.2,
+            "role": "terminal_work_face"
+          }
+        ],
+        "support_spacing_target_m": 3.78,
+        "support_density": "moderate_to_heavy",
+        "floor": "hand-cut/packed rock, irregular but walkable",
+        "lighting": "player-carried oil lamp/torch only"
+      },
+      "resource_workings": {
+        "ore": "tin",
+        "secondary_ores": [],
+        "vein_clusters_existing_balance": 13,
+        "visible_work_faces": 3,
+        "proxy_ore_markers": 3,
+        "surface_ore_nodes": 0,
+        "one_mine_one_ore": true
+      },
+      "historical_constraints": {
+        "explosives": false,
+        "rails": false,
+        "mine_carts": false,
+        "electricity": false,
+        "mechanized_drilling": false,
+        "modern_concrete": false,
+        "rope_traversal": false,
+        "fantasy_ore": false
+      }
+    },
+    {
+      "mine_id": "jungle_tin_mine_03",
+      "biome": "jungle",
+      "ore_type": "tin",
+      "mine_scale": "small",
+      "portal_variant": "J4",
+      "portal_type": "weathered_cut_adit",
+      "portal_description": "weathered narrow cut with asymmetric timber reinforcement",
+      "entrance": {
+        "width_m": 2.8,
+        "height_m": 2.5,
+        "approach_apron_length_m": 6.54,
+        "visual_irregularity": 0.64,
+        "terrain_cut_required": true,
+        "terrain_cut_depth_m": 10.23,
+        "timber_frame": "period timber posts/lintel only; no modern framing",
+        "door_or_gate": false
+      },
+      "interior": {
+        "layout_family": "dogleg_two_faces",
+        "layout_signature": "dogleg_two_faces:small:J4:74.2m:1b:1c",
+        "main_gallery_width_m": 2.02,
+        "main_gallery_height_m": 2.14,
+        "side_working_width_m": 1.73,
+        "side_working_height_m": 1.98,
+        "total_walkable_gallery_length_m": 74.2,
+        "maximum_walk_grade_deg": 4.81,
+        "vertical_drop_required": false,
+        "rope_required": false,
+        "ladders_required": false,
+        "main_centerline_local_m": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            15.63,
+            0,
+            -1.13
+          ],
+          [
+            31.26,
+            -3.43,
+            -2.46
+          ],
+          [
+            46.27,
+            -8.57,
+            -3.54
+          ],
+          [
+            62.53,
+            -6.69,
+            -4.91
+          ]
+        ],
+        "side_workings_local_m": [
+          [
+            [
+              30.01,
+              -3.0,
+              -2.36
+            ],
+            [
+              38.14,
+              3.0,
+              -2.95
+            ]
+          ]
+        ],
+        "chambers": [
+          {
+            "center_m": [
+              31.26,
+              -3.43,
+              -2.46
+            ],
+            "length_m": 4.46,
+            "width_m": 5.07,
+            "height_m": 3.1,
+            "role": "terminal_work_face"
+          }
+        ],
+        "support_spacing_target_m": 4.02,
+        "support_density": "moderate_to_heavy",
+        "floor": "hand-cut/packed rock, irregular but walkable",
+        "lighting": "player-carried oil lamp/torch only"
+      },
+      "resource_workings": {
+        "ore": "tin",
+        "secondary_ores": [],
+        "vein_clusters_existing_balance": 9,
+        "visible_work_faces": 2,
+        "proxy_ore_markers": 2,
+        "surface_ore_nodes": 0,
+        "one_mine_one_ore": true
+      },
+      "historical_constraints": {
+        "explosives": false,
+        "rails": false,
+        "mine_carts": false,
+        "electricity": false,
+        "mechanized_drilling": false,
+        "modern_concrete": false,
+        "rope_traversal": false,
+        "fantasy_ore": false
+      }
+    },
+    {
+      "mine_id": "jungle_tin_mine_04",
+      "biome": "jungle",
+      "ore_type": "tin",
+      "mine_scale": "medium",
+      "portal_variant": "J5",
+      "portal_type": "bench_cut_portal",
+      "portal_description": "small hand-cut bench before the mouth, compact timber frame",
+      "entrance": {
+        "width_m": 2.8,
+        "height_m": 2.5,
+        "approach_apron_length_m": 5.98,
+        "visual_irregularity": 0.44,
+        "terrain_cut_required": true,
+        "terrain_cut_depth_m": 7.06,
+        "timber_frame": "period timber posts/lintel only; no modern framing",
+        "door_or_gate": false
+      },
+      "interior": {
+        "layout_family": "split_return",
+        "layout_signature": "split_return:medium:J5:156.4m:2b:3c",
+        "main_gallery_width_m": 2.13,
+        "main_gallery_height_m": 2.06,
+        "side_working_width_m": 1.83,
+        "side_working_height_m": 1.89,
+        "total_walkable_gallery_length_m": 156.4,
+        "maximum_walk_grade_deg": 4.28,
+        "vertical_drop_required": false,
+        "rope_required": false,
+        "ladders_required": false,
+        "main_centerline_local_m": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            31.84,
+            0,
+            -2.01
+          ],
+          [
+            61.55,
+            4.44,
+            -4.03
+          ],
+          [
+            87.02,
+            2.02,
+            -5.75
+          ],
+          [
+            106.13,
+            0,
+            -7.19
+          ]
+        ],
+        "side_workings_local_m": [
+          [
+            [
+              58.37,
+              4.04,
+              -3.88
+            ],
+            [
+              74.29,
+              -4.44,
+              -4.96
+            ],
+            [
+              91.27,
+              -2.83,
+              -6.04
+            ]
+          ],
+          [
+            [
+              82.78,
+              2.42,
+              -5.54
+            ],
+            [
+              95.51,
+              8.88,
+              -6.4
+            ]
+          ]
+        ],
+        "chambers": [
+          {
+            "center_m": [
+              61.55,
+              4.44,
+              -4.03
+            ],
+            "length_m": 4.78,
+            "width_m": 3.23,
+            "height_m": 2.98,
+            "role": "working_chamber"
+          },
+          {
+            "center_m": [
+              87.02,
+              2.02,
+              -5.75
+            ],
+            "length_m": 5.48,
+            "width_m": 4.78,
+            "height_m": 2.31,
+            "role": "working_chamber"
+          },
+          {
+            "center_m": [
+              106.13,
+              0,
+              -7.19
+            ],
+            "length_m": 5.89,
+            "width_m": 4.99,
+            "height_m": 3.11,
+            "role": "terminal_work_face"
+          }
+        ],
+        "support_spacing_target_m": 3.17,
+        "support_density": "moderate_to_heavy",
+        "floor": "hand-cut/packed rock, irregular but walkable",
+        "lighting": "player-carried oil lamp/torch only"
+      },
+      "resource_workings": {
+        "ore": "tin",
+        "secondary_ores": [],
+        "vein_clusters_existing_balance": 11,
+        "visible_work_faces": 3,
+        "proxy_ore_markers": 3,
+        "surface_ore_nodes": 0,
+        "one_mine_one_ore": true
+      },
+      "historical_constraints": {
+        "explosives": false,
+        "rails": false,
+        "mine_carts": false,
+        "electricity": false,
+        "mechanized_drilling": false,
+        "modern_concrete": false,
+        "rope_traversal": false,
+        "fantasy_ore": false
+      }
+    },
+    {
+      "mine_id": "ridge_iron_mine_01",
+      "biome": "ridge",
+      "ore_type": "iron",
+      "mine_scale": "medium",
+      "portal_variant": "R3",
+      "portal_type": "recessed_ridge_portal",
+      "portal_description": "recessed rock portal with staggered timber sets",
+      "entrance": {
+        "width_m": 2.8,
+        "height_m": 2.5,
+        "approach_apron_length_m": 8.13,
+        "visual_irregularity": 0.53,
+        "terrain_cut_required": true,
+        "terrain_cut_depth_m": 10.14,
+        "timber_frame": "period timber posts/lintel only; no modern framing",
+        "door_or_gate": false
+      },
+      "interior": {
+        "layout_family": "straight_fork",
+        "layout_signature": "straight_fork:medium:R3:128.5m:2b:2c",
+        "main_gallery_width_m": 2.04,
+        "main_gallery_height_m": 2.07,
+        "side_working_width_m": 1.69,
+        "side_working_height_m": 1.91,
+        "total_walkable_gallery_length_m": 128.5,
+        "maximum_walk_grade_deg": 4.55,
+        "vertical_drop_required": false,
+        "rope_required": false,
+        "ladders_required": false,
+        "main_centerline_local_m": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            27.3,
+            0,
+            -1.75
+          ],
+          [
+            58.49,
+            0.2,
+            -4.23
+          ],
+          [
+            97.48,
+            0,
+            -7.29
+          ]
+        ],
+        "side_workings_local_m": [
+          [
+            [
+              54.59,
+              0.2,
+              -3.94
+            ],
+            [
+              68.24,
+              7.64,
+              -4.81
+            ]
+          ],
+          [
+            [
+              64.34,
+              0,
+              -4.6
+            ],
+            [
+              77.99,
+              -6.5,
+              -5.47
+            ]
+          ]
+        ],
+        "chambers": [
+          {
+            "center_m": [
+              58.49,
+              0.2,
+              -4.23
+            ],
+            "length_m": 6.24,
+            "width_m": 4.13,
+            "height_m": 2.87,
+            "role": "working_chamber"
+          },
+          {
+            "center_m": [
+              58.49,
+              0.2,
+              -4.23
+            ],
+            "length_m": 5.6,
+            "width_m": 3.5,
+            "height_m": 2.66,
+            "role": "terminal_work_face"
+          }
+        ],
+        "support_spacing_target_m": 3.5,
+        "support_density": "localized",
+        "floor": "hand-cut/packed rock, irregular but walkable",
+        "lighting": "player-carried oil lamp/torch only"
+      },
+      "resource_workings": {
+        "ore": "iron",
+        "secondary_ores": [],
+        "vein_clusters_existing_balance": 20,
+        "visible_work_faces": 3,
+        "proxy_ore_markers": 4,
+        "surface_ore_nodes": 0,
+        "one_mine_one_ore": true
+      },
+      "historical_constraints": {
+        "explosives": false,
+        "rails": false,
+        "mine_carts": false,
+        "electricity": false,
+        "mechanized_drilling": false,
+        "modern_concrete": false,
+        "rope_traversal": false,
+        "fantasy_ore": false
+      }
+    },
+    {
+      "mine_id": "ridge_iron_mine_02",
+      "biome": "ridge",
+      "ore_type": "iron",
+      "mine_scale": "medium",
+      "portal_variant": "R4",
+      "portal_type": "terraced_rock_mouth",
+      "portal_description": "two low rock terraces leading to a broad hand-cut mouth",
+      "entrance": {
+        "width_m": 2.8,
+        "height_m": 2.5,
+        "approach_apron_length_m": 7.26,
+        "visual_irregularity": 0.62,
+        "terrain_cut_required": true,
+        "terrain_cut_depth_m": 10.15,
+        "timber_frame": "period timber posts/lintel only; no modern framing",
+        "door_or_gate": false
+      },
+      "interior": {
+        "layout_family": "offset_gallery",
+        "layout_signature": "offset_gallery:medium:R4:141.8m:2b:3c",
+        "main_gallery_width_m": 2.2,
+        "main_gallery_height_m": 2.3,
+        "side_working_width_m": 1.94,
+        "side_working_height_m": 2.06,
+        "total_walkable_gallery_length_m": 141.8,
+        "maximum_walk_grade_deg": 5.82,
+        "vertical_drop_required": false,
+        "rope_required": false,
+        "ladders_required": false,
+        "main_centerline_local_m": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            25.29,
+            1.4,
+            -2.07
+          ],
+          [
+            50.57,
+            -6.07,
+            -4.76
+          ],
+          [
+            75.86,
+            4.67,
+            -7.55
+          ],
+          [
+            105.36,
+            0.93,
+            -10.34
+          ]
+        ],
+        "side_workings_local_m": [
+          [
+            [
+              48.46,
+              -5.6,
+              -4.55
+            ],
+            [
+              61.11,
+              -14.47,
+              -5.79
+            ]
+          ],
+          [
+            [
+              73.75,
+              4.2,
+              -7.24
+            ],
+            [
+              87.45,
+              14.0,
+              -8.58
+            ]
+          ]
+        ],
+        "chambers": [
+          {
+            "center_m": [
+              50.57,
+              -6.07,
+              -4.76
+            ],
+            "length_m": 4.36,
+            "width_m": 5.0,
+            "height_m": 2.99,
+            "role": "working_chamber"
+          },
+          {
+            "center_m": [
+              75.86,
+              4.67,
+              -7.55
+            ],
+            "length_m": 6.16,
+            "width_m": 4.16,
+            "height_m": 2.67,
+            "role": "working_chamber"
+          },
+          {
+            "center_m": [
+              105.36,
+              0.93,
+              -10.34
+            ],
+            "length_m": 4.0,
+            "width_m": 4.91,
+            "height_m": 2.72,
+            "role": "terminal_work_face"
+          }
+        ],
+        "support_spacing_target_m": 2.91,
+        "support_density": "localized",
+        "floor": "hand-cut/packed rock, irregular but walkable",
+        "lighting": "player-carried oil lamp/torch only"
+      },
+      "resource_workings": {
+        "ore": "iron",
+        "secondary_ores": [],
+        "vein_clusters_existing_balance": 23,
+        "visible_work_faces": 3,
+        "proxy_ore_markers": 4,
+        "surface_ore_nodes": 0,
+        "one_mine_one_ore": true
+      },
+      "historical_constraints": {
+        "explosives": false,
+        "rails": false,
+        "mine_carts": false,
+        "electricity": false,
+        "mechanized_drilling": false,
+        "modern_concrete": false,
+        "rope_traversal": false,
+        "fantasy_ore": false
+      }
+    },
+    {
+      "mine_id": "ridge_iron_mine_03",
+      "biome": "ridge",
+      "ore_type": "iron",
+      "mine_scale": "small",
+      "portal_variant": "R1",
+      "portal_type": "hard_rock_square_cut",
+      "portal_description": "hard-rock squared mouth, heavy timber only at first unstable metres",
+      "entrance": {
+        "width_m": 2.8,
+        "height_m": 2.5,
+        "approach_apron_length_m": 6.3,
+        "visual_irregularity": 0.39,
+        "terrain_cut_required": true,
+        "terrain_cut_depth_m": 7.21,
+        "timber_frame": "period timber posts/lintel only; no modern framing",
+        "door_or_gate": false
+      },
+      "interior": {
+        "layout_family": "staggered_chambers",
+        "layout_signature": "staggered_chambers:small:R1:82.2m:1b:1c",
+        "main_gallery_width_m": 2.23,
+        "main_gallery_height_m": 2.09,
+        "side_working_width_m": 1.92,
+        "side_working_height_m": 1.87,
+        "total_walkable_gallery_length_m": 82.2,
+        "maximum_walk_grade_deg": 3.76,
+        "vertical_drop_required": false,
+        "rope_required": false,
+        "ladders_required": false,
+        "main_centerline_local_m": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            14.68,
+            0,
+            -0.79
+          ],
+          [
+            29.37,
+            6.78,
+            -1.85
+          ],
+          [
+            45.39,
+            -3.05,
+            -3.09
+          ],
+          [
+            66.75,
+            0,
+            -4.41
+          ]
+        ],
+        "side_workings_local_m": [
+          [
+            [
+              28.03,
+              6.1,
+              -1.76
+            ],
+            [
+              37.38,
+              11.53,
+              -2.29
+            ]
+          ]
+        ],
+        "chambers": [
+          {
+            "center_m": [
+              29.37,
+              6.78,
+              -1.85
+            ],
+            "length_m": 5.37,
+            "width_m": 4.56,
+            "height_m": 2.35,
+            "role": "terminal_work_face"
+          }
+        ],
+        "support_spacing_target_m": 3.72,
+        "support_density": "localized",
+        "floor": "hand-cut/packed rock, irregular but walkable",
+        "lighting": "player-carried oil lamp/torch only"
+      },
+      "resource_workings": {
+        "ore": "iron",
+        "secondary_ores": [],
+        "vein_clusters_existing_balance": 17,
+        "visible_work_faces": 2,
+        "proxy_ore_markers": 3,
+        "surface_ore_nodes": 0,
+        "one_mine_one_ore": true
+      },
+      "historical_constraints": {
+        "explosives": false,
+        "rails": false,
+        "mine_carts": false,
+        "electricity": false,
+        "mechanized_drilling": false,
+        "modern_concrete": false,
+        "rope_traversal": false,
+        "fantasy_ore": false
+      }
+    },
+    {
+      "mine_id": "ridge_iron_mine_04",
+      "biome": "ridge",
+      "ore_type": "iron",
+      "mine_scale": "medium",
+      "portal_variant": "R2",
+      "portal_type": "angled_cliff_adit",
+      "portal_description": "oblique hand-cut adit into cliff shoulder, stone threshold",
+      "entrance": {
+        "width_m": 2.8,
+        "height_m": 2.5,
+        "approach_apron_length_m": 7.54,
+        "visual_irregularity": 0.63,
+        "terrain_cut_required": true,
+        "terrain_cut_depth_m": 9.79,
+        "timber_frame": "period timber posts/lintel only; no modern framing",
+        "door_or_gate": false
+      },
+      "interior": {
+        "layout_family": "straight_fork",
+        "layout_signature": "straight_fork:medium:R2:130.8m:2b:2c",
+        "main_gallery_width_m": 2.02,
+        "main_gallery_height_m": 2.17,
+        "side_working_width_m": 1.58,
+        "side_working_height_m": 1.97,
+        "total_walkable_gallery_length_m": 130.8,
+        "maximum_walk_grade_deg": 5.39,
+        "vertical_drop_required": false,
+        "rope_required": false,
+        "ladders_required": false,
+        "main_centerline_local_m": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            26.99,
+            0,
+            -2.06
+          ],
+          [
+            57.85,
+            -2.0,
+            -4.98
+          ],
+          [
+            96.41,
+            0,
+            -8.59
+          ]
+        ],
+        "side_workings_local_m": [
+          [
+            [
+              53.99,
+              -2.0,
+              -4.64
+            ],
+            [
+              67.49,
+              9.79,
+              -5.67
+            ]
+          ],
+          [
+            [
+              63.63,
+              0,
+              -5.41
+            ],
+            [
+              77.13,
+              -8.32,
+              -6.44
+            ]
+          ]
+        ],
+        "chambers": [
+          {
+            "center_m": [
+              57.85,
+              -2.0,
+              -4.98
+            ],
+            "length_m": 6.0,
+            "width_m": 4.36,
+            "height_m": 2.55,
+            "role": "working_chamber"
+          },
+          {
+            "center_m": [
+              57.85,
+              -2.0,
+              -4.98
+            ],
+            "length_m": 4.78,
+            "width_m": 5.14,
+            "height_m": 2.53,
+            "role": "terminal_work_face"
+          }
+        ],
+        "support_spacing_target_m": 2.95,
+        "support_density": "localized",
+        "floor": "hand-cut/packed rock, irregular but walkable",
+        "lighting": "player-carried oil lamp/torch only"
+      },
+      "resource_workings": {
+        "ore": "iron",
+        "secondary_ores": [],
+        "vein_clusters_existing_balance": 21,
+        "visible_work_faces": 3,
+        "proxy_ore_markers": 4,
+        "surface_ore_nodes": 0,
+        "one_mine_one_ore": true
+      },
+      "historical_constraints": {
+        "explosives": false,
+        "rails": false,
+        "mine_carts": false,
+        "electricity": false,
+        "mechanized_drilling": false,
+        "modern_concrete": false,
+        "rope_traversal": false,
+        "fantasy_ore": false
+      }
+    },
+    {
+      "mine_id": "snow_silver_mine_01",
+      "biome": "snow",
+      "ore_type": "silver",
+      "mine_scale": "medium",
+      "portal_variant": "S3",
+      "portal_type": "wind_sheltered_portal",
+      "portal_description": "portal set behind natural rock shoulder, short reinforced throat",
+      "entrance": {
+        "width_m": 2.8,
+        "height_m": 2.5,
+        "approach_apron_length_m": 7.85,
+        "visual_irregularity": 0.52,
+        "terrain_cut_required": true,
+        "terrain_cut_depth_m": 9.71,
+        "timber_frame": "period timber posts/lintel only; no modern framing",
+        "door_or_gate": false
+      },
+      "interior": {
+        "layout_family": "dogleg_two_faces",
+        "layout_signature": "dogleg_two_faces:medium:S3:137.3m:2b:2c",
+        "main_gallery_width_m": 2.13,
+        "main_gallery_height_m": 2.17,
+        "side_working_width_m": 1.75,
+        "side_working_height_m": 1.93,
+        "total_walkable_gallery_length_m": 137.3,
+        "maximum_walk_grade_deg": 5.0,
+        "vertical_drop_required": false,
+        "rope_required": false,
+        "ladders_required": false,
+        "main_centerline_local_m": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            26.49,
+            0,
+            -1.99
+          ],
+          [
+            52.99,
+            4.82,
+            -4.33
+          ],
+          [
+            78.42,
+            12.05,
+            -6.23
+          ],
+          [
+            105.97,
+            9.4,
+            -8.65
+          ]
+        ],
+        "side_workings_local_m": [
+          [
+            [
+              50.87,
+              4.22,
+              -4.15
+            ],
+            [
+              64.64,
+              -4.22,
+              -5.19
+            ]
+          ],
+          [
+            [
+              78.42,
+              12.05,
+              -6.23
+            ],
+            [
+              89.02,
+              19.88,
+              -6.92
+            ]
+          ]
+        ],
+        "chambers": [
+          {
+            "center_m": [
+              52.99,
+              4.82,
+              -4.33
+            ],
+            "length_m": 6.09,
+            "width_m": 3.46,
+            "height_m": 2.44,
+            "role": "working_chamber"
+          },
+          {
+            "center_m": [
+              78.42,
+              12.05,
+              -6.23
+            ],
+            "length_m": 6.43,
+            "width_m": 3.59,
+            "height_m": 3.09,
+            "role": "terminal_work_face"
+          }
+        ],
+        "support_spacing_target_m": 3.58,
+        "support_density": "moderate",
+        "floor": "hand-cut/packed rock, irregular but walkable",
+        "lighting": "player-carried oil lamp/torch only"
+      },
+      "resource_workings": {
+        "ore": "silver",
+        "secondary_ores": [],
+        "vein_clusters_existing_balance": 8,
+        "visible_work_faces": 3,
+        "proxy_ore_markers": 2,
+        "surface_ore_nodes": 0,
+        "one_mine_one_ore": true
+      },
+      "historical_constraints": {
+        "explosives": false,
+        "rails": false,
+        "mine_carts": false,
+        "electricity": false,
+        "mechanized_drilling": false,
+        "modern_concrete": false,
+        "rope_traversal": false,
+        "fantasy_ore": false
+      }
+    },
+    {
+      "mine_id": "snow_silver_mine_02",
+      "biome": "snow",
+      "ore_type": "silver",
+      "mine_scale": "medium",
+      "portal_variant": "S4",
+      "portal_type": "high_slope_recess",
+      "portal_description": "deeply recessed entrance on steep slope with stepped stone approach",
+      "entrance": {
+        "width_m": 2.8,
+        "height_m": 2.5,
+        "approach_apron_length_m": 8.66,
+        "visual_irregularity": 0.36,
+        "terrain_cut_required": true,
+        "terrain_cut_depth_m": 8.76,
+        "timber_frame": "period timber posts/lintel only; no modern framing",
+        "door_or_gate": false
+      },
+      "interior": {
+        "layout_family": "offset_gallery",
+        "layout_signature": "offset_gallery:medium:S4:142.6m:2b:2c",
+        "main_gallery_width_m": 2.2,
+        "main_gallery_height_m": 2.27,
+        "side_working_width_m": 1.85,
+        "side_working_height_m": 2.09,
+        "total_walkable_gallery_length_m": 142.6,
+        "maximum_walk_grade_deg": 5.55,
+        "vertical_drop_required": false,
+        "rope_required": false,
+        "ladders_required": false,
+        "main_centerline_local_m": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            26.33,
+            1.02,
+            -1.98
+          ],
+          [
+            52.65,
+            -4.4,
+            -4.54
+          ],
+          [
+            78.98,
+            3.38,
+            -7.21
+          ],
+          [
+            109.69,
+            0.68,
+            -9.88
+          ]
+        ],
+        "side_workings_local_m": [
+          [
+            [
+              50.46,
+              -4.06,
+              -4.35
+            ],
+            [
+              63.62,
+              -10.49,
+              -5.53
+            ]
+          ],
+          [
+            [
+              76.78,
+              3.05,
+              -6.91
+            ],
+            [
+              91.04,
+              10.15,
+              -8.2
+            ]
+          ]
+        ],
+        "chambers": [
+          {
+            "center_m": [
+              52.65,
+              -4.4,
+              -4.54
+            ],
+            "length_m": 4.33,
+            "width_m": 4.21,
+            "height_m": 3.1,
+            "role": "working_chamber"
+          },
+          {
+            "center_m": [
+              78.98,
+              3.38,
+              -7.21
+            ],
+            "length_m": 6.49,
+            "width_m": 4.21,
+            "height_m": 3.07,
+            "role": "terminal_work_face"
+          }
+        ],
+        "support_spacing_target_m": 2.9,
+        "support_density": "moderate",
+        "floor": "hand-cut/packed rock, irregular but walkable",
+        "lighting": "player-carried oil lamp/torch only"
+      },
+      "resource_workings": {
+        "ore": "silver",
+        "secondary_ores": [],
+        "vein_clusters_existing_balance": 10,
+        "visible_work_faces": 3,
+        "proxy_ore_markers": 2,
+        "surface_ore_nodes": 0,
+        "one_mine_one_ore": true
+      },
+      "historical_constraints": {
+        "explosives": false,
+        "rails": false,
+        "mine_carts": false,
+        "electricity": false,
+        "mechanized_drilling": false,
+        "modern_concrete": false,
+        "rope_traversal": false,
+        "fantasy_ore": false
+      }
+    },
+    {
+      "mine_id": "snow_silver_mine_03",
+      "biome": "snow",
+      "ore_type": "silver",
+      "mine_scale": "small",
+      "portal_variant": "S1",
+      "portal_type": "recessed_snow_cliff_adit",
+      "portal_description": "recessed rock mouth protected from direct snow drift, timber frame",
+      "entrance": {
+        "width_m": 2.8,
+        "height_m": 2.5,
+        "approach_apron_length_m": 5.64,
+        "visual_irregularity": 0.51,
+        "terrain_cut_required": true,
+        "terrain_cut_depth_m": 9.38,
+        "timber_frame": "period timber posts/lintel only; no modern framing",
+        "door_or_gate": false
+      },
+      "interior": {
+        "layout_family": "staggered_chambers",
+        "layout_signature": "staggered_chambers:small:S1:76.7m:1b:1c",
+        "main_gallery_width_m": 2.03,
+        "main_gallery_height_m": 2.22,
+        "side_working_width_m": 1.76,
+        "side_working_height_m": 1.98,
+        "total_walkable_gallery_length_m": 76.7,
+        "maximum_walk_grade_deg": 5.31,
+        "vertical_drop_required": false,
+        "rope_required": false,
+        "ladders_required": false,
+        "main_centerline_local_m": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            13.84,
+            0,
+            -1.03
+          ],
+          [
+            27.67,
+            5.83,
+            -2.41
+          ],
+          [
+            42.76,
+            -2.62,
+            -4.02
+          ],
+          [
+            62.89,
+            0,
+            -5.75
+          ]
+        ],
+        "side_workings_local_m": [
+          [
+            [
+              26.41,
+              5.24,
+              -2.3
+            ],
+            [
+              35.22,
+              9.9,
+              -2.99
+            ]
+          ]
+        ],
+        "chambers": [
+          {
+            "center_m": [
+              27.67,
+              5.83,
+              -2.41
+            ],
+            "length_m": 5.71,
+            "width_m": 4.78,
+            "height_m": 2.91,
+            "role": "terminal_work_face"
+          }
+        ],
+        "support_spacing_target_m": 3.89,
+        "support_density": "moderate",
+        "floor": "hand-cut/packed rock, irregular but walkable",
+        "lighting": "player-carried oil lamp/torch only"
+      },
+      "resource_workings": {
+        "ore": "silver",
+        "secondary_ores": [],
+        "vein_clusters_existing_balance": 7,
+        "visible_work_faces": 2,
+        "proxy_ore_markers": 2,
+        "surface_ore_nodes": 0,
+        "one_mine_one_ore": true
+      },
+      "historical_constraints": {
+        "explosives": false,
+        "rails": false,
+        "mine_carts": false,
+        "electricity": false,
+        "mechanized_drilling": false,
+        "modern_concrete": false,
+        "rope_traversal": false,
+        "fantasy_ore": false
+      }
+    },
+    {
+      "mine_id": "snow_lead_mine_01",
+      "biome": "snow",
+      "ore_type": "lead",
+      "mine_scale": "medium",
+      "portal_variant": "S2",
+      "portal_type": "stone_apron_adit",
+      "portal_description": "stone apron and drainage lip before a narrow timbered gallery",
+      "entrance": {
+        "width_m": 2.8,
+        "height_m": 2.5,
+        "approach_apron_length_m": 6.04,
+        "visual_irregularity": 0.59,
+        "terrain_cut_required": true,
+        "terrain_cut_depth_m": 10.38,
+        "timber_frame": "period timber posts/lintel only; no modern framing",
+        "door_or_gate": false
+      },
+      "interior": {
+        "layout_family": "dogleg_two_faces",
+        "layout_signature": "dogleg_two_faces:medium:S2:123.7m:2b:2c",
+        "main_gallery_width_m": 1.97,
+        "main_gallery_height_m": 2.31,
+        "side_working_width_m": 1.52,
+        "side_working_height_m": 2.16,
+        "total_walkable_gallery_length_m": 123.7,
+        "maximum_walk_grade_deg": 6.55,
+        "vertical_drop_required": false,
+        "rope_required": false,
+        "ladders_required": false,
+        "main_centerline_local_m": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            24.49,
+            0,
+            -2.41
+          ],
+          [
+            48.98,
+            2.83,
+            -5.23
+          ],
+          [
+            72.49,
+            7.08,
+            -7.54
+          ],
+          [
+            97.97,
+            5.52,
+            -10.47
+          ]
+        ],
+        "side_workings_local_m": [
+          [
+            [
+              47.02,
+              2.48,
+              -5.02
+            ],
+            [
+              59.76,
+              -2.48,
+              -6.28
+            ]
+          ],
+          [
+            [
+              72.49,
+              7.08,
+              -7.54
+            ],
+            [
+              82.29,
+              11.68,
+              -8.37
+            ]
+          ]
+        ],
+        "chambers": [
+          {
+            "center_m": [
+              48.98,
+              2.83,
+              -5.23
+            ],
+            "length_m": 6.47,
+            "width_m": 4.32,
+            "height_m": 3.15,
+            "role": "working_chamber"
+          },
+          {
+            "center_m": [
+              72.49,
+              7.08,
+              -7.54
+            ],
+            "length_m": 4.42,
+            "width_m": 5.07,
+            "height_m": 3.0,
+            "role": "terminal_work_face"
+          }
+        ],
+        "support_spacing_target_m": 4.12,
+        "support_density": "moderate",
+        "floor": "hand-cut/packed rock, irregular but walkable",
+        "lighting": "player-carried oil lamp/torch only"
+      },
+      "resource_workings": {
+        "ore": "lead",
+        "secondary_ores": [],
+        "vein_clusters_existing_balance": 10,
+        "visible_work_faces": 3,
+        "proxy_ore_markers": 2,
+        "surface_ore_nodes": 0,
+        "one_mine_one_ore": true
+      },
+      "historical_constraints": {
+        "explosives": false,
+        "rails": false,
+        "mine_carts": false,
+        "electricity": false,
+        "mechanized_drilling": false,
+        "modern_concrete": false,
+        "rope_traversal": false,
+        "fantasy_ore": false
+      }
+    },
+    {
+      "mine_id": "snow_lead_mine_02",
+      "biome": "snow",
+      "ore_type": "lead",
+      "mine_scale": "medium",
+      "portal_variant": "S3",
+      "portal_type": "wind_sheltered_portal",
+      "portal_description": "portal set behind natural rock shoulder, short reinforced throat",
+      "entrance": {
+        "width_m": 2.8,
+        "height_m": 2.5,
+        "approach_apron_length_m": 8.5,
+        "visual_irregularity": 0.53,
+        "terrain_cut_required": true,
+        "terrain_cut_depth_m": 9.53,
+        "timber_frame": "period timber posts/lintel only; no modern framing",
+        "door_or_gate": false
+      },
+      "interior": {
+        "layout_family": "offset_gallery",
+        "layout_signature": "offset_gallery:medium:S3:142.0m:2b:2c",
+        "main_gallery_width_m": 2.06,
+        "main_gallery_height_m": 2.22,
+        "side_working_width_m": 1.69,
+        "side_working_height_m": 1.94,
+        "total_walkable_gallery_length_m": 142.0,
+        "maximum_walk_grade_deg": 5.29,
+        "vertical_drop_required": false,
+        "rope_required": false,
+        "ladders_required": false,
+        "main_centerline_local_m": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            24.61,
+            1.67,
+            -1.86
+          ],
+          [
+            49.21,
+            -7.22,
+            -4.29
+          ],
+          [
+            73.82,
+            5.55,
+            -6.81
+          ],
+          [
+            102.53,
+            1.11,
+            -9.32
+          ]
+        ],
+        "side_workings_local_m": [
+          [
+            [
+              47.16,
+              -6.66,
+              -4.1
+            ],
+            [
+              59.47,
+              -17.21,
+              -5.22
+            ]
+          ],
+          [
+            [
+              71.77,
+              5.0,
+              -6.53
+            ],
+            [
+              85.1,
+              16.66,
+              -7.74
+            ]
+          ]
+        ],
+        "chambers": [
+          {
+            "center_m": [
+              49.21,
+              -7.22,
+              -4.29
+            ],
+            "length_m": 6.13,
+            "width_m": 4.65,
+            "height_m": 2.58,
+            "role": "working_chamber"
+          },
+          {
+            "center_m": [
+              73.82,
+              5.55,
+              -6.81
+            ],
+            "length_m": 5.42,
+            "width_m": 4.12,
+            "height_m": 3.04,
+            "role": "terminal_work_face"
+          }
+        ],
+        "support_spacing_target_m": 3.98,
+        "support_density": "moderate",
+        "floor": "hand-cut/packed rock, irregular but walkable",
+        "lighting": "player-carried oil lamp/torch only"
+      },
+      "resource_workings": {
+        "ore": "lead",
+        "secondary_ores": [],
+        "vein_clusters_existing_balance": 12,
+        "visible_work_faces": 3,
+        "proxy_ore_markers": 3,
+        "surface_ore_nodes": 0,
+        "one_mine_one_ore": true
+      },
+      "historical_constraints": {
+        "explosives": false,
+        "rails": false,
+        "mine_carts": false,
+        "electricity": false,
+        "mechanized_drilling": false,
+        "modern_concrete": false,
+        "rope_traversal": false,
+        "fantasy_ore": false
+      }
+    },
+    {
+      "mine_id": "desert_gold_mine_01",
+      "biome": "desert",
+      "ore_type": "gold",
+      "mine_scale": "medium",
+      "portal_variant": "D2",
+      "portal_type": "wadi_wall_adit",
+      "portal_description": "hand-cut adit in a dry wall/rock shoulder, shallow stone apron",
+      "entrance": {
+        "width_m": 2.8,
+        "height_m": 2.5,
+        "approach_apron_length_m": 8.82,
+        "visual_irregularity": 0.5,
+        "terrain_cut_required": true,
+        "terrain_cut_depth_m": 9.2,
+        "timber_frame": "period timber posts/lintel only; no modern framing",
+        "door_or_gate": false
+      },
+      "interior": {
+        "layout_family": "straight_fork",
+        "layout_signature": "straight_fork:medium:D2:137.0m:2b:3c",
+        "main_gallery_width_m": 2.05,
+        "main_gallery_height_m": 2.1,
+        "side_working_width_m": 1.76,
+        "side_working_height_m": 1.87,
+        "total_walkable_gallery_length_m": 137.0,
+        "maximum_walk_grade_deg": 4.58,
+        "vertical_drop_required": false,
+        "rope_required": false,
+        "ladders_required": false,
+        "main_centerline_local_m": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            28.63,
+            0,
+            -1.86
+          ],
+          [
+            61.34,
+            2.75,
+            -4.48
+          ],
+          [
+            102.24,
+            0,
+            -7.73
+          ]
+        ],
+        "side_workings_local_m": [
+          [
+            [
+              57.25,
+              2.75,
+              -4.18
+            ],
+            [
+              71.57,
+              11.57,
+              -5.1
+            ]
+          ],
+          [
+            [
+              67.48,
+              0,
+              -4.87
+            ],
+            [
+              81.79,
+              -9.84,
+              -5.8
+            ]
+          ]
+        ],
+        "chambers": [
+          {
+            "center_m": [
+              61.34,
+              2.75,
+              -4.48
+            ],
+            "length_m": 5.57,
+            "width_m": 3.41,
+            "height_m": 3.16,
+            "role": "working_chamber"
+          },
+          {
+            "center_m": [
+              61.34,
+              2.75,
+              -4.48
+            ],
+            "length_m": 6.07,
+            "width_m": 4.01,
+            "height_m": 2.75,
+            "role": "working_chamber"
+          },
+          {
+            "center_m": [
+              102.24,
+              0,
+              -7.73
+            ],
+            "length_m": 4.14,
+            "width_m": 3.27,
+            "height_m": 2.59,
+            "role": "terminal_work_face"
+          }
+        ],
+        "support_spacing_target_m": 4.14,
+        "support_density": "sparse_localized",
+        "floor": "hand-cut/packed rock, irregular but walkable",
+        "lighting": "player-carried oil lamp/torch only"
+      },
+      "resource_workings": {
+        "ore": "gold",
+        "secondary_ores": [],
+        "vein_clusters_existing_balance": 5,
+        "visible_work_faces": 3,
+        "proxy_ore_markers": 2,
+        "surface_ore_nodes": 0,
+        "one_mine_one_ore": true
+      },
+      "historical_constraints": {
+        "explosives": false,
+        "rails": false,
+        "mine_carts": false,
+        "electricity": false,
+        "mechanized_drilling": false,
+        "modern_concrete": false,
+        "rope_traversal": false,
+        "fantasy_ore": false
+      }
+    },
+    {
+      "mine_id": "desert_gold_mine_02",
+      "biome": "desert",
+      "ore_type": "gold",
+      "mine_scale": "medium",
+      "portal_variant": "D3",
+      "portal_type": "terraced_desert_mouth",
+      "portal_description": "low terraced approach, narrow shaded rock-cut mouth",
+      "entrance": {
+        "width_m": 2.8,
+        "height_m": 2.5,
+        "approach_apron_length_m": 6.11,
+        "visual_irregularity": 0.6,
+        "terrain_cut_required": true,
+        "terrain_cut_depth_m": 9.88,
+        "timber_frame": "period timber posts/lintel only; no modern framing",
+        "door_or_gate": false
+      },
+      "interior": {
+        "layout_family": "straight_fork",
+        "layout_signature": "straight_fork:medium:D3:136.6m:2b:2c",
+        "main_gallery_width_m": 2.0,
+        "main_gallery_height_m": 2.11,
+        "side_working_width_m": 1.62,
+        "side_working_height_m": 1.87,
+        "total_walkable_gallery_length_m": 136.6,
+        "maximum_walk_grade_deg": 4.73,
+        "vertical_drop_required": false,
+        "rope_required": false,
+        "ladders_required": false,
+        "main_centerline_local_m": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            27.88,
+            0,
+            -1.87
+          ],
+          [
+            59.74,
+            -2.08,
+            -4.51
+          ],
+          [
+            99.57,
+            0,
+            -7.78
+          ]
+        ],
+        "side_workings_local_m": [
+          [
+            [
+              55.76,
+              -2.08,
+              -4.2
+            ],
+            [
+              69.7,
+              11.6,
+              -5.13
+            ]
+          ],
+          [
+            [
+              65.71,
+              0,
+              -4.9
+            ],
+            [
+              79.65,
+              -9.86,
+              -5.83
+            ]
+          ]
+        ],
+        "chambers": [
+          {
+            "center_m": [
+              59.74,
+              -2.08,
+              -4.51
+            ],
+            "length_m": 6.06,
+            "width_m": 4.95,
+            "height_m": 2.61,
+            "role": "working_chamber"
+          },
+          {
+            "center_m": [
+              59.74,
+              -2.08,
+              -4.51
+            ],
+            "length_m": 5.53,
+            "width_m": 4.82,
+            "height_m": 2.4,
+            "role": "terminal_work_face"
+          }
+        ],
+        "support_spacing_target_m": 2.93,
+        "support_density": "sparse_localized",
+        "floor": "hand-cut/packed rock, irregular but walkable",
+        "lighting": "player-carried oil lamp/torch only"
+      },
+      "resource_workings": {
+        "ore": "gold",
+        "secondary_ores": [],
+        "vein_clusters_existing_balance": 7,
+        "visible_work_faces": 3,
+        "proxy_ore_markers": 2,
+        "surface_ore_nodes": 0,
+        "one_mine_one_ore": true
+      },
+      "historical_constraints": {
+        "explosives": false,
+        "rails": false,
+        "mine_carts": false,
+        "electricity": false,
+        "mechanized_drilling": false,
+        "modern_concrete": false,
+        "rope_traversal": false,
+        "fantasy_ore": false
+      }
+    },
+    {
+      "mine_id": "desert_gold_mine_03",
+      "biome": "desert",
+      "ore_type": "gold",
+      "mine_scale": "small",
+      "portal_variant": "D1",
+      "portal_type": "dry_rock_cut",
+      "portal_description": "dry rock-cut mouth with minimal reused timber and stone threshold",
+      "entrance": {
+        "width_m": 2.8,
+        "height_m": 2.5,
+        "approach_apron_length_m": 6.29,
+        "visual_irregularity": 0.4,
+        "terrain_cut_required": true,
+        "terrain_cut_depth_m": 7.71,
+        "timber_frame": "period timber posts/lintel only; no modern framing",
+        "door_or_gate": false
+      },
+      "interior": {
+        "layout_family": "straight_fork",
+        "layout_signature": "straight_fork:small:D1:77.4m:1b:1c",
+        "main_gallery_width_m": 2.04,
+        "main_gallery_height_m": 2.18,
+        "side_working_width_m": 1.66,
+        "side_working_height_m": 1.95,
+        "total_walkable_gallery_length_m": 77.4,
+        "maximum_walk_grade_deg": 5.14,
+        "vertical_drop_required": false,
+        "rope_required": false,
+        "ladders_required": false,
+        "main_centerline_local_m": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            17.69,
+            0,
+            -1.28
+          ],
+          [
+            37.91,
+            0.64,
+            -3.1
+          ],
+          [
+            63.18,
+            0,
+            -5.35
+          ]
+        ],
+        "side_workings_local_m": [
+          [
+            [
+              35.38,
+              0.64,
+              -2.89
+            ],
+            [
+              44.23,
+              11.47,
+              -3.53
+            ]
+          ]
+        ],
+        "chambers": [
+          {
+            "center_m": [
+              37.91,
+              0.64,
+              -3.1
+            ],
+            "length_m": 6.04,
+            "width_m": 3.61,
+            "height_m": 3.14,
+            "role": "terminal_work_face"
+          }
+        ],
+        "support_spacing_target_m": 3.93,
+        "support_density": "sparse_localized",
+        "floor": "hand-cut/packed rock, irregular but walkable",
+        "lighting": "player-carried oil lamp/torch only"
+      },
+      "resource_workings": {
+        "ore": "gold",
+        "secondary_ores": [],
+        "vein_clusters_existing_balance": 4,
+        "visible_work_faces": 2,
+        "proxy_ore_markers": 2,
+        "surface_ore_nodes": 0,
+        "one_mine_one_ore": true
+      },
+      "historical_constraints": {
+        "explosives": false,
+        "rails": false,
+        "mine_carts": false,
+        "electricity": false,
+        "mechanized_drilling": false,
+        "modern_concrete": false,
+        "rope_traversal": false,
+        "fantasy_ore": false
+      }
+    }
+  ]
+}

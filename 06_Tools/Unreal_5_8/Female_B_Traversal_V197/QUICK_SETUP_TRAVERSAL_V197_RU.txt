@@ -1,0 +1,7 @@
+Быстрая настройка:
+- Character: IronOathTraversalComponent.
+- Input: TryTraversal().
+- AnimGraph priority: Ragdoll > Recovery > Traversal > Climbing > Swimming > Landing > Ground.
+- Slot: FullBodyTraversal.
+- 3-метровые стены не проходят: Max=225 см.
+- Для низкого Vault нужна горизонтальная скорость >=170 см/с.

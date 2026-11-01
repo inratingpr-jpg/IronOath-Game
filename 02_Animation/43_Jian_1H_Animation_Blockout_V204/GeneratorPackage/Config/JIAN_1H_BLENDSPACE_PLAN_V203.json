@@ -1,0 +1,48 @@
+{
+  "version": "V203",
+  "asset": "BS_Female_Jian1H_CombatMove",
+  "type": "BlendSpace2D",
+  "axes": {
+    "X": {
+      "name": "Strafe",
+      "min": -1,
+      "max": 1
+    },
+    "Y": {
+      "name": "Forward",
+      "min": -1,
+      "max": 1
+    }
+  },
+  "samples": [
+    {
+      "state": "jianMoveForward",
+      "x": 0,
+      "y": 1
+    },
+    {
+      "state": "jianMoveBack",
+      "x": 0,
+      "y": -1
+    },
+    {
+      "state": "jianMoveLeft",
+      "x": -1,
+      "y": 0
+    },
+    {
+      "state": "jianMoveRight",
+      "x": 1,
+      "y": 0
+    },
+    {
+      "state": "combatIdleJian",
+      "x": 0,
+      "y": 0
+    }
+  ],
+  "orientationWarping": true,
+  "distanceMatching": true,
+  "inertialization": true,
+  "status": "ASSET_PENDING"
+}

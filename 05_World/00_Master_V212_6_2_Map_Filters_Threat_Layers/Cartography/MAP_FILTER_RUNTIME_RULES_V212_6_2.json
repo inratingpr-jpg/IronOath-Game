@@ -1,0 +1,54 @@
+{
+  "version": "V212.6.2",
+  "base": "V212.6.1",
+  "title": "MAP_FILTERS_AND_THREAT_LAYERS",
+  "principles": {
+    "filters_never_reveal_unknown_content": true,
+    "filter_state_is_client_local": true,
+    "knowledge_state_is_authoritative": true,
+    "no_live_player_tracking": true,
+    "no_live_wildlife_tracking": true,
+    "no_live_enemy_tracking": true,
+    "ink_knowledge_is_not_deleted_when_filter_hidden": true,
+    "physical_map_remains_data_driven": true,
+    "threat_overlay_does_not_change_world_levels": true
+  },
+  "filter_groups": [
+    "GEOGRAPHY",
+    "POI",
+    "SOCIAL",
+    "THREAT",
+    "OBSERVATION"
+  ],
+  "threat_filter": {
+    "world_level_min": 1,
+    "world_level_max": 70,
+    "band_count": 7,
+    "selection_mode": "range_intersection",
+    "default_visible": false
+  },
+  "zoom_policy": {
+    "WORLD": [
+      "BIOMES",
+      "WATER",
+      "ROADS",
+      "PASSES",
+      "BASES",
+      "SHE_MARKERS"
+    ],
+    "REGIONAL": [
+      "+MINES",
+      "+CAVES",
+      "+SHARED_COORDS",
+      "+THREAT_LEVELS when enabled"
+    ],
+    "LOCAL": [
+      "+CAMPFIRES",
+      "+PERSONAL_PINS",
+      "+WILDLIFE",
+      "+ENEMIES",
+      "+ORE_BADGES"
+    ]
+  },
+  "physical_map_note": "UI filtering only hides ink/data for readability; it never erases acquired knowledge from SaveGame or a physical map copy."
+}

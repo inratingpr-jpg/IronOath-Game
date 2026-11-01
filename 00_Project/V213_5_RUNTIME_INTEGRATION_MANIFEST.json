@@ -1,0 +1,26 @@
+{
+  "version": "V213.5",
+  "baseline": "IronOath_v213_4_FULL_INTEGRATION_MASTER.zip",
+  "engine": "Unreal Engine 5.8",
+  "feature": "Project-level runtime activation and integration audit",
+  "changes": [
+    "Installed V202 IronOathAnimationRuntime into build/Plugins/IronOathAnimationRuntime",
+    "Enabled IronOathAnimationRuntime in IronOath.uproject",
+    "Preserved all historical Tool/PluginSource copies unchanged",
+    "Added V213.5 static QA and integration audit documentation"
+  ],
+  "runtime_status": {
+    "IronOath_main_module": "project Source/IronOath present",
+    "IronOathAnimationRuntime": "installed_and_enabled",
+    "wildlife_v213_1_to_v213_4": "data/import/contracts; live root runtime integration still pending",
+    "ue58_compile_pie": "not_run_in_this_environment"
+  },
+  "constraints": [
+    "12th-century grounded survival setting",
+    "No rope traversal unless explicitly added later",
+    "One mine = one ore type",
+    "No bronze ore; bronze is copper + tin",
+    "Natural caves and resource mines remain separate systems",
+    "No fake .uasset files"
+  ]
+}

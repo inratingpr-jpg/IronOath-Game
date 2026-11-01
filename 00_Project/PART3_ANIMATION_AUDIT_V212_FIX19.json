@@ -1,0 +1,16 @@
+{
+  "status": "STATIC_QA_PASS_AWAITING_UE58_COMPILE_PIE",
+  "fix": 19,
+  "version": "V198-ANIMATION",
+  "added_component": "UIronOathAgilityComponent",
+  "traversal_extended_with": "SprintVault",
+  "animation_assets_scripted": 6,
+  "skeleton_changed": false,
+  "ue_editor_compile": true,
+  "requires_pie": true,
+  "requires_multiplayer_test": true,
+  "python_syntax": "PASS",
+  "json": "PASS",
+  "cpp_structure": "PASS",
+  "zip_integrity": "PASS"
+}

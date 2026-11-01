@@ -1,0 +1,52 @@
+{
+  "version": "V203",
+  "requiredNewAnimationAssets": [
+    "A_Female_Jian1H_Idle",
+    "BS_Female_Jian1H_CombatMove",
+    "A_Female_Jian1H_Light_01_Diag_RL",
+    "A_Female_Jian1H_Light_02_Diag_LR",
+    "A_Female_Jian1H_Light_03_Thrust",
+    "A_Female_Jian1H_Heavy_StepCut",
+    "A_Female_Jian1H_Lunge_Thrust",
+    "A_Female_Jian1H_Counter_Thrust",
+    "A_Female_Jian1H_Stance_Alert",
+    "A_Female_Jian1H_Stance_Guarded",
+    "A_Female_Jian1H_Move_F",
+    "A_Female_Jian1H_Move_B",
+    "A_Female_Jian1H_Move_L",
+    "A_Female_Jian1H_Move_R",
+    "A_Female_Jian1H_Anticipation",
+    "A_Female_Jian1H_Recovery",
+    "A_Female_Jian1H_Turn_L",
+    "A_Female_Jian1H_Turn_R",
+    "A_Female_Jian1H_Recoil"
+  ],
+  "sharedExistingAssets": [
+    "A_Female_Parry",
+    "A_Female_Parry_Success",
+    "A_Female_Guard_Break",
+    "A_Female_GuardBreak_Recover"
+  ],
+  "deferredUntilScabbard": [
+    "A_Female_Jian1H_Equip",
+    "A_Female_Jian1H_Unequip"
+  ],
+  "authoringRules": [
+    "No generic western sword choreography.",
+    "No spinning attacks or oversized wind-ups.",
+    "Keep cuts and thrusts compact and readable at gameplay camera distance.",
+    "Jian remains one-handed for this weapon profile; left hand is not locked to weapon.",
+    "Held block is disabled; timed parry/deflect and counter are the defensive identity.",
+    "Root motion only on committed Heavy and Lunge actions.",
+    "Weapon trace must use Trace_Base/Trace_Tip from Jian Grip V2.",
+    "Female B proportions and skeleton scale must not be modified to fit animation."
+  ],
+  "visualQA": [
+    "right palm/finger penetration on Jian grip",
+    "guard clearance from wrist",
+    "blade path avoids head/torso self-intersection",
+    "feet do not slide during locked-on movement",
+    "root-motion distance matches gameplay collision",
+    "weapon trace starts after guard and ends before geometric tip"
+  ]
+}

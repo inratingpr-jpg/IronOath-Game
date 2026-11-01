@@ -1,0 +1,24 @@
+{
+  "version": "v206",
+  "name": "PROJECT182_LEGACY_SYSTEM_INTEGRATED_CLEAN",
+  "base": "v182",
+  "integration": "01_Character/17_Legacy_System",
+  "includedLegacyVersions": [
+    "v196",
+    "v197",
+    "v198",
+    "v199",
+    "v200",
+    "v202",
+    "v203",
+    "v204",
+    "v205"
+  ],
+  "excluded": [
+    "v201 Settlement AI Director",
+    "politics/strategy branch"
+  ],
+  "unrealCompileClaimed": false,
+  "reason": "Base v182 archive contains no .uproject / Source / Build.cs.",
+  "qa": "see 07_QA/V206_LEGACY_INTEGRATION_REPORT.json"
+}

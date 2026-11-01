@@ -1,0 +1,153 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "settlement_jungle_02_bridge_01",
+        "site_id": "settlement_jungle_02",
+        "crossing_length_m": 183.1,
+        "structure_class": "MULTI_SPAN_BRIDGE_OR_CAUSEWAY",
+        "historical_style": "12TH_C_CHINA_TIMBER_STONE_MULTI_SPAN",
+        "status": "STRUCTURE_RESERVED_NOT_MODELED"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -3450.0,
+            -2338.16
+          ],
+          [
+            -3450.0,
+            -2350.0
+          ],
+          [
+            -3450.0,
+            -2375.0
+          ],
+          [
+            -3450.0,
+            -2400.0
+          ],
+          [
+            -3450.0,
+            -2425.0
+          ],
+          [
+            -3450.0,
+            -2450.0
+          ],
+          [
+            -3450.0,
+            -2475.0
+          ],
+          [
+            -3450.0,
+            -2500.0
+          ],
+          [
+            -3465.01,
+            -2515.01
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "boss_ridge_final_citadel_01_bridge_01",
+        "site_id": "boss_ridge_final_citadel_01",
+        "crossing_length_m": 251.4,
+        "structure_class": "MULTI_SPAN_BRIDGE_OR_CAUSEWAY",
+        "historical_style": "12TH_C_CHINA_TIMBER_STONE_MULTI_SPAN",
+        "status": "STRUCTURE_RESERVED_NOT_MODELED"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            136.15,
+            1938.85
+          ],
+          [
+            150.0,
+            1925.0
+          ],
+          [
+            150.0,
+            1900.0
+          ],
+          [
+            150.0,
+            1875.0
+          ],
+          [
+            150.0,
+            1850.0
+          ],
+          [
+            150.0,
+            1825.0
+          ],
+          [
+            150.0,
+            1800.0
+          ],
+          [
+            150.0,
+            1775.0
+          ],
+          [
+            150.0,
+            1750.0
+          ],
+          [
+            150.0,
+            1725.0
+          ],
+          [
+            127.54,
+            1702.54
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "jungle_copper_mine_05_bridge_01",
+        "site_id": "jungle_copper_mine_05",
+        "crossing_length_m": 120.4,
+        "structure_class": "MULTI_SPAN_BRIDGE_OR_CAUSEWAY",
+        "historical_style": "12TH_C_CHINA_TIMBER_STONE_MULTI_SPAN",
+        "status": "STRUCTURE_RESERVED_NOT_MODELED"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1674.88,
+            1150.12
+          ],
+          [
+            -1650.0,
+            1175.0
+          ],
+          [
+            -1650.0,
+            1200.0
+          ],
+          [
+            -1625.0,
+            1225.0
+          ],
+          [
+            -1642.59,
+            1242.59
+          ]
+        ]
+      }
+    }
+  ]
+}

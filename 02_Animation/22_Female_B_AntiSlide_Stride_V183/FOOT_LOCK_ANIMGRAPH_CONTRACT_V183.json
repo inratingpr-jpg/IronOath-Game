@@ -1,0 +1,34 @@
+{
+  "version": "v183",
+  "target": "ABP_FemaleB AnimGraph + CR_FemaleB_FootIK",
+  "statePlayerChange": "Set Play Rate of Grounded/Sprint/Crouch locomotion players to LocomotionPlayRate. Leave jump/fall/land/turn states at 1.0 unless separately tuned.",
+  "controlRigInputs": {
+    "Alpha": "FootIKAlpha",
+    "PelvisOffsetZ": "PelvisIKOffsetZ",
+    "LeftFootOffset": "LeftFootIKOffset",
+    "RightFootOffset": "RightFootIKOffset",
+    "LeftFootRotation": "LeftFootIKRotation",
+    "RightFootRotation": "RightFootIKRotation",
+    "LeftFootLockOffset": "LeftFootLockOffset * LeftFootLockAlpha",
+    "RightFootLockOffset": "RightFootLockOffset * RightFootLockAlpha"
+  },
+  "solveOrder": [
+    "Apply PelvisIKOffsetZ",
+    "Solve left/right ground placement from FIX3",
+    "Add horizontal V183 lock offsets to each foot effector",
+    "Apply foot rotations",
+    "Output pose"
+  ],
+  "important": "Do not add lock offset to pelvis. Do not use lock Z; V183 runtime zeroes lock Z intentionally.",
+  "turning": "Foot lock releases during TurnLeft90/TurnRight90 so pivot animations are not pinned.",
+  "airborne": "Foot lock releases and fades out when falling.",
+  "strideWarping": "StrideScaleSuggested is diagnostic/future-facing in this build. Do not feed it into a Stride Warping node until the AnimGraph has valid IK foot definitions/goals.",
+  "visualQA": [
+    "flat-ground planted foot horizontal drift <= 3 cm at nominal speeds",
+    "no >22 cm corrective snap",
+    "lock releases on swing foot",
+    "turn-in-place does not pin both feet",
+    "jump instantly begins lock fade",
+    "sprint still has reduced but nonzero lock"
+  ]
+}

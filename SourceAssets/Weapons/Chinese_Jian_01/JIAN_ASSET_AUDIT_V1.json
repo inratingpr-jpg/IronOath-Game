@@ -1,0 +1,30 @@
+{
+  "asset_id": "SM_IO_Chinese_Jian_01",
+  "source_format": "FBX binary 7400",
+  "unit_scale_factor": 100.0,
+  "interpreted_source_unit": "meter",
+  "overall_dimensions_cm": {
+    "length": 98.60534668,
+    "guard_width_max": 19.66853589,
+    "max_thickness": 8.28121682
+  },
+  "mesh_parts": 6,
+  "vertices_total": 33548,
+  "triangles_total": 66511,
+  "material_slots": 6,
+  "source_parent_rotation_deg": [
+    -90.0000025,
+    0.0,
+    0.0
+  ],
+  "intended_role": "hero_equippable_one_hand_jian",
+  "equipment_class": "sword_1h",
+  "historical_scope": "IronOath 12th-century grounded survival; visual/historical review still required in Blender/UE5",
+  "status": "PRODUCTION_CANDIDATE_SOURCE",
+  "notes": [
+    "Geometry is already triangulated.",
+    "Length is suitable for a full-size one-handed jian.",
+    "66.5k triangles is acceptable for hero LOD0; create lower LODs for runtime.",
+    "Six material sections are retained to avoid destructive source edits."
+  ]
+}

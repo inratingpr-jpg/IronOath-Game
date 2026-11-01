@@ -1,0 +1,10 @@
+{
+  "version": "PART3_V204_JIAN1H_ANIMATION_BLOCKOUT",
+  "previous": "V203_JIAN_1H_COMBAT_PROFILE_SPEC",
+  "folder": "02_Animation/43_Jian_1H_Animation_Blockout_V204",
+  "femaleB": "v212.1P Production Ready source included in GeneratorPackage",
+  "weapon": "SM_IO_Chinese_Jian_01 Grip V2",
+  "coverage": "18 Blender Actions + 1 UE BlendSpace = 19 pending V203 assets covered by deterministic blockout generator",
+  "equipUnequip": "DEFERRED_UNTIL_SCABBARD",
+  "status": "BLOCKOUT_GENERATOR_READY_VISUAL_QA_REQUIRED"
+}

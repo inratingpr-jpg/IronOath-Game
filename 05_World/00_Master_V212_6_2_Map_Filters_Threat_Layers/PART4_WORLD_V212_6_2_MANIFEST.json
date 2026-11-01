@@ -1,0 +1,19 @@
+{
+  "version": "V212.6.2",
+  "title": "MAP_FILTERS_AND_THREAT_LAYERS",
+  "base": "V212.6.1",
+  "canonical_path": "05_World/00_Master_V212_6_2_Map_Filters_Threat_Layers",
+  "world_size_m": [
+    16000,
+    9000
+  ],
+  "filter_count": 17,
+  "threat_bands": 7,
+  "world_level_range": [
+    1,
+    70
+  ],
+  "wildlife_live_tracking": false,
+  "enemy_live_tracking": false,
+  "status": "UI_RUNTIME_CONTRACT_READY; UE5_ASSET_INTEGRATION_PENDING"
+}

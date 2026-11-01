@@ -1,0 +1,125 @@
+{
+  "version": "V212",
+  "files": [
+    {
+      "path": "05_World/00_Master_V212_World_Geography_Core/Cartography/MAP_RUNTIME_ARCHITECTURE_V212.json",
+      "sha256": "497f96b9b013e709a1c065df04ac2aafeaadd8acb67f1a85ae1a4a0a84864349",
+      "bytes": 1200
+    },
+    {
+      "path": "05_World/00_Master_V212_World_Geography_Core/Cartography/Rasters/BIOMES_V212_4096x2304.png",
+      "sha256": "16ffab8ae31b62c2e5033a78da4ea9a4abd5003e4200c55b9828b7b8ef292bcf",
+      "bytes": 35633
+    },
+    {
+      "path": "05_World/00_Master_V212_World_Geography_Core/Cartography/Rasters/ELEVATION_NORTHUP_V212_4033x2269_U16.png",
+      "sha256": "07c1d628d8a8c87968e947825344d3f548e06647ff85c3e8044512319ab2f1fa",
+      "bytes": 7144924
+    },
+    {
+      "path": "05_World/00_Master_V212_World_Geography_Core/Cartography/Rasters/HILLSHADE_V212_1600x900.png",
+      "sha256": "c9f07c4bbb8dd503a0df40ef108d4f3e21ad43eb3ab2a9e3d812dfb6ba2d8b15",
+      "bytes": 566099
+    },
+    {
+      "path": "05_World/00_Master_V212_World_Geography_Core/Cartography/Rasters/WATER_V212_4096x2304.png",
+      "sha256": "9f05fda84629697051845df543c47f19a8752554b556dd1d45c274b62d980dc8",
+      "bytes": 24431
+    },
+    {
+      "path": "05_World/00_Master_V212_World_Geography_Core/Cartography/Vectors/BIOME_POLYGONS_LOCAL_M_V212.geojson",
+      "sha256": "53518538faa36e37dfdc3666543747f9f9ab87aae10c40c59c37fe7f48747e06",
+      "bytes": 1673
+    },
+    {
+      "path": "05_World/00_Master_V212_World_Geography_Core/Cartography/Vectors/ROADS_LOCAL_M_V212.geojson",
+      "sha256": "393d8d0cab1ba0bea965906a7ae9a1bbf493000da8f8c5704000eee9daaf0198",
+      "bytes": 79770
+    },
+    {
+      "path": "05_World/00_Master_V212_World_Geography_Core/Cartography/Vectors/TOPO_CONTOURS_100M_LOCAL_M_V212.geojson",
+      "sha256": "2916db5e256c3da2ebdb7d2fcd3001aaf9f968d3f2f41b0550b0d92b40128ffe",
+      "bytes": 129267
+    },
+    {
+      "path": "05_World/00_Master_V212_World_Geography_Core/Cartography/Vectors/WATER_POLYGONS_LOCAL_M_V212.geojson",
+      "sha256": "7ea0310500a96aba606c6fdd3b9fac4fb6b60ad2bdb397ad2b14c3663d37dda5",
+      "bytes": 17892
+    },
+    {
+      "path": "05_World/00_Master_V212_World_Geography_Core/DataTables/DT_IO_GeoSectors_500m_V212.csv",
+      "sha256": "06e9efce15cd67a581c0f8ea0778453c7fe6644784ffb3f14b25ba46178bf5aa",
+      "bytes": 54267
+    },
+    {
+      "path": "05_World/00_Master_V212_World_Geography_Core/DataTables/DT_IO_MapKnowledgeGrid_125m_V212.csv",
+      "sha256": "a9695de9ad52a447bf1a94ae1b96c41424a5b968cdbf6afa62db19d20efa90c1",
+      "bytes": 610561
+    },
+    {
+      "path": "05_World/00_Master_V212_World_Geography_Core/Geography/GEOGRAPHY_REFINEMENT_QUEUE_V212.json",
+      "sha256": "9459b05ebb6217832d2ab4f5f15a0099168ea9afbdd05b13c3db9144508f46be",
+      "bytes": 33817
+    },
+    {
+      "path": "05_World/00_Master_V212_World_Geography_Core/Geography/WORLD_COORDINATE_SYSTEM_V212.json",
+      "sha256": "d943bcc463b6766b14e0f934a178ef5f0c554349b04e92a2840287837dda26d5",
+      "bytes": 1044
+    },
+    {
+      "path": "05_World/00_Master_V212_World_Geography_Core/Geography/WORLD_POI_REGISTRY_V212.json",
+      "sha256": "3ce1749fc646e455eb80f8c91e5560b231f8c8c514fc143d6387498381ae6f19",
+      "bytes": 14508
+    },
+    {
+      "path": "05_World/00_Master_V212_World_Geography_Core/PART4_WORLD_V212_MANIFEST.json",
+      "sha256": "a139c0315cf3c1b4e379405a355fc8a4e0ce89b4959edd3d4969d0e9d6692be5",
+      "bytes": 1051
+    },
+    {
+      "path": "05_World/00_Master_V212_World_Geography_Core/QA/WORLD_GEOGRAPHY_QA_V212.json",
+      "sha256": "54d1c5e449d47a9cabb8318c0167eb107231769919c135f367ffda30a2d02625",
+      "bytes": 487
+    },
+    {
+      "path": "05_World/00_Master_V212_World_Geography_Core/README_PART4_V212_WORLD_GEOGRAPHY_CORE_RU.txt",
+      "sha256": "11628936bd243997129fd1d14a2a3556cff873be472c8238b37b19a55dd8f8b6",
+      "bytes": 2161
+    },
+    {
+      "path": "05_World/00_Master_V212_World_Geography_Core/References/V212_DATA_DRIVEN_GEOGRAPHY_PREVIEW_1600x900.png",
+      "sha256": "861b6b62e168c5481e78051d231ffa8ba4da3c9c5fc1737fdf9279cc89794aa1",
+      "bytes": 1269206
+    },
+    {
+      "path": "05_World/00_Master_V212_World_Geography_Core/Scripts/iron_oath_world_cartography_v212.py",
+      "sha256": "69dc5ca0f8966e03d49f0bc3cc20805dca52b57da42f00e671b7f840bea9d9f8",
+      "bytes": 373
+    },
+    {
+      "path": "05_World/00_Master_V212_World_Geography_Core/Terrain_Master/ELEVATION_RASTER_METADATA_V212.json",
+      "sha256": "780fdfc8e7ea065fcd21779b1921055eaa08d4bfd4049c1a673c5492d9ca9f32",
+      "bytes": 815
+    },
+    {
+      "path": "05_World/00_Master_V212_World_Geography_Core/Terrain_Master/IronOath_V212_MASTER_ELEVATION_4033x2269_F32.raw",
+      "sha256": "00310642b6797ab5ca2b077f58d28f387f8d1b868d5a7f03a6274b5e1b80b66f",
+      "bytes": 36603508
+    },
+    {
+      "path": "05_World/00_Master_V212_World_Geography_Core/Terrain_Master/IronOath_V212_MASTER_HEIGHTMAP_4033x2269_U16.png",
+      "sha256": "c8d8fd1a91bf6456c217220e1dbde2b96379da5bfa9e5b4b112be9b4e3eefa96",
+      "bytes": 7123098
+    },
+    {
+      "path": "05_World/00_Master_V212_World_Geography_Core/Terrain_Master/IronOath_V212_SLOPE_DEG_4033x2269_F32.raw",
+      "sha256": "dfca15d9efa3fc583023cf82a49b52e9f4009193f0bb514ba47906c793451268",
+      "bytes": 36603508
+    },
+    {
+      "path": "05_World/00_Master_V212_World_Geography_Core/UE5/IronOathWorldCartographyV212.h",
+      "sha256": "a704db4bcd9fdbe5ee38f2459ebc66ab15ada05da7978d83021a3ad1382f136d",
+      "bytes": 624
+    }
+  ]
+}

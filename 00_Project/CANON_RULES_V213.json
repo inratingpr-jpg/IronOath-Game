@@ -1,0 +1,54 @@
+{
+  "project": "IronOath",
+  "baseline": "V213.9 world canon fix",
+  "historical_setting": "grounded 12th-century survival",
+  "active_ores": [
+    "copper",
+    "tin",
+    "iron",
+    "silver",
+    "gold"
+  ],
+  "forbidden_ore_assets": [
+    "ore_mithril.png",
+    "ore_titanium.png",
+    "ore_star.png",
+    "ore_star_ore.png"
+  ],
+  "forbidden_systems": [
+    "rope_gameplay"
+  ],
+  "rules": {
+    "one_mine_one_ore": true,
+    "bronze_is_alloy": [
+      "copper",
+      "tin"
+    ],
+    "surface_metal_ore_gathering": false,
+    "natural_caves_have_metallic_veins": false,
+    "fantasy_ores": false
+  },
+  "fauna_corrections": {
+    "anaconda": "forbidden; use Burmese python where ecologically appropriate",
+    "desert_elephant": false,
+    "desert_rhino": false
+  },
+  "biome_primary_ores": {
+    "jungle": [
+      "copper",
+      "tin"
+    ],
+    "ridge": [
+      "iron"
+    ],
+    "snow": [
+      "silver"
+    ],
+    "desert": [
+      "gold"
+    ]
+  },
+  "deprecated_ore_types": [
+    "lead"
+  ]
+}

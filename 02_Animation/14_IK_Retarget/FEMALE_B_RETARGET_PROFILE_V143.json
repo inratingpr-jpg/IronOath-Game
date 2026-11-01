@@ -1,0 +1,374 @@
+{
+  "version": "v143",
+  "system": "IronOath.RealFemaleB.RetargetFoundation",
+  "targetSkeleton": "IronOath_Female_Base_B_FIXED_v02",
+  "targetBoneCount": 61,
+  "targetRetargetRoot": "pelvis",
+  "recommendedSource": "UE5 Manny/Quinn compatible biped animation skeleton",
+  "targetChains": [
+    {
+      "name": "Spine",
+      "start": "spine_01",
+      "end": "spine_03",
+      "goal": ""
+    },
+    {
+      "name": "Neck",
+      "start": "neck_01",
+      "end": "head",
+      "goal": ""
+    },
+    {
+      "name": "LeftClavicle",
+      "start": "clavicle_l",
+      "end": "clavicle_l",
+      "goal": ""
+    },
+    {
+      "name": "RightClavicle",
+      "start": "clavicle_r",
+      "end": "clavicle_r",
+      "goal": ""
+    },
+    {
+      "name": "LeftArm",
+      "start": "upperarm_l",
+      "end": "hand_l",
+      "goal": ""
+    },
+    {
+      "name": "RightArm",
+      "start": "upperarm_r",
+      "end": "hand_r",
+      "goal": ""
+    },
+    {
+      "name": "LeftLeg",
+      "start": "thigh_l",
+      "end": "ball_l",
+      "goal": ""
+    },
+    {
+      "name": "RightLeg",
+      "start": "thigh_r",
+      "end": "ball_r",
+      "goal": ""
+    },
+    {
+      "name": "LeftThumb",
+      "start": "thumb_01_l",
+      "end": "thumb_03_l",
+      "goal": ""
+    },
+    {
+      "name": "LeftIndex",
+      "start": "index_01_l",
+      "end": "index_03_l",
+      "goal": ""
+    },
+    {
+      "name": "LeftMiddle",
+      "start": "middle_01_l",
+      "end": "middle_03_l",
+      "goal": ""
+    },
+    {
+      "name": "LeftRing",
+      "start": "ring_01_l",
+      "end": "ring_03_l",
+      "goal": ""
+    },
+    {
+      "name": "LeftPinky",
+      "start": "pinky_01_l",
+      "end": "pinky_03_l",
+      "goal": ""
+    },
+    {
+      "name": "RightThumb",
+      "start": "thumb_01_r",
+      "end": "thumb_03_r",
+      "goal": ""
+    },
+    {
+      "name": "RightIndex",
+      "start": "index_01_r",
+      "end": "index_03_r",
+      "goal": ""
+    },
+    {
+      "name": "RightMiddle",
+      "start": "middle_01_r",
+      "end": "middle_03_r",
+      "goal": ""
+    },
+    {
+      "name": "RightRing",
+      "start": "ring_01_r",
+      "end": "ring_03_r",
+      "goal": ""
+    },
+    {
+      "name": "RightPinky",
+      "start": "pinky_01_r",
+      "end": "pinky_03_r",
+      "goal": ""
+    }
+  ],
+  "firstBatch": [
+    {
+      "id": 0,
+      "state": "idle",
+      "expectedAssetName": "A_Female_Idle",
+      "rootMotionOwner": "none",
+      "status": "awaiting source Animation Sequence / retarget in Unreal"
+    },
+    {
+      "id": 1,
+      "state": "walk",
+      "expectedAssetName": "A_Female_Walk",
+      "rootMotionOwner": "none",
+      "status": "awaiting source Animation Sequence / retarget in Unreal"
+    },
+    {
+      "id": 2,
+      "state": "run",
+      "expectedAssetName": "A_Female_Run",
+      "rootMotionOwner": "none",
+      "status": "awaiting source Animation Sequence / retarget in Unreal"
+    },
+    {
+      "id": 3,
+      "state": "sprint",
+      "expectedAssetName": "A_Female_Sprint",
+      "rootMotionOwner": "none",
+      "status": "awaiting source Animation Sequence / retarget in Unreal"
+    },
+    {
+      "id": 4,
+      "state": "jumpRise",
+      "expectedAssetName": "A_Female_Jump_Start",
+      "rootMotionOwner": "none",
+      "status": "awaiting source Animation Sequence / retarget in Unreal"
+    },
+    {
+      "id": 5,
+      "state": "fall",
+      "expectedAssetName": "A_Female_Fall_Loop",
+      "rootMotionOwner": "none",
+      "status": "awaiting source Animation Sequence / retarget in Unreal"
+    },
+    {
+      "id": 6,
+      "state": "landSoft",
+      "expectedAssetName": "A_Female_Land_Soft",
+      "rootMotionOwner": "none",
+      "status": "awaiting source Animation Sequence / retarget in Unreal"
+    },
+    {
+      "id": 7,
+      "state": "landHard",
+      "expectedAssetName": "A_Female_Land_Hard",
+      "rootMotionOwner": "none",
+      "status": "awaiting source Animation Sequence / retarget in Unreal"
+    },
+    {
+      "id": 10,
+      "state": "crouchIdle",
+      "expectedAssetName": "A_Female_Crouch_Idle",
+      "rootMotionOwner": "none",
+      "status": "awaiting source Animation Sequence / retarget in Unreal"
+    },
+    {
+      "id": 11,
+      "state": "crouchWalk",
+      "expectedAssetName": "A_Female_Crouch_Walk",
+      "rootMotionOwner": "none",
+      "status": "awaiting source Animation Sequence / retarget in Unreal"
+    },
+    {
+      "id": 12,
+      "state": "turnLeft",
+      "expectedAssetName": "A_Female_Turn_L_90",
+      "rootMotionOwner": "none",
+      "status": "awaiting source Animation Sequence / retarget in Unreal"
+    },
+    {
+      "id": 13,
+      "state": "turnRight",
+      "expectedAssetName": "A_Female_Turn_R_90",
+      "rootMotionOwner": "none",
+      "status": "awaiting source Animation Sequence / retarget in Unreal"
+    },
+    {
+      "id": 17,
+      "state": "walkBack",
+      "expectedAssetName": "A_Female_Walk_Back",
+      "rootMotionOwner": "none",
+      "status": "awaiting source Animation Sequence / retarget in Unreal"
+    },
+    {
+      "id": 18,
+      "state": "strafeLeft",
+      "expectedAssetName": "A_Female_Strafe_L",
+      "rootMotionOwner": "none",
+      "status": "awaiting source Animation Sequence / retarget in Unreal"
+    },
+    {
+      "id": 19,
+      "state": "strafeRight",
+      "expectedAssetName": "A_Female_Strafe_R",
+      "rootMotionOwner": "none",
+      "status": "awaiting source Animation Sequence / retarget in Unreal"
+    },
+    {
+      "id": 20,
+      "state": "runBack",
+      "expectedAssetName": "A_Female_Run_Back",
+      "rootMotionOwner": "none",
+      "status": "awaiting source Animation Sequence / retarget in Unreal"
+    },
+    {
+      "id": 48,
+      "state": "walkDiagRight",
+      "expectedAssetName": "A_Female_Walk_Diag_R",
+      "rootMotionOwner": "none",
+      "status": "awaiting source Animation Sequence / retarget in Unreal"
+    },
+    {
+      "id": 49,
+      "state": "walkDiagBackLeft",
+      "expectedAssetName": "A_Female_Walk_Diag_Back_L",
+      "rootMotionOwner": "none",
+      "status": "awaiting source Animation Sequence / retarget in Unreal"
+    },
+    {
+      "id": 50,
+      "state": "walkDiagBackRight",
+      "expectedAssetName": "A_Female_Walk_Diag_Back_R",
+      "rootMotionOwner": "none",
+      "status": "awaiting source Animation Sequence / retarget in Unreal"
+    },
+    {
+      "id": 51,
+      "state": "runStrafeLeft",
+      "expectedAssetName": "A_Female_Run_Strafe_L",
+      "rootMotionOwner": "none",
+      "status": "awaiting source Animation Sequence / retarget in Unreal"
+    },
+    {
+      "id": 52,
+      "state": "runStrafeRight",
+      "expectedAssetName": "A_Female_Run_Strafe_R",
+      "rootMotionOwner": "none",
+      "status": "awaiting source Animation Sequence / retarget in Unreal"
+    },
+    {
+      "id": 53,
+      "state": "runDiagLeft",
+      "expectedAssetName": "A_Female_Run_Diag_L",
+      "rootMotionOwner": "none",
+      "status": "awaiting source Animation Sequence / retarget in Unreal"
+    },
+    {
+      "id": 54,
+      "state": "runDiagRight",
+      "expectedAssetName": "A_Female_Run_Diag_R",
+      "rootMotionOwner": "none",
+      "status": "awaiting source Animation Sequence / retarget in Unreal"
+    },
+    {
+      "id": 55,
+      "state": "runDiagBackLeft",
+      "expectedAssetName": "A_Female_Run_Diag_Back_L",
+      "rootMotionOwner": "none",
+      "status": "awaiting source Animation Sequence / retarget in Unreal"
+    },
+    {
+      "id": 56,
+      "state": "runDiagBackRight",
+      "expectedAssetName": "A_Female_Run_Diag_Back_R",
+      "rootMotionOwner": "none",
+      "status": "awaiting source Animation Sequence / retarget in Unreal"
+    },
+    {
+      "id": 57,
+      "state": "locomotionStart",
+      "expectedAssetName": "A_Female_Locomotion_Start",
+      "rootMotionOwner": "none",
+      "status": "awaiting source Animation Sequence / retarget in Unreal"
+    },
+    {
+      "id": 58,
+      "state": "locomotionStop",
+      "expectedAssetName": "A_Female_Locomotion_Stop",
+      "rootMotionOwner": "none",
+      "status": "awaiting source Animation Sequence / retarget in Unreal"
+    },
+    {
+      "id": 59,
+      "state": "pivotLeft",
+      "expectedAssetName": "A_Female_Pivot_L",
+      "rootMotionOwner": "none",
+      "status": "awaiting source Animation Sequence / retarget in Unreal"
+    },
+    {
+      "id": 60,
+      "state": "pivotRight",
+      "expectedAssetName": "A_Female_Pivot_R",
+      "rootMotionOwner": "none",
+      "status": "awaiting source Animation Sequence / retarget in Unreal"
+    },
+    {
+      "id": 61,
+      "state": "crouchBack",
+      "expectedAssetName": "A_Female_Crouch_Back",
+      "rootMotionOwner": "none",
+      "status": "awaiting source Animation Sequence / retarget in Unreal"
+    },
+    {
+      "id": 62,
+      "state": "crouchStrafeLeft",
+      "expectedAssetName": "A_Female_Crouch_Strafe_L",
+      "rootMotionOwner": "none",
+      "status": "awaiting source Animation Sequence / retarget in Unreal"
+    },
+    {
+      "id": 63,
+      "state": "crouchStrafeRight",
+      "expectedAssetName": "A_Female_Crouch_Strafe_R",
+      "rootMotionOwner": "none",
+      "status": "awaiting source Animation Sequence / retarget in Unreal"
+    },
+    {
+      "id": 64,
+      "state": "crouchDiagLeft",
+      "expectedAssetName": "A_Female_Crouch_Diag_L",
+      "rootMotionOwner": "none",
+      "status": "awaiting source Animation Sequence / retarget in Unreal"
+    },
+    {
+      "id": 65,
+      "state": "crouchDiagRight",
+      "expectedAssetName": "A_Female_Crouch_Diag_R",
+      "rootMotionOwner": "none",
+      "status": "awaiting source Animation Sequence / retarget in Unreal"
+    }
+  ],
+  "poseRules": {
+    "reference": "match source and target neutral retarget pose before batch export",
+    "shoulders": "check clavicle elevation and arm roll; B has one spine_03 chest endpoint",
+    "pelvis": "preserve vertical root/pelvis relationship",
+    "feet": "validate foot_l/foot_r axes and ball_l/ball_r before Foot IK",
+    "hands": "validate wrist roll before enabling weapon grips"
+  },
+  "retargetAcceptance": {
+    "footSliding": "no visible sustained slide during constant-speed loops",
+    "kneePop": "none in walk/run/crouch",
+    "elbowFlip": "none during strafe/turn",
+    "shoulderCollapse": "none in arm swing",
+    "pelvisJitter": "none",
+    "rootMotion": "montage-owned states validated separately"
+  },
+  "truth": "This file defines retarget setup and acceptance criteria; it does not claim Animation Sequence assets were generated outside Unreal."
+}

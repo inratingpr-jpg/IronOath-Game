@@ -1,0 +1,48 @@
+{
+  "project": "IronOath v212",
+  "version": "V212",
+  "crs_id": "IRONOATH_LOCAL_METERS",
+  "axis": {
+    "x": "+East",
+    "y": "+North",
+    "z": "+Up"
+  },
+  "origin": {
+    "x_m": 0,
+    "y_m": 0,
+    "meaning": "world center"
+  },
+  "bounds_m": {
+    "xmin": -8000.0,
+    "xmax": 8000.0,
+    "ymin": -4500.0,
+    "ymax": 4500.0
+  },
+  "map_uv": {
+    "u_formula": "(x + 8000) / 16000",
+    "v_formula": "(4500 - y) / 9000",
+    "inverse_x": "-8000 + u*16000",
+    "inverse_y": "4500 - v*9000"
+  },
+  "landscape_partition": {
+    "components_x": 32,
+    "components_y": 18,
+    "component_world_size_m": 500,
+    "logical_sector_count": 576,
+    "master_vertex_resolution": [
+      4033,
+      2269
+    ]
+  },
+  "knowledge_grid": {
+    "cell_m": 125,
+    "cols": 128,
+    "rows": 72,
+    "cell_count": 9216
+  },
+  "policy": [
+    "all roads/water/biomes/POIs use this CRS",
+    "cartography is rendered from geographic layers; never authored as an independent image",
+    "player exact GPS marker is not a geography-layer requirement"
+  ]
+}

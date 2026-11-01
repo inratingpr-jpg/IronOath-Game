@@ -1,0 +1,23 @@
+{
+  "project": "IronOath",
+  "version": "V213.9",
+  "reason": "Snow biome canon requires silver; lead is removed from active ore canon.",
+  "id_migrations": [
+    {
+      "from": "snow_lead_mine_01",
+      "to": "snow_silver_mine_04",
+      "ore_from": "lead",
+      "ore_to": "silver"
+    },
+    {
+      "from": "snow_lead_mine_02",
+      "to": "snow_silver_mine_05",
+      "ore_from": "lead",
+      "ore_to": "silver"
+    }
+  ],
+  "coordinates_preserved": true,
+  "z_preserved_from": "V213.8 repin on V212.9.1 terrain",
+  "historical_v211_v212_files_preserved": true,
+  "note": "Legacy files may still mention lead; current pointers and active runtime no longer do."
+}

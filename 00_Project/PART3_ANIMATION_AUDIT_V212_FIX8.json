@@ -1,0 +1,22 @@
+{
+  "version": "V187",
+  "result": "prepared",
+  "generatedAssets": 0,
+  "newRuntimeFeatures": [
+    "grip mode enum",
+    "two-hand left grip solver inputs",
+    "optional right-hand solver inputs",
+    "world/component target setters",
+    "recoil impulse",
+    "tool impact impulse"
+  ],
+  "preserved": [
+    "V182 Foot IK",
+    "V183 Anti-Slide/Foot Lock",
+    "V184 Start/Stop/Pivot",
+    "V185 8-Way Directional Locomotion",
+    "V186 Upper Body Aim/Look"
+  ],
+  "knownConstraint": "Exact hand contact cannot be final until each item mesh has calibrated Grip_R/Grip_L sockets. V187 intentionally avoids hardcoding mesh-specific offsets.",
+  "validation": "Static package checks pass outside UE; compile runtime and wire Two Bone IK nodes in ABP_FemaleB, then validate in PIE."
+}

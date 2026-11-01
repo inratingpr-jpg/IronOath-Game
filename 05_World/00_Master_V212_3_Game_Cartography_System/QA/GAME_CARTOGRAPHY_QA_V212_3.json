@@ -1,0 +1,46 @@
+{
+  "version": "V212.3",
+  "status": "PASS_RUNTIME_DATA_SCAFFOLD",
+  "authoritative_world": "V212.2",
+  "world_size_m": [
+    16000,
+    9000
+  ],
+  "knowledge_grid": [
+    128,
+    72
+  ],
+  "knowledge_cells": 9216,
+  "cell_m": 125,
+  "roads": 43,
+  "river_segments": 39,
+  "resource_mines_hidden_default": 22,
+  "natural_caves_hidden_default": 5,
+  "public_passes": 6,
+  "exact_player_marker_default": false,
+  "minimap": false,
+  "gps_route_line": false,
+  "map_item_required": true,
+  "multiplayer_pause_on_map": false,
+  "player_marker_limit": 64,
+  "planned_connectors_active": 0,
+  "planned_connectors_present_for_debug": 4,
+  "runtime_demo_present": true,
+  "ue5_uasset_created": false,
+  "umg_widget_created": false,
+  "map_unfold_animation_created": false,
+  "checks": {
+    "world_uv_roundtrip": "PASS",
+    "all_poi_inside_world": "PASS",
+    "knowledge_bitset_exact_cells": "PASS",
+    "hidden_resource_policy": "PASS",
+    "no_fake_active_connector_roads": "PASS",
+    "data_driven_not_static_png": "PASS"
+  },
+  "limitations": [
+    "Final medieval visual skin/iconography is not locked.",
+    "UMG Widget Blueprint must be assembled in UE5.8.",
+    "Physical map unfold/fold animation is pending.",
+    "Settlements/named regions are not yet canonical geography layers."
+  ]
+}

@@ -1,0 +1,9 @@
+﻿source,status,purpose,notes
+IronOath_map_16x9_latest.png,CANONICAL_REFERENCE,Visual biome/world composition,Library 2026-10-24
+IronOath_map_exact_geometry_1600x900.png,CANONICAL_REFERENCE,Latest geometry visual reference,Not a heightmap
+MASTER_FULL_ROAD_CONTROL_POINTS.json,CANONICAL_DATA,43 road centerlines,World-space coords in meters
+WATER_FINAL_REFERENCE.png,REFERENCE,Water layout,Annotated visual; not clean mask
+JUNGLE_RELIEF_AUDIT.json,CANONICAL_AUDIT,Jungle quantitative relief,World 16x9 confirmed
+16x9 heightmap,MISSING,Physical terrain,Required for actual relief Blender QA
+16x9 terrain mesh,MISSING,Physical terrain,Required for actual relief Blender QA
+10km collider,REJECTED_STALE,Old terrain,Do not import into current world

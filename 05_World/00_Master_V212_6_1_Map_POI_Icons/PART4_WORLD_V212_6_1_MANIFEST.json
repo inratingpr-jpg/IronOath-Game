@@ -1,0 +1,15 @@
+{
+  "version": "V212.6.1",
+  "title": "MAP_ICONS_AND_POI_SYMBOLS",
+  "base": "V212.6_WORLD_SOCIETY_CARTOGRAPHY_THREAT_ZONES",
+  "part3_dependency": "V205 Female B Physical Map",
+  "counts": {
+    "resource_mines": 22,
+    "natural_caves": 5,
+    "mountain_passes": 6,
+    "base_icon_types": 8,
+    "ore_badges": 6,
+    "visibility_states": 5
+  },
+  "status": "UI_ASSET_DATA_QA_PASS; UE5_UASSET_WIDGET_BINDING_NOT_YET_IMPLEMENTED"
+}

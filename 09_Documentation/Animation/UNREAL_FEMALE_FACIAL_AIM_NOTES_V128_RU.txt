@@ -1,0 +1,23 @@
+IronOath v128 — FEMALE FACIAL + HEAD/EYE AIM
+
+Скелет v115 не изменён. Новые eye/jaw bones не добавлялись.
+head + neck_01 используются для Head/Neck Aim.
+Глаза/веки/челюсть/губы/брови/щёки/нос работают через 52 динамических Morph Targets.
+
+Blink: 2.6–5.4 с, закрытие ~65 мс, открытие ~80 мс.
+Eye Look: yaw ±35°, pitch ~-25°/+20°, микро-саккады.
+Head Aim: yaw ±55°, pitch -35°/+30°.
+Neck Aim: yaw ±30°, pitch ±20°.
+Yaw >70° -> BodyTurnRequest.
+
+Expressions: neutral, happy, friendly, sad, angry, fear, surprise, disgust, pain, tired, focused.
+Lip Sync visemes: sil, PP, FF, TH, DD, kk, CH, SS, nn, RR, aa, E, ih, oh, ou.
+
+Combat: Lock-On/Bow Aim дают AimYaw/AimPitch. Death/ragdoll выключают procedural gaze/blink.
+Network: реплицировать semantic state, а не 52 float каждый кадр.
+
+Production Unreal:
+- создать 52 Morph Targets на финальном mesh;
+- создать facial curves по FACIAL_ANIMATION_RUNTIME_V128.json;
+- head/neck aim выполнять после base animation, до secondary hair physics;
+- проверить extreme creator morphs + expressions + lip sync.

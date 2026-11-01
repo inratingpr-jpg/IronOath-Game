@@ -1,0 +1,60 @@
+{
+  "project": "IronOath v212",
+  "version": "V211_11",
+  "base": "V211_10",
+  "world_size_m": [
+    16000,
+    9000
+  ],
+  "target_concurrent_players": 20,
+  "mine_count": 22,
+  "natural_cave_count": 5,
+  "core_rules": [
+    "1 mine = 1 ore type; no secondary metallic ore.",
+    "No surface harvesting of metallic ore.",
+    "Natural caves do not provide metallic ore veins.",
+    "Mining uses period-appropriate hand tools; no explosives, drills, rails, carts, electricity or rope traversal.",
+    "Depleted rock does not magically regrow. Runtime recovery represents a newly exposed working face within the same mapped seam/cluster.",
+    "Server authoritative depletion/recovery; state must persist across player disconnects and server restarts."
+  ],
+  "progression": [
+    {
+      "stage": "start",
+      "tool": "stone_hammer_hardwood_wedge",
+      "ores": [
+        "copper",
+        "tin"
+      ],
+      "purpose": "break progression deadlock because surface ore is forbidden"
+    },
+    {
+      "stage": "bronze",
+      "tool": "bronze_mining_pick",
+      "ores": [
+        "copper",
+        "tin",
+        "iron",
+        "lead"
+      ],
+      "purpose": "bronze unlocks efficient mining and access to iron"
+    },
+    {
+      "stage": "iron",
+      "tool": "iron_mining_pick",
+      "ores": [
+        "copper",
+        "tin",
+        "iron",
+        "lead",
+        "silver",
+        "gold"
+      ],
+      "purpose": "iron tool unlocks precious-metal host rock"
+    }
+  ],
+  "bronze_rule": "bronze is crafted from copper + tin; there is no bronze ore or bronze mine",
+  "resource_recovery_semantics": "NEW_FACE_EXPOSURE_NOT_ORE_REGROWTH",
+  "workface_concurrency": "one active miner per workface; many workfaces per mine; short claim release prevents abandoned locks",
+  "xp_policy": "uses existing character XP only; V211_11 does not introduce a separate Mining skill",
+  "inventory_output": "raw ore chunks only; no direct ingots from mining"
+}

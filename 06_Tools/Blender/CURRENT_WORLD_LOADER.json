@@ -1,0 +1,9 @@
+{
+  "version": "V213.9",
+  "loader": "06_Tools/Blender/IronOath_World_V213_9/OPEN_IRONOATH_WORLD_V213_9_PREBLENDER.py",
+  "registry": "05_World/00_Master_V213_9_World_Canon_Fix/PREBLENDER_ASSET_REGISTRY_V213_9.json",
+  "map_size_km": [
+    16,
+    9
+  ]
+}

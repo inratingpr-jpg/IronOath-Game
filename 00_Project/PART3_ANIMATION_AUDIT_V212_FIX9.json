@@ -1,0 +1,23 @@
+{
+  "version": "V188",
+  "result": "prepared",
+  "generatedAssets": 0,
+  "newRuntimeFeatures": [
+    "30-bone finger channels",
+    "28 normalized pose profiles",
+    "auto grip-mode mapping",
+    "manual per-hand pose override",
+    "manual raw channels",
+    "per-hand blend alpha"
+  ],
+  "preserved": [
+    "V182 Foot IK",
+    "V183 Anti-Slide/Foot Lock",
+    "V184 Start/Stop/Pivot",
+    "V185 8-Way locomotion",
+    "V186 Aim/Look",
+    "V187 Hand IK/Grip/Recoil"
+  ],
+  "knownConstraint": "Exact local finger flexion/spread axes cannot be inferred safely from bone names alone. V188 deliberately requires one UE5.8 Control Rig visual calibration and then reuses normalized channels across all poses.",
+  "validation": "Static package checks pass outside UE. Compile plugin 1.7.0, wire/calibrate Control Rig after V187 Hand IK, then PIE test equipment and gestures."
+}

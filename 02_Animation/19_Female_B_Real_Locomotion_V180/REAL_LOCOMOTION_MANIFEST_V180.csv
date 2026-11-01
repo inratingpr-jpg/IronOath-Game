@@ -1,0 +1,16 @@
+state,asset,frames,duration_s,loop,source_policy,ue_path
+idle,A_FemaleB_Idle,120,4.0,true,retarget_or_generate,/Game/IronOath/Characters/Female/Animations/RealCore/A_FemaleB_Idle
+walkFwd,A_FemaleB_Walk_Fwd,30,1.0,true,retarget_or_generate,/Game/IronOath/Characters/Female/Animations/RealCore/A_FemaleB_Walk_Fwd
+walkBack,A_FemaleB_Walk_Back,30,1.0,true,generate,/Game/IronOath/Characters/Female/Animations/RealCore/A_FemaleB_Walk_Back
+runFwd,A_FemaleB_Run_Fwd,24,0.8,true,retarget_or_generate,/Game/IronOath/Characters/Female/Animations/RealCore/A_FemaleB_Run_Fwd
+sprintFwd,A_FemaleB_Sprint_Fwd,18,0.6,true,retarget_or_generate,/Game/IronOath/Characters/Female/Animations/RealCore/A_FemaleB_Sprint_Fwd
+strafeLeft,A_FemaleB_Strafe_L,24,0.8,true,generate,/Game/IronOath/Characters/Female/Animations/RealCore/A_FemaleB_Strafe_L
+strafeRight,A_FemaleB_Strafe_R,24,0.8,true,generate,/Game/IronOath/Characters/Female/Animations/RealCore/A_FemaleB_Strafe_R
+jumpStart,A_FemaleB_Jump_Start,15,0.5,false,retarget_or_generate,/Game/IronOath/Characters/Female/Animations/RealCore/A_FemaleB_Jump_Start
+fallLoop,A_FemaleB_Fall_Loop,30,1.0,true,retarget_or_generate,/Game/IronOath/Characters/Female/Animations/RealCore/A_FemaleB_Fall_Loop
+landSoft,A_FemaleB_Land_Soft,15,0.5,false,retarget_or_generate,/Game/IronOath/Characters/Female/Animations/RealCore/A_FemaleB_Land_Soft
+landHard,A_FemaleB_Land_Hard,18,0.6,false,generate,/Game/IronOath/Characters/Female/Animations/RealCore/A_FemaleB_Land_Hard
+crouchIdle,A_FemaleB_Crouch_Idle,60,2.0,true,generate,/Game/IronOath/Characters/Female/Animations/RealCore/A_FemaleB_Crouch_Idle
+crouchWalk,A_FemaleB_Crouch_Walk,36,1.2,true,generate,/Game/IronOath/Characters/Female/Animations/RealCore/A_FemaleB_Crouch_Walk
+turnLeft90,A_FemaleB_Turn_L_90,21,0.7,false,generate,/Game/IronOath/Characters/Female/Animations/RealCore/A_FemaleB_Turn_L_90
+turnRight90,A_FemaleB_Turn_R_90,21,0.7,false,generate,/Game/IronOath/Characters/Female/Animations/RealCore/A_FemaleB_Turn_R_90

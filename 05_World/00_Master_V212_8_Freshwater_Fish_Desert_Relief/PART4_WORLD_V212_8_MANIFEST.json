@@ -1,0 +1,15 @@
+{
+  "version": "V212.8",
+  "title": "FRESHWATER_FISH_DESERT_RELIEF",
+  "base": "V212.7",
+  "canonical_path": "05_World/00_Master_V212_8_Freshwater_Fish_Desert_Relief",
+  "world_size_m": [
+    16000,
+    9000
+  ],
+  "fish_species_count": 17,
+  "aquatic_support_count": 5,
+  "desert_wadi_count": 3,
+  "oasis_count": 1,
+  "status": "FISH_HABITAT_AND_DESERT_GEOMORPH_READY; 3D_FISH_ASSETS_PENDING"
+}

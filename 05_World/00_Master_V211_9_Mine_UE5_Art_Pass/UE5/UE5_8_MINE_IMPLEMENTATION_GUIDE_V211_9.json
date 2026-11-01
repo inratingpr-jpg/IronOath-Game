@@ -1,0 +1,21 @@
+{
+  "version": "V211_9",
+  "title": "UE5.8 implementation checklist for 22 IronOath mines",
+  "units": "source assets in meters; UE import scale 100 if importer treats 1 unit as 1 cm",
+  "steps": [
+    "Import rock-shell GLB and terrain-cutter GLB for alignment. Keep mine IDs/object names intact.",
+    "Use MINE_VISIBILITY_CUT_POLYGONS_V211_9.json or the 4096x2304 mask to paint Landscape Visibility at each entrance. Do not modify ore distribution.",
+    "Hide/delete TERRAIN_CUTTER objects after Landscape Visibility is applied; cutters are implementation helpers only.",
+    "Replace/retouch generated rock shells with biome-appropriate rock materials while preserving walk opening and collision envelope.",
+    "Use V211_9 cleaned vegetation CSVs (or exclusion mask) to remove foliage around entrances and approach aprons.",
+    "Import UCX collision proxies or recreate equivalent simple collision. Verify player capsule and third-person camera do not clip.",
+    "Use NAVMESH floor proxies as bounds/reference; rebuild Recast NavMesh and confirm all mine galleries are reachable on foot.",
+    "No rope, ladder, explosive, rail, cart, electricity or modern industrial mine gameplay.",
+    "Populate only the assigned ore for each mine. No surface metal ore nodes and no secondary metal ore inside a mine.",
+    "Run 1-player and 20-player server QA for entry congestion, resource contention and respawn logic."
+  ],
+  "not_claimed_done": [
+    "actual .uasset Landscape edit cannot be serialized without the UE5 project/editor",
+    "final photoreal material/sculpt polish remains an Unreal/Blender visual pass"
+  ]
+}

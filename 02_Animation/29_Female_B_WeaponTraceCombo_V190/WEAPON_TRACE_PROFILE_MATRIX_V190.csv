@@ -1,0 +1,6 @@
+﻿weapon,radius_cm,samples,base_socket,tip_socket,hitstop_light_s,hitstop_heavy_s
+Knife,3.0,4,Trace_Base,Trace_Tip,0.03,0.05
+Sword,4.5,5,Trace_Base,Trace_Tip,0.035,0.06
+Axe,6.0,5,Trace_Base,Trace_Tip,0.045,0.08
+Pickaxe,5.0,5,Trace_Base,Trace_Tip,0.045,0.075
+Spear,3.5,6,Trace_Base,Trace_Tip,0.035,0.065

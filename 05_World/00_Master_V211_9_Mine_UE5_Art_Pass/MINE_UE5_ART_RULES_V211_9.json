@@ -1,0 +1,41 @@
+{
+  "project": "IronOath v212",
+  "version": "V211_9",
+  "system": "MINE_UE5_ART_IMPLEMENTATION",
+  "base_version": "V211_8",
+  "world_size_m": [
+    16000,
+    9000
+  ],
+  "mine_count": 22,
+  "natural_cave_count": 5,
+  "hard_rules": {
+    "one_mine_one_ore": true,
+    "mixed_ore_mines_forbidden": true,
+    "surface_metal_ore_gathering": false,
+    "bronze_ore_exists": false,
+    "bronze_recipe": "copper + tin",
+    "natural_caves_are_separate_system": true,
+    "rope_mechanic_available": false,
+    "mandatory_vertical_shafts": false,
+    "player_base_building_inside_resource_mines": false
+  },
+  "art_rules": {
+    "rock_shells_generated": true,
+    "terrain_cutters_generated": true,
+    "landscape_visibility_mask_generated": true,
+    "vegetation_cleanup_applied_to_instance_lists": true,
+    "collision_proxies_generated": true,
+    "navmesh_floor_proxies_generated": true,
+    "final_material_authoring_required_in_UE5": true,
+    "final_landscape_visibility_paint_requires_engine_import_or_manual_apply": true
+  },
+  "ore_counts": {
+    "copper": 6,
+    "tin": 4,
+    "iron": 4,
+    "silver": 3,
+    "lead": 2,
+    "gold": 3
+  }
+}

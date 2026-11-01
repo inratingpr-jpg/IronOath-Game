@@ -1,0 +1,11 @@
+parameter,value,meaning
+MaxGrabDownSpeed,850,fast falls become difficult/impossible to catch
+MaxTransferHorizontalCm,155,no 2-3m parkour jumps
+MaxTransferUpCm,65,short upward reach only
+MaxTransferDownCm,100,controlled drop/transfer
+BaseFallingGrabChance,0.86,before speed/stamina/skill penalties
+BaseTransferCatchChance,0.8,before distance/upward/stamina penalties
+MinimumCatchChance,0.12,dangerous attempts may still fail
+GripSkill01,0.55,baseline untrained/ordinary survivor
+LethalFallDistanceCm,1800,large cliff baseline
+LethalFallSpeedCmS,1800,paired with distance gate

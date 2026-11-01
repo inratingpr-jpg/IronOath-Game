@@ -1,0 +1,50 @@
+{
+  "version": "V211_8",
+  "status": "PASS",
+  "issues": [],
+  "mine_count": 22,
+  "ore_counts": {
+    "copper": 6,
+    "tin": 4,
+    "iron": 4,
+    "silver": 3,
+    "lead": 2,
+    "gold": 3
+  },
+  "unique_layout_signatures": 22,
+  "layout_families_used": [
+    "dogleg_two_faces",
+    "offset_gallery",
+    "split_return",
+    "staggered_chambers",
+    "straight_fork",
+    "terraced_descent"
+  ],
+  "portal_variants_used": [
+    "D1",
+    "D2",
+    "D3",
+    "J1",
+    "J2",
+    "J3",
+    "J4",
+    "J5",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+  ],
+  "gallery_length_range_m": [
+    74.2,
+    231.2
+  ],
+  "max_walk_grade_deg": 6.55,
+  "rope_required_count": 0,
+  "surface_ore_nodes_total": 0,
+  "terrain_cut_guides": 22,
+  "note": "Structural proxies only. Final sculpted rock shells, materials, vegetation cleanup and UE5 Landscape Visibility cuts remain an art/engine pass."
+}

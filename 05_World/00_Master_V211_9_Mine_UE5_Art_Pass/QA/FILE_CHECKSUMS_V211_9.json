@@ -1,0 +1,140 @@
+{
+  "version": "V211_9",
+  "files": [
+    {
+      "path": "05_World/00_Master_V211_9_Mine_UE5_Art_Pass/Assets/IronOath_V211_9_22_MINE_COLLISION_PROXIES.glb",
+      "size_bytes": 36648,
+      "sha256": "e6e749af9524f89092a45310dfc776b5198150514d8656a8b7c3c53dc81c74c2"
+    },
+    {
+      "path": "05_World/00_Master_V211_9_Mine_UE5_Art_Pass/Assets/IronOath_V211_9_22_MINE_COLLISION_PROXIES.obj",
+      "size_bytes": 35589,
+      "sha256": "668708b4828a891878f7ecf53d28e649d7a9fa0cf7c313bad104a1063d8cd433"
+    },
+    {
+      "path": "05_World/00_Master_V211_9_Mine_UE5_Art_Pass/Assets/IronOath_V211_9_22_MINE_ROCK_SHELLS.glb",
+      "size_bytes": 86548,
+      "sha256": "450e2df45dcd1b8a86ca088e9beef1032e3c92d21bb5148973b5e59c46fd1641"
+    },
+    {
+      "path": "05_World/00_Master_V211_9_Mine_UE5_Art_Pass/Assets/IronOath_V211_9_22_MINE_ROCK_SHELLS.obj",
+      "size_bytes": 446257,
+      "sha256": "dd30c2f812f2bf5b63ddab134bf3eaf2f0da9ca191516c0b13c41f16246447d7"
+    },
+    {
+      "path": "05_World/00_Master_V211_9_Mine_UE5_Art_Pass/Assets/IronOath_V211_9_22_NAVMESH_FLOOR_PROXIES.glb",
+      "size_bytes": 48136,
+      "sha256": "319e8b7111840f494b5666baa65c1974d8f151870e496941990d1162aa444c4f"
+    },
+    {
+      "path": "05_World/00_Master_V211_9_Mine_UE5_Art_Pass/Assets/IronOath_V211_9_22_NAVMESH_FLOOR_PROXIES.obj",
+      "size_bytes": 44879,
+      "sha256": "3245976a22c2cf9c6ce7bd7ba11e25579638bb33d384b00bb674dcbee7a5d24e"
+    },
+    {
+      "path": "05_World/00_Master_V211_9_Mine_UE5_Art_Pass/Assets/IronOath_V211_9_22_TERRAIN_CUTTERS.glb",
+      "size_bytes": 12444,
+      "sha256": "f3b0b62e47f39835cc1370f00f3d5185070114be4b5cf449766cd43ffc8de4ae"
+    },
+    {
+      "path": "05_World/00_Master_V211_9_Mine_UE5_Art_Pass/Assets/IronOath_V211_9_22_TERRAIN_CUTTERS.obj",
+      "size_bytes": 11507,
+      "sha256": "7aa865e757c12f5e231366ced0a6061d3a8c6ed37e6bccf6cc7c2eec4fa151b6"
+    },
+    {
+      "path": "05_World/00_Master_V211_9_Mine_UE5_Art_Pass/Blender_Prep/OPEN_IRONOATH_PART4_V211_9_MINES_IN_BLENDER.py",
+      "size_bytes": 692,
+      "sha256": "bfe10ac09ce69718284aac5464c74e754f59a84245289240f685e251bc9db365"
+    },
+    {
+      "path": "05_World/00_Master_V211_9_Mine_UE5_Art_Pass/MINE_UE5_ART_RULES_V211_9.json",
+      "size_bytes": 1144,
+      "sha256": "e4a7f408c0e13b59304ea143e4b093629bde22a915578f79bec4ffd012928143"
+    },
+    {
+      "path": "05_World/00_Master_V211_9_Mine_UE5_Art_Pass/Masks/IRONOATH_V211_9_LANDSCAPE_VISIBILITY_22_MINES_4096x2304.png",
+      "size_bytes": 14975,
+      "sha256": "54da3061bca750245e9db0a2c730944e562e172c5a2269bd703c93afc6d7d67a"
+    },
+    {
+      "path": "05_World/00_Master_V211_9_Mine_UE5_Art_Pass/Masks/IRONOATH_V211_9_VEGETATION_EXCLUSION_22_MINES_4096x2304.png",
+      "size_bytes": 10827,
+      "sha256": "10c527f8b3019da55e75b2c82348162f5f87e13d14a1c41e178cc7a9cb9e988b"
+    },
+    {
+      "path": "05_World/00_Master_V211_9_Mine_UE5_Art_Pass/PART4_WORLD_V211_9_MANIFEST.json",
+      "size_bytes": 489,
+      "sha256": "7bd5cea63827d66586773461f7fc739850ad46d668bd7fd535a3e189f5a05fcb"
+    },
+    {
+      "path": "05_World/00_Master_V211_9_Mine_UE5_Art_Pass/QA/MINE_UE5_ART_QA_V211_9.json",
+      "size_bytes": 525,
+      "sha256": "3cacd50e57f9974bbd34e781f6c77b641088ed8d98974aa5ebc84e386caeb801"
+    },
+    {
+      "path": "05_World/00_Master_V211_9_Mine_UE5_Art_Pass/README_PART4_V211_9_MINE_UE5_ART_RU.txt",
+      "size_bytes": 1483,
+      "sha256": "51b127a3acf37e091f7021a5d7380b529a9f44d644ae262e8179e6c98ef9d38e"
+    },
+    {
+      "path": "05_World/00_Master_V211_9_Mine_UE5_Art_Pass/UE5/MINE_COLLISION_PROFILES_V211_9.json",
+      "size_bytes": 23164,
+      "sha256": "70ea447b309bff7bfd51d676e0bfd13c496184bf2470e8008f4a7caeb212fba8"
+    },
+    {
+      "path": "05_World/00_Master_V211_9_Mine_UE5_Art_Pass/UE5/MINE_NAVMESH_CORRIDORS_V211_9.json",
+      "size_bytes": 32789,
+      "sha256": "00cdec9697f6bf234a1764066558f345589518759393ce81897c250324208175"
+    },
+    {
+      "path": "05_World/00_Master_V211_9_Mine_UE5_Art_Pass/UE5/MINE_VISIBILITY_CUT_POLYGONS_V211_9.json",
+      "size_bytes": 15812,
+      "sha256": "2ef2e5d2d67c9b4ce92e570ef121158e9f5f440f3a2deadd8b6034ecfbe3f0ba"
+    },
+    {
+      "path": "05_World/00_Master_V211_9_Mine_UE5_Art_Pass/UE5/UE5_8_MINE_IMPLEMENTATION_GUIDE_V211_9.json",
+      "size_bytes": 1625,
+      "sha256": "b35128c5d3682676a477ca3be453cacbbf8040010d5349767c836b4ce7d23766"
+    },
+    {
+      "path": "05_World/00_Master_V211_9_Mine_UE5_Art_Pass/Vegetation_Cleanup/IronOath_v212_PART4_V205_JUNGLE_TREES_INSTANCES_V211_9_CLEANED.csv",
+      "size_bytes": 973508,
+      "sha256": "e7f128238c56f7f78503c92446be638d184f81c97c1496e62c5e5fece43265e4"
+    },
+    {
+      "path": "05_World/00_Master_V211_9_Mine_UE5_Art_Pass/Vegetation_Cleanup/IronOath_v212_PART4_V205_JUNGLE_UNDERSTORY_INSTANCES_V211_9_CLEANED.csv",
+      "size_bytes": 1676181,
+      "sha256": "448e4cb8ed83e2780a33a23b359a889f60963aef9c6631dcb554d4c15b9924cd"
+    },
+    {
+      "path": "05_World/00_Master_V211_9_Mine_UE5_Art_Pass/Vegetation_Cleanup/IronOath_v212_PART4_V206_SNOW_CONIFERS_INSTANCES_V211_9_CLEANED.csv",
+      "size_bytes": 80007,
+      "sha256": "6fa8821db9574f770b4e68abf0f85f48b158803462ee2afbf2f0d9aae663eec4"
+    },
+    {
+      "path": "05_World/00_Master_V211_9_Mine_UE5_Art_Pass/Vegetation_Cleanup/IronOath_v212_PART4_V206_SNOW_SHRUBS_INSTANCES_V211_9_CLEANED.csv",
+      "size_bytes": 145172,
+      "sha256": "3cd19d306826b039e04ba1bcc51d07916708dfb582996c8a1ff0eafa1c62ee21"
+    },
+    {
+      "path": "05_World/00_Master_V211_9_Mine_UE5_Art_Pass/Vegetation_Cleanup/IronOath_v212_PART4_V207_DESERT_CACTUS_INSTANCES_V211_9_CLEANED.csv",
+      "size_bytes": 99146,
+      "sha256": "cbbe3b5c46f9f14119c5b5e1c8dc752d29f184b47865cfd23aa3374bd16d88e3"
+    },
+    {
+      "path": "05_World/00_Master_V211_9_Mine_UE5_Art_Pass/Vegetation_Cleanup/IronOath_v212_PART4_V207_DESERT_SCRUB_INSTANCES_V211_9_CLEANED.csv",
+      "size_bytes": 172760,
+      "sha256": "a3470fae766846036fbd52094c3085857947a75c7e3e979014bfcedfc46f1849"
+    },
+    {
+      "path": "05_World/00_Master_V211_9_Mine_UE5_Art_Pass/Vegetation_Cleanup/VEGETATION_CLEANUP_REPORT_V211_9.csv",
+      "size_bytes": 1710,
+      "sha256": "e0d4bf3e21a36cf3997ed26c715acdaa40e4d183097b50f11294d592affe5f78"
+    },
+    {
+      "path": "05_World/00_Master_V211_9_Mine_UE5_Art_Pass/Vegetation_Cleanup/VEGETATION_CLEANUP_REPORT_V211_9.json",
+      "size_bytes": 2757,
+      "sha256": "c05555ea59e95b46dbb076a27c843d3739d916c47ac8b01865eb9d782c6adbda"
+    }
+  ]
+}

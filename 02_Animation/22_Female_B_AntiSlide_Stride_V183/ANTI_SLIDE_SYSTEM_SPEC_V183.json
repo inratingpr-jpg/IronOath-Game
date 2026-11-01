@@ -1,0 +1,52 @@
+{
+  "version": "v183",
+  "engine": "Unreal Engine 5.8",
+  "base": "FIX3/V182 Female B Foot IK",
+  "goal": "Reduce visible foot sliding while preserving the existing no-permanent-ik-foot-bones skeleton topology.",
+  "skeletonTopologyChanged": false,
+  "runtimeClass": "UIronOathFemaleBAnimInstance",
+  "newRuntimeOutputs": [
+    "LocomotionPlayRate",
+    "StrideScaleSuggested",
+    "LeftFootPlantCurve",
+    "RightFootPlantCurve",
+    "LeftFootLockAlpha",
+    "RightFootLockAlpha",
+    "LeftFootLockOffset",
+    "RightFootLockOffset",
+    "bLeftFootLocked",
+    "bRightFootLocked"
+  ],
+  "referenceSpeedsCmS": {
+    "walk": 170,
+    "run": 380,
+    "sprint": 600,
+    "crouch": 150,
+    "runSwitch": 275
+  },
+  "playRate": {
+    "min": 0.72,
+    "max": 1.3,
+    "interpSpeed": 8.0,
+    "rule": "actual horizontal speed / selected gait reference speed"
+  },
+  "footLock": {
+    "plantCurves": [
+      "FootPlant_L",
+      "FootPlant_R"
+    ],
+    "curveThreshold": 0.55,
+    "maxHorizontalCorrectionCm": 22.0,
+    "lockInterpSpeed": 18.0,
+    "unlockInterpSpeed": 12.0,
+    "sprintWeight": 0.55,
+    "crouchWeight": 0.88,
+    "verticalOwnership": "FIX3 FootIK remains responsible for Z/ground normal; FIX4 lock applies horizontal correction only."
+  },
+  "network": "cosmetic client-derived animation correction; CharacterMovement remains authoritative",
+  "ue58OptionalNextLayer": "Stride Warping / Distance Matching can be added after explicit IK goals/foot definitions are introduced in the AnimGraph. V183 does not silently change the skeleton to satisfy those nodes.",
+  "notes": [
+    "Plant curves are authored to match the procedural V180 gait phase.",
+    "If a V180 clip was retargeted from Manny, visually verify the curve phase before shipping."
+  ]
+}

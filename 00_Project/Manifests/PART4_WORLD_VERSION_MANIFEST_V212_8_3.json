@@ -1,0 +1,11 @@
+{
+  "version": "V212.8.3",
+  "title": "ROAD_MOUNTAIN_PASS_CONFORM",
+  "base": "V212.8.2",
+  "canonical_path": "05_World/00_Master_V212_8_3_Road_Mountain_Pass_Conform",
+  "terrain_authority": "V212.8.3_PASS_SADDLES",
+  "road_authority": "ROADS_CONFORMED_LOCAL_M_V212_8_3.geojson",
+  "roads": 43,
+  "mountain_passes": 6,
+  "status": "PASS; ROAD_SPLINE_DATA_READY; UE5_UASSETS_NOT_GENERATED"
+}

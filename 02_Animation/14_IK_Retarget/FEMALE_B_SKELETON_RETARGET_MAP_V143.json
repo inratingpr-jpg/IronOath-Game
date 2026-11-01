@@ -1,0 +1,419 @@
+{
+  "version": "v143",
+  "system": "IronOath.RealFemaleB.SkeletonRetargetMap",
+  "sourceAsset": "ProductionAssets/Female_B_v02/IronOath_Female_Base_B_FIXED_v02.fbx",
+  "actualBoneCount": 61,
+  "armatureObject": "Armature",
+  "armatureObjectType": "Null",
+  "skeletalRoot": "root",
+  "retargetRoot": "pelvis",
+  "bones": [
+    {
+      "name": "root",
+      "parent": "Armature"
+    },
+    {
+      "name": "pelvis",
+      "parent": "root"
+    },
+    {
+      "name": "spine_01",
+      "parent": "pelvis"
+    },
+    {
+      "name": "spine_02",
+      "parent": "spine_01"
+    },
+    {
+      "name": "spine_03",
+      "parent": "spine_02"
+    },
+    {
+      "name": "clavicle_l",
+      "parent": "spine_03"
+    },
+    {
+      "name": "upperarm_l",
+      "parent": "clavicle_l"
+    },
+    {
+      "name": "lowerarm_l",
+      "parent": "upperarm_l"
+    },
+    {
+      "name": "hand_l",
+      "parent": "lowerarm_l"
+    },
+    {
+      "name": "index_01_l",
+      "parent": "hand_l"
+    },
+    {
+      "name": "index_02_l",
+      "parent": "index_01_l"
+    },
+    {
+      "name": "index_03_l",
+      "parent": "index_02_l"
+    },
+    {
+      "name": "middle_01_l",
+      "parent": "hand_l"
+    },
+    {
+      "name": "middle_02_l",
+      "parent": "middle_01_l"
+    },
+    {
+      "name": "middle_03_l",
+      "parent": "middle_02_l"
+    },
+    {
+      "name": "pinky_01_l",
+      "parent": "hand_l"
+    },
+    {
+      "name": "pinky_02_l",
+      "parent": "pinky_01_l"
+    },
+    {
+      "name": "pinky_03_l",
+      "parent": "pinky_02_l"
+    },
+    {
+      "name": "ring_01_l",
+      "parent": "hand_l"
+    },
+    {
+      "name": "ring_02_l",
+      "parent": "ring_01_l"
+    },
+    {
+      "name": "ring_03_l",
+      "parent": "ring_02_l"
+    },
+    {
+      "name": "thumb_01_l",
+      "parent": "hand_l"
+    },
+    {
+      "name": "thumb_02_l",
+      "parent": "thumb_01_l"
+    },
+    {
+      "name": "thumb_03_l",
+      "parent": "thumb_02_l"
+    },
+    {
+      "name": "lowerarm_twist_01_l",
+      "parent": "lowerarm_l"
+    },
+    {
+      "name": "upperarm_twist_01_l",
+      "parent": "upperarm_l"
+    },
+    {
+      "name": "clavicle_r",
+      "parent": "spine_03"
+    },
+    {
+      "name": "upperarm_r",
+      "parent": "clavicle_r"
+    },
+    {
+      "name": "lowerarm_r",
+      "parent": "upperarm_r"
+    },
+    {
+      "name": "hand_r",
+      "parent": "lowerarm_r"
+    },
+    {
+      "name": "index_01_r",
+      "parent": "hand_r"
+    },
+    {
+      "name": "index_02_r",
+      "parent": "index_01_r"
+    },
+    {
+      "name": "index_03_r",
+      "parent": "index_02_r"
+    },
+    {
+      "name": "middle_01_r",
+      "parent": "hand_r"
+    },
+    {
+      "name": "middle_02_r",
+      "parent": "middle_01_r"
+    },
+    {
+      "name": "middle_03_r",
+      "parent": "middle_02_r"
+    },
+    {
+      "name": "pinky_01_r",
+      "parent": "hand_r"
+    },
+    {
+      "name": "pinky_02_r",
+      "parent": "pinky_01_r"
+    },
+    {
+      "name": "pinky_03_r",
+      "parent": "pinky_02_r"
+    },
+    {
+      "name": "ring_01_r",
+      "parent": "hand_r"
+    },
+    {
+      "name": "ring_02_r",
+      "parent": "ring_01_r"
+    },
+    {
+      "name": "ring_03_r",
+      "parent": "ring_02_r"
+    },
+    {
+      "name": "thumb_01_r",
+      "parent": "hand_r"
+    },
+    {
+      "name": "thumb_02_r",
+      "parent": "thumb_01_r"
+    },
+    {
+      "name": "thumb_03_r",
+      "parent": "thumb_02_r"
+    },
+    {
+      "name": "lowerarm_twist_01_r",
+      "parent": "lowerarm_r"
+    },
+    {
+      "name": "upperarm_twist_01_r",
+      "parent": "upperarm_r"
+    },
+    {
+      "name": "neck_01",
+      "parent": "spine_03"
+    },
+    {
+      "name": "head",
+      "parent": "neck_01"
+    },
+    {
+      "name": "thigh_l",
+      "parent": "pelvis"
+    },
+    {
+      "name": "calf_l",
+      "parent": "thigh_l"
+    },
+    {
+      "name": "calf_twist_01_l",
+      "parent": "calf_l"
+    },
+    {
+      "name": "foot_l",
+      "parent": "calf_l"
+    },
+    {
+      "name": "ball_l",
+      "parent": "foot_l"
+    },
+    {
+      "name": "thigh_twist_01_l",
+      "parent": "thigh_l"
+    },
+    {
+      "name": "thigh_r",
+      "parent": "pelvis"
+    },
+    {
+      "name": "calf_r",
+      "parent": "thigh_r"
+    },
+    {
+      "name": "calf_twist_01_r",
+      "parent": "calf_r"
+    },
+    {
+      "name": "foot_r",
+      "parent": "calf_r"
+    },
+    {
+      "name": "ball_r",
+      "parent": "foot_r"
+    },
+    {
+      "name": "thigh_twist_01_r",
+      "parent": "thigh_r"
+    }
+  ],
+  "retargetChains": [
+    {
+      "name": "Spine",
+      "start": "spine_01",
+      "end": "spine_03",
+      "goal": ""
+    },
+    {
+      "name": "Neck",
+      "start": "neck_01",
+      "end": "head",
+      "goal": ""
+    },
+    {
+      "name": "LeftClavicle",
+      "start": "clavicle_l",
+      "end": "clavicle_l",
+      "goal": ""
+    },
+    {
+      "name": "RightClavicle",
+      "start": "clavicle_r",
+      "end": "clavicle_r",
+      "goal": ""
+    },
+    {
+      "name": "LeftArm",
+      "start": "upperarm_l",
+      "end": "hand_l",
+      "goal": ""
+    },
+    {
+      "name": "RightArm",
+      "start": "upperarm_r",
+      "end": "hand_r",
+      "goal": ""
+    },
+    {
+      "name": "LeftLeg",
+      "start": "thigh_l",
+      "end": "ball_l",
+      "goal": ""
+    },
+    {
+      "name": "RightLeg",
+      "start": "thigh_r",
+      "end": "ball_r",
+      "goal": ""
+    },
+    {
+      "name": "LeftThumb",
+      "start": "thumb_01_l",
+      "end": "thumb_03_l",
+      "goal": ""
+    },
+    {
+      "name": "LeftIndex",
+      "start": "index_01_l",
+      "end": "index_03_l",
+      "goal": ""
+    },
+    {
+      "name": "LeftMiddle",
+      "start": "middle_01_l",
+      "end": "middle_03_l",
+      "goal": ""
+    },
+    {
+      "name": "LeftRing",
+      "start": "ring_01_l",
+      "end": "ring_03_l",
+      "goal": ""
+    },
+    {
+      "name": "LeftPinky",
+      "start": "pinky_01_l",
+      "end": "pinky_03_l",
+      "goal": ""
+    },
+    {
+      "name": "RightThumb",
+      "start": "thumb_01_r",
+      "end": "thumb_03_r",
+      "goal": ""
+    },
+    {
+      "name": "RightIndex",
+      "start": "index_01_r",
+      "end": "index_03_r",
+      "goal": ""
+    },
+    {
+      "name": "RightMiddle",
+      "start": "middle_01_r",
+      "end": "middle_03_r",
+      "goal": ""
+    },
+    {
+      "name": "RightRing",
+      "start": "ring_01_r",
+      "end": "ring_03_r",
+      "goal": ""
+    },
+    {
+      "name": "RightPinky",
+      "start": "pinky_01_r",
+      "end": "pinky_03_r",
+      "goal": ""
+    }
+  ],
+  "fingerBoneCount": 30,
+  "twistBones": [
+    "upperarm_twist_01_l",
+    "lowerarm_twist_01_l",
+    "upperarm_twist_01_r",
+    "lowerarm_twist_01_r",
+    "thigh_twist_01_l",
+    "calf_twist_01_l",
+    "thigh_twist_01_r",
+    "calf_twist_01_r"
+  ],
+  "requiredByExistingContracts": {
+    "present": [
+      "root",
+      "pelvis",
+      "spine_01",
+      "spine_02",
+      "spine_03",
+      "neck_01",
+      "head",
+      "clavicle_l",
+      "clavicle_r",
+      "upperarm_l",
+      "upperarm_r",
+      "lowerarm_l",
+      "lowerarm_r",
+      "hand_l",
+      "hand_r",
+      "thigh_l",
+      "thigh_r",
+      "calf_l",
+      "calf_r",
+      "foot_l",
+      "foot_r",
+      "ball_l",
+      "ball_r"
+    ],
+    "missingIntentional": [
+      "breast_l",
+      "breast_r"
+    ],
+    "notRequiredAsSkeletonBones": [
+      "ik_foot_l",
+      "ik_foot_r",
+      "CTRL_FootIK_L",
+      "CTRL_FootIK_R"
+    ]
+  },
+  "notes": [
+    "breast_l/r remain pending secondary-motion bones; do not regenerate topology for them",
+    "v134 foot placement continues to use foot_l/foot_r with Control Rig effectors",
+    "Armature is an FBX Null above root; production Unreal skeleton authority starts at root"
+  ]
+}

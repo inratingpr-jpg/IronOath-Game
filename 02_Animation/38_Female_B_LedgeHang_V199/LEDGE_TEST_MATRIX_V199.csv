@@ -1,0 +1,11 @@
+case,expected
+fall_toward_valid_edge,grab_hang
+wall_no_top,reject
+steep_top,reject
+blocked_hang_capsule,reject
+shimmy_to_edge_end,stop
+shimmy_continuous_ledge,move
+climb_clear_top,climb_up
+climb_blocked_top,stay_hanging
+drop_from_hang,falling
+death_while_hanging,death_override

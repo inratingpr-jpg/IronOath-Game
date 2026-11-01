@@ -1,0 +1,45 @@
+{
+  "project": "IronOath v213",
+  "version": "V213.9",
+  "constraint": "NO_ROPE_GAMEPLAY",
+  "rope_system_implemented": false,
+  "rope_traversal_allowed": false,
+  "rope_mine_haul_allowed": false,
+  "rope_cave_descent_allowed": false,
+  "note_ru": "Верёвочной механики в текущем каноне IronOath нет. Не использовать верёвки в traversal, шахтах или пещерах без отдельного решения пользователя.",
+  "additional_constraints": {
+    "one_mine_one_ore": true,
+    "surface_metal_ore_gathering": false,
+    "natural_caves_separate": true,
+    "active_ore_types": [
+      "copper",
+      "tin",
+      "iron",
+      "silver",
+      "gold"
+    ],
+    "legacy_noncanon_ores_inactive": [
+      "titanium",
+      "mithril",
+      "star"
+    ],
+    "biome_ore_mapping": {
+      "jungle": [
+        "copper",
+        "tin"
+      ],
+      "ridge": [
+        "iron"
+      ],
+      "snow": [
+        "silver"
+      ],
+      "desert": [
+        "gold"
+      ]
+    },
+    "deprecated_noncanon_ores": [
+      "lead"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+IRONOATH V196 — QUICK LADDER SETUP (UE5.8)
+
+LADDER ACTOR
+1. Create/choose ladder Actor (StaticMeshActor or Blueprint Actor).
+2. Add IronOathLadderComponent.
+3. Component local +X must point away from wall toward the character; +Z points upward.
+4. Set LadderHeight to usable climb height and RungSpacing to visual rung spacing (default 30 cm).
+5. Make the ladder/interaction collision block Visibility if you want TryFindAndBeginLadder() auto-detection.
+
+CHARACTER
+1. Add IronOathClimbingComponent.
+2. Interact key: call TryFindAndBeginLadder(false) while facing ladder.
+3. Vertical input: SetClimbInput(+1 up / -1 down / 0 pause).
+4. Sprint modifier: SetFastClimbRequested(true/false).
+5. Optional top entry: RequestBeginLadder(LadderActor,true).
+6. Drop/cancel: CancelClimb(true).
+
+ANIMBP
+Priority: Death/Ragdoll > Recovery > Climbing > Swimming > Fall/Landing > Ground.
+Climb loop: BS_FemaleB_Ladder_V196, X=ClimbAxis, Y=ClimbSpeed.
+Transitions: FullBodyClimb Slot.
+After ladder base pose, solve hand_l/hand_r and foot_l/foot_r toward the four *Climb*TargetCS variables with alpha ClimbIKAlpha.
+During V196 climb, weapon Hand IK is intentionally suppressed and finger pose is RopeGrip.
+
+MOTION WARPING
+Not required for scaffold. For polished production EnterTop/ExitTop, replace scaffold transition animations with Root Motion and add Motion Warping windows to LadderTop/LadderBottom targets.

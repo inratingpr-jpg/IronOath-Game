@@ -1,0 +1,26 @@
+{
+  "version": "V214.2",
+  "roads_count": 43,
+  "road_width_classes": {
+    "cart_road": 4.0,
+    "mountain_road": 3.0,
+    "pack_trail": 2.1,
+    "steep_pack_trail": 1.6
+  },
+  "webpreview_forced_68_125_removed": true,
+  "world_interest_counts": {
+    "watchtower": 12,
+    "caravan_camp": 8,
+    "bridge_crossing": 5
+  },
+  "access_connectors_total": 45,
+  "access_connector_status": {
+    "TERRAIN_AWARE_CANDIDATE_V214_2": 25,
+    "REPROFILE_REVIEW_REQUIRED": 9,
+    "TERRAIN_CONFORMED_V214_2": 2,
+    "SWITCHBACK_REVIEW_REQUIRED": 9
+  },
+  "water_hits_in_connector_samples": 4,
+  "icon_count": 21,
+  "ue5_compile_pie": "NOT_RUN"
+}

@@ -1,0 +1,37 @@
+{
+  "version": "V214.0",
+  "purpose": "Deep ore lodes are capturable economic conflict objectives for ~20-player worlds.",
+  "ownership_states": [
+    "NEUTRAL",
+    "NPC_FACTION",
+    "PLAYER_GUILD"
+  ],
+  "capture_flow": [
+    "DISCOVER",
+    "CLEAR_OR_CONTEST",
+    "CLAIM_CONTROL_POINT",
+    "HOLD",
+    "BUILD_MINING_CAMP",
+    "ASSIGN_WORKERS"
+  ],
+  "standard": {
+    "core_radius_m": 40,
+    "work_radius_m": 90,
+    "build_exclusion_radius_m": 160,
+    "pvp_conflict_radius_m": 280
+  },
+  "rich_strategic": {
+    "core_radius_m": 60,
+    "work_radius_m": 140,
+    "build_exclusion_radius_m": 240,
+    "pvp_conflict_radius_m": 400
+  },
+  "historical_automation": "No powered drill. Output comes from assigned NPC miners, foreman, hauling, animal/cart logistics and period mechanisms.",
+  "offline_simulation": "When no player is nearby, production should be simulated from worker_skill * tools * lode_quality * elapsed_time rather than full remote AI.",
+  "anti_monopoly": [
+    "22 ordinary resource mines remain separate from capturable deep lodes.",
+    "Peaceful settlements are kept outside lode conflict zones.",
+    "Rich lodes are scarce enough to create conflict but not required for basic access to every ore."
+  ],
+  "runtime_status": "DATA_FOUNDATION_ONLY"
+}

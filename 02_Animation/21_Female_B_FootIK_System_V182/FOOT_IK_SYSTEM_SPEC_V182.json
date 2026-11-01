@@ -1,0 +1,77 @@
+{
+  "version": "v182",
+  "engine": "Unreal Engine 5.8",
+  "base": "FIX2/V181 Female B locomotion",
+  "targetMesh": "/Game/IronOath/Characters/Female/SKM_IronOath_Female_B",
+  "animBlueprint": "/Game/IronOath/Characters/Female/Animations/ABP_FemaleB",
+  "controlRig": "/Game/IronOath/Characters/Female/Animations/IK/CR_FemaleB_FootIK",
+  "skeletonTopologyChanged": false,
+  "bones": {
+    "pelvis": "pelvis",
+    "leftLeg": [
+      "thigh_l",
+      "calf_l",
+      "foot_l",
+      "ball_l"
+    ],
+    "rightLeg": [
+      "thigh_r",
+      "calf_r",
+      "foot_r",
+      "ball_r"
+    ]
+  },
+  "runtimeSource": "UIronOathFemaleBAnimInstance",
+  "runtimeOutputs": [
+    "FootIKAlpha",
+    "PelvisIKOffsetZ",
+    "LeftFootIKOffset",
+    "RightFootIKOffset",
+    "LeftFootIKRotation",
+    "RightFootIKRotation",
+    "LeftFootGroundNormal",
+    "RightFootGroundNormal",
+    "bLeftFootGrounded",
+    "bRightFootGrounded",
+    "GroundSlopeAngle"
+  ],
+  "trace": {
+    "channel": "ECC_Visibility",
+    "startAboveFootCm": 45.0,
+    "endBelowFootCm": 55.0,
+    "soleHeightCm": 3.0,
+    "ignoreOwner": true
+  },
+  "limits": {
+    "pelvisDownCm": 18.0,
+    "pelvisUpCm": 8.0,
+    "footDownCm": 30.0,
+    "footUpCm": 34.0,
+    "pitchDeg": 28.0,
+    "rollDeg": 22.0,
+    "slopeFadeStartDeg": 38.0,
+    "slopeFadeEndDeg": 52.0
+  },
+  "smoothing": {
+    "footLocationInterpSpeed": 12.0,
+    "footRotationInterpSpeed": 14.0,
+    "pelvisInterpSpeed": 10.0,
+    "alphaInterpSpeed": 12.0
+  },
+  "enableRules": {
+    "grounded": true,
+    "crouch": true,
+    "sprint": true,
+    "airborne": false,
+    "ragdoll": false,
+    "swim": false,
+    "traversal": false,
+    "sprintWeight": 0.62,
+    "crouchWeight": 0.9
+  },
+  "network": "cosmetic client-derived IK; CharacterMovement remains authoritative",
+  "notes": [
+    "This FIX continues existing IronOath v134/v143 foot placement design and does not inject ik_foot_* bones.",
+    "Control Rig graph still must be wired/compiled in Unreal Editor; runtime trace math is implemented in C++ plugin source."
+  ]
+}

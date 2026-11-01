@@ -1,0 +1,20 @@
+{
+  "project": "IronOath",
+  "version": "V214.2_ROAD_WORLD_INTEREST",
+  "base_master": "V214.1_NPC_FACTION_TERRITORY_MASTER",
+  "changes": [
+    "Corrected WebPreview road scale: removed forced 68m core / 125m shoulder half-width inflation.",
+    "Canonical roadbeds: cart 4.0m, mountain 3.0m, pack 2.1m, steep pack trail 1.6m.",
+    "Separated visual roadbed from coarse terrain-conform corridor.",
+    "Added 45 access-connector candidate splines with width classes and slope QA.",
+    "Added 12 watchtowers/checkpoints, 8 caravan camps, 5 bridge/ford candidates.",
+    "Added approved map icon atlas and 21 individual icon files including temporary gold_lode alias."
+  ],
+  "not_done": [
+    "UE5.8 compile/PIE",
+    "3D structures",
+    "final switchback reprofile for flagged access connectors",
+    "dedicated Gold Lode icon art"
+  ],
+  "status": "PRE_3D_WORLD_LAYOUT_CONTINUES"
+}

@@ -1,0 +1,6 @@
+﻿species_id,label_ru,scientific_or_group,habitats,rarity
+freshwater_prawn,Пресноводная креветка,Macrobrachium nipponense,WARM_RIVER;LAKE;MARSH,COMMON
+chinese_mitten_crab,Китайский мохнаторукий краб,Eriocheir sinensis,LOWLAND_RIVER;LAKE,UNCOMMON
+chinese_softshell_turtle,Китайская мягкотелая черепаха,Pelodiscus sinensis,WARM_RIVER;LAKE;POND,UNCOMMON
+pond_frog,Прудовая/рисовая лягушка,Rana/Pelophylax analogue,MARSH;POND;OASIS_EDGE,COMMON
+freshwater_snail,Пресноводные моллюски,Viviparidae analogue,LAKE;SLOW_RIVER;MARSH,COMMON

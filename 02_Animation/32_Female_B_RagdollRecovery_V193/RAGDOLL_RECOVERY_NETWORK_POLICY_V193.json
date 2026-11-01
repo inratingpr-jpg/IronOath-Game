@@ -1,0 +1,11 @@
+{
+  "version": "V193",
+  "rules": [
+    "Only authority starts knockdown recovery state.",
+    "Server waits for minimum down time and pelvis settle condition.",
+    "Reliable multicast performs SavePoseSnapshot locally before disabling physics.",
+    "Death ragdoll never enters recovery.",
+    "If a knocked-down living actor dies, ragdoll purpose converts to Death and recovery is cancelled.",
+    "Actor/capsule position remains server authoritative."
+  ]
+}

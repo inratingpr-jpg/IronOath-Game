@@ -1,0 +1,18 @@
+﻿species_id,label_ru,scientific_name,habitats,catch_level_min,catch_level_max,feeding,water_layer,rarity,historical_ecology_note
+common_carp,Обыкновенный карп,Cyprinus carpio,LOWLAND_RIVER;LAKE;POND;STOCKED_OASIS,1,36,OMNIVORE,BENTHOPELAGIC,COMMON,native / ancient Chinese culture; oasis only if deliberately stocked
+crucian_carp,Карась,Carassius auratus,LOWLAND_RIVER;LAKE;POND;STOCKED_OASIS,1,24,OMNIVORE,BENTHIC,COMMON,tolerant still-water fish; oasis only if stocked
+grass_carp,Белый амур,Ctenopharyngodon idella,WARM_LARGE_RIVER;LAKE;HUMAN_POND,8,38,HERBIVORE,PELAGIC,UNCOMMON,native major carp; historically cultured by Tang-Song
+silver_carp,Белый толстолобик,Hypophthalmichthys molitrix,WARM_LARGE_RIVER;LAKE;HUMAN_POND,10,38,PLANKTIVORE,PELAGIC,UNCOMMON,native major carp; Song-era culture historically plausible
+bighead_carp,Пёстрый толстолобик,Hypophthalmichthys nobilis,WARM_LARGE_RIVER;LAKE;HUMAN_POND,12,40,PLANKTIVORE,PELAGIC,UNCOMMON,native major carp; Yangtze/Pearl analogue
+black_carp,Чёрный амур,Mylopharyngodon piceus,WARM_LARGE_RIVER;LAKE;HUMAN_POND,14,42,MOLLUSCIVORE,BENTHOPELAGIC,RARE,native major carp; large-bodied
+mandarin_fish,Китайский окунь (мандариновая рыба),Siniperca chuatsi,WARM_RIVER;VEGETATED_LAKE,16,42,PISCIVORE,BENTHOPELAGIC,UNCOMMON,native predatory freshwater fish
+northern_snakehead,Змееголов,Channa argus,WARM_SLOW_RIVER;MARSH;LAKE,12,36,PREDATOR,BENTHIC,UNCOMMON,native; slow vegetated waters
+yellow_catfish,Жёлтый сомик,Pelteobagrus fulvidraco,WARM_RIVER;LAKE,8,32,OMNIVORE_PREDATOR,BENTHIC,COMMON,native Chinese freshwater catfish
+southern_catfish,Южный сом,Silurus meridionalis,WARM_LARGE_RIVER;DEEP_LAKE,18,48,PREDATOR,BENTHIC,RARE,large native catfish; deep warm water
+weather_loach,Вьюн,Misgurnus anguillicaudatus,MARSH;SHALLOW_RIVER;RICEFIELDS,1,18,OMNIVORE,BENTHIC,COMMON,native East Asian loach
+swamp_eel,Рисовый угорь,Monopterus albus,MARSH;SHALLOW_WARM_WATER;RICEFIELDS,4,22,PREDATOR,BENTHIC,COMMON,native; warm wetland/rice-field analogue
+sichuan_snowtrout,Сычуаньский снежный карп,Schizothorax prenanti,COOL_MOUNTAIN_RIVER;RIDGE_STREAM,22,50,OMNIVORE,BENTHOPELAGIC,UNCOMMON,cool mountain-water analogue
+tarim_schizothoracin,Таримская маринка,Schizothorax biddulphi,ARID_RIVER;COOL_DESERT_LAKE,24,48,OMNIVORE,BENTHOPELAGIC,RARE,Tarim-basin analogue; not isolated oasis by default
+bighead_schizothoracin,Большеголовый шизоторакс,Aspiorhynchus laticeps,ARID_RIVER;COOL_DESERT_LAKE,32,56,PREDATOR_OMNIVORE,BENTHOPELAGIC,VERY_RARE,Tarim-basin flagship analogue
+scaly_osman,Чешуйчатый осман,Diptychus maculatus,COLD_RIVER;MOUNTAIN_STREAM;ARID_HEADWATER,28,54,OMNIVORE,BENTHOPELAGIC,UNCOMMON,Xinjiang/highland river analogue
+yarkand_loach,Яркендский голец,Triplophysa yarkandensis,ARID_RIVER;SPRING_CHANNEL;COOL_STREAM,12,34,BENTHIC_OMNIVORE,BENTHIC,UNCOMMON,Tarim-basin loach analogue; small-water specialist

@@ -1,0 +1,17 @@
+IRONOATH V196 STATIC QA
+STATUS: PASS (source/static only)
+- Python UE5.8 scripts: py_compile PASS
+- V196 JSON: parse PASS
+- New/updated C++ files: delimiter/structure PASS
+- Required V196 symbols: PASS
+- Inherited V194 FallStartZ regression: absent
+- Plugin version: 1.15.0 / Version 16
+- Skeleton topology: unchanged
+- Motion Warping: optional, no hard module dependency
+
+NOT VERIFIED OUTSIDE UE EDITOR:
+- UnrealHeaderTool / MSVC compile
+- actual Montage/BlendSpace asset creation in the user's UE5.8 build
+- collision geometry at top/bottom exits
+- visual rung IK calibration on final ladder meshes
+- real multiplayer latency/prediction behavior

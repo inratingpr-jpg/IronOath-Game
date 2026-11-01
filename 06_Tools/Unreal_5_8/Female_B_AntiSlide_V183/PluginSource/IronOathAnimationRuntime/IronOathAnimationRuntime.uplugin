@@ -1,0 +1,18 @@
+{
+  "FileVersion": 3,
+  "Version": 3,
+  "VersionName": "1.2.0",
+  "FriendlyName": "IronOath Animation Runtime",
+  "Description": "Female B locomotion, ground IK, foot locking and play-rate stride calibration for IronOath UE5.8.",
+  "Category": "IronOath",
+  "CreatedBy": "IronOath",
+  "CanContainContent": false,
+  "EnabledByDefault": true,
+  "Modules": [
+    {
+      "Name": "IronOathAnimationRuntime",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}

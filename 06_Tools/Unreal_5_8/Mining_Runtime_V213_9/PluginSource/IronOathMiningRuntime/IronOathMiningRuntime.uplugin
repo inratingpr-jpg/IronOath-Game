@@ -1,0 +1,9 @@
+{
+  "FileVersion": 3,
+  "Version": 21111,
+  "VersionName": "V211.11",
+  "FriendlyName": "IronOath Mining Runtime",
+  "Description": "Server-authoritative period mining workface runtime for IronOath.",
+  "Category": "IronOath",
+  "Modules": [{"Name":"IronOathMiningRuntime","Type":"Runtime","LoadingPhase":"Default"}]
+}

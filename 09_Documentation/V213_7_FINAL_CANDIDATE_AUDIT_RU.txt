@@ -1,0 +1,20 @@
+IRONOATH V213.7 FINAL CANDIDATE — UNIFIED MASTER
+
+This is one working master archive.
+
+Preserved:
+- V213.5 world/gameplay/wildlife/ecology systems.
+- build/Plugins/IronOathAnimationRuntime and its uproject enable flag.
+- Female B v212.1P already present in active SourceAssets.
+
+Integrated:
+- PART2 F3-F7 scripts/readmes/template and QA status.
+- PART3 V202 QA/index/reference files that were missing from V213.5; no runtime downgrade.
+
+Not claimed complete:
+- Final approved F7 .blend/.fbx is still absent; status remains final_asset_exported=false.
+- 16x9 km conversion is deferred and must be atomic across terrain/water/save bounds.
+- UE5.8 Compile NOT RUN. PIE NOT RUN.
+
+Runtime Canon Fix 01:
+- Preserved as reference documentation only. It was not applied because this master does not contain its target active Source files IONameWidget.cpp and IOResourceActor.cpp.

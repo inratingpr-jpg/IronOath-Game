@@ -1,0 +1,23 @@
+IRONOATH v147 CURRENT CLEAN — ROCK SOURCE ASSET MANIFEST
+
+Duplicate image aliases were removed during v147 archive cleanup.
+Runtime rocks are generated as low-poly 3D geometry; these files are retained as source/reference assets.
+
+- desert_rock.png
+- jungle_rock_01.png
+- jungle_rock_02.png
+- jungle_rock_03.png
+- kamni_rossyp_01.png
+- mountain_boulder.png
+- mountain_cluster.png
+- mountain_scree.png
+- mountain_spire.png
+- riverside_cobbles.png
+- rock_world_atlas.png
+- skala_klaster_01.png
+- skala_klaster_02_granit.png
+- skala_lowpoly_01.png
+- skala_monolit_01.png
+- valun_01_bazovyj.png
+- valun_02_granitnyj.png
+- valun_03_sloistyj.png

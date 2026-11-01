@@ -1,0 +1,125 @@
+{
+  "version": "V212.8",
+  "spots": [
+    {
+      "spot_id": "fishing_river_01",
+      "world_xy": [
+        -921.9,
+        3359.4
+      ],
+      "habitat_id": "RIDGE_STREAM",
+      "visibility": "DISCOVERY_OR_LOCAL_KNOWLEDGE",
+      "live_fish_positions_visible": false
+    },
+    {
+      "spot_id": "fishing_river_02",
+      "world_xy": [
+        1843.8,
+        2375.0
+      ],
+      "habitat_id": "SNOW_MELTWATER",
+      "visibility": "DISCOVERY_OR_LOCAL_KNOWLEDGE",
+      "live_fish_positions_visible": false
+    },
+    {
+      "spot_id": "fishing_river_03",
+      "world_xy": [
+        -2031.2,
+        4218.8
+      ],
+      "habitat_id": "WARM_LARGE_RIVER",
+      "visibility": "DISCOVERY_OR_LOCAL_KNOWLEDGE",
+      "live_fish_positions_visible": false
+    },
+    {
+      "spot_id": "fishing_river_04",
+      "world_xy": [
+        -1359.4,
+        -1203.1
+      ],
+      "habitat_id": "WARM_LARGE_RIVER",
+      "visibility": "DISCOVERY_OR_LOCAL_KNOWLEDGE",
+      "live_fish_positions_visible": false
+    },
+    {
+      "spot_id": "fishing_river_05",
+      "world_xy": [
+        -890.6,
+        1484.4
+      ],
+      "habitat_id": "WARM_SLOW_RIVER",
+      "visibility": "DISCOVERY_OR_LOCAL_KNOWLEDGE",
+      "live_fish_positions_visible": false
+    },
+    {
+      "spot_id": "fishing_river_06",
+      "world_xy": [
+        -1953.1,
+        1187.5
+      ],
+      "habitat_id": "WARM_SLOW_RIVER",
+      "visibility": "DISCOVERY_OR_LOCAL_KNOWLEDGE",
+      "live_fish_positions_visible": false
+    },
+    {
+      "spot_id": "fishing_river_07",
+      "world_xy": [
+        -1812.5,
+        -1765.6
+      ],
+      "habitat_id": "WARM_SLOW_RIVER",
+      "visibility": "DISCOVERY_OR_LOCAL_KNOWLEDGE",
+      "live_fish_positions_visible": false
+    },
+    {
+      "spot_id": "fishing_river_08",
+      "world_xy": [
+        -5234.4,
+        -2218.8
+      ],
+      "habitat_id": "WARM_SLOW_RIVER",
+      "visibility": "DISCOVERY_OR_LOCAL_KNOWLEDGE",
+      "live_fish_positions_visible": false
+    },
+    {
+      "spot_id": "fishing_waterbody_01",
+      "world_xy": [
+        -802.6,
+        765.6
+      ],
+      "habitat_id": "VEGETATED_LAKE",
+      "visibility": "DISCOVERY_OR_LOCAL_KNOWLEDGE",
+      "live_fish_positions_visible": false
+    },
+    {
+      "spot_id": "fishing_waterbody_02",
+      "world_xy": [
+        6857.9,
+        1178.0
+      ],
+      "habitat_id": "SNOW_MELTWATER",
+      "visibility": "DISCOVERY_OR_LOCAL_KNOWLEDGE",
+      "live_fish_positions_visible": false
+    },
+    {
+      "spot_id": "fishing_waterbody_03",
+      "world_xy": [
+        6429.0,
+        4074.4
+      ],
+      "habitat_id": "SNOW_MELTWATER",
+      "visibility": "DISCOVERY_OR_LOCAL_KNOWLEDGE",
+      "live_fish_positions_visible": false
+    },
+    {
+      "spot_id": "fishing_oasis_01",
+      "world_xy": [
+        4112.33,
+        -2143.51
+      ],
+      "habitat_id": "ISOLATED_SPRING_OASIS",
+      "visibility": "KNOWN_WATER; FISHING_ONLY_AFTER_STOCKING_OR_NATURAL_CONNECTIVITY",
+      "live_fish_positions_visible": false
+    }
+  ]
+}

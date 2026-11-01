@@ -1,0 +1,9 @@
+id,name_ru,name_en,alignment,biome,government,player_relation_default,can_own_pvp_lode,notes
+QINGHE_CIVIL_COMPACT,Союз Цинхэ,Qinghe Civil Compact,PEACEFUL_NEUTRAL,jungle,river_village_compact,NEUTRAL,False,"Мирные речные общины; торговля, земледелие, лесные ремёсла."
+SHACHENG_CARAVAN_LEAGUE,Караванный союз Шачэн,Shacheng Caravan League,PEACEFUL_NEUTRAL,desert,caravan_and_oasis_league,NEUTRAL,False,Мирные оазисные поселения и караванная торговля.
+BAIGU_VALLEY_COMMUNITIES,Долинные общины Байгу,Baigu Valley Communities,PEACEFUL_NEUTRAL,snow,valley_community_council,NEUTRAL,False,"Мирные горно-долинные общины; скотоводство, охота, ремёсла."
+HEIZHU_WAR_HOUSE,Военный дом Хэйчжу,Heizhu War House,HOSTILE_REGIONAL,jungle,warlord_household,HOSTILE,True,"Региональная военная сила джунглей; дворец, форты и богатые медно-оловянные жилы."
+CHISHA_COMMANDERY,Командование Чиша,Chisha Commandery,HOSTILE_REGIONAL,desert,military_commandery,HOSTILE,True,"Военная сила пустыни; контролирует дворец-крепость, золото и караванные подходы."
+BAIFENG_BANNER,Знамя Байфэн,Baifeng Banner,HOSTILE_REGIONAL,snow,border_garrison,HOSTILE,True,Снежный пограничный гарнизон; серебряные рудники и высокогорные заставы.
+TIANJI_CITADEL,Цитадель Тяньцзи,Tianji Citadel,HOSTILE_FINAL,ridge,high_mountain_military_domain,HOSTILE,True,Высокогорная военная держава; финальная цитадель и железные проходы.
+FREEBAND_MARAUDERS,Вольные отряды,Freeband Marauders,HOSTILE_MINOR,multi,fragmented_warbands,HOSTILE,True,"Малые вооружённые банды; временно занимают руины, шахты и обычные жилы."

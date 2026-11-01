@@ -1,0 +1,92 @@
+{
+  "version": "v212.1P",
+  "stage": "FINAL_FULL_CHARACTER_QA_AND_TEXTURE_PATH_CLEANUP",
+  "status": "PASS",
+  "production_ready": true,
+  "source_version": "v212.1O",
+  "fbx": "IronOath_Female_B_v212_1P_FULL_CHARACTER_PRODUCTION_READY.fbx",
+  "fbx_sha256": "84315441f246f14b222a13789374f4b3f663b3be1c4bebcaeb55d1eb96b0ea1b",
+  "fbx_version": 7400,
+  "independent_structure_audit": {
+    "mesh_geometry_nodes": 1,
+    "vertex_count": 38012,
+    "polygon_index_values": 150993,
+    "shape_geometry_count": 87,
+    "shape_names_unique": true,
+    "limb_node_count": 61,
+    "limb_node_names_unique": true,
+    "cluster_deformer_count": 61,
+    "material_count": 1,
+    "texture_nodes": 4,
+    "video_nodes": 4
+  },
+  "path_cleanup": {
+    "absolute_mnt_pfs_paths_before": 4,
+    "absolute_mnt_pfs_paths_after": 0,
+    "changed_string_properties": 4,
+    "all_referenced_texture_paths_relative": true,
+    "all_referenced_textures_present": true
+  },
+  "invariant_proof": {
+    "array_property_count_before": 723,
+    "array_property_count_after": 723,
+    "array_hash_rollup_before": "523f4140970358b4d8301cc36e944326bb348c70b8c46af391b38ef38f367777",
+    "array_hash_rollup_after": "523f4140970358b4d8301cc36e944326bb348c70b8c46af391b38ef38f367777",
+    "geometry_morph_skin_arrays_unchanged": true,
+    "topology_uv_vertex_order_skin_morph_data_changed": false
+  },
+  "inherited_validated_stages": [
+    "v212.1K final face production candidate",
+    "v212.1L underwear clearance safe",
+    "v212.1M skin/body material polish",
+    "v212.1N body shape polish safe",
+    "v212.1O limb/hand/foot final cleanup safe"
+  ],
+  "textures": [
+    {
+      "path": "tripo_convert_4e868213-779b-4a00-8901-fd0e3f2cd8c6.fbm/tripo_rgb_94e79176-86db-49e0-bb6f-1da8965a99e2.jpg",
+      "exists": true,
+      "size": [
+        4096,
+        4096
+      ],
+      "mode": "RGB",
+      "format": "JPEG",
+      "sha256": "4408fbd9cb0d1098a785d691d604d9039edc0f146962b4539da69eb872298b56"
+    },
+    {
+      "path": "tripo_convert_4e868213-779b-4a00-8901-fd0e3f2cd8c6.fbm/extracted_normal_tripo_node_843bf588.png",
+      "exists": true,
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "format": "PNG",
+      "sha256": "21123612976d17aff1c2183f47af7cfd80b207f50049597c2b4fb7fb83aff867"
+    },
+    {
+      "path": "tripo_convert_4e868213-779b-4a00-8901-fd0e3f2cd8c6.fbm/IronOath_Female_Base_B_roughness_v212_1M.png",
+      "exists": true,
+      "size": [
+        4096,
+        4096
+      ],
+      "mode": "L",
+      "format": "PNG",
+      "sha256": "93731f9a642f10c397f95ea5a68f2ceead26b0c1f205ba113f998b648e06118a"
+    },
+    {
+      "path": "tripo_convert_4e868213-779b-4a00-8901-fd0e3f2cd8c6.fbm/IronOath_Female_Base_B_metallic_v212_1M.png",
+      "exists": true,
+      "size": [
+        4096,
+        4096
+      ],
+      "mode": "L",
+      "format": "PNG",
+      "sha256": "2ed48658cee2abdd7bd5a090b2608a97de9236671b3f56d93c1068891db78bcc"
+    }
+  ],
+  "note": "Previous v212.1O QA reported 60 skin clusters in one field; independent binary FBX audit counts 61 Cluster deformers and 61 LimbNode models. Final v212.1P report uses the independently verified counts."
+}

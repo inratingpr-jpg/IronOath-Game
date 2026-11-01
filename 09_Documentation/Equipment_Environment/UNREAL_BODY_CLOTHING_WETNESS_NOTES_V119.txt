@@ -1,0 +1,30 @@
+IronOath v119 — BODY + CLOTHING ENVIRONMENTAL WETNESS
+
+Цель: перенести environmental wetness из v118 hair-system на тело и экипировку без изменения зафиксированного скелета v115.
+
+Runtime channels:
+- Skin_Wetness — поверхностная водяная плёнка на коже; быстро намокает и быстро сохнет.
+- Cloth_Wetness — ткань впитывает воду, темнеет, становится тяжелее и медленнее сохнет.
+- Leather_Wetness — кожа/ремни впитывают меньше ткани; получают тёмный тон и мокрый блик.
+- Metal_WaterFilm — металл не впитывает воду, но держит поверхностную плёнку/капли.
+- Snow_Load — снег добавляет поверхностную нагрузку и при таянии переводится во влагу.
+- Water_DripAmount — стекание и капли после выхода из воды или при высокой насыщенности.
+
+Chaos Cloth / clothing:
+- WetMassMultiplier до 1.20 на полностью мокрой ткани.
+- WetDampingMultiplier до 1.34.
+- WetClingAmount до 0.035 в browser preview; production cloth должен использовать material/constraint mask, а не масштаб скелета.
+- Намокание НИКОГДА не меняет bone scale и morph preset.
+
+Niagara:
+- NS_Character_Drips: короткие капли с кожи/краёв одежды после выхода из воды.
+- NS_Cloth_Runoff: стекание с нижних краёв ткани/плаща.
+- Spawn rate = Water_DripAmount * surface/garment coefficient.
+- Не эмитить под водой; после выхода начать с текущей насыщенности.
+
+Состояния:
+dry -> rain-wet/snow-damp -> soaked -> underwater -> dripping -> damp -> drying -> dry.
+
+Разные материалы сохнут по-разному. Пустыня ускоряет высыхание, холодный снежный биом замедляет; ветер ускоряет.
+
+Важно: wetness — runtime state, не часть CharacterPreset. Appearance JSON не должен делать персонажа постоянно мокрым. При необходимости world-save может сохранять текущие runtime значения отдельно.

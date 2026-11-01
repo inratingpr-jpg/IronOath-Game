@@ -1,0 +1,25 @@
+{
+  "version": "V212.8.1",
+  "status": "PASS",
+  "oasis_count": 3,
+  "new_oases": 2,
+  "new_wadi_count": 3,
+  "terrain_modified_cells": 38900,
+  "terrain_max_abs_delta_m": 4.8,
+  "terrain_p95_abs_delta_m": 1.615,
+  "pairwise_oasis_distance_m": {
+    "desert_oasis_01__desert_oasis_02": 3074.4,
+    "desert_oasis_01__desert_oasis_03": 2125.2,
+    "desert_oasis_02__desert_oasis_03": 5004.2
+  },
+  "all_new_oases_in_desert": true,
+  "new_oasis_min_road_distance_m": 547.3,
+  "new_oasis_min_mine_cave_distance_m": 1467.0,
+  "permanent_water_nodes": 3,
+  "oasis03_has_seasonal_expansion": true,
+  "water_raster_updated": true,
+  "fish_large_population_auto_spawn": false,
+  "live_wildlife_map_radar": false,
+  "3d_animal_assets_generated": false,
+  "ue5_uassets_generated": false
+}

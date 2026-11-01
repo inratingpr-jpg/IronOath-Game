@@ -1,0 +1,90 @@
+{
+  "build": "IronOath_v212_PART_3_ANIMATION_UE5_FIX4",
+  "fix": "V183",
+  "base": "FIX3/V182",
+  "purpose": "Foot locking / anti-slide and locomotion play-rate calibration",
+  "skeletonTopologyChanged": false,
+  "newFileCount": 15,
+  "newFiles": [
+    {
+      "path": "02_Animation/22_Female_B_AntiSlide_Stride_V183/ANTI_SLIDE_QA_CHECKLIST_V183.json",
+      "bytes": 576,
+      "sha256": "9f9e031c3ee44cd3aa74989c0f07b9c2a2ba93ac2e19d8bcf4e77f27cf437495"
+    },
+    {
+      "path": "02_Animation/22_Female_B_AntiSlide_Stride_V183/ANTI_SLIDE_SYSTEM_SPEC_V183.json",
+      "bytes": 1763,
+      "sha256": "679e64b38f15ebcf68164aeafae42c4f67f3cdb28fa725722dfb77cc02db840e"
+    },
+    {
+      "path": "02_Animation/22_Female_B_AntiSlide_Stride_V183/FOOT_LOCK_ANIMGRAPH_CONTRACT_V183.json",
+      "bytes": 1638,
+      "sha256": "5ad5242a3d6ff0f7146404c588d35537b6b794ec91cf7648e3ebca31d01d70ba"
+    },
+    {
+      "path": "02_Animation/22_Female_B_AntiSlide_Stride_V183/PLANT_CURVE_PROFILE_V183.json",
+      "bytes": 511,
+      "sha256": "e555bb234b13c2d37f202ed0aa87268339e5a4aeaffd2abc222054546f76a8ed"
+    },
+    {
+      "path": "02_Animation/22_Female_B_AntiSlide_Stride_V183/README_ANTI_SLIDE_V183_RU.txt",
+      "bytes": 2098,
+      "sha256": "695995047cba1b27a553b2a0b2dc6ac47f91f8d4174955f192252989fdf9fd24"
+    },
+    {
+      "path": "06_Tools/Unreal_5_8/Female_B_AntiSlide_V183/00_PRECHECK_ANTI_SLIDE_V183_UE58.py",
+      "bytes": 1698,
+      "sha256": "6678796b539ed62753653bbcb378e2b788644c74b3db098403df1c22f471b752"
+    },
+    {
+      "path": "06_Tools/Unreal_5_8/Female_B_AntiSlide_V183/01_ADD_FOOT_PLANT_CURVES_V183_UE58.py",
+      "bytes": 2914,
+      "sha256": "57e2e958e21a3a8d867eb37a6830f05bd59075339bb556020f03669b268b7c75"
+    },
+    {
+      "path": "06_Tools/Unreal_5_8/Female_B_AntiSlide_V183/02_VALIDATE_ANTI_SLIDE_V183_UE58.py",
+      "bytes": 1847,
+      "sha256": "8e08a204d662c8c68bb24887083183d6a3970d7c878491e09de833fec1e40faa"
+    },
+    {
+      "path": "06_Tools/Unreal_5_8/Female_B_AntiSlide_V183/PluginSource/IronOathAnimationRuntime/IronOathAnimationRuntime.uplugin",
+      "bytes": 473,
+      "sha256": "b9cec90d2eb4b3e51bdd779e9f3ca6b00168a258da549f116729aa4bd3219bf4"
+    },
+    {
+      "path": "06_Tools/Unreal_5_8/Female_B_AntiSlide_V183/PluginSource/IronOathAnimationRuntime/README_PLUGIN_RU.txt",
+      "bytes": 756,
+      "sha256": "40c5da12229c419c02fca6713290875ec9a400d9967e74808ae52b82e64bc001"
+    },
+    {
+      "path": "06_Tools/Unreal_5_8/Female_B_AntiSlide_V183/PluginSource/IronOathAnimationRuntime/Source/IronOathAnimationRuntime/IronOathAnimationRuntime.Build.cs",
+      "bytes": 324,
+      "sha256": "176d491360e2e40e227417c5aa1cc24abaf824d5e211adda03dbc58f284d932b"
+    },
+    {
+      "path": "06_Tools/Unreal_5_8/Female_B_AntiSlide_V183/PluginSource/IronOathAnimationRuntime/Source/IronOathAnimationRuntime/Private/IronOathAnimationRuntime.cpp",
+      "bytes": 98,
+      "sha256": "c33b5c8775fb57c811edcb4127bf2a3d0c9438925828acee8d6e7197adf5cd83"
+    },
+    {
+      "path": "06_Tools/Unreal_5_8/Female_B_AntiSlide_V183/PluginSource/IronOathAnimationRuntime/Source/IronOathAnimationRuntime/Private/IronOathFemaleBAnimInstance.cpp",
+      "bytes": 13799,
+      "sha256": "cbbf5d2501054d848b70dd6f0873a4386122f13b59149593bd82433da1def88a"
+    },
+    {
+      "path": "06_Tools/Unreal_5_8/Female_B_AntiSlide_V183/PluginSource/IronOathAnimationRuntime/Source/IronOathAnimationRuntime/Public/IronOathFemaleBAnimInstance.h",
+      "bytes": 8947,
+      "sha256": "480354a5300c587442a7143bd25737173af434b8a5dd884b5c4ed8d8ad3c197e"
+    },
+    {
+      "path": "README_PART3_FIX4_ANTI_SLIDE_RU.txt",
+      "bytes": 1181,
+      "sha256": "ece76161f8ad1b3e79843fd0b31a7bbfe26befd04ee5881f300828f3288bc079"
+    }
+  ],
+  "limitations": [
+    "Unreal Engine is not available in this container, so the C++ module cannot be linked against UE5.8 here.",
+    "AnimGraph/Control Rig wiring still must be compiled and visually validated in the user project."
+  ],
+  "status": "prepared_for_ue58_editor_validation"
+}

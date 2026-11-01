@@ -1,0 +1,20 @@
+{
+  "version": "v212.1F7",
+  "state": "PATCH_READY_VISUAL_QA_REQUIRED",
+  "required_checks": [
+    "front_face",
+    "45deg_problem_side",
+    "90deg_problem_side",
+    "morph_smoke_test",
+    "armature_smoke_test"
+  ],
+  "protected": [
+    "topology",
+    "skeleton",
+    "skin_weights",
+    "UV",
+    "materials_in_F7",
+    "morph_deltas"
+  ],
+  "final_asset_exported": false
+}

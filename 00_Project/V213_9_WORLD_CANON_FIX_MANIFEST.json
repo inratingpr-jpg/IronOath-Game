@@ -1,0 +1,45 @@
+{
+  "project": "IronOath",
+  "version": "V213.9_WORLD_CANON_FIX_MASTER",
+  "base": "V213.8_PRE_BLENDER_MASTER",
+  "engine": "UE5.8",
+  "changes": [
+    "snow_lead_mine_01 -> snow_silver_mine_04",
+    "snow_lead_mine_02 -> snow_silver_mine_05",
+    "Removed Lead from active EIOOreType runtime mapping",
+    "Removed lead from active canon ore lists",
+    "Added V213.9 world overlay and Blender loader",
+    "Updated CURRENT world pointers to V213.9"
+  ],
+  "preserved": [
+    "V212.9.1 terrain authority",
+    "V212.9.2 roads PASS 43/43",
+    "V213.8 vegetation Z repin and water exclusions",
+    "22 mines and 5 natural caves placement",
+    "IronOathAnimationRuntime",
+    "historical V211/V212 source branches"
+  ],
+  "canon": {
+    "biome_ores": {
+      "jungle": [
+        "copper",
+        "tin"
+      ],
+      "ridge": [
+        "iron"
+      ],
+      "snow": [
+        "silver"
+      ],
+      "desert": [
+        "gold"
+      ]
+    },
+    "one_mine_one_ore": true,
+    "bronze_ore_forbidden": true,
+    "lead_active": false,
+    "natural_caves_separate": true,
+    "rope_or_grapple_traversal": false
+  },
+  "ue5_compile_pie": "NOT_RUN"
+}

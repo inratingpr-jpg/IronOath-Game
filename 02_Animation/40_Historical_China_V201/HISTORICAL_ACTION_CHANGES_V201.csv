@@ -1,0 +1,16 @@
+action,V201_change,reason
+Dodge F/B/L/R,REMOVE,modern arcade dodge
+SlideUnder / CrouchSlide,REMOVE,modern action-game movement
+DiveRoll command,REMOVE,roll remains only automatic fall mitigation
+SprintVault,REMOVE,replace with cautious step-over/mantle
+Rope/Vine traversal,REMOVE,design canon: no rope/vine traversal
+Rope inventory item,REMOVE,design canon
+RopeGrip,RENAME EdgeGrip,ledge/ladder gripping without rope
+Ledge transfers 280cm,NERF to 155cm + failure chance,dangerous rock movement
+Guaranteed ledge catch,REMOVE guarantee,chance uses speed/stamina/skill
+Generic Vehicle,REMAP Cart,period-specific transport
+Handshake,REMAP Chashou/Gongshou,period-appropriate social gesture
+Facepalm,REMAP Lower gaze,remove modern-read emote
+QuickPotionCombat,REMAP Drink Decoction,no instant RPG potion
+Ballista,REMAP Bed crossbow crew,Chinese siege context
+Trebuchet winch,REMAP Traction trebuchet haul,crew rope-pull machine; no counterweight/winch baseline

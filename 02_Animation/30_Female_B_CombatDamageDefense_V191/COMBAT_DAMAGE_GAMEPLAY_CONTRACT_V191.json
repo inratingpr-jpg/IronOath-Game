@@ -1,0 +1,26 @@
+{
+  "attacker_required_components": [
+    "IronOathWeaponTraceComponent V190",
+    "IronOathCombatComboComponent V190",
+    "IronOathCombatDamageComponent V191"
+  ],
+  "target_required_component": "IronOathHealthDefenseComponent V191",
+  "target_types": ["player", "NPC", "animal"],
+  "server_rules": [
+    "Weapon trace remains authority-only by default",
+    "CombatDamageComponent resolves only on authority by default",
+    "HealthDefenseComponent mutating functions are server authoritative",
+    "RequestSetBlocking uses a Server Reliable RPC for player-owned actors",
+    "Parry should be opened by server-side montage notify or server gameplay logic",
+    "owning Actor must replicate for component state to replicate"
+  ],
+  "defense_order": ["invulnerability/death", "parry", "block/guard-break", "armor", "poise", "health/death"],
+  "events": [
+    "OnDamageResolved",
+    "OnHitResolved",
+    "OnParrySuccess",
+    "OnGuardBroken",
+    "OnPoiseBroken",
+    "OnDeath"
+  ]
+}

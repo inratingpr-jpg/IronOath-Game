@@ -1,0 +1,57 @@
+{
+  "version": "V212.3",
+  "profile_id": "regional_traveler_chart",
+  "presentation": "MEDIEVAL_CHART_FROM_VECTOR_GEOGRAPHY",
+  "north_up": true,
+  "background": "parchment/material decided in UI; geography remains vector-derived",
+  "zoom": {
+    "min": 1.0,
+    "max": 8.0,
+    "default": 1.0
+  },
+  "lod": [
+    {
+      "zoom": [
+        1,
+        1.8
+      ],
+      "show": [
+        "major water",
+        "regional roads",
+        "major ridges/biome tint",
+        "public passes"
+      ]
+    },
+    {
+      "zoom": [
+        1.8,
+        3.5
+      ],
+      "show": [
+        "medium water",
+        "charted local roads",
+        "100m contour abstraction",
+        "known POIs"
+      ]
+    },
+    {
+      "zoom": [
+        3.5,
+        8.0
+      ],
+      "show": [
+        "known minor rivers",
+        "traversed/surveyed local roads",
+        "50m contour detail where knowledge allows",
+        "personal pins"
+      ]
+    }
+  ],
+  "hidden_by_default": [
+    "mines",
+    "caves",
+    "planned connectors",
+    "exact player position"
+  ],
+  "copyright_design_rule": "Use original iconography/layout; do not reproduce another game map UI."
+}

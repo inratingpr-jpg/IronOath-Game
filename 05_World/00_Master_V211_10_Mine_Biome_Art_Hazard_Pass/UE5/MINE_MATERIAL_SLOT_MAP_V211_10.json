@@ -1,0 +1,162 @@
+{
+  "version": "V211_10",
+  "biome_materials": {
+    "jungle": {
+      "host_rock_material": "M_IO_Rock_Jungle_Mine_WeatheredDark",
+      "entrance_character": "weathered humid rock, leaf litter outside only, restrained moss at daylight edge",
+      "deep_character": "dark weathered stone; damp seams only where specified; no lush vegetation underground",
+      "wetness_range": [
+        0.35,
+        0.65
+      ],
+      "near_mouth_detail": [
+        "root intrusion limited to first 8-12 m",
+        "leaf litter only outside/threshold",
+        "small drainage groove where terrain requires"
+      ],
+      "forbidden": [
+        "deep jungle plants",
+        "glowing fungus",
+        "fantasy crystals"
+      ]
+    },
+    "ridge": {
+      "host_rock_material": "M_IO_Rock_Ridge_Mine_HardGrey",
+      "entrance_character": "angular hard grey rock, scree apron, hand-cut adit scars",
+      "deep_character": "dry-to-neutral hard rock, angular fractures, sparse dust and rubble",
+      "wetness_range": [
+        0.05,
+        0.25
+      ],
+      "near_mouth_detail": [
+        "angular scree",
+        "tool scars",
+        "localized timber reinforcement"
+      ],
+      "forbidden": [
+        "modern shotcrete",
+        "rail infrastructure",
+        "fantasy crystals"
+      ]
+    },
+    "snow": {
+      "host_rock_material": "M_IO_Rock_Snow_Mine_ColdGrey",
+      "entrance_character": "cold grey rock; frost/snow restricted to portal and shallow near-surface section",
+      "deep_character": "bare cold stone with occasional seep; no permanent ice palace treatment",
+      "wetness_range": [
+        0.15,
+        0.45
+      ],
+      "near_mouth_detail": [
+        "frost first 6-14 m",
+        "snow drift outside mouth",
+        "meltwater only in local depressions"
+      ],
+      "forbidden": [
+        "deep decorative icicles everywhere",
+        "blue fantasy ice caves",
+        "mixed ore veins"
+      ]
+    },
+    "desert": {
+      "host_rock_material": "M_IO_Rock_Desert_Mine_WarmFractured",
+      "entrance_character": "warm dry fractured rock, sand ingress around threshold, wind-worn apron",
+      "deep_character": "dry rock and dust; sand penetration decreases rapidly with depth",
+      "wetness_range": [
+        0.0,
+        0.08
+      ],
+      "near_mouth_detail": [
+        "sand ingress first 8-16 m",
+        "dry rubble",
+        "wind-worn threshold"
+      ],
+      "forbidden": [
+        "wet cave treatment",
+        "lush plants",
+        "fantasy crystals"
+      ]
+    }
+  },
+  "ore_materials": {
+    "copper": {
+      "material": "M_IO_Ore_Copper_Canon",
+      "visual": "green/blue oxidation staining around copper-bearing work face with darker metallic-brown ore core",
+      "gangue": "host rock only; pale non-resource mineral staining may appear as gangue",
+      "accent_strength": 0.62,
+      "resource_color_rgba": [
+        82,
+        126,
+        91,
+        255
+      ]
+    },
+    "tin": {
+      "material": "M_IO_Ore_Tin_Canon",
+      "visual": "dark brown to near-black dense cassiterite-like bands and granular pockets",
+      "gangue": "host rock matrix; no copper markers inside tin mine",
+      "accent_strength": 0.48,
+      "resource_color_rgba": [
+        84,
+        72,
+        62,
+        255
+      ]
+    },
+    "iron": {
+      "material": "M_IO_Ore_Iron_Canon",
+      "visual": "red-brown to dark iron-rich bands, earthy oxidation, dense dark work faces",
+      "gangue": "host rock matrix; no silver/gold markers",
+      "accent_strength": 0.58,
+      "resource_color_rgba": [
+        119,
+        74,
+        58,
+        255
+      ]
+    },
+    "silver": {
+      "material": "M_IO_Ore_Silver_Canon",
+      "visual": "dark silver-bearing vein with restrained cold metallic flecks; never a bright chrome wall",
+      "gangue": "host rock matrix; lead/galena is not harvested here",
+      "accent_strength": 0.35,
+      "resource_color_rgba": [
+        150,
+        154,
+        158,
+        255
+      ]
+    },
+    "lead": {
+      "material": "M_IO_Ore_Lead_Galena_Canon",
+      "visual": "lead-grey galena-like dense angular/cubic-looking patches with low-saturation metallic sheen",
+      "gangue": "host rock matrix; silver extraction is disabled by canon",
+      "accent_strength": 0.42,
+      "resource_color_rgba": [
+        88,
+        92,
+        99,
+        255
+      ]
+    },
+    "gold": {
+      "material": "M_IO_Ore_Gold_Canon",
+      "visual": "pale quartz-like gangue with sparse warm gold flecks and thin native-gold-looking traces",
+      "gangue": "quartz-like gangue is visual host material only, not a second mineable resource",
+      "accent_strength": 0.28,
+      "resource_color_rgba": [
+        179,
+        139,
+        45,
+        255
+      ]
+    }
+  },
+  "noncanon_active_ores": [],
+  "explicitly_inactive_legacy_assets": [
+    "ore_titanium",
+    "ore_mithril",
+    "ore_star"
+  ],
+  "note": "Legacy image files may remain in archive history, but they are not active gameplay/resource materials."
+}

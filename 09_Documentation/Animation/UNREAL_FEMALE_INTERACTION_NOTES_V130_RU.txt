@@ -1,0 +1,16 @@
+IronOath v130 — FEMALE INTERACTION ANIMATION SYSTEM
+
+Добавлено 55 interaction states (ID 196..250), 33 contextual actions.
+Двери, сундуки, рычаг/кнопка/кривошип, подбор/размещение предметов, сбор ресурсов, стул/скамья, переноска small/medium/heavy, push/pull, examine/drink/eat.
+
+Unreal production architecture:
+- Motion Warping: InteractionAnchor / InteractionHandle / InteractionLeftHand / InteractionRightHand / InteractionItem.
+- Hand IK targets separate from root alignment.
+- Item sockets: item_r, item_l, carry_center, carry_back.
+- Multiplayer: server validates target/range/action, then replicates semantic action/montage state.
+- Combat suspended during interaction and restored after completion where valid.
+- Traversal and interaction are mutually exclusive.
+- Carry supports persistent Idle/Walk; sprint/dodge are disabled by contract.
+- Push/Pull constrains movement to object axis in production UE implementation.
+
+Важно: это runtime/state/IK/motion-warp contract. Финальные Animation Sequence/Montage assets требуют финальный 3D Skeletal Mesh девушки.

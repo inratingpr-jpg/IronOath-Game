@@ -1,0 +1,14 @@
+{
+  "project": "IronOath_v212_PART_3_ANIMATION_UE5",
+  "fix": 14,
+  "version": "V193",
+  "plugin_version": "1.12.0",
+  "base": "FIX13/V192",
+  "feature": "Knockdown / Ragdoll Recovery / Directional Get-Up / Pose Snapshot",
+  "ue_target": "5.8",
+  "skeleton_topology_changed": false,
+  "requires_v192_ragdoll": true,
+  "requires_physics_asset": true,
+  "server_authoritative": true,
+  "getup_scaffold_count": 4
+}

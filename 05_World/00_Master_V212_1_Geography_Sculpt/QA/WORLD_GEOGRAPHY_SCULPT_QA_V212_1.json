@@ -1,0 +1,58 @@
+{
+  "version": "V212.1",
+  "status": "PASS_WITH_ROUTE_REVIEWS",
+  "world_size_m": [
+    16000,
+    9000
+  ],
+  "master_grid": [
+    4033,
+    2269
+  ],
+  "elevation_before_m": [
+    2.5,
+    2060.57
+  ],
+  "elevation_after_m": [
+    -1.5,
+    1949.92
+  ],
+  "delta_m": {
+    "mean_abs": 6.531,
+    "p95_abs": 24.21,
+    "max_abs": 182.537
+  },
+  "slope_before_deg": {
+    "p50": 11.77,
+    "p90": 44.87,
+    "p95": 57.44,
+    "p99": 73.87,
+    "max": 88.59,
+    "gt60_pct": 4.186
+  },
+  "slope_after_deg": {
+    "p50": 11.29,
+    "p90": 38.01,
+    "p95": 47.05,
+    "p99": 59.66,
+    "max": 88.0,
+    "gt60_pct": 0.943
+  },
+  "poi_anchor_max_error_m": 0.405,
+  "road_status_counts": {
+    "PASS": 16,
+    "REVIEW": 13,
+    "REROUTE_REQUIRED": 14
+  },
+  "road_max_grade_deg": 28.01,
+  "pass_center_max_error_m": 0.202,
+  "water_xy_changed": false,
+  "mine_cave_xy_changed": false,
+  "road_xy_changed": false,
+  "random_noise_added": false,
+  "drainage_candidate_overlap_existing_water": 0.3471,
+  "notes": [
+    "Roads marked REROUTE_REQUIRED need XY switchbacks/rerouting in a later road-design pass; this pass does not bulldoze mountains to force every legacy route below grade limits.",
+    "Drainage analysis is diagnostic and does not automatically create gameplay water."
+  ]
+}

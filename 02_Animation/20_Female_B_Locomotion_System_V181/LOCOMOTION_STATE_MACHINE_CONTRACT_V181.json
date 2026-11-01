@@ -1,0 +1,146 @@
+{
+  "name": "LocomotionSM",
+  "entry": "Grounded",
+  "states": {
+    "Grounded": {
+      "asset": "BS_FemaleB_Grounded",
+      "inputs": {
+        "X": "Direction",
+        "Y": "Speed"
+      }
+    },
+    "Sprint": {
+      "asset": "A_FemaleB_Sprint_Fwd",
+      "loop": true
+    },
+    "Crouch": {
+      "asset": "BS_FemaleB_Crouch",
+      "inputs": {
+        "X": "Speed"
+      }
+    },
+    "JumpStart": {
+      "asset": "A_FemaleB_Jump_Start",
+      "loop": false
+    },
+    "FallLoop": {
+      "asset": "A_FemaleB_Fall_Loop",
+      "loop": true
+    },
+    "LandSoft": {
+      "asset": "A_FemaleB_Land_Soft",
+      "loop": false
+    },
+    "LandHard": {
+      "asset": "A_FemaleB_Land_Hard",
+      "loop": false
+    },
+    "TurnLeft90": {
+      "asset": "A_FemaleB_Turn_L_90",
+      "loop": false
+    },
+    "TurnRight90": {
+      "asset": "A_FemaleB_Turn_R_90",
+      "loop": false
+    }
+  },
+  "transitions": [
+    {
+      "from": "Grounded",
+      "to": "Sprint",
+      "rule": "bIsSprinting && !bIsInAir && !bIsCrouching",
+      "blend": 0.15
+    },
+    {
+      "from": "Sprint",
+      "to": "Grounded",
+      "rule": "!bIsSprinting && !bIsInAir && !bIsCrouching",
+      "blend": 0.15
+    },
+    {
+      "from": "Grounded",
+      "to": "Crouch",
+      "rule": "bIsCrouching && !bIsInAir",
+      "blend": 0.18
+    },
+    {
+      "from": "Crouch",
+      "to": "Grounded",
+      "rule": "!bIsCrouching && !bIsInAir",
+      "blend": 0.18
+    },
+    {
+      "from": "Grounded",
+      "to": "JumpStart",
+      "rule": "bIsInAir && VerticalSpeed > 0",
+      "blend": 0.08
+    },
+    {
+      "from": "Sprint",
+      "to": "JumpStart",
+      "rule": "bIsInAir && VerticalSpeed > 0",
+      "blend": 0.08
+    },
+    {
+      "from": "Crouch",
+      "to": "JumpStart",
+      "rule": "bIsInAir && VerticalSpeed > 0",
+      "blend": 0.08
+    },
+    {
+      "from": "JumpStart",
+      "to": "FallLoop",
+      "rule": "VerticalSpeed <= 0 OR TimeRemaining(JumpStart) < 0.08",
+      "blend": 0.1
+    },
+    {
+      "from": "FallLoop",
+      "to": "LandHard",
+      "rule": "!bIsInAir && bHardLand",
+      "blend": 0.06
+    },
+    {
+      "from": "FallLoop",
+      "to": "LandSoft",
+      "rule": "!bIsInAir && !bHardLand",
+      "blend": 0.06
+    },
+    {
+      "from": "LandSoft",
+      "to": "Grounded",
+      "rule": "TimeRemaining(LandSoft) < 0.08",
+      "blend": 0.1
+    },
+    {
+      "from": "LandHard",
+      "to": "Grounded",
+      "rule": "TimeRemaining(LandHard) < 0.08",
+      "blend": 0.12
+    },
+    {
+      "from": "Grounded",
+      "to": "TurnLeft90",
+      "rule": "!bShouldMove && !bIsInAir && !bIsCrouching && bTurnLeft90",
+      "blend": 0.1
+    },
+    {
+      "from": "Grounded",
+      "to": "TurnRight90",
+      "rule": "!bShouldMove && !bIsInAir && !bIsCrouching && bTurnRight90",
+      "blend": 0.1
+    },
+    {
+      "from": "TurnLeft90",
+      "to": "Grounded",
+      "rule": "TimeRemaining(TurnLeft90) < 0.06 OR bShouldMove",
+      "blend": 0.1
+    },
+    {
+      "from": "TurnRight90",
+      "to": "Grounded",
+      "rule": "TimeRemaining(TurnRight90) < 0.06 OR bShouldMove",
+      "blend": 0.1
+    }
+  ],
+  "note": "Turn clips are visual in-place turns; actor/controller yaw remains gameplay-authoritative."
+}

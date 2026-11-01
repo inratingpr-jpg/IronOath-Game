@@ -1,0 +1,13 @@
+{
+  "version": "V203_JIAN_1H_COMBAT_PROFILE_SPEC",
+  "baseAnimationBuild": "V202_FINAL_PRODUCTION_QA",
+  "worldBuild": "V211.11",
+  "weapon": "Chinese_Jian_01 Grip V2",
+  "profileFolder": "02_Animation/42_Jian_1H_Combat_Profile_V203",
+  "status": "SPEC_READY_ASSET_PENDING",
+  "notes": [
+    "Generic oneHand remains non-production.",
+    "Jian profile is runtime-ready but new animation clips are not present.",
+    "Equip/unequip await user scabbard asset."
+  ]
+}

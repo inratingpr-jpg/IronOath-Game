@@ -1,0 +1,11 @@
+{
+  "version": "V214.1",
+  "summary": [
+    "Assigned 8 working factions and territory ownership",
+    "Added NPC garrison/active encounter budgets for settlements, forts and boss complexes",
+    "Added worker+guard security rosters for all 22 ordinary mines",
+    "Assigned initial ownership/security to all 28 Deep Ore Lodes; 10 Rich lodes controlled by regional military factions",
+    "Added patrol-zone and AI hibernation/economic-simulation data",
+    "Added reserved access connector corridors to strategic sites"
+  ]
+}

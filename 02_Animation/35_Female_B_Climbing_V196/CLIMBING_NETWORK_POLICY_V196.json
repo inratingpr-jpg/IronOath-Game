@@ -1,0 +1,13 @@
+{
+  "server_authority": true,
+  "replicated": [
+    "bIsClimbing",
+    "CurrentClimbState",
+    "ActiveLadderActor",
+    "ClimbAxis",
+    "bFastClimbRequested"
+  ],
+  "damage_or_ragdoll_cancels_climb": true,
+  "death_can_never_reenter_climb": true,
+  "note": "production custom movement prediction can replace V196 MOVE_Flying scaffold without changing AnimBP contract"
+}

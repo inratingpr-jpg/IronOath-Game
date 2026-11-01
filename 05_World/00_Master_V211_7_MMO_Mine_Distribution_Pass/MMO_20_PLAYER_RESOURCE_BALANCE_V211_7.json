@@ -1,0 +1,23 @@
+{
+  "version": "V211_7",
+  "world_area_km2": 144,
+  "target_concurrent_players": 20,
+  "mine_count": 22,
+  "mine_density_per_100_km2": 15.28,
+  "players_per_mine_if_even": 0.91,
+  "ore_counts": {
+    "copper": 6,
+    "tin": 4,
+    "iron": 4,
+    "silver": 3,
+    "lead": 2,
+    "gold": 3
+  },
+  "design_intent": [
+    "No surface metal-ore harvesting.",
+    "Multiple entrances for progression-critical ores prevent a single guild from locking the entire server economy.",
+    "Scarcity is controlled by vein clusters/depletion/respawn tuning, not by forcing every player into one entrance.",
+    "Natural caves remain non-resource underground locations."
+  ],
+  "runtime_respawn": "not implemented in this static world pass"
+}

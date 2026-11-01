@@ -1,0 +1,30 @@
+{
+  "format": "IronOath Road & River Geography V212.2",
+  "base": "V212.1_WORLD_GEOGRAPHY_SCULPT",
+  "world_bounds_m": {
+    "xmin": -8000.0,
+    "xmax": 8000.0,
+    "ymin": -4500.0,
+    "ymax": 4500.0
+  },
+  "grid": [
+    4033,
+    2269
+  ],
+  "pixel_spacing_m": [
+    3.9682539682539684,
+    3.9682539682539684
+  ],
+  "raster_orientation": "row0=south; columns west_to_east",
+  "cartography_orientation": "north-up via vertical flip",
+  "authoritative_elevation": "Terrain_Master/IronOath_V212_2_ROAD_INTEGRATED_ELEVATION_4033x2269_F32.raw",
+  "authoritative_roads": "Roads/ROADS_FINAL_LOCAL_M_V212_2.geojson",
+  "rules": [
+    "NO_RANDOM_NOISE",
+    "WATER_XY_PRESERVED",
+    "MINES_CAVES_XY_PRESERVED",
+    "ROAD_REROUTE_ALLOWED_ONLY_FOR_LEGACY_REVIEW_ROUTES",
+    "ROADBED_DOES_NOT_FILL_WATER",
+    "NO_MODERN_ROAD_ENGINEERING"
+  ]
+}

@@ -1,0 +1,15 @@
+IronOath v124 — Female Advanced Animation Layer
+
+Добавлено поверх v123 CREATOR_FIX:
+- 8-направленная ходьба и бег;
+- отдельные run-strafe;
+- start/stop и pivot при резкой смене направления;
+- directional crouch;
+- directional swim, всплытие и выход из воды;
+- balance/stumble/recovery slots;
+- ускорение/DirectionDelta в runtime payload;
+- улучшенный 2D creator preview: дыхание, перенос веса, bounce, shoulder counter и инерция волос.
+
+Unreal: использовать BlendSpace 2D по Speed/Direction, start-stop/pivot как transition states или distance-matched clips. Root Motion оставлять только для contextual montages. Natural female additive слой должен подавляться оружием/Hand IK.
+
+Это контракт и процедурный preview, а не готовые .uasset Animation Sequence. Финальные клипы требуют финальный Skeletal Mesh/Skeleton и retarget.

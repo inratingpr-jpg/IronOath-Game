@@ -1,0 +1,6 @@
+{
+  "active_registry": "CHARACTER_ANIMATION_RUNTIME_V201_HISTORICAL.json",
+  "legacy_registry": "CHARACTER_ANIMATION_RUNTIME_V147.json",
+  "legacy_registry_active": false,
+  "historical_policy": "../40_Historical_China_V201/HISTORICAL_SURVIVAL_POLICY_V201.json"
+}

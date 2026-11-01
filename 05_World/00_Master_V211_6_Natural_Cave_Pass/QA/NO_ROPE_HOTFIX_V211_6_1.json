@@ -1,0 +1,12 @@
+{
+  "version": "V211_6_1",
+  "hotfix": "NO_ROPE_CANON_CORRECTION",
+  "changes": [
+    "Removed rope from natural cave historical allowed equipment.",
+    "Removed rope from mine historical allowed equipment.",
+    "C3 fissure traversal now uses natural sloped scree, rock shelves, and narrow ledges.",
+    "Added explicit project-wide no-rope gameplay constraint."
+  ],
+  "scope": "active PART4 world systems; legacy historical animation archives left untouched",
+  "status": "PASS"
+}

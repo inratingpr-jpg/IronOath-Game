@@ -1,0 +1,119 @@
+{
+  "project": "IronOath",
+  "version": "V214.1_NPC_FACTION_TERRITORY",
+  "base": "V214.0_LOCATION_FOUNDATION_MASTER",
+  "map_size_km": [
+    16,
+    9
+  ],
+  "design_target_online_players": 20,
+  "faction_count": 8,
+  "factions": [
+    {
+      "id": "QINGHE_CIVIL_COMPACT",
+      "name_ru": "Союз Цинхэ",
+      "name_en": "Qinghe Civil Compact",
+      "alignment": "PEACEFUL_NEUTRAL",
+      "biome": "jungle",
+      "government": "river_village_compact",
+      "player_relation_default": "NEUTRAL",
+      "can_own_pvp_lode": false,
+      "notes": "Мирные речные общины; торговля, земледелие, лесные ремёсла."
+    },
+    {
+      "id": "SHACHENG_CARAVAN_LEAGUE",
+      "name_ru": "Караванный союз Шачэн",
+      "name_en": "Shacheng Caravan League",
+      "alignment": "PEACEFUL_NEUTRAL",
+      "biome": "desert",
+      "government": "caravan_and_oasis_league",
+      "player_relation_default": "NEUTRAL",
+      "can_own_pvp_lode": false,
+      "notes": "Мирные оазисные поселения и караванная торговля."
+    },
+    {
+      "id": "BAIGU_VALLEY_COMMUNITIES",
+      "name_ru": "Долинные общины Байгу",
+      "name_en": "Baigu Valley Communities",
+      "alignment": "PEACEFUL_NEUTRAL",
+      "biome": "snow",
+      "government": "valley_community_council",
+      "player_relation_default": "NEUTRAL",
+      "can_own_pvp_lode": false,
+      "notes": "Мирные горно-долинные общины; скотоводство, охота, ремёсла."
+    },
+    {
+      "id": "HEIZHU_WAR_HOUSE",
+      "name_ru": "Военный дом Хэйчжу",
+      "name_en": "Heizhu War House",
+      "alignment": "HOSTILE_REGIONAL",
+      "biome": "jungle",
+      "government": "warlord_household",
+      "player_relation_default": "HOSTILE",
+      "can_own_pvp_lode": true,
+      "notes": "Региональная военная сила джунглей; дворец, форты и богатые медно-оловянные жилы."
+    },
+    {
+      "id": "CHISHA_COMMANDERY",
+      "name_ru": "Командование Чиша",
+      "name_en": "Chisha Commandery",
+      "alignment": "HOSTILE_REGIONAL",
+      "biome": "desert",
+      "government": "military_commandery",
+      "player_relation_default": "HOSTILE",
+      "can_own_pvp_lode": true,
+      "notes": "Военная сила пустыни; контролирует дворец-крепость, золото и караванные подходы."
+    },
+    {
+      "id": "BAIFENG_BANNER",
+      "name_ru": "Знамя Байфэн",
+      "name_en": "Baifeng Banner",
+      "alignment": "HOSTILE_REGIONAL",
+      "biome": "snow",
+      "government": "border_garrison",
+      "player_relation_default": "HOSTILE",
+      "can_own_pvp_lode": true,
+      "notes": "Снежный пограничный гарнизон; серебряные рудники и высокогорные заставы."
+    },
+    {
+      "id": "TIANJI_CITADEL",
+      "name_ru": "Цитадель Тяньцзи",
+      "name_en": "Tianji Citadel",
+      "alignment": "HOSTILE_FINAL",
+      "biome": "ridge",
+      "government": "high_mountain_military_domain",
+      "player_relation_default": "HOSTILE",
+      "can_own_pvp_lode": true,
+      "notes": "Высокогорная военная держава; финальная цитадель и железные проходы."
+    },
+    {
+      "id": "FREEBAND_MARAUDERS",
+      "name_ru": "Вольные отряды",
+      "name_en": "Freeband Marauders",
+      "alignment": "HOSTILE_MINOR",
+      "biome": "multi",
+      "government": "fragmented_warbands",
+      "player_relation_default": "HOSTILE",
+      "can_own_pvp_lode": true,
+      "notes": "Малые вооружённые банды; временно занимают руины, шахты и обычные жилы."
+    }
+  ],
+  "principles": [
+    "Exactly 6 peaceful settlements remain: 2 Jungle, 2 Desert, 2 Snow, 0 Ridge.",
+    "Peaceful settlements enforce law through guards; they are not magic invulnerability bubbles.",
+    "Ruins have no permanent peaceful NPC population.",
+    "All 22 ordinary mines receive NPC ownership/security rosters.",
+    "All 28 Deep Ore Lodes receive initial ownership states; 10 Rich Strategic Lodes start under regional military control.",
+    "Remote NPCs use hibernated roster/economic simulation; full AI only when player-relevant.",
+    "Faction names are working fictional names and can be replaced during final lore pass without moving locations."
+  ],
+  "counts": {
+    "location_ownership_records": 27,
+    "mine_security_records": 22,
+    "deep_lode_ownership_records": 28,
+    "patrol_zone_records": 60,
+    "access_plan_records": 51,
+    "reserved_connector_corridors": 45
+  },
+  "runtime_status": "DATA_FOUNDATION_ONLY; NO NPC SPAWNER OR CAPTURE C++ IMPLEMENTED"
+}

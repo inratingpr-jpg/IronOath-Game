@@ -1,0 +1,1221 @@
+{
+  "type": "FeatureCollection",
+  "io_crs": "LOCAL_METERS_XY_Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "settlement_jungle_01",
+        "site_type": "settlement",
+        "biome": "jungle",
+        "nearest_road": "road_04",
+        "access_class": "SHORT_ACCESS_TRACK",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -2937.5,
+            1187.5,
+            138.0
+          ],
+          [
+            -2937.5,
+            1350.0,
+            126.49
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "settlement_jungle_02",
+        "site_type": "settlement",
+        "biome": "jungle",
+        "nearest_road": "road_05",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -3562.5,
+            -2187.5,
+            83.79
+          ],
+          [
+            -3450.0,
+            -2550.0,
+            133.07
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "settlement_desert_01",
+        "site_type": "settlement",
+        "biome": "desert",
+        "nearest_road": "road_18",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            2812.5,
+            -687.5,
+            156.25
+          ],
+          [
+            2310.0,
+            -490.0,
+            183.91
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "settlement_desert_02",
+        "site_type": "settlement",
+        "biome": "desert",
+        "nearest_road": "road_13",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7062.5,
+            -3562.5,
+            45.81
+          ],
+          [
+            6790.0,
+            -3800.0,
+            60.75
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "settlement_snow_01",
+        "site_type": "settlement",
+        "biome": "snow",
+        "nearest_road": "road_34",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            2812.5,
+            1687.5,
+            629.4
+          ],
+          [
+            2480.0,
+            1180.0,
+            493.45
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "settlement_snow_02",
+        "site_type": "settlement",
+        "biome": "snow",
+        "nearest_road": "road_01",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5937.5,
+            1312.5,
+            587.91
+          ],
+          [
+            4200.0,
+            260.0,
+            269.3
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "boss_jungle_palace_01",
+        "site_type": "boss_complex",
+        "biome": "jungle",
+        "nearest_road": "road_32",
+        "access_class": "MILITARY_ACCESS_CORRIDOR",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5562.5,
+            -687.5,
+            139.53
+          ],
+          [
+            -5360.0,
+            20.0,
+            107.45
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "boss_desert_palace_01",
+        "site_type": "boss_complex",
+        "biome": "desert",
+        "nearest_road": "road_01",
+        "access_class": "MILITARY_ACCESS_CORRIDOR",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            3812.5,
+            -1812.5,
+            102.69
+          ],
+          [
+            3530.0,
+            -1530.0,
+            117.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "boss_snow_fortress_01",
+        "site_type": "boss_complex",
+        "biome": "snow",
+        "nearest_road": "road_06",
+        "access_class": "MILITARY_ACCESS_CORRIDOR",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1687.5,
+            3062.5,
+            750.4
+          ],
+          [
+            1390.0,
+            2410.0,
+            791.7
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "boss_ridge_final_citadel_01",
+        "site_type": "boss_complex",
+        "biome": "ridge",
+        "nearest_road": "road_21",
+        "access_class": "MILITARY_ACCESS_CORRIDOR",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -62.5,
+            2562.5,
+            1453.56
+          ],
+          [
+            -530.0,
+            2150.0,
+            1054.39
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "fort_jungle_02",
+        "site_type": "fort",
+        "biome": "jungle",
+        "nearest_road": "road_09",
+        "access_class": "SHORT_ACCESS_TRACK",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -3937.5,
+            562.5,
+            64.07
+          ],
+          [
+            -3997.5,
+            622.5,
+            60.38
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "fort_snow_01",
+        "site_type": "fort",
+        "biome": "snow",
+        "nearest_road": "road_22",
+        "access_class": "MILITARY_ACCESS_CORRIDOR",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1937.5,
+            2062.5,
+            729.71
+          ],
+          [
+            1480.0,
+            1900.0,
+            876.76
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "fort_snow_02",
+        "site_type": "fort",
+        "biome": "snow",
+        "nearest_road": "road_31",
+        "access_class": "MILITARY_ACCESS_CORRIDOR",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4062.5,
+            1562.5,
+            757.7
+          ],
+          [
+            3680.0,
+            780.0,
+            448.91
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "fort_ridge_02",
+        "site_type": "fort",
+        "biome": "ridge",
+        "nearest_road": "road_07",
+        "access_class": "SHORT_ACCESS_TRACK",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            187.5,
+            -1187.5,
+            1234.93
+          ],
+          [
+            240.0,
+            -1300.0,
+            1240.92
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "jungle_copper_mine_01",
+        "site_type": "mine",
+        "biome": "jungle",
+        "nearest_road": "road_03",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1990.4,
+            2680.9,
+            275.9457
+          ],
+          [
+            -1804.75,
+            2495.25,
+            402.15
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "jungle_copper_mine_02",
+        "site_type": "mine",
+        "biome": "jungle",
+        "nearest_road": "road_05",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -3177.0,
+            -3236.2,
+            258.2074
+          ],
+          [
+            -3177.0,
+            -2740.0,
+            218.33
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "jungle_copper_mine_03",
+        "site_type": "mine",
+        "biome": "jungle",
+        "nearest_road": "road_12",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -6698.6,
+            1321.3,
+            98.3874
+          ],
+          [
+            -5580.0,
+            1120.0,
+            108.82
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "jungle_copper_mine_04",
+        "site_type": "mine",
+        "biome": "jungle",
+        "nearest_road": "road_11",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -880.4,
+            -3810.6,
+            801.3055
+          ],
+          [
+            -360.0,
+            -3980.0,
+            953.72
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "jungle_copper_mine_05",
+        "site_type": "mine",
+        "biome": "jungle",
+        "nearest_road": "road_04",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1492.8,
+            248.9,
+            524.5667
+          ],
+          [
+            -1965.47,
+            1538.0,
+            210.62
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "jungle_copper_mine_06",
+        "site_type": "mine",
+        "biome": "jungle",
+        "nearest_road": "road_03",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -3980.9,
+            3427.7,
+            210.9692
+          ],
+          [
+            -3360.0,
+            2380.0,
+            216.17
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "jungle_tin_mine_01",
+        "site_type": "mine",
+        "biome": "jungle",
+        "nearest_road": "road_09",
+        "access_class": "SHORT_ACCESS_TRACK",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4593.3,
+            593.6,
+            76.2271
+          ],
+          [
+            -4480.0,
+            420.0,
+            106.19
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "jungle_tin_mine_02",
+        "site_type": "mine",
+        "biome": "jungle",
+        "nearest_road": "road_24",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -842.1,
+            -1819.1,
+            719.4263
+          ],
+          [
+            -720.0,
+            -2410.0,
+            743.08
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "jungle_tin_mine_03",
+        "site_type": "mine",
+        "biome": "jungle",
+        "nearest_road": "road_05",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4555.0,
+            -2853.2,
+            53.1271
+          ],
+          [
+            -3450.0,
+            -2550.0,
+            133.07
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "jungle_tin_mine_04",
+        "site_type": "mine",
+        "biome": "jungle",
+        "nearest_road": "road_03",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -2756.0,
+            3695.7,
+            214.3788
+          ],
+          [
+            -2756.0,
+            2380.0,
+            203.81
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "ridge_iron_mine_01",
+        "site_type": "mine",
+        "biome": "ridge",
+        "nearest_road": "road_07",
+        "access_class": "SHORT_ACCESS_TRACK",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1014.4,
+            -1129.8,
+            771.5352
+          ],
+          [
+            920.0,
+            -910.0,
+            840.72
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "ridge_iron_mine_02",
+        "site_type": "mine",
+        "biome": "ridge",
+        "nearest_road": "road_06",
+        "access_class": "SHORT_ACCESS_TRACK",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            153.1,
+            3772.3,
+            1303.4885
+          ],
+          [
+            153.1,
+            3660.0,
+            1370.48
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "ridge_iron_mine_03",
+        "site_type": "mine",
+        "biome": "ridge",
+        "nearest_road": "road_29",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            995.2,
+            -3848.9,
+            649.8618
+          ],
+          [
+            772.05,
+            -4072.05,
+            856.46
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "ridge_iron_mine_04",
+        "site_type": "mine",
+        "biome": "ridge",
+        "nearest_road": "road_15",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            153.1,
+            1206.4,
+            1299.0591
+          ],
+          [
+            340.0,
+            1606.7,
+            1379.49
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "snow_silver_mine_01",
+        "site_type": "mine",
+        "biome": "snow",
+        "nearest_road": "road_26",
+        "access_class": "SHORT_ACCESS_TRACK",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            2009.6,
+            1608.5,
+            712.5688
+          ],
+          [
+            1920.0,
+            1420.0,
+            705.29
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "snow_silver_mine_02",
+        "site_type": "mine",
+        "biome": "snow",
+        "nearest_road": "road_01",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4784.7,
+            1053.2,
+            700.5809
+          ],
+          [
+            4110.0,
+            410.0,
+            323.36
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "snow_silver_mine_03",
+        "site_type": "mine",
+        "biome": "snow",
+        "nearest_road": "road_06",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            2373.2,
+            3772.3,
+            887.6179
+          ],
+          [
+            1390.0,
+            2410.0,
+            791.7
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "snow_silver_mine_04",
+        "site_type": "mine",
+        "biome": "snow",
+        "nearest_road": "road_16",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            3406.7,
+            1283.0,
+            628.1605
+          ],
+          [
+            3320.0,
+            940.0,
+            482.23
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "snow_silver_mine_05",
+        "site_type": "mine",
+        "biome": "snow",
+        "nearest_road": "road_06",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1263.2,
+            3848.9,
+            952.7373
+          ],
+          [
+            680.0,
+            3460.0,
+            1181.77
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "desert_gold_mine_01",
+        "site_type": "mine",
+        "biome": "desert",
+        "nearest_road": "road_10",
+        "access_class": "SHORT_ACCESS_TRACK",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            2430.6,
+            -2661.7,
+            164.4426
+          ],
+          [
+            2480.0,
+            -2500.0,
+            172.14
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "desert_gold_mine_02",
+        "site_type": "mine",
+        "biome": "desert",
+        "nearest_road": "road_02",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5550.2,
+            -3657.4,
+            52.8544
+          ],
+          [
+            5480.0,
+            -4060.0,
+            69.69
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "desert_gold_mine_03",
+        "site_type": "mine",
+        "biome": "desert",
+        "nearest_road": "road_01",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5052.6,
+            -1014.9,
+            116.0757
+          ],
+          [
+            4160.0,
+            -740.0,
+            119.88
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "jungle_copper_deep_lode_04",
+        "site_type": "rich_lode",
+        "biome": "jungle",
+        "nearest_road": "road_08",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -6062.5,
+            937.5,
+            121.776
+          ],
+          [
+            -5580.0,
+            1110.0,
+            107.53
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "jungle_copper_deep_lode_07",
+        "site_type": "rich_lode",
+        "biome": "jungle",
+        "nearest_road": "road_25",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1437.5,
+            3562.5,
+            379.118
+          ],
+          [
+            -920.0,
+            2900.0,
+            778.92
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "jungle_tin_deep_lode_02",
+        "site_type": "rich_lode",
+        "biome": "jungle",
+        "nearest_road": "road_09",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4187.5,
+            -187.5,
+            102.66
+          ],
+          [
+            -4200.0,
+            420.0,
+            85.98
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "jungle_tin_deep_lode_03",
+        "site_type": "rich_lode",
+        "biome": "jungle",
+        "nearest_road": "road_12",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4562.5,
+            1937.5,
+            111.494
+          ],
+          [
+            -4280.0,
+            1500.0,
+            101.82
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "ridge_iron_deep_lode_03",
+        "site_type": "rich_lode",
+        "biome": "ridge",
+        "nearest_road": "road_15",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            687.5,
+            1187.5,
+            1428.413
+          ],
+          [
+            760.0,
+            1580.0,
+            1309.17
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "snow_silver_deep_lode_04",
+        "site_type": "rich_lode",
+        "biome": "snow",
+        "nearest_road": "road_31",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4687.5,
+            1687.5,
+            770.924
+          ],
+          [
+            3920.0,
+            580.0,
+            390.17
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "snow_silver_deep_lode_05",
+        "site_type": "rich_lode",
+        "biome": "snow",
+        "nearest_road": "road_06",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1812.5,
+            4062.5,
+            857.04
+          ],
+          [
+            680.0,
+            3460.0,
+            1181.77
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "desert_gold_deep_lode_02",
+        "site_type": "rich_lode",
+        "biome": "desert",
+        "nearest_road": "road_01",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4687.5,
+            187.5,
+            233.959
+          ],
+          [
+            4200.0,
+            260.0,
+            269.3
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "desert_gold_deep_lode_03",
+        "site_type": "rich_lode",
+        "biome": "desert",
+        "nearest_road": "road_02",
+        "access_class": "CART_ACCESS_CORRIDOR",
+        "status": "RESERVED_CORRIDOR_NOT_FINAL_SPLINE",
+        "v": "V214.1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4312.5,
+            -4062.5,
+            65.444
+          ],
+          [
+            4440.0,
+            -3660.0,
+            32.3
+          ]
+        ]
+      }
+    }
+  ]
+}

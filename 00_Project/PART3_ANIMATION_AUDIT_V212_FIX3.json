@@ -1,0 +1,19 @@
+{
+  "part": "IronOath_v212_PART_3_ANIMATION_UE5",
+  "fix": "FIX3",
+  "version": "v182",
+  "status": "prepared",
+  "base": "FIX2/V181",
+  "added": [
+    "runtime foot traces",
+    "pelvis compensation",
+    "foot normal rotation",
+    "Control Rig shell generator",
+    "UE5.8 QA"
+  ],
+  "notClaimed": [
+    "compiled .uasset Control Rig graph outside Unreal Editor",
+    "final production calibration on real collision/terrain"
+  ],
+  "skeletonTopologyChanged": false
+}

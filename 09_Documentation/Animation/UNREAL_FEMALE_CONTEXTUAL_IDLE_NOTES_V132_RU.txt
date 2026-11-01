@@ -1,0 +1,11 @@
+IronOath v132 — contextual female idles
+
+Архитектура UE:
+- Environment loop idles: additive / soft locomotion override только при Speed < 0.18.
+- One-shot cosmetic idles: отдельный ContextualIdle slot, не выше combat/condition/traversal/interaction.
+- Источники: biome + replicated weather + CharacterWetnessComponent v119 + hair wind/snow runtime v118.
+- Мокрота/холод/жара не меняют morph targets и размеры скелета.
+- При Health <= 0.40, Stamina <= 0.20, severe injury, traversal, interaction, active combat montage косметические idles подавляются.
+- Weapon inspections допускаются только при выключенном combat mode; выбранный weapon profile можно сохранять для нужного варианта осмотра.
+- Для сети не реплицировать random idle phase/weights каждый кадр; окружение можно вычислять локально из реплицированных weather/biome state.
+- Финальные Animation Sequences/Montages создаются/ретаргетятся после появления production female Skeletal Mesh.

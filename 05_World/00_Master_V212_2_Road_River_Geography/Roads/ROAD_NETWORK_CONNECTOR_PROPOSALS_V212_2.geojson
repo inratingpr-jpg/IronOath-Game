@@ -1,0 +1,106 @@
+{
+  "type": "FeatureCollection",
+  "io_crs": "IRONOATH_LOCAL_METERS_X_EAST_Y_NORTH",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "proposal_id": "network_link_01",
+        "component_a": 0,
+        "component_b": 4,
+        "gap_length_m": 201.0,
+        "water_span_m": 0.0,
+        "proposal_type": "DRY_CONNECTOR",
+        "status": "PLANNED_NOT_ACTIVE"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            2660.0,
+            1040.0
+          ],
+          [
+            2640.0,
+            840.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "proposal_id": "network_link_02",
+        "component_a": 0,
+        "component_b": 3,
+        "gap_length_m": 219.5,
+        "water_span_m": 0.0,
+        "proposal_type": "DRY_CONNECTOR",
+        "status": "PLANNED_NOT_ACTIVE"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            2660.0,
+            1040.0
+          ],
+          [
+            2470.0,
+            1150.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "proposal_id": "network_link_03",
+        "component_a": 2,
+        "component_b": 3,
+        "gap_length_m": 260.0,
+        "water_span_m": 102.4,
+        "proposal_type": "MAJOR_BRIDGE_CORRIDOR",
+        "status": "PLANNED_NOT_ACTIVE"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1240.0,
+            2420.0
+          ],
+          [
+            1240.0,
+            2160.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "proposal_id": "network_link_04",
+        "component_a": 1,
+        "component_b": 3,
+        "gap_length_m": 919.0,
+        "water_span_m": 434.3,
+        "proposal_type": "BRIDGE_OR_FERRY_CORRIDOR",
+        "status": "PLANNED_NOT_ACTIVE"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -580.5,
+            2033.4
+          ],
+          [
+            250.0,
+            1640.0
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "version": "V214.1_NPC_FACTION_TERRITORY",
+  "status": "PASS",
+  "checks": {
+    "factions_exact_8": true,
+    "peaceful_factions_exact_3": true,
+    "location_records_match_v2140": true,
+    "settlements_exact_6_and_peaceful": true,
+    "ridge_has_zero_peaceful_settlement": true,
+    "ruins_no_peaceful_owner": true,
+    "boss_complexes_owned_by_regional_hostiles": true,
+    "forts_exact_9_owned_by_regional_hostiles": true,
+    "all_22_mines_have_security_roster": true,
+    "all_28_lodes_have_ownership": true,
+    "rich_lodes_exact_10": true,
+    "all_rich_lodes_npc_military_owned": true,
+    "standard_lodes_exact_18": true,
+    "standard_lodes_include_neutral_and_minor_hostile": true,
+    "no_magic_safe_zone_policy": true,
+    "all_strategic_sites_have_access_records": true,
+    "connector_geometry_only_when_needed": true,
+    "no_location_coordinates_changed": true
+  },
+  "metrics": {
+    "neutral_standard_lodes": 9,
+    "freeband_standard_lodes": 8,
+    "regional_or_fort_standard_lodes": 1,
+    "rich_regional_lodes": 10,
+    "planned_access_records": 51,
+    "new_connector_corridors": 45,
+    "location_garrison_abstract_population": 730,
+    "max_single_site_active_combat_budget": 28,
+    "global_active_ai_cap": "NOT_SET_REQUIRES_PROFILING"
+  },
+  "limitations": [
+    "No NPC spawn AI/reputation runtime implemented.",
+    "No Deep Lode capture/mining runtime implemented.",
+    "Reserved connector lines are not final terrain-conformed roads.",
+    "Faction names are working fictional names pending final lore/historical review.",
+    "No UE5.8 Compile/PIE run.",
+    "No final 3D structures created."
+  ]
+}

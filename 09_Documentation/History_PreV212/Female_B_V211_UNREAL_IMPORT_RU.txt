@@ -1,0 +1,22 @@
+IRONOATH v211 — FEMALE B REAL MORPH EXPORT
+
+АКТИВНЫЙ FBX:
+01_Character/01_Models/Female_B/GameMesh_v211_REAL_MORPHS/IronOath_Female_B_v211_REAL_MORPHS.fbx
+
+ОЖИДАЕМЫЙ РЕЗУЛЬТАТ В UE5.8:
+- Skeletal Mesh: Female B
+- Vertices source topology: 38 012
+- Morph Targets: 87
+- Shape Keys с Basis: 88
+- 74 base body/face + 13 corrective
+
+IMPORT:
+1. Skeletal Mesh = ON
+2. Import Morph Targets = ON
+3. Import Animations = OFF
+4. Skeleton = выбрать существующий Female B skeleton; НЕ создавать второй skeleton.
+5. После импорта открыть Skeletal Mesh > Morph Target Preview и проверить количество = 87.
+6. Проверить Body_Fat, Hips_Fullness, Breast_Size, Face_Width, Nose_Projection и все 13 Corrective_* вручную.
+
+ВАЖНО:
+v210 FBX перенесён в 99_SourceArchive и не является активным runtime character.

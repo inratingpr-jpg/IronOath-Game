@@ -1,0 +1,25 @@
+{
+  "version": "V213.7",
+  "artifact": "IronOath_v213_7_FINAL_CANDIDATE_MASTER.zip",
+  "purpose": "single unified master for continued development",
+  "physical_base": "IronOath_v213_5_RUNTIME_INTEGRATION_MASTER.zip",
+  "logical_previous": "V213.6 cross-chat consolidated line; its original binary is unavailable in this chat, so preserved cross-chat inputs were reconciled into this candidate without reverting V213.5 systems",
+  "female_b_v212_1p": "already active in V213.5 SourceAssets; no duplicate FBX added",
+  "part2_f3_f7": "active QA/scripts/template integrated; final_asset_exported remains false",
+  "part3_v202": "1081 files verified byte-identical to V213.5 in prior comparison; only 53 missing QA/index/reference files retained, runtime plugin not overwritten",
+  "runtime_fix_01": "reference only, NOT applied because target active files IONameWidget.cpp and IOResourceActor.cpp are absent in this master",
+  "animation_runtime_plugin": "build/Plugins/IronOathAnimationRuntime preserved and enabled",
+  "map_target": "16x9 km",
+  "map_conversion": "DEFERRED; no partial HalfExtent-only conversion",
+  "biomes": [
+    "Jungle",
+    "Snow Mountains",
+    "Desert with oases",
+    "Mountain Ridge"
+  ],
+  "mines": "one mine = one ore; Tin mineable; Bronze is crafted alloy, not ore",
+  "traversal": "no ropes/grappling hooks; major cliff falls lethal",
+  "ue58_compile": "NOT_RUN",
+  "ue58_pie": "NOT_RUN",
+  "created_utc": "2026-10-31T09:42:48.779650+00:00"
+}

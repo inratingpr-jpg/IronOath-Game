@@ -1,0 +1,18 @@
+{
+  "authority": "server validates grab, shimmy continuation, climb target and movement",
+  "client_input": [
+    "TryGrabLedge reliable",
+    "SetShimmyInput unreliable",
+    "TryClimbUp reliable",
+    "DropFromLedge reliable"
+  ],
+  "replicated": [
+    "bLedgeActive",
+    "LedgeState",
+    "wall/top/hang/climb targets",
+    "ShimmyInput",
+    "bCanClimbUp",
+    "progress"
+  ],
+  "damage": "no invulnerability is granted while hanging"
+}

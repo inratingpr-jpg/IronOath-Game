@@ -1,0 +1,12 @@
+{
+  "part": "PART_3_ANIMATION_UE5",
+  "build": "FIX7",
+  "version": "V186",
+  "engine": "Unreal Engine 5.8",
+  "base": "FIX6/V185",
+  "feature": "Upper Body + Aim Offset + Passive Camera Look",
+  "latestPlugin": "IronOathAnimationRuntime 1.5.0",
+  "skeletonTopologyChanged": false,
+  "generatedAimPoseCount": 9,
+  "editorValidationRequired": true
+}

@@ -1,0 +1,46 @@
+{
+  "version": "V212.7",
+  "title": "LAND_FAUNA_AND_DESERT_OASIS",
+  "world_size_m": [
+    16000,
+    9000
+  ],
+  "oasis": {
+    "id": "desert_oasis_01",
+    "center_xy_m": [
+      4112.33,
+      -2143.51
+    ],
+    "water_surface_z_m": 108.52,
+    "open_water_radii_m": [
+      150.0,
+      105.0
+    ],
+    "microbiome_radii_m": [
+      330.0,
+      250.0
+    ],
+    "base_threat_zone": "D2_DRY_WADI",
+    "local_override_zone": "D1_OASIS_MARGIN",
+    "map_water_authoritative": true,
+    "fish_content": "DEFERRED_TO_NEXT_PASS"
+  },
+  "wildlife_principles": {
+    "no_level_scaling_to_player": true,
+    "species_level_is_gameplay_band_not_real_world_biology": true,
+    "no_live_map_radar": true,
+    "spawn_uses_zone_habitat_water_time": true,
+    "rare_species_population_caps": true,
+    "3d_assets_included": false
+  },
+  "corrections": [
+    "NO_ANACONDA_USE_BURMESE_PYTHON",
+    "ELEPHANT_SOUTHERN_WET_FOREST_ONLY",
+    "RHINO_EXTREMELY_RARE_SOUTHERN_ONLY",
+    "NO_ELEPHANT_OR_RHINO_DESERT",
+    "PANDA_COOL_MOUNTAIN_BAMBOO_FOREST",
+    "SNOW_LEOPARD_HIGH_ROCKY_MOUNTAINS",
+    "WILD_BACTRIAN_CAMEL_DESERT"
+  ],
+  "vegetation_note": "Natural oasis is dominated by Populus euphratica, Tamarix and reeds. A small date-palm cluster is treated as cultivated Silk-Road accent, not dominant native vegetation."
+}

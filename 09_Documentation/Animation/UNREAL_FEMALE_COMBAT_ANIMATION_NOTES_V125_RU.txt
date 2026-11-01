@@ -1,0 +1,21 @@
+IronOath v125 — FEMALE COMBAT ANIMATION SYSTEM
+
+Цель: layered combat поверх v124 locomotion без изменения skeleton/morph proportions.
+
+ПРОФИЛИ:
+1. unarmed — fist/fist
+2. oneHand — oneHandWeapon/relaxed
+3. swordShield — oneHandWeapon/shield
+4. twoHand — twoHandWeapon/twoHandWeapon
+5. spear — twoHandWeapon/twoHandWeapon + SpearGrip_L
+6. bow — bowSupport/bowDraw + BowString_R
+
+UNREAL PIPELINE:
+Base locomotion (v124) -> female natural additive (combat weight ~0.28) -> combat stance -> UpperBody_Combat or FullBody_Combat montage -> proportional Control Rig -> Hand IK -> finger grip profile -> Pose Driver correctives -> cloth/hair secondary physics.
+
+UpperBody_Combat сохраняет нижнюю 8-way locomotion. FullBody_Combat применяется к dodge, heavy full-body attacks, hit reactions, knockdown/get-up, death. Root Motion разрешён только для помеченных full-body переходов.
+
+Hand IK:
+weapon_r / weapon_l sockets уже предусмотрены в FINGER_RIG_TOPOLOGY_V108. Для 2H и spear левая кисть решается на secondary target после основной правой руки. Для bow левая — bowSupport, правая — BowString_R/bowDraw.
+
+Важно: текущий WebGL — процедурный low-poly validator поз/слоёв. Настоящие UE Animation Sequence/Montage .uasset требуют финального Skeletal Mesh и production clips/retarget.

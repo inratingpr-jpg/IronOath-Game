@@ -1,0 +1,1017 @@
+{
+  "version": "V211_9",
+  "mines": [
+    {
+      "mine_id": "jungle_copper_mine_01",
+      "collision_mode": "simple_portal_boxes_plus_final_shell_collision",
+      "boxes": [
+        {
+          "name": "UCX_jungle_copper_mine_01_L",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            -1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_jungle_copper_mine_01_R",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_jungle_copper_mine_01_TOP",
+          "extents_m": [
+            10.0,
+            5.0,
+            1.0
+          ],
+          "local_center_m": [
+            5.0,
+            0,
+            3.15
+          ]
+        }
+      ],
+      "recommended_ue5": "use simple collision for portal; complex-as-simple allowed for final static rock shell only if performance test passes"
+    },
+    {
+      "mine_id": "jungle_copper_mine_02",
+      "collision_mode": "simple_portal_boxes_plus_final_shell_collision",
+      "boxes": [
+        {
+          "name": "UCX_jungle_copper_mine_02_L",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            -1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_jungle_copper_mine_02_R",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_jungle_copper_mine_02_TOP",
+          "extents_m": [
+            10.0,
+            5.0,
+            1.0
+          ],
+          "local_center_m": [
+            5.0,
+            0,
+            3.15
+          ]
+        }
+      ],
+      "recommended_ue5": "use simple collision for portal; complex-as-simple allowed for final static rock shell only if performance test passes"
+    },
+    {
+      "mine_id": "jungle_copper_mine_03",
+      "collision_mode": "simple_portal_boxes_plus_final_shell_collision",
+      "boxes": [
+        {
+          "name": "UCX_jungle_copper_mine_03_L",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            -1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_jungle_copper_mine_03_R",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_jungle_copper_mine_03_TOP",
+          "extents_m": [
+            10.0,
+            5.0,
+            1.0
+          ],
+          "local_center_m": [
+            5.0,
+            0,
+            3.15
+          ]
+        }
+      ],
+      "recommended_ue5": "use simple collision for portal; complex-as-simple allowed for final static rock shell only if performance test passes"
+    },
+    {
+      "mine_id": "jungle_copper_mine_04",
+      "collision_mode": "simple_portal_boxes_plus_final_shell_collision",
+      "boxes": [
+        {
+          "name": "UCX_jungle_copper_mine_04_L",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            -1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_jungle_copper_mine_04_R",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_jungle_copper_mine_04_TOP",
+          "extents_m": [
+            10.0,
+            5.0,
+            1.0
+          ],
+          "local_center_m": [
+            5.0,
+            0,
+            3.15
+          ]
+        }
+      ],
+      "recommended_ue5": "use simple collision for portal; complex-as-simple allowed for final static rock shell only if performance test passes"
+    },
+    {
+      "mine_id": "jungle_copper_mine_05",
+      "collision_mode": "simple_portal_boxes_plus_final_shell_collision",
+      "boxes": [
+        {
+          "name": "UCX_jungle_copper_mine_05_L",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            -1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_jungle_copper_mine_05_R",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_jungle_copper_mine_05_TOP",
+          "extents_m": [
+            10.0,
+            5.0,
+            1.0
+          ],
+          "local_center_m": [
+            5.0,
+            0,
+            3.15
+          ]
+        }
+      ],
+      "recommended_ue5": "use simple collision for portal; complex-as-simple allowed for final static rock shell only if performance test passes"
+    },
+    {
+      "mine_id": "jungle_copper_mine_06",
+      "collision_mode": "simple_portal_boxes_plus_final_shell_collision",
+      "boxes": [
+        {
+          "name": "UCX_jungle_copper_mine_06_L",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            -1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_jungle_copper_mine_06_R",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_jungle_copper_mine_06_TOP",
+          "extents_m": [
+            10.0,
+            5.0,
+            1.0
+          ],
+          "local_center_m": [
+            5.0,
+            0,
+            3.15
+          ]
+        }
+      ],
+      "recommended_ue5": "use simple collision for portal; complex-as-simple allowed for final static rock shell only if performance test passes"
+    },
+    {
+      "mine_id": "jungle_tin_mine_01",
+      "collision_mode": "simple_portal_boxes_plus_final_shell_collision",
+      "boxes": [
+        {
+          "name": "UCX_jungle_tin_mine_01_L",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            -1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_jungle_tin_mine_01_R",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_jungle_tin_mine_01_TOP",
+          "extents_m": [
+            10.0,
+            5.0,
+            1.0
+          ],
+          "local_center_m": [
+            5.0,
+            0,
+            3.15
+          ]
+        }
+      ],
+      "recommended_ue5": "use simple collision for portal; complex-as-simple allowed for final static rock shell only if performance test passes"
+    },
+    {
+      "mine_id": "jungle_tin_mine_02",
+      "collision_mode": "simple_portal_boxes_plus_final_shell_collision",
+      "boxes": [
+        {
+          "name": "UCX_jungle_tin_mine_02_L",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            -1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_jungle_tin_mine_02_R",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_jungle_tin_mine_02_TOP",
+          "extents_m": [
+            10.0,
+            5.0,
+            1.0
+          ],
+          "local_center_m": [
+            5.0,
+            0,
+            3.15
+          ]
+        }
+      ],
+      "recommended_ue5": "use simple collision for portal; complex-as-simple allowed for final static rock shell only if performance test passes"
+    },
+    {
+      "mine_id": "jungle_tin_mine_03",
+      "collision_mode": "simple_portal_boxes_plus_final_shell_collision",
+      "boxes": [
+        {
+          "name": "UCX_jungle_tin_mine_03_L",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            -1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_jungle_tin_mine_03_R",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_jungle_tin_mine_03_TOP",
+          "extents_m": [
+            10.0,
+            5.0,
+            1.0
+          ],
+          "local_center_m": [
+            5.0,
+            0,
+            3.15
+          ]
+        }
+      ],
+      "recommended_ue5": "use simple collision for portal; complex-as-simple allowed for final static rock shell only if performance test passes"
+    },
+    {
+      "mine_id": "jungle_tin_mine_04",
+      "collision_mode": "simple_portal_boxes_plus_final_shell_collision",
+      "boxes": [
+        {
+          "name": "UCX_jungle_tin_mine_04_L",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            -1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_jungle_tin_mine_04_R",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_jungle_tin_mine_04_TOP",
+          "extents_m": [
+            10.0,
+            5.0,
+            1.0
+          ],
+          "local_center_m": [
+            5.0,
+            0,
+            3.15
+          ]
+        }
+      ],
+      "recommended_ue5": "use simple collision for portal; complex-as-simple allowed for final static rock shell only if performance test passes"
+    },
+    {
+      "mine_id": "ridge_iron_mine_01",
+      "collision_mode": "simple_portal_boxes_plus_final_shell_collision",
+      "boxes": [
+        {
+          "name": "UCX_ridge_iron_mine_01_L",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            -1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_ridge_iron_mine_01_R",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_ridge_iron_mine_01_TOP",
+          "extents_m": [
+            10.0,
+            5.0,
+            1.0
+          ],
+          "local_center_m": [
+            5.0,
+            0,
+            3.15
+          ]
+        }
+      ],
+      "recommended_ue5": "use simple collision for portal; complex-as-simple allowed for final static rock shell only if performance test passes"
+    },
+    {
+      "mine_id": "ridge_iron_mine_02",
+      "collision_mode": "simple_portal_boxes_plus_final_shell_collision",
+      "boxes": [
+        {
+          "name": "UCX_ridge_iron_mine_02_L",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            -1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_ridge_iron_mine_02_R",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_ridge_iron_mine_02_TOP",
+          "extents_m": [
+            10.0,
+            5.0,
+            1.0
+          ],
+          "local_center_m": [
+            5.0,
+            0,
+            3.15
+          ]
+        }
+      ],
+      "recommended_ue5": "use simple collision for portal; complex-as-simple allowed for final static rock shell only if performance test passes"
+    },
+    {
+      "mine_id": "ridge_iron_mine_03",
+      "collision_mode": "simple_portal_boxes_plus_final_shell_collision",
+      "boxes": [
+        {
+          "name": "UCX_ridge_iron_mine_03_L",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            -1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_ridge_iron_mine_03_R",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_ridge_iron_mine_03_TOP",
+          "extents_m": [
+            10.0,
+            5.0,
+            1.0
+          ],
+          "local_center_m": [
+            5.0,
+            0,
+            3.15
+          ]
+        }
+      ],
+      "recommended_ue5": "use simple collision for portal; complex-as-simple allowed for final static rock shell only if performance test passes"
+    },
+    {
+      "mine_id": "ridge_iron_mine_04",
+      "collision_mode": "simple_portal_boxes_plus_final_shell_collision",
+      "boxes": [
+        {
+          "name": "UCX_ridge_iron_mine_04_L",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            -1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_ridge_iron_mine_04_R",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_ridge_iron_mine_04_TOP",
+          "extents_m": [
+            10.0,
+            5.0,
+            1.0
+          ],
+          "local_center_m": [
+            5.0,
+            0,
+            3.15
+          ]
+        }
+      ],
+      "recommended_ue5": "use simple collision for portal; complex-as-simple allowed for final static rock shell only if performance test passes"
+    },
+    {
+      "mine_id": "snow_silver_mine_01",
+      "collision_mode": "simple_portal_boxes_plus_final_shell_collision",
+      "boxes": [
+        {
+          "name": "UCX_snow_silver_mine_01_L",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            -1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_snow_silver_mine_01_R",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_snow_silver_mine_01_TOP",
+          "extents_m": [
+            10.0,
+            5.0,
+            1.0
+          ],
+          "local_center_m": [
+            5.0,
+            0,
+            3.15
+          ]
+        }
+      ],
+      "recommended_ue5": "use simple collision for portal; complex-as-simple allowed for final static rock shell only if performance test passes"
+    },
+    {
+      "mine_id": "snow_silver_mine_02",
+      "collision_mode": "simple_portal_boxes_plus_final_shell_collision",
+      "boxes": [
+        {
+          "name": "UCX_snow_silver_mine_02_L",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            -1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_snow_silver_mine_02_R",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_snow_silver_mine_02_TOP",
+          "extents_m": [
+            10.0,
+            5.0,
+            1.0
+          ],
+          "local_center_m": [
+            5.0,
+            0,
+            3.15
+          ]
+        }
+      ],
+      "recommended_ue5": "use simple collision for portal; complex-as-simple allowed for final static rock shell only if performance test passes"
+    },
+    {
+      "mine_id": "snow_silver_mine_03",
+      "collision_mode": "simple_portal_boxes_plus_final_shell_collision",
+      "boxes": [
+        {
+          "name": "UCX_snow_silver_mine_03_L",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            -1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_snow_silver_mine_03_R",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_snow_silver_mine_03_TOP",
+          "extents_m": [
+            10.0,
+            5.0,
+            1.0
+          ],
+          "local_center_m": [
+            5.0,
+            0,
+            3.15
+          ]
+        }
+      ],
+      "recommended_ue5": "use simple collision for portal; complex-as-simple allowed for final static rock shell only if performance test passes"
+    },
+    {
+      "mine_id": "snow_lead_mine_01",
+      "collision_mode": "simple_portal_boxes_plus_final_shell_collision",
+      "boxes": [
+        {
+          "name": "UCX_snow_lead_mine_01_L",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            -1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_snow_lead_mine_01_R",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_snow_lead_mine_01_TOP",
+          "extents_m": [
+            10.0,
+            5.0,
+            1.0
+          ],
+          "local_center_m": [
+            5.0,
+            0,
+            3.15
+          ]
+        }
+      ],
+      "recommended_ue5": "use simple collision for portal; complex-as-simple allowed for final static rock shell only if performance test passes"
+    },
+    {
+      "mine_id": "snow_lead_mine_02",
+      "collision_mode": "simple_portal_boxes_plus_final_shell_collision",
+      "boxes": [
+        {
+          "name": "UCX_snow_lead_mine_02_L",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            -1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_snow_lead_mine_02_R",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_snow_lead_mine_02_TOP",
+          "extents_m": [
+            10.0,
+            5.0,
+            1.0
+          ],
+          "local_center_m": [
+            5.0,
+            0,
+            3.15
+          ]
+        }
+      ],
+      "recommended_ue5": "use simple collision for portal; complex-as-simple allowed for final static rock shell only if performance test passes"
+    },
+    {
+      "mine_id": "desert_gold_mine_01",
+      "collision_mode": "simple_portal_boxes_plus_final_shell_collision",
+      "boxes": [
+        {
+          "name": "UCX_desert_gold_mine_01_L",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            -1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_desert_gold_mine_01_R",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_desert_gold_mine_01_TOP",
+          "extents_m": [
+            10.0,
+            5.0,
+            1.0
+          ],
+          "local_center_m": [
+            5.0,
+            0,
+            3.15
+          ]
+        }
+      ],
+      "recommended_ue5": "use simple collision for portal; complex-as-simple allowed for final static rock shell only if performance test passes"
+    },
+    {
+      "mine_id": "desert_gold_mine_02",
+      "collision_mode": "simple_portal_boxes_plus_final_shell_collision",
+      "boxes": [
+        {
+          "name": "UCX_desert_gold_mine_02_L",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            -1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_desert_gold_mine_02_R",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_desert_gold_mine_02_TOP",
+          "extents_m": [
+            10.0,
+            5.0,
+            1.0
+          ],
+          "local_center_m": [
+            5.0,
+            0,
+            3.15
+          ]
+        }
+      ],
+      "recommended_ue5": "use simple collision for portal; complex-as-simple allowed for final static rock shell only if performance test passes"
+    },
+    {
+      "mine_id": "desert_gold_mine_03",
+      "collision_mode": "simple_portal_boxes_plus_final_shell_collision",
+      "boxes": [
+        {
+          "name": "UCX_desert_gold_mine_03_L",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            -1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_desert_gold_mine_03_R",
+          "extents_m": [
+            10.0,
+            1.1,
+            3.7
+          ],
+          "local_center_m": [
+            5.0,
+            1.95,
+            1.85
+          ]
+        },
+        {
+          "name": "UCX_desert_gold_mine_03_TOP",
+          "extents_m": [
+            10.0,
+            5.0,
+            1.0
+          ],
+          "local_center_m": [
+            5.0,
+            0,
+            3.15
+          ]
+        }
+      ],
+      "recommended_ue5": "use simple collision for portal; complex-as-simple allowed for final static rock shell only if performance test passes"
+    }
+  ]
+}

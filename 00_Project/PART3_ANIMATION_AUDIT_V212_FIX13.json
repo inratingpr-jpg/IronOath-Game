@@ -1,0 +1,20 @@
+{
+  "fix": "FIX13",
+  "version": "V192",
+  "checks": {
+    "new_cpp_headers_present": true,
+    "new_cpp_sources_present": true,
+    "python_syntax": "passed",
+    "json_valid": "passed",
+    "zip_integrity": "passed",
+    "ue_compile": "not executable outside Unreal build environment",
+    "skeleton_topology_changed": false
+  },
+  "notes": [
+    "V192 never applies health damage; V191 remains authoritative",
+    "death ragdoll requires a valid Physics Asset",
+    "FullBodyReaction Slot must be present in AnimBP for montage visuals",
+    "partial physics hit reaction is disabled by default",
+    "different animal skeletons must override V192 montage maps"
+  ]
+}

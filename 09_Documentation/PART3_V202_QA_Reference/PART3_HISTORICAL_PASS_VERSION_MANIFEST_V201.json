@@ -1,0 +1,23 @@
+{
+  "part": "PART_3_ANIMATION_UE5",
+  "fix": "HISTORICAL_PASS",
+  "version": "V201",
+  "runtime": "1.20.0",
+  "base": "FIX21/V200",
+  "status": "STATIC_QA_PASS_AWAITING_UE58_COMPILE_PIE",
+  "active_registry": "02_Animation/00_Master/CHARACTER_ANIMATION_RUNTIME_V201_HISTORICAL.json",
+  "active_plugin": "06_Tools/Unreal_5_8/Female_B_HistoricalChina_V201/PluginSource",
+  "rules": [
+    "XII-century China survival",
+    "rope/vine gameplay removed",
+    "modern agility disabled",
+    "risky rock grips/transfers",
+    "lethal large cliff falls"
+  ],
+  "ue": "5.8",
+  "skeleton_changed": false,
+  "static_qa": "PASS",
+  "full_file_count": 1071,
+  "patch_file_count": 65,
+  "archive_status": "ZIP_INTEGRITY_PASS"
+}

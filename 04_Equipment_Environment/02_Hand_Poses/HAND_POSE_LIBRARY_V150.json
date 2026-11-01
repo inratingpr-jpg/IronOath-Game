@@ -1,0 +1,693 @@
+{
+  "version": "v150",
+  "system": "IronOath.HandPoseLibrary",
+  "sourceFingerRig": "01_Character/02_Skeleton_Rig/FINGER_RIG_TOPOLOGY_V108.json",
+  "poseCount": 27,
+  "representation": {
+    "curl": "normalized 0..1 multiplied by each finger segment maxCurlDeg from FINGER_RIG_TOPOLOGY_V108",
+    "spread": "normalized -1..1 additive around neutral spread; runtime clamp required",
+    "thumbOpposition": "normalized 0..1 procedural opposition control; requires Control Rig calibration"
+  },
+  "poses": {
+    "relaxed": {
+      "left": {
+        "curl": {
+          "thumb": 0.18,
+          "index": 0.14,
+          "middle": 0.16,
+          "ring": 0.18,
+          "pinky": 0.22
+        },
+        "spread": 0.12,
+        "thumbOpposition": 0.28
+      },
+      "right": {
+        "curl": {
+          "thumb": 0.18,
+          "index": 0.14,
+          "middle": 0.16,
+          "ring": 0.18,
+          "pinky": 0.22
+        },
+        "spread": 0.12,
+        "thumbOpposition": 0.28
+      },
+      "calibrationRequired": true
+    },
+    "openPalm": {
+      "left": {
+        "curl": {
+          "thumb": 0.04,
+          "index": 0.02,
+          "middle": 0.02,
+          "ring": 0.02,
+          "pinky": 0.03
+        },
+        "spread": 0.45,
+        "thumbOpposition": 0.18
+      },
+      "right": {
+        "curl": {
+          "thumb": 0.04,
+          "index": 0.02,
+          "middle": 0.02,
+          "ring": 0.02,
+          "pinky": 0.03
+        },
+        "spread": 0.45,
+        "thumbOpposition": 0.18
+      },
+      "calibrationRequired": true
+    },
+    "fist": {
+      "left": {
+        "curl": {
+          "thumb": 0.82,
+          "index": 0.96,
+          "middle": 0.98,
+          "ring": 0.98,
+          "pinky": 1.0
+        },
+        "spread": -0.05,
+        "thumbOpposition": 0.86
+      },
+      "right": {
+        "curl": {
+          "thumb": 0.82,
+          "index": 0.96,
+          "middle": 0.98,
+          "ring": 0.98,
+          "pinky": 1.0
+        },
+        "spread": -0.05,
+        "thumbOpposition": 0.86
+      },
+      "calibrationRequired": true
+    },
+    "sword1H": {
+      "left": {
+        "curl": {
+          "thumb": 0.7,
+          "index": 0.88,
+          "middle": 0.92,
+          "ring": 0.94,
+          "pinky": 0.96
+        },
+        "spread": -0.08,
+        "thumbOpposition": 0.78
+      },
+      "right": {
+        "curl": {
+          "thumb": 0.7,
+          "index": 0.88,
+          "middle": 0.92,
+          "ring": 0.94,
+          "pinky": 0.96
+        },
+        "spread": -0.08,
+        "thumbOpposition": 0.78
+      },
+      "calibrationRequired": true
+    },
+    "axe1H": {
+      "left": {
+        "curl": {
+          "thumb": 0.74,
+          "index": 0.92,
+          "middle": 0.95,
+          "ring": 0.97,
+          "pinky": 0.98
+        },
+        "spread": -0.1,
+        "thumbOpposition": 0.8
+      },
+      "right": {
+        "curl": {
+          "thumb": 0.74,
+          "index": 0.92,
+          "middle": 0.95,
+          "ring": 0.97,
+          "pinky": 0.98
+        },
+        "spread": -0.1,
+        "thumbOpposition": 0.8
+      },
+      "calibrationRequired": true
+    },
+    "hammer1H": {
+      "left": {
+        "curl": {
+          "thumb": 0.76,
+          "index": 0.92,
+          "middle": 0.96,
+          "ring": 0.97,
+          "pinky": 0.99
+        },
+        "spread": -0.12,
+        "thumbOpposition": 0.82
+      },
+      "right": {
+        "curl": {
+          "thumb": 0.76,
+          "index": 0.92,
+          "middle": 0.96,
+          "ring": 0.97,
+          "pinky": 0.99
+        },
+        "spread": -0.12,
+        "thumbOpposition": 0.82
+      },
+      "calibrationRequired": true
+    },
+    "twoHandPrimary": {
+      "left": {
+        "curl": {
+          "thumb": 0.74,
+          "index": 0.9,
+          "middle": 0.94,
+          "ring": 0.96,
+          "pinky": 0.98
+        },
+        "spread": -0.1,
+        "thumbOpposition": 0.8
+      },
+      "right": {
+        "curl": {
+          "thumb": 0.74,
+          "index": 0.9,
+          "middle": 0.94,
+          "ring": 0.96,
+          "pinky": 0.98
+        },
+        "spread": -0.1,
+        "thumbOpposition": 0.8
+      },
+      "calibrationRequired": true
+    },
+    "twoHandSupport": {
+      "left": {
+        "curl": {
+          "thumb": 0.66,
+          "index": 0.84,
+          "middle": 0.88,
+          "ring": 0.9,
+          "pinky": 0.92
+        },
+        "spread": -0.05,
+        "thumbOpposition": 0.76
+      },
+      "right": {
+        "curl": {
+          "thumb": 0.66,
+          "index": 0.84,
+          "middle": 0.88,
+          "ring": 0.9,
+          "pinky": 0.92
+        },
+        "spread": -0.05,
+        "thumbOpposition": 0.76
+      },
+      "calibrationRequired": true
+    },
+    "spearPrimary": {
+      "left": {
+        "curl": {
+          "thumb": 0.72,
+          "index": 0.88,
+          "middle": 0.91,
+          "ring": 0.93,
+          "pinky": 0.94
+        },
+        "spread": -0.04,
+        "thumbOpposition": 0.76
+      },
+      "right": {
+        "curl": {
+          "thumb": 0.72,
+          "index": 0.88,
+          "middle": 0.91,
+          "ring": 0.93,
+          "pinky": 0.94
+        },
+        "spread": -0.04,
+        "thumbOpposition": 0.76
+      },
+      "calibrationRequired": true
+    },
+    "spearSupport": {
+      "left": {
+        "curl": {
+          "thumb": 0.6,
+          "index": 0.76,
+          "middle": 0.8,
+          "ring": 0.82,
+          "pinky": 0.84
+        },
+        "spread": 0.02,
+        "thumbOpposition": 0.7
+      },
+      "right": {
+        "curl": {
+          "thumb": 0.6,
+          "index": 0.76,
+          "middle": 0.8,
+          "ring": 0.82,
+          "pinky": 0.84
+        },
+        "spread": 0.02,
+        "thumbOpposition": 0.7
+      },
+      "calibrationRequired": true
+    },
+    "bowSupport": {
+      "left": {
+        "curl": {
+          "thumb": 0.52,
+          "index": 0.7,
+          "middle": 0.74,
+          "ring": 0.76,
+          "pinky": 0.78
+        },
+        "spread": 0.08,
+        "thumbOpposition": 0.68
+      },
+      "right": {
+        "curl": {
+          "thumb": 0.52,
+          "index": 0.7,
+          "middle": 0.74,
+          "ring": 0.76,
+          "pinky": 0.78
+        },
+        "spread": 0.08,
+        "thumbOpposition": 0.68
+      },
+      "calibrationRequired": true
+    },
+    "bowDrawString": {
+      "left": {
+        "curl": {
+          "thumb": 0.4,
+          "index": 0.64,
+          "middle": 0.66,
+          "ring": 0.52,
+          "pinky": 0.28
+        },
+        "spread": 0.02,
+        "thumbOpposition": 0.58
+      },
+      "right": {
+        "curl": {
+          "thumb": 0.4,
+          "index": 0.64,
+          "middle": 0.66,
+          "ring": 0.52,
+          "pinky": 0.28
+        },
+        "spread": 0.02,
+        "thumbOpposition": 0.58
+      },
+      "calibrationRequired": true
+    },
+    "crossbowPrimary": {
+      "left": {
+        "curl": {
+          "thumb": 0.7,
+          "index": 0.86,
+          "middle": 0.9,
+          "ring": 0.92,
+          "pinky": 0.94
+        },
+        "spread": -0.05,
+        "thumbOpposition": 0.78
+      },
+      "right": {
+        "curl": {
+          "thumb": 0.7,
+          "index": 0.86,
+          "middle": 0.9,
+          "ring": 0.92,
+          "pinky": 0.94
+        },
+        "spread": -0.05,
+        "thumbOpposition": 0.78
+      },
+      "calibrationRequired": true
+    },
+    "crossbowSupport": {
+      "left": {
+        "curl": {
+          "thumb": 0.62,
+          "index": 0.78,
+          "middle": 0.82,
+          "ring": 0.84,
+          "pinky": 0.86
+        },
+        "spread": 0.02,
+        "thumbOpposition": 0.72
+      },
+      "right": {
+        "curl": {
+          "thumb": 0.62,
+          "index": 0.78,
+          "middle": 0.82,
+          "ring": 0.84,
+          "pinky": 0.86
+        },
+        "spread": 0.02,
+        "thumbOpposition": 0.72
+      },
+      "calibrationRequired": true
+    },
+    "shieldGrip": {
+      "left": {
+        "curl": {
+          "thumb": 0.76,
+          "index": 0.92,
+          "middle": 0.94,
+          "ring": 0.96,
+          "pinky": 0.98
+        },
+        "spread": -0.1,
+        "thumbOpposition": 0.82
+      },
+      "right": {
+        "curl": {
+          "thumb": 0.76,
+          "index": 0.92,
+          "middle": 0.94,
+          "ring": 0.96,
+          "pinky": 0.98
+        },
+        "spread": -0.1,
+        "thumbOpposition": 0.82
+      },
+      "calibrationRequired": true
+    },
+    "torchGrip": {
+      "left": {
+        "curl": {
+          "thumb": 0.68,
+          "index": 0.84,
+          "middle": 0.88,
+          "ring": 0.9,
+          "pinky": 0.92
+        },
+        "spread": -0.02,
+        "thumbOpposition": 0.76
+      },
+      "right": {
+        "curl": {
+          "thumb": 0.68,
+          "index": 0.84,
+          "middle": 0.88,
+          "ring": 0.9,
+          "pinky": 0.92
+        },
+        "spread": -0.02,
+        "thumbOpposition": 0.76
+      },
+      "calibrationRequired": true
+    },
+    "lanternHandle": {
+      "left": {
+        "curl": {
+          "thumb": 0.45,
+          "index": 0.58,
+          "middle": 0.64,
+          "ring": 0.66,
+          "pinky": 0.68
+        },
+        "spread": 0.08,
+        "thumbOpposition": 0.55
+      },
+      "right": {
+        "curl": {
+          "thumb": 0.45,
+          "index": 0.58,
+          "middle": 0.64,
+          "ring": 0.66,
+          "pinky": 0.68
+        },
+        "spread": 0.08,
+        "thumbOpposition": 0.55
+      },
+      "calibrationRequired": true
+    },
+    "bottleSmall": {
+      "left": {
+        "curl": {
+          "thumb": 0.62,
+          "index": 0.72,
+          "middle": 0.76,
+          "ring": 0.78,
+          "pinky": 0.8
+        },
+        "spread": 0.04,
+        "thumbOpposition": 0.72
+      },
+      "right": {
+        "curl": {
+          "thumb": 0.62,
+          "index": 0.72,
+          "middle": 0.76,
+          "ring": 0.78,
+          "pinky": 0.8
+        },
+        "spread": 0.04,
+        "thumbOpposition": 0.72
+      },
+      "calibrationRequired": true
+    },
+    "medicinePinch": {
+      "left": {
+        "curl": {
+          "thumb": 0.28,
+          "index": 0.3,
+          "middle": 0.16,
+          "ring": 0.18,
+          "pinky": 0.2
+        },
+        "spread": 0.12,
+        "thumbOpposition": 0.74
+      },
+      "right": {
+        "curl": {
+          "thumb": 0.28,
+          "index": 0.3,
+          "middle": 0.16,
+          "ring": 0.18,
+          "pinky": 0.2
+        },
+        "spread": 0.12,
+        "thumbOpposition": 0.74
+      },
+      "calibrationRequired": true
+    },
+    "bandageWork": {
+      "left": {
+        "curl": {
+          "thumb": 0.34,
+          "index": 0.42,
+          "middle": 0.46,
+          "ring": 0.48,
+          "pinky": 0.5
+        },
+        "spread": 0.18,
+        "thumbOpposition": 0.58
+      },
+      "right": {
+        "curl": {
+          "thumb": 0.34,
+          "index": 0.42,
+          "middle": 0.46,
+          "ring": 0.48,
+          "pinky": 0.5
+        },
+        "spread": 0.18,
+        "thumbOpposition": 0.58
+      },
+      "calibrationRequired": true
+    },
+    "pickaxePrimary": {
+      "left": {
+        "curl": {
+          "thumb": 0.78,
+          "index": 0.94,
+          "middle": 0.96,
+          "ring": 0.98,
+          "pinky": 0.99
+        },
+        "spread": -0.12,
+        "thumbOpposition": 0.84
+      },
+      "right": {
+        "curl": {
+          "thumb": 0.78,
+          "index": 0.94,
+          "middle": 0.96,
+          "ring": 0.98,
+          "pinky": 0.99
+        },
+        "spread": -0.12,
+        "thumbOpposition": 0.84
+      },
+      "calibrationRequired": true
+    },
+    "pickaxeSupport": {
+      "left": {
+        "curl": {
+          "thumb": 0.68,
+          "index": 0.86,
+          "middle": 0.9,
+          "ring": 0.92,
+          "pinky": 0.94
+        },
+        "spread": -0.06,
+        "thumbOpposition": 0.78
+      },
+      "right": {
+        "curl": {
+          "thumb": 0.68,
+          "index": 0.86,
+          "middle": 0.9,
+          "ring": 0.92,
+          "pinky": 0.94
+        },
+        "spread": -0.06,
+        "thumbOpposition": 0.78
+      },
+      "calibrationRequired": true
+    },
+    "fishingPrimary": {
+      "left": {
+        "curl": {
+          "thumb": 0.66,
+          "index": 0.82,
+          "middle": 0.86,
+          "ring": 0.88,
+          "pinky": 0.9
+        },
+        "spread": -0.02,
+        "thumbOpposition": 0.74
+      },
+      "right": {
+        "curl": {
+          "thumb": 0.66,
+          "index": 0.82,
+          "middle": 0.86,
+          "ring": 0.88,
+          "pinky": 0.9
+        },
+        "spread": -0.02,
+        "thumbOpposition": 0.74
+      },
+      "calibrationRequired": true
+    },
+    "fishingSupport": {
+      "left": {
+        "curl": {
+          "thumb": 0.56,
+          "index": 0.7,
+          "middle": 0.74,
+          "ring": 0.76,
+          "pinky": 0.78
+        },
+        "spread": 0.06,
+        "thumbOpposition": 0.68
+      },
+      "right": {
+        "curl": {
+          "thumb": 0.56,
+          "index": 0.7,
+          "middle": 0.74,
+          "ring": 0.76,
+          "pinky": 0.78
+        },
+        "spread": 0.06,
+        "thumbOpposition": 0.68
+      },
+      "calibrationRequired": true
+    },
+    "edgeGrip": {
+      "left": {
+        "curl": {
+          "thumb": 0.72,
+          "index": 0.9,
+          "middle": 0.94,
+          "ring": 0.96,
+          "pinky": 0.98
+        },
+        "spread": -0.1,
+        "thumbOpposition": 0.82
+      },
+      "right": {
+        "curl": {
+          "thumb": 0.72,
+          "index": 0.9,
+          "middle": 0.94,
+          "ring": 0.96,
+          "pinky": 0.98
+        },
+        "spread": -0.1,
+        "thumbOpposition": 0.82
+      },
+      "calibrationRequired": true
+    },
+    "carryBox": {
+      "left": {
+        "curl": {
+          "thumb": 0.36,
+          "index": 0.5,
+          "middle": 0.54,
+          "ring": 0.56,
+          "pinky": 0.58
+        },
+        "spread": 0.18,
+        "thumbOpposition": 0.54
+      },
+      "right": {
+        "curl": {
+          "thumb": 0.36,
+          "index": 0.5,
+          "middle": 0.54,
+          "ring": 0.56,
+          "pinky": 0.58
+        },
+        "spread": 0.18,
+        "thumbOpposition": 0.54
+      },
+      "calibrationRequired": true
+    },
+    "pointIndex": {
+      "left": {
+        "curl": {
+          "thumb": 0.54,
+          "index": 0.04,
+          "middle": 0.82,
+          "ring": 0.88,
+          "pinky": 0.92
+        },
+        "spread": -0.02,
+        "thumbOpposition": 0.64
+      },
+      "right": {
+        "curl": {
+          "thumb": 0.54,
+          "index": 0.04,
+          "middle": 0.82,
+          "ring": 0.88,
+          "pinky": 0.92
+        },
+        "spread": -0.02,
+        "thumbOpposition": 0.64
+      },
+      "calibrationRequired": true
+    }
+  },
+  "authoringRules": [
+    "These are procedural grip targets, not copied animation clips.",
+    "Do not bake into source skeleton until item geometry is available.",
+    "Secondary-hand final alignment is solved by item-owned IK targets after pose application."
+  ]
+}

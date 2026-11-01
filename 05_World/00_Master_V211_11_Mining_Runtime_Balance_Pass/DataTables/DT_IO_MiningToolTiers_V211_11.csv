@@ -1,0 +1,4 @@
+Name,Tier,LabelRU,Efficiency,SwingSeconds,StaminaPerSwing,DurabilityEffectiveHits,AllowedOres
+stone_hammer_hardwood_wedge,0,Каменный молот + твёрдый деревянный клин,0.55,1.8,8.0,70,copper|tin
+bronze_mining_pick,1,Бронзовая горная кирка,1.0,1.45,6.0,160,copper|tin|iron|lead
+iron_mining_pick,2,Железная горная кирка,1.35,1.3,5.0,280,copper|tin|iron|lead|silver|gold

@@ -1,0 +1,24 @@
+{
+  "version": "V214.3",
+  "flagged_access_connectors_fixed": 18,
+  "review_required_remaining": 0,
+  "terrain_conformed": 15,
+  "terrain_conformed_bridge_required": 3,
+  "max_design_grade_deg": 18.0,
+  "max_abs_cut_fill_m": 4.75,
+  "bridge_requirements": 3,
+  "main_roads_audited": 43,
+  "main_road_reclassifications": {
+    "road_35": {
+      "from": "cart_road",
+      "to": "mountain_road",
+      "reason": "15.15deg max grade; remove wagon expectation"
+    },
+    "road_41": {
+      "from": "cart_road",
+      "to": "mountain_road",
+      "reason": "16.24deg max grade; remove wagon expectation"
+    }
+  },
+  "ue5_compile_pie": "NOT_RUN"
+}

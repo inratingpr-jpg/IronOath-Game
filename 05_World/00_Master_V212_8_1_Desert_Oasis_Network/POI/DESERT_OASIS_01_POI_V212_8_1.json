@@ -1,0 +1,16 @@
+{
+  "poi_id": "desert_oasis_01",
+  "type": "OASIS",
+  "role": "PRIMARY_PERMANENT",
+  "world_xy": [
+    4112.33,
+    -2143.51
+  ],
+  "world_z_water": 108.52,
+  "coordinate_snapshot": "S25-14/C1-2",
+  "map_icon": "OASIS_WATER",
+  "base_chart_water_visible": true,
+  "poi_name_discovery_optional": true,
+  "permanent_water": true,
+  "seasonal_expansion": false
+}

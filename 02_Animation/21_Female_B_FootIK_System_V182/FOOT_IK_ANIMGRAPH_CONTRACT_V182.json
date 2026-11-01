@@ -1,0 +1,34 @@
+{
+  "version": "v182",
+  "target": "ABP_FemaleB AnimGraph",
+  "preferredGraphOrder": [
+    "LocomotionSM",
+    "Local To Component Space",
+    "Control Rig: CR_FemaleB_FootIK",
+    "Component To Local Space",
+    "Output Pose"
+  ],
+  "controlRigInputs": {
+    "Alpha": "FootIKAlpha",
+    "PelvisOffsetZ": "PelvisIKOffsetZ",
+    "LeftFootOffset": "LeftFootIKOffset",
+    "RightFootOffset": "RightFootIKOffset",
+    "LeftFootRotation": "LeftFootIKRotation",
+    "RightFootRotation": "RightFootIKRotation"
+  },
+  "rigSolve": {
+    "pelvis": "Apply PelvisOffsetZ to pelvis translation Z in component/global rig space before leg solve.",
+    "leftLeg": "TwoBoneIKSimple: thigh_l -> calf_l -> foot_l; effector correction = LeftFootIKOffset - (0,0,PelvisIKOffsetZ) because the pelvis move already displaces the leg; apply LeftFootIKRotation to foot_l after solve.",
+    "rightLeg": "TwoBoneIKSimple: thigh_r -> calf_r -> foot_r; effector correction = RightFootIKOffset - (0,0,PelvisIKOffsetZ) because the pelvis move already displaces the leg; apply RightFootIKRotation to foot_r after solve.",
+    "ballBones": "ball_l / ball_r remain animation-driven; do not rotate independently in FIX3."
+  },
+  "disable": "FootIKAlpha already fades to 0 while falling; connect Alpha to the Control Rig node or blend result by bool/alpha.",
+  "fallbackWithoutControlRig": "Use Transform(Modify)Bone on pelvis plus Two Bone IK nodes for left/right legs with the same runtime variables. Do not add permanent IK skeleton bones in FIX3.",
+  "qa": [
+    "feet do not penetrate on 0-35 degree slopes",
+    "pelvis does not exceed -18/+8 cm",
+    "jump turns FootIKAlpha toward 0",
+    "landing restores alpha smoothly",
+    "no visible one-frame snap when stepping onto a 10-34 cm obstacle"
+  ]
+}

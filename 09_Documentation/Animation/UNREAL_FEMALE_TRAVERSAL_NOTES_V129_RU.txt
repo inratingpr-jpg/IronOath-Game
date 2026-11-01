@@ -1,0 +1,17 @@
+IronOath v129 — Female Traversal Expansion
+
+Добавлено 33 traversal-состояния (ID 163–195).
+Контекстный выбор: step-over / vault / mantle / ledge / ladder / balance / duck-slide / squeeze.
+Motion Warping targets: TraversalStart, TraversalTop, TraversalLand.
+Root Motion policy: Root Motion from Montages Only. Сервер авторитетен.
+
+Порядок UE:
+1) Capsule / obstacle traces
+2) выбрать action по TRAVERSAL_RUNTIME_V129.json
+3) создать Warp Targets
+4) проиграть FullBody Traversal Montage
+5) IK рук/ног после base pose
+6) PoseDriver correctives
+7) cloth/hair physics
+
+Важно: это готовая логика/state contract и browser proxy. Финальные UE Animation Montages не являются частью архива до появления production Skeletal Mesh. Скелет v115 не изменён.

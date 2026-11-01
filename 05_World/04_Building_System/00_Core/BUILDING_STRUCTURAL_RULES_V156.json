@@ -1,0 +1,35 @@
+{
+  "build": "v156",
+  "authoritativeRule": "support_graph_not_rigidbody_stack",
+  "foundation": {
+    "simulatePhysics": false,
+    "groundTracePoints": 5,
+    "minimumGroundHits": 3,
+    "maxSlopeDegrees": 12,
+    "maxGroundHeightDeltaCm": 35
+  },
+  "wall": {
+    "requires": "foundation_edge",
+    "heightCm": 260,
+    "blocksCharacter": true
+  },
+  "ceiling": {
+    "requiresAtLeastWalls": 2,
+    "sameFoundation": true,
+    "walkableTop": true
+  },
+  "roof": {
+    "requires": "ceiling_same_foundation",
+    "walkableTop": false
+  },
+  "collapse": {
+    "detachDelaySeconds": 0.35,
+    "cascadeWhenAllParentsMissing": true,
+    "rootFoundationRemovalCascades": true
+  },
+  "knownV155Fixes": [
+    "Web preview foundation changed from 4x4 m to 3x3 m",
+    "Web preview snap grid changed from 2 m to 3 m",
+    "Adjacent 3 m foundations no longer rejected by 3.5 m duplicate-radius check"
+  ]
+}

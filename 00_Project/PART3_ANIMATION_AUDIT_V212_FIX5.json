@@ -1,0 +1,106 @@
+{
+  "build": "IronOath_v212_PART_3_ANIMATION_UE5_FIX5",
+  "fix": "V184",
+  "base": "FIX4/V183",
+  "purpose": "Start/Stop/Pivot transitions and directional locomotion runtime",
+  "skeletonTopologyChanged": false,
+  "newFileCount": 18,
+  "newFiles": [
+    {
+      "path": "00_Project/CURRENT_BUILD_PART3_ANIMATION_FIX5.json",
+      "bytes": 318,
+      "sha256": "094ddc34470fbd54f668468f6fd0dbc5f202db810d877d8c52cedc7c5fc7b38e"
+    },
+    {
+      "path": "02_Animation/23_Female_B_Directional_Transitions_V184/DIRECTIONAL_TRANSITION_ANIMGRAPH_CONTRACT_V184.json",
+      "bytes": 2199,
+      "sha256": "04cc769caaa2fb3e75abd75c2770b7d933610ea9cfe0580a04c8a73bb07f689e"
+    },
+    {
+      "path": "02_Animation/23_Female_B_Directional_Transitions_V184/DIRECTIONAL_TRANSITION_MANIFEST_V184.csv",
+      "bytes": 1544,
+      "sha256": "4593542d3734c1b0aa3419bcf45fa7222d1895270a60a01cbb2a4eb84f86fe95"
+    },
+    {
+      "path": "02_Animation/23_Female_B_Directional_Transitions_V184/DIRECTIONAL_TRANSITION_QA_CHECKLIST_V184.json",
+      "bytes": 689,
+      "sha256": "4bd7b7c7e671e2dc367f14f6e84da31208d9e619216aa1fc3458d29d49cb4b7a"
+    },
+    {
+      "path": "02_Animation/23_Female_B_Directional_Transitions_V184/DIRECTIONAL_TRANSITION_SYSTEM_SPEC_V184.json",
+      "bytes": 2807,
+      "sha256": "c0612a11161b07a183a545dc74ea3267caad97c5a213966215ac35126d9526a7"
+    },
+    {
+      "path": "02_Animation/23_Female_B_Directional_Transitions_V184/README_DIRECTIONAL_TRANSITIONS_V184_RU.txt",
+      "bytes": 3079,
+      "sha256": "e72d28b934126baab78d54a6d25d4279ee650bf8783a899e6336cb20059c8938"
+    },
+    {
+      "path": "06_Tools/Unreal_5_8/Female_B_DirectionalTransitions_V184/00_PRECHECK_DIRECTIONAL_V184_UE58.py",
+      "bytes": 913,
+      "sha256": "aab1223b1bac79512abafe5fb6af7acd7de7a44313f07a32a2e079da43631c1d"
+    },
+    {
+      "path": "06_Tools/Unreal_5_8/Female_B_DirectionalTransitions_V184/01_BUILD_TRANSITION_ANIMS_V184_UE58.py",
+      "bytes": 7235,
+      "sha256": "ddffb60dcb9b78fe29bf8a7f7e813a82f403e3f6b34f4db591e91684c5543d68"
+    },
+    {
+      "path": "06_Tools/Unreal_5_8/Female_B_DirectionalTransitions_V184/02_CREATE_TRANSITION_BLENDSPACES_V184_UE58.py",
+      "bytes": 2838,
+      "sha256": "2ede98e09838bbe154a02a6a4f0c6d5812b4e561e62bebb04a41f9424c4b751d"
+    },
+    {
+      "path": "06_Tools/Unreal_5_8/Female_B_DirectionalTransitions_V184/03_VALIDATE_DIRECTIONAL_V184_UE58.py",
+      "bytes": 1634,
+      "sha256": "3ad5041d4d318364eb359eab3ca897cd71fa8b0d571fa0d9ca2a9c54e99d7a25"
+    },
+    {
+      "path": "06_Tools/Unreal_5_8/Female_B_DirectionalTransitions_V184/PluginSource/IronOathAnimationRuntime/IronOathAnimationRuntime.uplugin",
+      "bytes": 501,
+      "sha256": "9fa3e9dde7b954b52a553fc2b983bb2471e0826cb977c1bc86a6422a5410ef74"
+    },
+    {
+      "path": "06_Tools/Unreal_5_8/Female_B_DirectionalTransitions_V184/PluginSource/IronOathAnimationRuntime/README_PLUGIN_RU.txt",
+      "bytes": 782,
+      "sha256": "f8cd16ce90d7397a3030e4384797b4997ff89d34a474016626c216020bdf301e"
+    },
+    {
+      "path": "06_Tools/Unreal_5_8/Female_B_DirectionalTransitions_V184/PluginSource/IronOathAnimationRuntime/Source/IronOathAnimationRuntime/IronOathAnimationRuntime.Build.cs",
+      "bytes": 324,
+      "sha256": "176d491360e2e40e227417c5aa1cc24abaf824d5e211adda03dbc58f284d932b"
+    },
+    {
+      "path": "06_Tools/Unreal_5_8/Female_B_DirectionalTransitions_V184/PluginSource/IronOathAnimationRuntime/Source/IronOathAnimationRuntime/Private/IronOathAnimationRuntime.cpp",
+      "bytes": 98,
+      "sha256": "c33b5c8775fb57c811edcb4127bf2a3d0c9438925828acee8d6e7197adf5cd83"
+    },
+    {
+      "path": "06_Tools/Unreal_5_8/Female_B_DirectionalTransitions_V184/PluginSource/IronOathAnimationRuntime/Source/IronOathAnimationRuntime/Private/IronOathFemaleBAnimInstance.cpp",
+      "bytes": 19789,
+      "sha256": "d2c77e1bc046e8c7b59c32f88ca777f89f8ea0da75a7a931762784f1ff5d3333"
+    },
+    {
+      "path": "06_Tools/Unreal_5_8/Female_B_DirectionalTransitions_V184/PluginSource/IronOathAnimationRuntime/Source/IronOathAnimationRuntime/Public/IronOathFemaleBAnimInstance.h",
+      "bytes": 12798,
+      "sha256": "9f8eb8074e2d87dd57f593739850a1c923a15bf2cc1dff61aa2117b6dd062ff8"
+    },
+    {
+      "path": "06_Tools/Unreal_5_8/Female_B_DirectionalTransitions_V184/README_RUN_ORDER_V184_RU.txt",
+      "bytes": 294,
+      "sha256": "59146d963dd7ac6a56f551e3e2514f811a0fcd940d072f0a914d236796af4e7d"
+    },
+    {
+      "path": "README_PART3_FIX5_DIRECTIONAL_RU.txt",
+      "bytes": 792,
+      "sha256": "2fa2d3588a004b2c333a2ec9f7522ef87fa5ac35b3b80de9b5400e89ae500db3"
+    }
+  ],
+  "limitations": [
+    "Unreal Engine is not available in this container, so the C++ module cannot be linked against UE5.8 here.",
+    "Generated AnimationSequence/BlendSpace assets are created only when the included Python scripts run inside Unreal Editor 5.8.",
+    "AnimGraph transition states and manual in-place DistanceToStop calibration must be compiled/validated in the user project."
+  ],
+  "status": "prepared_for_ue58_editor_validation"
+}

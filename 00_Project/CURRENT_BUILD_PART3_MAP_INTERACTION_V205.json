@@ -1,0 +1,8 @@
+{
+  "part": "PART3_MAP_INTERACTION",
+  "current_version": "V205",
+  "title": "FEMALE_B_PHYSICAL_MAP_ANIMATION_GENERATOR",
+  "canonical_path": "02_Animation/44_Female_B_Physical_Map_V205",
+  "base": "V204",
+  "status": "CHARACTER_BLOCKOUT_GENERATOR_READY; BLENDER_QA_REQUIRED; UE5_UASSETS_NOT_GENERATED"
+}

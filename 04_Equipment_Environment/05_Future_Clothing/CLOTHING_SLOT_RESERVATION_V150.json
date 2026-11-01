@@ -1,0 +1,37 @@
+{
+  "version": "v150",
+  "status": "RESERVED_ONLY_NO_CLOTHING_ASSETS_CREATED",
+  "reservedSlots": [
+    "Head",
+    "Chest",
+    "Hands",
+    "Legs",
+    "Feet",
+    "Back",
+    "Belt",
+    "Shoulders",
+    "Accessory"
+  ],
+  "futureBodyHideRegions": [
+    "Head_HairCovered",
+    "Torso_Upper",
+    "Torso_Lower",
+    "Arm_L",
+    "Arm_R",
+    "Hand_L",
+    "Hand_R",
+    "Pelvis",
+    "Thigh_L",
+    "Thigh_R",
+    "Calf_L",
+    "Calf_R",
+    "Foot_L",
+    "Foot_R"
+  ],
+  "rules": [
+    "No body polygons are hidden in v150.",
+    "No clothing meshes/textures/physics were generated.",
+    "Future masks must be authored against final low-poly vertex/topology identity.",
+    "Equipment sockets remain valid independently of future clothing system."
+  ]
+}

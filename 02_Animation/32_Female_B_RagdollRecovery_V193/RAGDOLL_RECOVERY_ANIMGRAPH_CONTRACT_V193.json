@@ -1,0 +1,24 @@
+{
+  "version": "V193",
+  "anim_instance": "UIronOathFemaleBAnimInstance",
+  "exposed_runtime_values": [
+    "bRagdollPhysicsActive",
+    "bRagdollRecoveryActive",
+    "GetUpOrientationIndex"
+  ],
+  "snapshot": {
+    "name": "IronOathRagdollPose",
+    "source": "UAnimInstance::SavePoseSnapshot before physics is disabled"
+  },
+  "animgraph_order": [
+    "normal locomotion / combat graph",
+    "when bRagdollRecoveryActive: Pose Snapshot (IronOathRagdollPose)",
+    "blend snapshot into Slot FullBodyRecovery",
+    "after montage: return to normal locomotion"
+  ],
+  "slot": "FullBodyRecovery",
+  "notes": [
+    "Do not place Foot IK after the full-body recovery result unless its alpha is forced to zero during recovery.",
+    "Get-Up montage is full-body and should override combat/aim layers during recovery."
+  ]
+}

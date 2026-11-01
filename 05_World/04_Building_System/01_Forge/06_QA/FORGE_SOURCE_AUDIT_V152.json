@@ -1,0 +1,78 @@
+{
+  "asset": "Forge_version_1_SOURCE",
+  "source": "Tripo FBX",
+  "status": "SOURCE_NOT_GAME_READY",
+  "fbxVersion": 7400,
+  "unitScaleFactor": 100.0,
+  "interpretedUnit": "meter_per_scene_unit",
+  "geometry": {
+    "meshObjects": 1,
+    "vertices": 926451,
+    "faces": 1853187,
+    "triangles": 1853187,
+    "faceTopology": {
+      "triangles": 1853187,
+      "quads": 0,
+      "ngons": 0
+    },
+    "aabbSceneUnits": {
+      "x": [
+        -0.48974609375,
+        0.48974609375
+      ],
+      "y": [
+        0.0,
+        0.7151488065719604
+      ],
+      "z": [
+        -0.450927734375,
+        0.450927734375
+      ]
+    },
+    "dimensionsSceneUnits": {
+      "x": 0.9794921875,
+      "y": 0.7151488065719604,
+      "z": 0.90185546875
+    },
+    "unusedVertices": 0,
+    "degenerateFaces": 0,
+    "boundaryEdges": 42,
+    "nonManifoldEdges": 18,
+    "maxEdgeSharing": 4
+  },
+  "renderData": {
+    "materials": 1,
+    "uvSets": 1,
+    "normals": true,
+    "tangentsStored": false,
+    "skinDeformers": 0
+  },
+  "textures": {
+    "baseColor": {
+      "path": "01_Source/Textures/Forge_version_1_basecolor_4K.jpg",
+      "resolution": [
+        4096,
+        4096
+      ]
+    },
+    "normal": null,
+    "roughness": null,
+    "metallic": null,
+    "ao": null
+  },
+  "collision": {
+    "present": false
+  },
+  "lods": {
+    "present": false
+  },
+  "blockingIssues": [
+    "1.85M triangles is too heavy for a repeatable player-placeable MMORPG building",
+    "export scale is miniature for a walk-in forge and must be calibrated to character/door height",
+    "18 non-manifold edges require cleanup",
+    "no gameplay collision",
+    "only Base Color is supplied; production PBR maps are missing",
+    "single monolithic mesh has no authored functional sub-parts/interactions"
+  ],
+  "safeToUseAsSource": true
+}

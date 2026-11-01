@@ -1,0 +1,20 @@
+{
+  "version": "V214.3",
+  "access_grade_caps_deg": {
+    "SHORT_ACCESS_TRACK": 18.0,
+    "CART_ACCESS_CORRIDOR": 13.5,
+    "MILITARY_ACCESS_CORRIDOR": 14.0
+  },
+  "earthwork_policy": {
+    "preferred_max_abs_cut_fill_m": 5.0,
+    "linear_trench_forbidden": true,
+    "switchbacks_preferred": true
+  },
+  "traversal": {
+    "cart_road": "CART_AND_MOUNTED_HORSE",
+    "mountain_road": "MOUNTED_HORSE_AND_PACK_NO_WAGON",
+    "pack_trail": "PACK_ANIMAL_OR_CAUTION_MOUNT_NO_WAGON",
+    "steep_pack_trail": "FOOT_OR_LED_ANIMAL_NO_WAGON"
+  },
+  "bridge_policy": "3D_DEFERRED; reserved crossing required where route intersects permanent water"
+}

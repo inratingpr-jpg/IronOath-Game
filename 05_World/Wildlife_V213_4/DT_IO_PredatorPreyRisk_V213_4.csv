@@ -1,0 +1,11 @@
+Factor,Weight,Meaning
+Juvenile,4.0,young prey is easier to catch
+Subadult,2.0,less experienced and smaller prey
+Elder,1.5,reduced condition risk
+Wounded,4.5,injury increases selection priority
+LowHealth,5.0,immediate vulnerability
+LowCondition,3.5,fatigue or hunger increases vulnerability
+SeparatedFromHerd,4.0,isolation increases vulnerability
+ProtectingAdults,-4.5,nearby adults increase attack risk
+PredatorHunger,3.0,hungry predator accepts greater risk
+AttackRisk,-2.5,group defense and terrain reduce selection

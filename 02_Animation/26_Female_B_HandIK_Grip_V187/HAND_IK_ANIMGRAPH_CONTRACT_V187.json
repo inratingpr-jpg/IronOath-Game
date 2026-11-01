@@ -1,0 +1,84 @@
+{
+  "version": "V187",
+  "asset": "ABP_FemaleB",
+  "contract": "HandIKGrip",
+  "requiredRuntimeClass": "UIronOathFemaleBAnimInstance",
+  "inputSpace": "Component Space for all IK effector/pole outputs",
+  "nodes": [
+    {
+      "order": 1,
+      "node": "UseCachedPose",
+      "name": "UpperBodyPose_V186"
+    },
+    {
+      "order": 2,
+      "node": "TransformModifyBone",
+      "bone": "spine_03",
+      "translation": "UpperBodyImpulseTranslationCS",
+      "rotation": "UpperBodyImpulseRotation",
+      "alpha": "max(RecoilAlpha, ToolImpactAlpha)",
+      "space": "ComponentSpace",
+      "note": "Apply impulse before hand IK so the secondary hand is re-solved onto the item."
+    },
+    {
+      "order": 3,
+      "node": "TwoBoneIK",
+      "ikBone": "hand_r",
+      "effector": "RightHandGripTargetCS.Translation",
+      "jointTarget": "RightElbowPoleCS",
+      "effectorSpace": "ComponentSpace",
+      "jointTargetSpace": "ComponentSpace",
+      "alpha": "RightHandIKAlpha",
+      "allowStretching": false,
+      "note": "Optional. Usually zero because the item is attached to hand_r."
+    },
+    {
+      "order": 4,
+      "node": "TransformModifyBone",
+      "bone": "hand_r",
+      "rotation": "RightHandGripTargetCS.Rotation",
+      "rotationMode": "Replace",
+      "rotationSpace": "ComponentSpace",
+      "alpha": "RightHandIKAlpha"
+    },
+    {
+      "order": 5,
+      "node": "TwoBoneIK",
+      "ikBone": "hand_l",
+      "effector": "LeftHandGripTargetCS.Translation",
+      "jointTarget": "LeftElbowPoleCS",
+      "effectorSpace": "ComponentSpace",
+      "jointTargetSpace": "ComponentSpace",
+      "alpha": "LeftHandIKAlpha",
+      "allowStretching": false
+    },
+    {
+      "order": 6,
+      "node": "TransformModifyBone",
+      "bone": "hand_l",
+      "rotation": "LeftHandGripTargetCS.Rotation",
+      "rotationMode": "Replace",
+      "rotationSpace": "ComponentSpace",
+      "alpha": "LeftHandIKAlpha"
+    },
+    {
+      "order": 7,
+      "node": "OutputPose",
+      "note": "Do not route leg/pelvis chains through V187."
+    }
+  ],
+  "equipmentBlueprintContract": [
+    "Attach equipped item to hand_r (or an existing character weapon socket parented to hand_r).",
+    "On equip/movement update, read item sockets Grip_R and Grip_L.",
+    "Call SetHandGripMode(mode,true,false) for normal right-primary equipment.",
+    "Call SetHandGripTargetsWorldSpace(Grip_R world transform, Grip_L world transform, right elbow pole world, left elbow pole world).",
+    "For one-hand Knife/Sword modes Grip_L is ignored automatically.",
+    "For Axe/Pickaxe/Spear the left arm blends to Grip_L automatically.",
+    "Call ClearHandGrip on unequip."
+  ],
+  "safety": [
+    "Do not enable RightHandIKAlpha merely because a Grip_R socket exists; the attached right hand should normally drive the item, not chase it.",
+    "Place elbow poles slightly forward/outward from each elbow to prevent flipping.",
+    "Hand IK should run after V186 torso/Aim Offset and after recoil/impact offsets."
+  ]
+}

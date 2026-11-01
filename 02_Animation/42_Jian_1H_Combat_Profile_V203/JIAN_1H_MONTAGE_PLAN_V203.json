@@ -1,0 +1,74 @@
+{
+  "version": "V203",
+  "montage": "AM_Female_Jian1H_Combat",
+  "slotPolicy": {
+    "upper": "UpperBody_Combat",
+    "full": "FullBody_Combat"
+  },
+  "sections": [
+    {
+      "name": "Light1",
+      "state": "jianLight1",
+      "next": [
+        "Light2",
+        "End"
+      ]
+    },
+    {
+      "name": "Light2",
+      "state": "jianLight2",
+      "next": [
+        "Light3",
+        "End"
+      ]
+    },
+    {
+      "name": "Light3",
+      "state": "jianLight3",
+      "next": [
+        "End"
+      ]
+    },
+    {
+      "name": "Heavy",
+      "state": "jianHeavy",
+      "next": [
+        "End"
+      ]
+    },
+    {
+      "name": "Lunge",
+      "state": "jianLunge",
+      "next": [
+        "End"
+      ]
+    },
+    {
+      "name": "Parry",
+      "state": "parry",
+      "next": [
+        "Counter",
+        "End"
+      ]
+    },
+    {
+      "name": "Counter",
+      "state": "jianCounterThrust",
+      "requires": "ParrySuccess",
+      "next": [
+        "End"
+      ]
+    }
+  ],
+  "comboInputBufferSeconds": 0.18,
+  "cancelPolicy": {
+    "dodge": "recovery_only",
+    "parry": "selected_recovery_windows",
+    "death_knockdown": "always_higher_priority"
+  },
+  "rootMotionStates": [
+    "jianHeavy",
+    "jianLunge"
+  ],
+  "notes": "Actual montage assets are not present in archive and must be authored/imported in UE5.8."
+}

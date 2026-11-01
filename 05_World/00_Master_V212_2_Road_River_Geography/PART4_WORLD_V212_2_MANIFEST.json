@@ -1,0 +1,26 @@
+{
+  "part": "PART4",
+  "version": "V212.2",
+  "title": "ROAD_RIVER_GEOGRAPHY",
+  "base_world": "V212.1_WORLD_GEOGRAPHY_SCULPT",
+  "status": "PASS_WITH_5_GRADE_TOLERANCE_AND_2_RIVER_BED_REVIEWS",
+  "world_size_m": [
+    16000,
+    9000
+  ],
+  "master_grid": [
+    4033,
+    2269
+  ],
+  "road_count": 43,
+  "river_centerline_segments": 39,
+  "road_water_crossing_count": 0,
+  "mine_count": 22,
+  "natural_cave_count": 5,
+  "authoritative_terrain": "Terrain_Master/IronOath_V212_2_ROAD_INTEGRATED_ELEVATION_4033x2269_F32.raw",
+  "authoritative_roads": "Roads/ROADS_FINAL_LOCAL_M_V212_2.geojson",
+  "qa": "QA/WORLD_ROAD_RIVER_GEOGRAPHY_QA_V212_2.json",
+  "active_road_network_components": 5,
+  "planned_connector_count": 4,
+  "planned_water_crossing_connector_count": 2
+}

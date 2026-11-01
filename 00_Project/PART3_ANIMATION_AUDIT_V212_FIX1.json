@@ -1,0 +1,26 @@
+{
+  "projectBuild": "v212.1E",
+  "part": "PART_3_ANIMATION_UE5",
+  "patch": "animation-v180-core-fix1",
+  "engine": "UE 5.8",
+  "historicalSource": "v179 real locomotion generator",
+  "preservesHistoricalFiles": true,
+  "findings": [
+    "Archive contains no .uasset animation assets; real assets are generated inside Unreal Editor.",
+    "v179 procedural clip duration used an off-by-one frame convention inconsistent with its own manifest durations.",
+    "v179 had no Land Hard clip although AnimBP v120 contract requires it.",
+    "v179 QA checked existence/non-empty only and did not verify duration or Female B skeleton binding.",
+    "UE5.8 documents RunBatchRetarget as the preferred batch retarget API; duplicate_and_retarget is deprecated but retained as fallback."
+  ],
+  "added": [
+    "02_Animation/19_Female_B_Real_Locomotion_V180",
+    "06_Tools/Unreal_5_8/Female_B_RealAnimations_V180",
+    "09_Documentation/Animation/V180_Female_B_Real_Locomotion"
+  ],
+  "realCoreClipCountAfterPatch": 15,
+  "notClaimed": [
+    "No Unreal Editor execution was possible in this container.",
+    "No .uasset is claimed created in this archive.",
+    "Visual foot sliding / deformation still requires UE5.8 PIE or animation editor QA."
+  ]
+}

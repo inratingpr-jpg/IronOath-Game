@@ -1,0 +1,7 @@
+{
+  "collisionType": "SIMPLE_BOX",
+  "blocksPlayer": true,
+  "blocksWorldDynamic": true,
+  "simulatesPhysics": false,
+  "structuralChild": true
+}

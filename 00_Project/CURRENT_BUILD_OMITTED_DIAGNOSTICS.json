@@ -1,0 +1,297 @@
+[
+  {
+    "path": "PART4_FILE_INDEX_V207.csv",
+    "bytes": 10296,
+    "reason": "historical_file_index"
+  },
+  {
+    "path": "WORKING_MERGE_FILE_INDEX_V211_10.csv",
+    "bytes": 138540,
+    "reason": "historical_file_index"
+  },
+  {
+    "path": "WORKING_MERGE_FILE_INDEX_V204.csv",
+    "bytes": 124317,
+    "reason": "historical_file_index"
+  },
+  {
+    "path": "WORKING_MERGE_FILE_INDEX_V212_2.csv",
+    "bytes": 3091,
+    "reason": "historical_file_index"
+  },
+  {
+    "path": "PART4_FILE_INDEX_V205.csv",
+    "bytes": 7874,
+    "reason": "historical_file_index"
+  },
+  {
+    "path": "PATCH_FILE_INDEX_V191.csv",
+    "bytes": 5159,
+    "reason": "historical_file_index"
+  },
+  {
+    "path": "WORKING_MERGE_FILE_INDEX_V204_JIAN1H.csv",
+    "bytes": 158979,
+    "reason": "historical_file_index"
+  },
+  {
+    "path": "WORKING_MERGE_FILE_INDEX_V211_9.csv",
+    "bytes": 136666,
+    "reason": "historical_file_index"
+  },
+  {
+    "path": "FULL_FILE_INDEX_V202.csv",
+    "bytes": 189741,
+    "reason": "historical_file_index"
+  },
+  {
+    "path": "PATCH_FILE_INDEX_V199.csv",
+    "bytes": 6639,
+    "reason": "historical_file_index"
+  },
+  {
+    "path": "WORKING_MERGE_FILE_INDEX_V212_1.csv",
+    "bytes": 2358,
+    "reason": "historical_file_index"
+  },
+  {
+    "path": "PATCH_FILE_INDEX_V198.csv",
+    "bytes": 6208,
+    "reason": "historical_file_index"
+  },
+  {
+    "path": "PATCH_FILE_INDEX_V201.csv",
+    "bytes": 11477,
+    "reason": "historical_file_index"
+  },
+  {
+    "path": "PATCH_FILE_INDEX_V193.csv",
+    "bytes": 5602,
+    "reason": "historical_file_index"
+  },
+  {
+    "path": "WORKING_MERGE_FILE_INDEX_V211_11.csv",
+    "bytes": 142353,
+    "reason": "historical_file_index"
+  },
+  {
+    "path": "FULL_FILE_INDEX_V203.csv",
+    "bytes": 191545,
+    "reason": "historical_file_index"
+  },
+  {
+    "path": "WORKING_MERGE_FILE_INDEX_V211_6_1.csv",
+    "bytes": 131731,
+    "reason": "historical_file_index"
+  },
+  {
+    "path": "PATCH_FILE_INDEX_V194.csv",
+    "bytes": 66525,
+    "reason": "historical_file_index"
+  },
+  {
+    "path": "WORKING_MERGE_FILE_INDEX_V212_6_2.csv",
+    "bytes": 11041,
+    "reason": "historical_file_index"
+  },
+  {
+    "path": "WORKING_MERGE_FILE_INDEX_V211_5.csv",
+    "bytes": 131463,
+    "reason": "historical_file_index"
+  },
+  {
+    "path": "WORKING_MERGE_FILE_INDEX_V211_6.csv",
+    "bytes": 131505,
+    "reason": "historical_file_index"
+  },
+  {
+    "path": "WORKING_MERGE_FILE_INDEX_V212_8.csv",
+    "bytes": 192042,
+    "reason": "historical_file_index"
+  },
+  {
+    "path": "PATCH_FILE_INDEX_V197.csv",
+    "bytes": 6003,
+    "reason": "historical_file_index"
+  },
+  {
+    "path": "PATCH_FILE_INDEX_V200.csv",
+    "bytes": 169133,
+    "reason": "historical_file_index"
+  },
+  {
+    "path": "PATCH_FILE_INDEX_V196.csv",
+    "bytes": 5610,
+    "reason": "historical_file_index"
+  },
+  {
+    "path": "PART4_FILE_INDEX_V208.csv",
+    "bytes": 11456,
+    "reason": "historical_file_index"
+  },
+  {
+    "path": "PATCH_FILE_INDEX_V190.csv",
+    "bytes": 3829,
+    "reason": "historical_file_index"
+  },
+  {
+    "path": "WORKING_MERGE_FILE_INDEX_V212_6_1.csv",
+    "bytes": 8028,
+    "reason": "historical_file_index"
+  },
+  {
+    "path": "PATCH_FILE_INDEX_V189.csv",
+    "bytes": 5503,
+    "reason": "historical_file_index"
+  },
+  {
+    "path": "PART4_FILE_INDEX_V206.csv",
+    "bytes": 9135,
+    "reason": "historical_file_index"
+  },
+  {
+    "path": "WORKING_MERGE_FILE_INDEX_V212_7.csv",
+    "bytes": 188610,
+    "reason": "historical_file_index"
+  },
+  {
+    "path": "WORKING_MERGE_FILE_INDEX_V212_8_1.csv",
+    "bytes": 195494,
+    "reason": "historical_file_index"
+  },
+  {
+    "path": "WORKING_MERGE_FILE_INDEX_V212_4.csv",
+    "bytes": 172991,
+    "reason": "historical_file_index"
+  },
+  {
+    "path": "WORKING_MERGE_FILE_INDEX_V211_7.csv",
+    "bytes": 133327,
+    "reason": "historical_file_index"
+  },
+  {
+    "path": "PATCH_FILE_INDEX_V192.csv",
+    "bytes": 5669,
+    "reason": "historical_file_index"
+  },
+  {
+    "path": "PART4_FILE_INDEX_V204.csv",
+    "bytes": 7185,
+    "reason": "historical_file_index"
+  },
+  {
+    "path": "WORKING_MERGE_FILE_INDEX_V211_8.csv",
+    "bytes": 135056,
+    "reason": "historical_file_index"
+  },
+  {
+    "path": "05_World/00_Master_V212_8_2_Terrain_Rescue_Mountain_Rebuild/Terrain_Master/IronOath_V212_8_2_REBUILT_ELEVATION_4033x2269_F32.raw",
+    "bytes": 36603508,
+    "reason": "intermediate_or_diagnostic_raw"
+  },
+  {
+    "path": "05_World/00_Master_V212_8_2_Terrain_Rescue_Mountain_Rebuild/Terrain_Master/IronOath_V212_8_2_SLOPE_DEG_4033x2269_F32.raw",
+    "bytes": 36603508,
+    "reason": "intermediate_or_diagnostic_raw"
+  },
+  {
+    "path": "05_World/00_Master_V212_8_1_Desert_Oasis_Network/Terrain_Master/IronOath_V212_8_1_DELTA_FROM_V212_8_F32.raw",
+    "bytes": 36603508,
+    "reason": "intermediate_or_diagnostic_raw"
+  },
+  {
+    "path": "05_World/00_Master_V212_8_1_Desert_Oasis_Network/Terrain_Master/IronOath_V212_8_1_OASIS_NETWORK_ELEVATION_4033x2269_F32.raw",
+    "bytes": 36603508,
+    "reason": "intermediate_or_diagnostic_raw"
+  },
+  {
+    "path": "05_World/00_Master_V212_8_Freshwater_Fish_Desert_Relief/Terrain_Master/IronOath_V212_8_DESERT_RELIEF_DELTA_FROM_V212_7_F32.raw",
+    "bytes": 36603508,
+    "reason": "intermediate_or_diagnostic_raw"
+  },
+  {
+    "path": "05_World/00_Master_V212_8_Freshwater_Fish_Desert_Relief/Terrain_Master/IronOath_V212_8_FISH_DESERT_RELIEF_ELEVATION_4033x2269_F32.raw",
+    "bytes": 36603508,
+    "reason": "intermediate_or_diagnostic_raw"
+  },
+  {
+    "path": "05_World/00_Master_V212_World_Geography_Core/Terrain_Master/IronOath_V212_MASTER_ELEVATION_4033x2269_F32.raw",
+    "bytes": 36603508,
+    "reason": "intermediate_or_diagnostic_raw"
+  },
+  {
+    "path": "05_World/00_Master_V212_World_Geography_Core/Terrain_Master/IronOath_V212_SLOPE_DEG_4033x2269_F32.raw",
+    "bytes": 36603508,
+    "reason": "intermediate_or_diagnostic_raw"
+  },
+  {
+    "path": "05_World/00_Master_V212_7_Land_Fauna_Desert_Oasis/Terrain_Master/IronOath_V212_7_OASIS_INTEGRATED_ELEVATION_4033x2269_F32.raw",
+    "bytes": 36603508,
+    "reason": "intermediate_or_diagnostic_raw"
+  },
+  {
+    "path": "05_World/00_Master_V212_7_Land_Fauna_Desert_Oasis/Terrain_Master/IronOath_V212_7_DELTA_FROM_V212_2_F32.raw",
+    "bytes": 36603508,
+    "reason": "intermediate_or_diagnostic_raw"
+  },
+  {
+    "path": "05_World/00_Master_V212_2_Road_River_Geography/Terrain_Master/IronOath_V212_2_SLOPE_DEG_4033x2269_F32.raw",
+    "bytes": 36603508,
+    "reason": "intermediate_or_diagnostic_raw"
+  },
+  {
+    "path": "05_World/00_Master_V212_2_Road_River_Geography/Terrain_Master/IronOath_V212_2_DELTA_FROM_V212_1_F32.raw",
+    "bytes": 36603508,
+    "reason": "intermediate_or_diagnostic_raw"
+  },
+  {
+    "path": "05_World/00_Master_V212_2_Road_River_Geography/Terrain_Master/IronOath_V212_2_ROAD_INTEGRATED_ELEVATION_4033x2269_F32.raw",
+    "bytes": 36603508,
+    "reason": "intermediate_or_diagnostic_raw"
+  },
+  {
+    "path": "05_World/00_Master_V212_8_3_Road_Mountain_Pass_Conform/Terrain_Master/IronOath_V212_8_3_SLOPE_DEG_4033x2269_F32.raw",
+    "bytes": 36603508,
+    "reason": "intermediate_or_diagnostic_raw"
+  },
+  {
+    "path": "05_World/00_Master_V212_8_3_Road_Mountain_Pass_Conform/Terrain_Master/IronOath_V212_8_3_PASS_SADDLES_ELEVATION_4033x2269_F32.raw",
+    "bytes": 36603508,
+    "reason": "intermediate_or_diagnostic_raw"
+  },
+  {
+    "path": "05_World/00_Master_V212_1_Geography_Sculpt/Terrain_Master/IronOath_V212_1_SLOPE_DEG_4033x2269_F32.raw",
+    "bytes": 36603508,
+    "reason": "intermediate_or_diagnostic_raw"
+  },
+  {
+    "path": "05_World/00_Master_V212_1_Geography_Sculpt/Terrain_Master/IronOath_V212_1_DELTA_FROM_V212_F32.raw",
+    "bytes": 36603508,
+    "reason": "intermediate_or_diagnostic_raw"
+  },
+  {
+    "path": "05_World/00_Master_V212_1_Geography_Sculpt/Terrain_Master/IronOath_V212_1_SCULPTED_ELEVATION_4033x2269_F32.raw",
+    "bytes": 36603508,
+    "reason": "intermediate_or_diagnostic_raw"
+  },
+  {
+    "path": "05_World/00_Master_V212_1_Geography_Sculpt/Terrain_Master/IronOath_V212_1_CURVATURE_PROXY_F32.raw",
+    "bytes": 36603508,
+    "reason": "intermediate_or_diagnostic_raw"
+  },
+  {
+    "path": "05_World/00_Master_V212_9_1_Transition_Relief_Fix/Terrain_Master/IronOath_V212_9_1_SLOPE_DEG_4033x2269_F32.raw",
+    "bytes": 36603508,
+    "reason": "intermediate_or_diagnostic_raw"
+  },
+  {
+    "path": "05_World/00_Master_V212_9_1_Transition_Relief_Fix/Terrain_Master/IronOath_V212_9_1_DELTA_FROM_V212_8_3_F32.raw",
+    "bytes": 36603508,
+    "reason": "intermediate_or_diagnostic_raw"
+  },
+  {
+    "path": "02_Animation/43_Jian_1H_Animation_Blockout_V204/GeneratorPackage/WeaponSource/Jian01/Source/ORIGINAL_UPLOAD_SM_IO_Chinese_Jian_01.zip",
+    "bytes": 10975699,
+    "reason": "duplicate_source_archive"
+  }
+]

@@ -1,0 +1,10 @@
+IronOath v139 — Death / Finish Variants
+
+1. Это контракт анимаций, а не готовые .uasset клипы.
+2. Damage/health остаются gameplay-authoritative. Сервер выбирает cause/direction/variant/start time.
+3. Слои: directional combat, weapon-specific, collapse, fall impact, drowning, mounted, vehicle, finish reaction.
+4. Для большинства смертей используется timed handoff Animation Montage -> ragdoll. Для high/extreme fall handoff ранний.
+5. Drowning использует отдельную последовательность и будущую water-physics/buoyancy, а не обычный наземный ragdoll handoff.
+6. После death ragdoll recovery запрещён.
+7. Mounted/vehicle fatal states должны отсоединить персонажа от SeatAnchor при старте ragdoll.
+8. Skeleton v115 не менять. Финальную проверку collision/self-intersection/PhysicsAsset делать после импорта готовой 3D-модели.

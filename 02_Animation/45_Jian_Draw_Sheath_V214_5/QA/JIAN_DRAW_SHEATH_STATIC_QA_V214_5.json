@@ -1,0 +1,39 @@
+{
+  "version": "V214.5",
+  "baseArchive": "IronOath_v214_4_JIAN_SCABBARD_SOURCE_MASTER.zip",
+  "static": {
+    "python": [
+      {
+        "file": "build/02_Animation/45_Jian_Draw_Sheath_V214_5/Tools/IO_GENERATE_JIAN_DRAW_SHEATH_V214_5.py",
+        "status": "PASS"
+      },
+      {
+        "file": "build/02_Animation/45_Jian_Draw_Sheath_V214_5/UE5/IO_UE58_IMPORT_JIAN_DRAW_SHEATH_V214_5.py",
+        "status": "PASS"
+      }
+    ],
+    "jsonPass": 9,
+    "jsonFail": 0,
+    "csvPass": 2,
+    "csvFail": 0,
+    "cppFilesAdded": 4,
+    "pluginBuildCsChanged": false
+  },
+  "assetTruth": {
+    "scabbardSourcePreserved": true,
+    "swordSourcePreserved": true,
+    "scabbardFitFBXGenerated": false,
+    "animationFBXGenerated": false,
+    "blenderExecuted": false,
+    "ue5CompilePIE": "NOT_RUN"
+  },
+  "expectedOutputsAfterBlender": [
+    "SM_IO_Chinese_Jian_Scabbard_01_FIT.fbx",
+    "A_Female_Jian1H_Draw.fbx",
+    "A_Female_Jian1H_Sheath.fbx",
+    "A_Female_Jian1H_Draw_Fast.fbx",
+    "A_Female_Jian1H_Sheath_Fast.fbx",
+    "IronOath_FemaleB_Jian_DrawSheath_V214_5_BLOCKOUT.blend"
+  ],
+  "status": "STATIC_PASS"
+}

@@ -1,0 +1,23 @@
+{
+  "version": "V212.6.2",
+  "status": "MAP_BINDING_READY_ENEMY_TABLES_NOT_IMPLEMENTED",
+  "map_objects": [
+    "ENEMY_SIGHTING",
+    "ENEMY_CAMP",
+    "DANGER_WARNING"
+  ],
+  "forbidden": [
+    "live enemy radar",
+    "live hostile player dots",
+    "automatic camp reveal"
+  ],
+  "future_binding": [
+    "enemy_faction_or_type",
+    "observation_world_xy",
+    "observed_at_server_time",
+    "camp_world_xy",
+    "confidence",
+    "knowledge_owner"
+  ],
+  "note_ru": "Точный состав врагов и лагерей будет отдельным encounter-pass."
+}

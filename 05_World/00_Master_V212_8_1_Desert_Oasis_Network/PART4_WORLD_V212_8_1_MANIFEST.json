@@ -1,0 +1,14 @@
+{
+  "version": "V212.8.1",
+  "title": "DESERT_OASIS_NETWORK",
+  "base": "V212.8",
+  "canonical_path": "05_World/00_Master_V212_8_1_Desert_Oasis_Network",
+  "world_size_m": [
+    16000,
+    9000
+  ],
+  "oasis_count": 3,
+  "new_oases": 2,
+  "new_ephemeral_wadis": 3,
+  "status": "3_OASIS_GEOGRAPHY_NETWORK_READY; UE5_WATER_PCG_BINDING_PENDING; 3D_WILDLIFE_ASSETS_PENDING"
+}

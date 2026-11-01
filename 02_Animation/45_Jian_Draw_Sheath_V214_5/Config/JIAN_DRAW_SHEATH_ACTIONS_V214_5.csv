@@ -1,0 +1,5 @@
+﻿state,clip_target,role,duration_s,slot,root_motion,weapon_start,weapon_end,attach_notify_t,combat_ready_t,status,notes
+equipJian,A_Female_Jian1H_Draw,draw,0.78,FullBody_Combat,NO,STORED_LEFT_HIP,RIGHT_HAND,0.27,0.84,GENERATOR_READY_BLENDER_NOT_RUN,Controlled one-hand draw from left hip; left hand stabilizes scabbard; no flourish.
+unequipJian,A_Female_Jian1H_Sheath,sheath,0.88,FullBody_Combat,NO,RIGHT_HAND,STORED_LEFT_HIP,0.8,,GENERATOR_READY_BLENDER_NOT_RUN,Tip aligns to mouth before insertion; left hand stabilizes scabbard; no blind reverse-swing.
+equipJianFast,A_Female_Jian1H_Draw_Fast,draw_fast,0.48,FullBody_Combat,NO,STORED_LEFT_HIP,RIGHT_HAND,0.2,0.79,GENERATOR_READY_BLENDER_NOT_RUN,"Emergency combat draw; compact, historically grounded, no spin."
+unequipJianFast,A_Female_Jian1H_Sheath_Fast,sheath_fast,0.58,FullBody_Combat,NO,RIGHT_HAND,STORED_LEFT_HIP,0.78,,GENERATOR_READY_BLENDER_NOT_RUN,Fast but controlled return to scabbard; no throw/catch animation.

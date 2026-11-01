@@ -1,0 +1,12 @@
+layer_id,source,base_chart,knowledge_gate,min_zoom,notes
+terrain_macro,V212.2 terrain,yes,none,1.0,coarse terrain only; exact height not shown numerically
+water_major_medium,V212 water + V212.2 rivers,yes,none,1.0,existing geography only
+river_minor,V212.2 river centerlines,no,TRAVERSED/SURVEYED,3.5,appears after local knowledge
+road_regional,V212.2 roads,yes,none,1.0,regional route known on traveler chart
+road_local,V212.2 roads,no,TRAVERSED/CHARTED,1.8,reveal near traversal or chart source
+contours_fine,V212.1 50m contours,no,SURVEYED/CHARTED,3.5,"cartographic detail, not raw debug contours"
+mountain_pass,V212 POI,yes,none,1.8,public landmark
+mine,V212 mine registry,no,DISCOVERED_POI,1.8,hidden until discovered/shared
+natural_cave,V212 cave registry,no,DISCOVERED_POI,1.8,hidden until discovered/shared
+personal_pin,SaveGame,no,PLAYER_CREATED,1.0,not a world object
+planned_connector,V212.2 proposals,no,DEBUG_ONLY,1.0,never shown as active road

@@ -1,0 +1,135 @@
+{
+  "version": "v125",
+  "base": "v124_FEMALE_ANIMATION_REFINEMENT_CLEAN",
+  "stateRange": [
+    74,
+    135
+  ],
+  "combatStateCount": 62,
+  "profiles": {
+    "unarmed": {
+      "id": 0,
+      "stance": "combatIdleUnarmed",
+      "equip": null,
+      "unequip": null,
+      "rightGrip": "fist",
+      "leftGrip": "fist",
+      "handIK": false,
+      "twoHandIK": false
+    },
+    "oneHand": {
+      "id": 1,
+      "stance": "combatIdleOneHand",
+      "equip": "equipOneHand",
+      "unequip": "unequipOneHand",
+      "rightGrip": "oneHandWeapon",
+      "leftGrip": "relaxed",
+      "handIK": true,
+      "twoHandIK": false,
+      "socketR": "weapon_r"
+    },
+    "swordShield": {
+      "id": 2,
+      "stance": "combatIdleSwordShield",
+      "equip": "equipShield",
+      "unequip": "unequipShield",
+      "rightGrip": "oneHandWeapon",
+      "leftGrip": "shield",
+      "handIK": true,
+      "twoHandIK": true,
+      "socketR": "weapon_r",
+      "socketL": "weapon_l"
+    },
+    "twoHand": {
+      "id": 3,
+      "stance": "combatIdleTwoHand",
+      "equip": "equipTwoHand",
+      "unequip": "unequipTwoHand",
+      "rightGrip": "twoHandWeapon",
+      "leftGrip": "twoHandWeapon",
+      "handIK": true,
+      "twoHandIK": true,
+      "socketR": "weapon_r",
+      "secondaryHandTarget": "WeaponGrip_L"
+    },
+    "spear": {
+      "id": 4,
+      "stance": "combatIdleSpear",
+      "equip": "equipSpear",
+      "unequip": "unequipSpear",
+      "rightGrip": "twoHandWeapon",
+      "leftGrip": "twoHandWeapon",
+      "handIK": true,
+      "twoHandIK": true,
+      "socketR": "weapon_r",
+      "secondaryHandTarget": "SpearGrip_L"
+    },
+    "bow": {
+      "id": 5,
+      "stance": "combatIdleBow",
+      "equip": "equipBow",
+      "unequip": "unequipBow",
+      "rightGrip": "bowDraw",
+      "leftGrip": "bowSupport",
+      "handIK": true,
+      "twoHandIK": true,
+      "socketL": "weapon_l",
+      "drawHandTarget": "BowString_R"
+    }
+  },
+  "layering": {
+    "locomotion": "v124 lower-body / base pose remains active during stance and upper-body attacks",
+    "upperBodySlot": "UpperBody_Combat",
+    "fullBodySlot": "FullBody_Combat",
+    "additiveAimSlot": "AimOffset_Combat",
+    "order": [
+      "base locomotion",
+      "female natural motion reduced in combat",
+      "combat stance/additive",
+      "combat montage",
+      "proportional Control Rig",
+      "Hand IK / weapon targets",
+      "finger grip profile",
+      "pose-driver correctives",
+      "cloth/hair secondary physics"
+    ]
+  },
+  "inputPreview": {
+    "toggleCombat": "F",
+    "profiles": "1..6",
+    "lightAttack": "Mouse1",
+    "blockOrAim": "Mouse2 hold",
+    "heavyAttack": "Q",
+    "parry": "R",
+    "dodge": "X + movement direction"
+  },
+  "comboWindows": {
+    "unarmed": [
+      0.16,
+      0.3
+    ],
+    "oneHand": [
+      0.18,
+      0.34
+    ],
+    "twoHand": [
+      0.24,
+      0.42
+    ],
+    "spear": [
+      0.2,
+      0.36
+    ]
+  },
+  "gripSource": "FINGER_RIG_TOPOLOGY_V108.json",
+  "handBoneCount": 32,
+  "fingerBoneCount": 30,
+  "rules": [
+    "combat is disabled automatically in swimming/underwater states",
+    "weapon stance does not modify skeleton proportions or character morphs",
+    "upper-body attacks preserve directional locomotion below pelvis when clip is marked upperBodyMontage",
+    "full-body attacks/dodges/reactions temporarily override locomotion through montage/root-motion policy",
+    "two-hand/spear/bow off-hand placement must be solved with Hand IK against weapon targets",
+    "ragdoll is a runtime physics transition, not stored in appearance presets"
+  ]
+}

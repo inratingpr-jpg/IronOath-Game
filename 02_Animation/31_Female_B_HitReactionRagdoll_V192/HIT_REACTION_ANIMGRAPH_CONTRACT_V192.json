@@ -1,0 +1,14 @@
+{
+  "version": "V192",
+  "slot_required": "FullBodyReaction",
+  "placement": "after base locomotion and before final output pose",
+  "montage_policy": {
+    "hit_reactions": "FullBodyReaction",
+    "guard_break": "FullBodyReaction",
+    "poise_break": "FullBodyReaction",
+    "parried_stagger": "FullBodyReaction",
+    "death": "FullBodyReaction"
+  },
+  "priority": "Death/Ragdoll > FullBodyReaction > UpperBodyCombat > Aim/Look > Locomotion",
+  "note": "Montage_Play requires the FullBodyReaction Slot to exist in the AnimGraph. V192 does not rewrite the graph automatically."
+}

@@ -1,0 +1,90 @@
+{
+  "version": "V212.3",
+  "title": "GAME_CARTOGRAPHY_SYSTEM",
+  "world_size_m": [
+    16000,
+    9000
+  ],
+  "authoritative_geography": {
+    "terrain": "../00_Master_V212_2_Road_River_Geography/Terrain_Master/IronOath_V212_2_ROAD_INTEGRATED_ELEVATION_4033x2269_F32.raw",
+    "roads": "../00_Master_V212_2_Road_River_Geography/Roads/ROADS_FINAL_LOCAL_M_V212_2.geojson",
+    "rivers": "../00_Master_V212_2_Road_River_Geography/Hydrology/RIVER_CENTERLINES_FLOW_LOCAL_M_V212_2.geojson",
+    "water": "../00_Master_V212_World_Geography_Core/Cartography/Vectors/WATER_POLYGONS_LOCAL_M_V212.geojson",
+    "biomes": "../00_Master_V212_World_Geography_Core/Cartography/Vectors/BIOME_POLYGONS_LOCAL_M_V212.geojson"
+  },
+  "map_item": {
+    "required_for_full_map_ui": true,
+    "key": "M",
+    "pauses_world": false,
+    "north_up": true,
+    "open_animation_hook": "ANIM_MAP_UNFOLD_PENDING",
+    "close_animation_hook": "ANIM_MAP_FOLD_PENDING",
+    "exact_player_marker": false,
+    "minimap": false,
+    "world_route_line": false
+  },
+  "knowledge": {
+    "cell_m": 125,
+    "cols": 128,
+    "rows": 72,
+    "cells": 9216,
+    "states": [
+      "UNKNOWN",
+      "TRAVERSED",
+      "SURVEYED",
+      "CHARTED",
+      "SHARED"
+    ]
+  },
+  "display_policy": {
+    "base_chart": [
+      "macro terrain tint",
+      "major/medium water",
+      "regional roads",
+      "public mountain passes"
+    ],
+    "knowledge_gated": [
+      "minor rivers",
+      "local roads",
+      "fine contours",
+      "local terrain detail"
+    ],
+    "discovery_only": [
+      "resource mines",
+      "natural caves"
+    ],
+    "never_public": [
+      "internal ridge accent targets",
+      "runtime debug sectors"
+    ]
+  },
+  "player_markers": {
+    "enabled": true,
+    "max_markers": 64,
+    "stores_world_xy": true,
+    "server_authoritative": true,
+    "types": [
+      "personal_pin",
+      "danger",
+      "resource_note",
+      "meeting_point",
+      "custom_note"
+    ]
+  },
+  "location_assistance": {
+    "default": "NONE",
+    "exact_gps_forbidden": true,
+    "optional_last_confirmed_landmark": true,
+    "automatic_you_are_here_arrow": false
+  },
+  "multiplayer": {
+    "knowledge_per_player": true,
+    "guild_share_supported": true,
+    "share_requires_explicit_action": true,
+    "map_open_does_not_pause_server": true
+  },
+  "planned_not_active": {
+    "road_network_connectors": 4,
+    "connector_policy": "Do not display as real roads until approved/constructed."
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "project": "IronOath v212",
+  "version": "V211_5",
+  "system": "MINE_RESOURCE_CANON",
+  "hard_rules": {
+    "one_mine_one_ore": true,
+    "mixed_ore_mines_forbidden": true,
+    "bronze_ore_exists": false,
+    "bronze_recipe": "copper + tin",
+    "surface_global_ore_fields": false,
+    "resource_veins_live_inside_assigned_mine": true,
+    "natural_caves_are_separate_system": true,
+    "player_base_building_inside_resource_mines": false,
+    "rope_mechanic_available": false
+  },
+  "biome_ore_contract": {
+    "jungle": [
+      "copper",
+      "tin"
+    ],
+    "ridge": [
+      "iron"
+    ],
+    "snow": [
+      "silver"
+    ],
+    "desert": [
+      "gold"
+    ]
+  },
+  "historical_12c_contract": {
+    "allowed": [
+      "hand pick",
+      "hammer",
+      "wedge",
+      "wooden shoring",
+      "basket",
+      "oil lamp/torch",
+      "hand cart/basket carry where appropriate"
+    ],
+    "forbidden": [
+      "rail tracks",
+      "industrial mine carts",
+      "explosive blasting",
+      "pneumatic/electric drills",
+      "electric lighting",
+      "modern concrete supports",
+      "fantasy ores",
+      "rope traversal/haul gameplay (system not implemented/canonical)"
+    ],
+    "visual_note": "Hand-cut adits, irregular rock, timber supports only where structurally needed; no modern industrial silhouette."
+  },
+  "disabled_noncanonical_ores": [
+    "mithril",
+    "titanium",
+    "star_ore"
+  ],
+  "hotfix": "V211_6_1_NO_ROPE_PROJECT_CONSTRAINT"
+}

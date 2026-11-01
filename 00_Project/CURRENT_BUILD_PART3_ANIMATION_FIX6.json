@@ -1,0 +1,12 @@
+{
+  "part": "PART_3_ANIMATION_UE5",
+  "build": "FIX6",
+  "version": "V185",
+  "engine": "Unreal Engine 5.8",
+  "base": "FIX5/V184",
+  "feature": "8-Way Directional Locomotion + Orientation Warp Ready",
+  "latestPlugin": "IronOathAnimationRuntime 1.4.0",
+  "skeletonTopologyChanged": false,
+  "nativeOrientationWarpingAutoEnabled": false,
+  "editorValidationRequired": true
+}

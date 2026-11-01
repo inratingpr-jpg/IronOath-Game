@@ -1,0 +1,9 @@
+state,input_enabled,character_movement,camera_mode,prop_action,notes
+CLOSED,gameplay,full,normal,none,map not visible
+EQUIP,limited,walk_only,normal,equip_folded,animation asset pending
+UNFOLD,limited,walk_only,normal,unfold_two_hands,animation asset pending
+HOLD,map+game,walk_only,normal,hold_open,world continues; no pause
+INSPECT,map,slow_walk_or_stationary,close_focus,hold_open,camera moves closer; not fullscreen teleport
+ANNOTATE,map,stationary,close_focus,writing_hook,requires future tool decision
+FOLD,limited,walk_only,normal,fold_two_hands,animation asset pending
+UNEQUIP,limited,walk_only,normal,unequip_folded,animation asset pending

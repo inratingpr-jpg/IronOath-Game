@@ -1,0 +1,6 @@
+{
+  "current_part3_fix": 12,
+  "current_animation_runtime": "V191 / IronOathAnimationRuntime 1.10.0",
+  "base_fix": "FIX11 V190",
+  "status": "static QA passed; requires UE5.8 compile and PIE/network validation"
+}

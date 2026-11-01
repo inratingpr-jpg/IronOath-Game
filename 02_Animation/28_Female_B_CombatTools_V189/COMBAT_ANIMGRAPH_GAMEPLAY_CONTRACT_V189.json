@@ -1,0 +1,34 @@
+{
+  "AnimGraph": {
+    "base": "Existing V185 locomotion pose",
+    "slot": "Slot node: UpperBodyCombat",
+    "blend": "Layered Blend Per Bone; branch filter spine_01 depth=-1/full upper body",
+    "then": [
+      "Existing V187 Hand IK",
+      "Existing V188 Finger Grip",
+      "Existing V182/V183 lower-body IK"
+    ]
+  },
+  "RuntimeInputs": [
+    "BeginCombatAction",
+    "QueueComboInput",
+    "EndCombatAction"
+  ],
+  "RuntimeOutputs": [
+    "CombatPhase",
+    "ActiveCombatAction",
+    "bCombatActionActive",
+    "bHitWindowOpen",
+    "bComboWindowOpen",
+    "bComboQueued",
+    "CombatImpactSerial",
+    "LastCombatImpactStrength",
+    "CombatLayerAlpha"
+  ],
+  "GameplayContract": {
+    "hit_detection": "Run weapon trace / overlap only while bHitWindowOpen is true.",
+    "damage": "Apply damage on server/gameplay layer; do not apply damage inside AnimNotify.",
+    "combo": "If QueueComboInput returns true during combo window, gameplay may jump/play the next action.",
+    "tool": "On CombatImpactSerial change spawn VFX/SFX and validate resource hit; animation also drives ToolImpact impulse."
+  }
+}

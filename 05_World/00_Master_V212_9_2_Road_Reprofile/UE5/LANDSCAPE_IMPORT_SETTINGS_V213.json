@@ -1,0 +1,36 @@
+{
+  "heightmap_file": "05_World/00_Master_V212_9_2_Road_Reprofile/Terrain_Master/IronOath_V212_9_1_TRANSITION_FIXED_HEIGHTMAP_NORTHUP_4033x2269_U16.png",
+  "resolution_vertices": [
+    4033,
+    2269
+  ],
+  "components": [
+    32,
+    18
+  ],
+  "sections_per_component": [
+    2,
+    2
+  ],
+  "quads_per_section": 63,
+  "world_size_m": [
+    16000,
+    9000
+  ],
+  "landscape_scale_cm": {
+    "x": 396.8253968254,
+    "y": 396.8253968254,
+    "z": 320.3125
+  },
+  "landscape_actor_z_cm": 81000.0,
+  "height_encoding_m": {
+    "min": -10.0,
+    "max": 1630.0
+  },
+  "world_partition": true,
+  "notes": [
+    "Z scale uses full encoded range 1640m: 1640*100/512 = 320.3125.",
+    "Actor Z offset 810m centers Unreal signed height range on encoded -10..1630m.",
+    "Do not change X/Y road coordinates when importing V212.9.2."
+  ]
+}

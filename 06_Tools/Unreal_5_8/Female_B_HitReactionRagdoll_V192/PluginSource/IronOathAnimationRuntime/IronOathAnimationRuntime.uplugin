@@ -1,0 +1,18 @@
+{
+  "FileVersion": 3,
+  "Version": 12,
+  "VersionName": "1.11.0",
+  "FriendlyName": "IronOath Animation Runtime",
+  "Description": "IronOath V192 runtime: V191 combat damage plus replicated hit reactions, stagger/knockback, directional death reactions and Physics Asset ragdoll for UE5.8.",
+  "Category": "IronOath",
+  "CreatedBy": "IronOath",
+  "CanContainContent": false,
+  "EnabledByDefault": true,
+  "Modules": [
+    {
+      "Name": "IronOathAnimationRuntime",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}

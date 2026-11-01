@@ -1,0 +1,16 @@
+IronOath v133 — FEMALE COMBAT POLISH & WEAPON STANCES
+
+Цель: визуально отделить оружейные профили без дублирования полного locomotion-графа.
+
+Архитектура Unreal:
+1. Shared lower-body locomotion остаётся из v124/v126.
+2. Linked Anim Layers дают отдельные pose overlays для 1H, sword+shield, 2H, spear, bow.
+3. На каждый профиль: 2 stance-варианта, F/B/L/R move overlays, anticipation, recovery, turn L/R, recoil/drag.
+4. Диагонали не требуют отдельных клипов: Orientation Warping + F/B/L/R overlay.
+5. Turn overlay НЕ владеет root rotation. Поворот остаётся у базового combat turn-in-place.
+6. Attack montage владеет gameplay notify/hit timing; anticipation/recovery/recoil v133 — косметические overlays и не меняют окно урона.
+7. WeaponLagAlpha выводится из acceleration + turn rate + speed и сглаживается. Для 2H/копья при высоком lag допускается drag overlay.
+8. Сеть: не реплицировать каждый cosmetic state. Клиент выводит polish из реплицированного movement/action/profile/lock-on.
+9. Порядок: base locomotion -> weapon stance/move overlay -> attack montage -> polish anticipation/recovery/recoil -> proportional rig -> Hand IK -> finger grip -> correctives -> cloth/hair.
+
+Ограничение: production Animation Sequences/Montages ещё не созданы, пока нет финального женского Skeletal Mesh. v133 содержит state/runtime/Linked Layer contract и браузерную runtime-логику.

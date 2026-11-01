@@ -1,0 +1,97 @@
+{
+  "version": "v135",
+  "base": "v134",
+  "system": "advanced orientation-aware ragdoll recovery",
+  "stateRange": [
+    394,
+    417
+  ],
+  "stateCount": 24,
+  "totalAnimationStates": 418,
+  "policy": {
+    "physicsSettle": {
+      "minTimeS": 0.24,
+      "maxLinearSpeedMps": 0.42,
+      "maxAngularSpeedRadS": 0.85
+    },
+    "orientation": {
+      "backChestUpDot": 0.55,
+      "frontChestUpDot": -0.55,
+      "sideRightUpDotDeadZone": 0.18,
+      "convention": "chestUpDot > 0 = chest/face toward sky => lying on back; rightUpDot > 0 => lying on left side"
+    },
+    "clearance": {
+      "minStandHeightM": 1.34,
+      "minOverheadM": 0.88,
+      "wallNearM": 0.42,
+      "sideRollM": 0.72,
+      "anchorRadiusM": 0.48
+    },
+    "slope": {
+      "useSlopeVariantDeg": 14,
+      "maxSafeGetUpDeg": 42,
+      "slideHoldDeg": 50
+    },
+    "motionWarpTarget": "RagdollRecoveryAnchor",
+    "rootMotionMode": "Root Motion from Montages Only",
+    "poseMatch": {
+      "capturePoseSnapshot": true,
+      "alignCapsuleToPelvis": true,
+      "preservePelvisYaw": true,
+      "blendPhysicsToAnimationS": 0.18
+    },
+    "network": {
+      "serverAuthoritativeChoice": true,
+      "replicate": [
+        "orientation",
+        "sequence",
+        "sequenceIndex",
+        "recoveryAnchor",
+        "wallDirection",
+        "slopeDeg",
+        "blockedReason"
+      ],
+      "clientCosmetic": [
+        "poseSnapshot",
+        "physicsBlendWeight"
+      ],
+      "correction": "montage position + capsule/pelvis anchor correction"
+    }
+  },
+  "orientationStates": {
+    "back": "ragdollGetUpBackAdvanced",
+    "front": "ragdollGetUpFrontAdvanced",
+    "left": "ragdollGetUpLeftAdvanced",
+    "right": "ragdollGetUpRightAdvanced"
+  },
+  "slopeStates": [
+    "ragdollGetUpBackSlopeUp",
+    "ragdollGetUpBackSlopeDown",
+    "ragdollGetUpFrontSlopeUp",
+    "ragdollGetUpFrontSlopeDown",
+    "ragdollGetUpLeftSlope",
+    "ragdollGetUpRightSlope"
+  ],
+  "wallStates": [
+    "ragdollWallRecoverFront",
+    "ragdollWallRecoverBack",
+    "ragdollWallRecoverLeft",
+    "ragdollWallRecoverRight"
+  ],
+  "clearanceFallback": [
+    "ragdollRollBackToLeft",
+    "ragdollRollBackToRight",
+    "ragdollRollFrontToLeft",
+    "ragdollRollFrontToRight",
+    "ragdollBraceKneel",
+    "ragdollStandFromKneel"
+  ],
+  "requirements": [
+    "production Skeletal Mesh",
+    "authored/retargeted get-up clips",
+    "UE ragdoll physics asset",
+    "capsule/pelvis alignment validation",
+    "Motion Warping component"
+  ],
+  "skeletonTopologyChanged": false
+}

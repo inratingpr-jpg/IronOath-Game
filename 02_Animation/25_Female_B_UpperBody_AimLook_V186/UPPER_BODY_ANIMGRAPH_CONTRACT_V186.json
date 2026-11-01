@@ -1,0 +1,68 @@
+{
+  "version": "V186",
+  "asset": "ABP_FemaleB",
+  "contract": "UpperBodyAimLook",
+  "requiredRuntimeClass": "UIronOathFemaleBAnimInstance",
+  "branchFilterRoot": "spine_01",
+  "meshSpaceRotationBlend": true,
+  "nodes": [
+    {
+      "order": 1,
+      "node": "UseCachedPose",
+      "name": "LocomotionPose_V185"
+    },
+    {
+      "order": 2,
+      "node": "AimOffsetPlayer",
+      "asset": "AO_FemaleB_UpperBody_V186",
+      "x": "AimOffsetYaw",
+      "y": "AimOffsetPitch",
+      "basePose": "LocomotionPose_V185",
+      "alpha": "AimOffsetAlpha"
+    },
+    {
+      "order": 3,
+      "node": "LayeredBlendPerBone",
+      "base": "LocomotionPose_V185",
+      "blend": "AimOffsetResult",
+      "startBone": "spine_01",
+      "meshSpaceRotationBlend": true,
+      "alpha": "UpperBodyLayerAlpha"
+    },
+    {
+      "order": 4,
+      "node": "TransformModifyBone_or_ControlRig",
+      "condition": "LookAlpha > 0.01 AND AimOffsetAlpha < 0.05",
+      "bones": [
+        "spine_02",
+        "spine_03",
+        "neck_01",
+        "head"
+      ],
+      "inputs": [
+        "SpineLookYaw",
+        "SpineLookPitch",
+        "NeckLookYaw",
+        "NeckLookPitch",
+        "HeadLookYaw",
+        "HeadLookPitch"
+      ]
+    },
+    {
+      "order": 5,
+      "node": "ExistingFootIKAndFootLock",
+      "ownerVersions": [
+        "V182",
+        "V183"
+      ]
+    }
+  ],
+  "externalGameInput": {
+    "bAimModeRequested": "set true while weapon/tool ADS or deliberate aim mode is active; false for passive camera look"
+  },
+  "safety": [
+    "Do not layer V186 direct look offsets and full Aim Offset at the same time.",
+    "Do not start branch filter below spine_01 because pelvis/legs must stay owned by locomotion and IK.",
+    "Keep aim yaw reduced during sprint/pivot/start-stop."
+  ]
+}

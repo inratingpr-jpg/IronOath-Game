@@ -1,0 +1,25 @@
+{
+  "status": "STATIC_QA_PASS_AWAITING_UE58_COMPILE_PIE",
+  "fix": 18,
+  "version": "V197-ANIMATION",
+  "added_component": "UIronOathTraversalComponent",
+  "animation_assets_scripted": 10,
+  "traversal_types": [
+    "LowVault",
+    "HighVault",
+    "MantleLow",
+    "MantleHigh",
+    "ClimbOver"
+  ],
+  "max_default_height_cm": 225,
+  "server_redetects_target": true,
+  "capsule_clearance_check": true,
+  "motion_warping_optional": true,
+  "requires_editor_compile": true,
+  "requires_pie": true,
+  "requires_multiplayer_test": true,
+  "python_syntax": "PASS",
+  "json": "PASS",
+  "cpp_structure": "PASS",
+  "zip_integrity": "PASS"
+}

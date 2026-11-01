@@ -1,0 +1,12 @@
+{
+  "status": "STATIC_PASS",
+  "accent_count": 16,
+  "all_accents_in_mountain_biome": true,
+  "accent_water_overlaps": 0,
+  "min_accent_road_distance_m": 244.6,
+  "pass_anchor_count": 6,
+  "pass_anchor_max_slope_deg": 4.75,
+  "cave_target_count": 5,
+  "existing_cave_preserved": true,
+  "note": "Browser/visual QA still requires local run; static geometry/data checks passed."
+}

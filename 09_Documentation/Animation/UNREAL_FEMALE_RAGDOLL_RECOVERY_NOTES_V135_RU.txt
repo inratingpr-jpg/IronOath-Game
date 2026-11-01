@@ -1,0 +1,14 @@
+v135 ADVANCED RAGDOLL RECOVERY — Unreal integration
+
+1. Во время ragdoll сохранять физику до стабилизации: linear speed <= 0.42 m/s, angular <= 0.85 rad/s минимум 0.24 с.
+2. Снять Pose Snapshot после стабилизации, до отключения симуляции.
+3. Определить ориентацию по chest/up и right/up dot products: спина / живот / левый / правый бок.
+4. Трассами проверить уклон, высоту над персонажем и стены по четырём направлениям.
+5. Выбрать recovery montage из RAGDOLL_RECOVERY_RUNTIME_V135.json.
+6. Перед montage совместить capsule с pelvis и сохранить yaw; использовать Motion Warping target RagdollRecoveryAnchor.
+7. Плавно Blend Physics -> Animation за ~0.18 с.
+8. Root Motion from Montages Only. Выбор recovery — server authoritative; pose snapshot blend остаётся косметическим на клиенте.
+9. Если уклон > 42° или тело ещё движется — НЕ вставать. Если clearance недостаточен и нет бокового места — остаться ragdoll до изменения условий.
+10. Скелет v115 не менять. Новых костей не требуется.
+
+Важно: в архиве нет production Skeletal Mesh/PhysicsAsset и реальных UE Animation Sequence. Имена A_Female_Ragdoll_* — контракты для будущих клипов/ретаргета, а не готовые .uasset.

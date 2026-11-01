@@ -1,0 +1,41 @@
+{
+  "version": "v143",
+  "target": "IronOath_Female_Base_B_FIXED_v02",
+  "footIK": {
+    "leftBone": "foot_l",
+    "rightBone": "foot_r",
+    "pelvis": "pelvis",
+    "leftControl": "CTRL_FootIK_L",
+    "rightControl": "CTRL_FootIK_R",
+    "sourceContract": "FOOT_PLACEMENT_RUNTIME_V134.json",
+    "requiresCalibrationInUnreal": true
+  },
+  "handIK": {
+    "leftHand": "hand_l",
+    "rightHand": "hand_r",
+    "fingerBones": 30,
+    "sourceContract": "FINGER_RIG_TOPOLOGY_V108.json",
+    "grips": [
+      "relaxed",
+      "fist",
+      "oneHandWeapon",
+      "twoHandWeapon",
+      "bowSupport",
+      "bowDraw",
+      "smallItem",
+      "torch",
+      "shield"
+    ],
+    "requiresWeaponSocketsInUnreal": true
+  },
+  "disableFootIKDuring": [
+    "swim",
+    "airborne",
+    "traversal",
+    "interaction",
+    "ragdoll",
+    "knockdown",
+    "conditionFullBody"
+  ],
+  "network": "client-derived cosmetic IK; authoritative movement/action replication remains unchanged"
+}

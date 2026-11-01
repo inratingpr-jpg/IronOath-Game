@@ -1,0 +1,22 @@
+{
+  "version": "V213.4",
+  "feature": "Breeding / Young / Family Behavior",
+  "engine": "Unreal Engine 5.8",
+  "historical_context": "12th-century China survival",
+  "simulation_rules": {
+    "birth_stage": "Juvenile",
+    "birth_is_spawn_point": false,
+    "den_nest_calving_anchor_is_infinite_spawn": false,
+    "orphaned_young_despawns": false,
+    "fake_uassets_created": false,
+    "real_animal_fbx_required": true
+  },
+  "identity_fields": ["AnimalId", "FamilyId", "MotherId", "FatherId", "Sex", "LifeStage"],
+  "life_stages": ["Juvenile", "Subadult", "Adult", "Elder"],
+  "family_behaviors": ["follow_mother", "protect_young", "family_regroup", "orphan_survival", "disperse_on_maturity"],
+  "integration": {
+    "preserves_v213_2_animation_architecture": true,
+    "uses_virtual_population_from_v213_3": true,
+    "uses_ecology_and_predator_risk_from_v213_3": true
+  }
+}

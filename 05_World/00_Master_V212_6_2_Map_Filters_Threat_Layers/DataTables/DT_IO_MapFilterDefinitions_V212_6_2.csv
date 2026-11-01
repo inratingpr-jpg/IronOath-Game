@@ -1,0 +1,18 @@
+﻿group,filter_id,label_ru,default_on,knowledge_gate,data_source,notes_ru
+GEOGRAPHY,BIOMES,Биомы,1,ALWAYS,base geography,"Пигментные цвета джунглей, пустыни, снега и хребта."
+GEOGRAPHY,ROADS,Дороги,1,CHART_KNOWLEDGE,charted/shared roads,Не раскрывает неизвестные локальные дороги.
+GEOGRAPHY,WATER,Реки и вода,1,BASE_CHART_OR_KNOWLEDGE,hydrology,Крупная вода может быть на базовой карте; мелкая зависит от знаний.
+GEOGRAPHY,CONTOURS,Высоты,0,SURVEYED_OR_BASE_CHART,topography,Топографические линии можно скрыть для читаемости.
+THREAT,THREAT_LEVELS,Уровни опасности,0,KNOWN_GEOGRAPHY_ONLY,125m threat grid,Показывает диапазоны уровней только для известной/картографированной территории.
+POI,BASES,Базы и очаги,1,OWNED_OR_SHARED,dynamic structures,"Личный очаг, база общины и известные союзные базы."
+POI,CAMPFIRES,Костры,1,OWNED_OR_SHARED,dynamic campfires,Только существующие известные костры; временные исчезают при разрушении/угасании.
+POI,MINES,Шахты,1,DISCOVERED_OR_SHARED,POI registry,Неизвестные 22 шахты не рендерятся.
+POI,CAVES,Пещеры,1,DISCOVERED_OR_SHARED,POI registry,Неизвестные 5 пещер не рендерятся.
+POI,ORE_BADGES,Тип руды,1,RESOURCE_IDENTIFIED,mine resource badge,Не раскрывает руду до идентификации.
+POI,PASSES,Перевалы,1,BASE_CHART_OR_KNOWLEDGE,mountain passes,Крупные известные ориентиры.
+SOCIAL,SHE_MARKERS,Община She,1,MEMBER_SHARED,community map,Общий очаг и общинные отметки после синхронизации карты.
+SOCIAL,SHARED_COORDS,Переданные координаты,1,DIRECT_RECEIVED,coordinate snapshots,"Статичные снимки координат, не live tracking."
+SOCIAL,PERSONAL_PINS,Личные отметки,1,OWNER,manual pins,До 64 личных отметок.
+OBSERVATION,WILDLIFE,Животные / следы,0,OBSERVED_OR_SURVEYED,wildlife observations,Никаких живых позиций животных; только наблюдения/следы/известные места обитания.
+OBSERVATION,ENEMIES,Враги / лагеря,0,SCOUTED_OR_REPORTED,enemy observations,Никакого радара игроков/NPC; только разведанные лагеря или снимки встречи.
+OBSERVATION,DANGER,Опасные места,1,KNOWN_DANGER,danger knowledge,"Опасные пещеры, участки и предупреждения, если опасность уже известна."

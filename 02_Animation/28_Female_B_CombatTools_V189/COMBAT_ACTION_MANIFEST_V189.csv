@@ -1,0 +1,16 @@
+﻿key,sequence,montage,frames,weapon,kind,strength,impact_norm,hit_begin,hit_end,combo_begin,combo_end
+KnifeLight1,A_FemaleB_Knife_Light_01_V189,AM_FemaleB_Knife_Light_01_V189,24,Knife,combat,0.55,0.46,0.34,0.54,0.5,0.82
+KnifeLight2,A_FemaleB_Knife_Light_02_V189,AM_FemaleB_Knife_Light_02_V189,24,Knife,combat,0.6,0.48,0.36,0.56,0.52,0.84
+KnifeHeavy,A_FemaleB_Knife_Heavy_V189,AM_FemaleB_Knife_Heavy_V189,34,Knife,combat,0.9,0.57,0.48,0.65,0.64,0.88
+SwordLight1,A_FemaleB_Sword_Light_01_V189,AM_FemaleB_Sword_Light_01_V189,28,Sword,combat,0.7,0.47,0.34,0.57,0.54,0.83
+SwordLight2,A_FemaleB_Sword_Light_02_V189,AM_FemaleB_Sword_Light_02_V189,30,Sword,combat,0.75,0.49,0.37,0.59,0.56,0.85
+SwordHeavy,A_FemaleB_Sword_Heavy_V189,AM_FemaleB_Sword_Heavy_V189,40,Sword,combat,1.1,0.6,0.5,0.7,0.69,0.9
+AxeLight,A_FemaleB_Axe_Light_V189,AM_FemaleB_Axe_Light_V189,34,Axe,combat,0.85,0.53,0.44,0.62,0.61,0.86
+AxeHeavy,A_FemaleB_Axe_Heavy_V189,AM_FemaleB_Axe_Heavy_V189,44,Axe,combat,1.25,0.62,0.53,0.71,0.71,0.9
+AxeChopWood,A_FemaleB_Axe_Chop_Wood_V189,AM_FemaleB_Axe_Chop_Wood_V189,46,Axe,tool,1.05,0.64,0.58,0.69,0.75,0.92
+PickaxeMine,A_FemaleB_Pickaxe_Mine_V189,AM_FemaleB_Pickaxe_Mine_V189,48,Pickaxe,tool,1.1,0.66,0.6,0.71,0.77,0.93
+PickaxeCombat,A_FemaleB_Pickaxe_Combat_V189,AM_FemaleB_Pickaxe_Combat_V189,40,Pickaxe,combat,1.05,0.59,0.5,0.68,0.68,0.89
+SpearThrust1,A_FemaleB_Spear_Thrust_01_V189,AM_FemaleB_Spear_Thrust_01_V189,30,Spear,combat,0.72,0.5,0.41,0.6,0.58,0.85
+SpearThrust2,A_FemaleB_Spear_Thrust_02_V189,AM_FemaleB_Spear_Thrust_02_V189,32,Spear,combat,0.78,0.52,0.43,0.62,0.6,0.86
+SpearHeavyThrust,A_FemaleB_Spear_Heavy_Thrust_V189,AM_FemaleB_Spear_Heavy_Thrust_V189,40,Spear,combat,1.15,0.61,0.53,0.7,0.7,0.9
+SpearSweep,A_FemaleB_Spear_Sweep_V189,AM_FemaleB_Spear_Sweep_V189,42,Spear,combat,0.95,0.57,0.45,0.69,0.68,0.89

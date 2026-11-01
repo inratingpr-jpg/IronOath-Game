@@ -1,0 +1,8 @@
+parameter,default,unit,note
+ClimbSpeed,145,cm/s,normal
+FastClimbSpeed,210,cm/s,fast
+RungSpacing,30,cm,ladder default
+CharacterStandOff,46,cm,capsule from ladder plane
+BottomEntrySeconds,0.42,s,scaffold alignment
+TopEntrySeconds,0.65,s,scaffold alignment
+TopExitSeconds,0.72,s,replace with root motion + Motion Warping later

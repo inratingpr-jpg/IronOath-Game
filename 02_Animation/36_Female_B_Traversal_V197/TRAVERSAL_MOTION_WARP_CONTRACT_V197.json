@@ -1,0 +1,16 @@
+{
+  "optional_plugin": "Motion Warping",
+  "hard_compile_dependency": false,
+  "slot": "FullBodyTraversal",
+  "targets": {
+    "LowVault": "TraversalEnd",
+    "HighVault": "TraversalEnd",
+    "MantleLow": "TraversalTop",
+    "MantleHigh": "TraversalTop",
+    "ClimbOver": [
+      "TraversalTop",
+      "TraversalEnd"
+    ]
+  },
+  "note": "When production root-motion montages are ready, disable bUseProceduralTraversalMotion and add Motion Warping windows to the montage."
+}

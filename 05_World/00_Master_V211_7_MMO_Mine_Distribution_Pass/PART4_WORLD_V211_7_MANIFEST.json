@@ -1,0 +1,24 @@
+{
+  "project": "IronOath v212",
+  "part": "PART 4",
+  "version": "V211_7",
+  "title": "22-MINE MMO DISTRIBUTION PASS",
+  "base_version": "V211_6_1_NO_ROPE_HOTFIX",
+  "world_size_m": [
+    16000,
+    9000
+  ],
+  "target_players": 20,
+  "mine_count": 22,
+  "natural_cave_count": 5,
+  "underground_total": 27,
+  "ore_counts": {
+    "copper": 6,
+    "tin": 4,
+    "iron": 4,
+    "silver": 3,
+    "lead": 2,
+    "gold": 3
+  },
+  "status": "STATIC_PLACEMENT_QA_PASS; BLENDER_REVIEW_READY; UE5_NOT_YET_VALIDATED"
+}

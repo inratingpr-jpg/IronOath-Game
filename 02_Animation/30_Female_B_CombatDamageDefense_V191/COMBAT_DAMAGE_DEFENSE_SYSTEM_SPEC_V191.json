@@ -1,0 +1,30 @@
+{
+  "version": "V191",
+  "runtime_plugin": "IronOathAnimationRuntime 1.10.0",
+  "scope": [
+    "server-authoritative combat damage resolution",
+    "replicated health stamina poise",
+    "armor by hit zone",
+    "directional block",
+    "timed parry",
+    "guard break",
+    "poise break",
+    "death state",
+    "players NPCs animals"
+  ],
+  "pipeline": [
+    "V190 weapon sweep detects unique actor hit",
+    "V190 combo broadcasts OnCombatHitConfirmed with action and FHitResult",
+    "V191 CombatDamageComponent maps action to tunable damage profile",
+    "target HealthDefenseComponent resolves parry/block/armor/poise/health",
+    "server replicates vitals and defense state"
+  ],
+  "not_in_scope": [
+    "final game balance",
+    "faction/friendly-fire system",
+    "ragdoll/death montage selection",
+    "localized limb injuries",
+    "equipment inventory integration",
+    "resource node harvesting yields"
+  ]
+}

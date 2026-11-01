@@ -1,0 +1,14 @@
+{
+  "version": "V212.7",
+  "title": "LAND_FAUNA_DESERT_OASIS",
+  "base": "V212.6.2 + V212.2 geography",
+  "canonical_path": "05_World/00_Master_V212_7_Land_Fauna_Desert_Oasis",
+  "world_size_m": [
+    16000,
+    9000
+  ],
+  "land_species_count": 32,
+  "oasis_count": 1,
+  "fish_pass": "NEXT",
+  "status": "DATA_AND_GEOGRAPHY_READY; 3D_ANIMAL_ASSETS_PENDING"
+}

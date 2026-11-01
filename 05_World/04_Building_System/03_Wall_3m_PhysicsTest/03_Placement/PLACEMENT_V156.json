@@ -1,0 +1,15 @@
+{
+  "assetId": "Building.Wall.Test.3m",
+  "dimensionsCm": [
+    300,
+    20,
+    260
+  ],
+  "pivotPolicy": "BOTTOM_CENTER",
+  "snapRule": "FOUNDATION_EDGE",
+  "rotationInheritedFromEdge": true,
+  "supportedBy": [
+    "Foundation"
+  ],
+  "duplicateEdgeBlocked": true
+}

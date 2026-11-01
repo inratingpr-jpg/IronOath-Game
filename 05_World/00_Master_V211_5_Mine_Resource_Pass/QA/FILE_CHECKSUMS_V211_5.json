@@ -1,0 +1,67 @@
+[
+  {
+    "path": "05_World/00_Master_V211_5_Mine_Resource_Pass/Assets/IronOath_V211_5_MINE_WORLD_PROXIES.glb",
+    "sha256": "9e3fbffba4653ee33ca46f1f99432006c258773456aa0d8416b1bf67d88280e9",
+    "size": 19560
+  },
+  {
+    "path": "05_World/00_Master_V211_5_Mine_Resource_Pass/Assets/IronOath_V211_5_MINE_WORLD_PROXIES.obj",
+    "sha256": "7c45ecf5eab2603bd20a424193fa68903466a36917a1cba46a480143a4802f91",
+    "size": 37168
+  },
+  {
+    "path": "05_World/00_Master_V211_5_Mine_Resource_Pass/Blender_Prep/MINE_ENTRANCES_V211_5.csv",
+    "sha256": "d4d64656c3bdc50565035289e88e62b757042a99c2f242c43d75658dd3690fff",
+    "size": 822
+  },
+  {
+    "path": "05_World/00_Master_V211_5_Mine_Resource_Pass/Blender_Prep/MINE_ENTRANCES_V211_5.json",
+    "sha256": "1bb7deea37a8635f8994fc2303f025b25bc06d5c227290ae87433841af6c45af",
+    "size": 3524
+  },
+  {
+    "path": "05_World/00_Master_V211_5_Mine_Resource_Pass/Blender_Prep/OPEN_IRONOATH_PART4_V211_5_MINES_IN_BLENDER.py",
+    "sha256": "e0358226770b6c25a81330a49b14959abb4e7894f1a15c57035f79bc84aeb91d",
+    "size": 956
+  },
+  {
+    "path": "05_World/00_Master_V211_5_Mine_Resource_Pass/MINE_INTERIOR_PROFILES_V211_5.json",
+    "sha256": "69824cb2902e93d2d65af0cd67cbede78af5ec76a547076c2dbd29c248954e59",
+    "size": 4667
+  },
+  {
+    "path": "05_World/00_Master_V211_5_Mine_Resource_Pass/MINE_RESOURCE_RULES_V211_5.json",
+    "sha256": "14617568cc8f28416cdc4faa7447da3f95886dbe85a6fd01edcbf1c694f1ccaa",
+    "size": 1315
+  },
+  {
+    "path": "05_World/00_Master_V211_5_Mine_Resource_Pass/PART4_WORLD_V211_5_MANIFEST.json",
+    "sha256": "6799a8f0107cf15f58e90ce62ee6a01c9256f242402ef7af947566667a500fc8",
+    "size": 663
+  },
+  {
+    "path": "05_World/00_Master_V211_5_Mine_Resource_Pass/QA/MINE_PLACEMENT_QA_V211_5.json",
+    "sha256": "7ad0dd50655843cc34f48d51281c83ea275a994b38589835f349947614eff4c9",
+    "size": 737
+  },
+  {
+    "path": "05_World/00_Master_V211_5_Mine_Resource_Pass/QA/VALIDATE_MINE_CANON_V211_5.py",
+    "sha256": "c3e81703a10f3ffdad5bee6e5ef44ccf14a6a22d01acb4c3aa47fe837df85f49",
+    "size": 635
+  },
+  {
+    "path": "05_World/00_Master_V211_5_Mine_Resource_Pass/README_PART4_V211_5_MINES_RU.txt",
+    "sha256": "fcf6c9ebfc00beae3b46ecf5c73de169192f00b4c0fde94997191f1c30044a01",
+    "size": 2008
+  },
+  {
+    "path": "05_World/00_Master_V211_5_Mine_Resource_Pass/References/V211_5_MINE_EXACT_PLACEMENT_OVERLAY.png",
+    "sha256": "1c609d56b102244f65458839e9f1c812d67e1eb904aa69f1175761271e267c70",
+    "size": 15720
+  },
+  {
+    "path": "05_World/00_Master_V211_5_Mine_Resource_Pass/References/v2115_mine_candidates_overlay_v2.png",
+    "sha256": "753fe7cc032eacd812dbcee9efa844559d2ee734b2d54a62ff748b4afe747ce4",
+    "size": 3294198
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "version": "V214.4",
+  "added": [
+    "Scabbard FBX + textures",
+    "scabbard audit",
+    "pairing profile",
+    "Blender pairing helper",
+    "Jian weapon profile V3"
+  ],
+  "deferred": [
+    "final scabbard length correction",
+    "visual mouth clearance",
+    "hip attachment",
+    "draw/sheath animation",
+    "UE5 import/compile/PIE"
+  ]
+}

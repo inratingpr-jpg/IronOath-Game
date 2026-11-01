@@ -1,0 +1,14 @@
+{
+  "build": "v212.1",
+  "base": "v212",
+  "title": "FEMALE_B_PREBLENDER_CLEANUP",
+  "activeFemaleB": "01_Character/01_Models/Female_B/GameMesh_v212_1_PREBLENDER_CLEANUP/IronOath_Female_B_v212_1_PREBLENDER_CLEANUP.fbx",
+  "vertices": 38012,
+  "morphTargets": 87,
+  "shapeKeysIncludingBasis": 88,
+  "animationRuntimeStates": 954,
+  "realLocomotionClips": 14,
+  "stage": "READY_FOR_BLENDER",
+  "unreal": "DEFERRED",
+  "status": "PASS_READY_FOR_BLENDER"
+}

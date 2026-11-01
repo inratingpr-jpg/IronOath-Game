@@ -1,0 +1,16 @@
+{
+  "part": "PART_3_ANIMATION_UE5",
+  "build": "FIX8",
+  "version": "V187",
+  "engine": "Unreal Engine 5.8",
+  "base": "FIX7/V186",
+  "feature": "Hand IK + Weapon/Tool Grip + Two-Hand Grip + Recoil/Impact",
+  "latestPlugin": "IronOathAnimationRuntime 1.6.0",
+  "skeletonTopologyChanged": false,
+  "generatedUAssets": 0,
+  "editorValidationRequired": true,
+  "requiresItemSockets": [
+    "Grip_R",
+    "Grip_L"
+  ]
+}

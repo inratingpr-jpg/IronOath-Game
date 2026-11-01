@@ -1,0 +1,12 @@
+parameter,default,unit,purpose
+DetectionDistance,125,cm,forward obstacle search
+MinObstacleHeight,38,cm,ignore tiny steps
+LowVaultMaxHeight,95,cm,low vault ceiling
+HighVaultMaxHeight,135,cm,high vault ceiling
+MantleLowMaxHeight,150,cm,low mantle ceiling
+MantleHighMaxHeight,190,cm,high mantle ceiling
+ClimbOverMaxHeight,225,cm,absolute traversal ceiling
+MaxVaultDepth,100,cm,vault thickness
+MaxClimbOverDepth,85,cm,climb-over thickness
+MaxTopSlopeDegrees,28,deg,walkable top
+MinVaultSpeed,170,cm/s,vault requires momentum

@@ -1,0 +1,30 @@
+{
+  "project": "IronOath",
+  "version": "V213_GAMEPLAY_INTEGRATION_PATCH",
+  "created_from_world": "V212.9.1",
+  "world_patch": "V212.9.2",
+  "contains_real_uassets": false,
+  "contains_source_project": true,
+  "contains_real_fbx": true,
+  "runtime_systems": [
+    "character first/third person",
+    "movement sprint crouch jump",
+    "health stamina",
+    "progression 1-70",
+    "inventory 40 slots",
+    "interaction",
+    "savegame",
+    "jian damage trace / parry window",
+    "mine face/site rotation",
+    "foundation placement validation"
+  ],
+  "road_status": "43/43 PASS after V212.9.2",
+  "requires_editor_for": [
+    "compile",
+    "FBX import",
+    "Landscape import",
+    "AnimBP/Montage",
+    "uasset/umap save",
+    "PIE validation"
+  ]
+}

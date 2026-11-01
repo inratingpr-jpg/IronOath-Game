@@ -1,0 +1,144 @@
+{
+  "version": "v133",
+  "system": "female MMO combat polish + weapon stance overlays",
+  "base": "v132 contextual idle + v126 MMO combat",
+  "stateRange": [
+    339,
+    393
+  ],
+  "stateCount": 55,
+  "profiles": {
+    "oneHand": {
+      "prefix": "combat1H",
+      "stance": [
+        "combat1HStanceAlert",
+        "combat1HStanceGuarded"
+      ],
+      "moves": {
+        "forward": "combat1HMoveForward",
+        "back": "combat1HMoveBack",
+        "left": "combat1HMoveLeft",
+        "right": "combat1HMoveRight"
+      },
+      "anticipation": "combat1HAnticipation",
+      "recovery": "combat1HRecovery",
+      "turn": {
+        "left": "combat1HTurnLeft",
+        "right": "combat1HTurnRight"
+      },
+      "recoil": "combat1HRecoil"
+    },
+    "swordShield": {
+      "prefix": "shield",
+      "stance": [
+        "shieldStanceGuarded",
+        "shieldStanceTight"
+      ],
+      "moves": {
+        "forward": "shieldMoveForward",
+        "back": "shieldMoveBack",
+        "left": "shieldMoveLeft",
+        "right": "shieldMoveRight"
+      },
+      "anticipation": "shieldAnticipation",
+      "recovery": "shieldRecovery",
+      "turn": {
+        "left": "shieldTurnLeft",
+        "right": "shieldTurnRight"
+      },
+      "recoil": "shieldRecoil"
+    },
+    "twoHand": {
+      "prefix": "twoHand",
+      "stance": [
+        "twoHandStanceLow",
+        "twoHandStanceHigh"
+      ],
+      "moves": {
+        "forward": "twoHandMoveForward",
+        "back": "twoHandMoveBack",
+        "left": "twoHandMoveLeft",
+        "right": "twoHandMoveRight"
+      },
+      "anticipation": "twoHandAnticipation",
+      "recovery": "twoHandRecovery",
+      "turn": {
+        "left": "twoHandTurnLeft",
+        "right": "twoHandTurnRight"
+      },
+      "recoil": "twoHandDrag"
+    },
+    "spear": {
+      "prefix": "spear",
+      "stance": [
+        "spearStanceForward",
+        "spearStanceWide"
+      ],
+      "moves": {
+        "forward": "spearMoveForward",
+        "back": "spearMoveBack",
+        "left": "spearMoveLeft",
+        "right": "spearMoveRight"
+      },
+      "anticipation": "spearAnticipation",
+      "recovery": "spearRecovery",
+      "turn": {
+        "left": "spearTurnLeft",
+        "right": "spearTurnRight"
+      },
+      "recoil": "spearRecoil"
+    },
+    "bow": {
+      "prefix": "bow",
+      "stance": [
+        "bowStanceLow",
+        "bowStanceReady"
+      ],
+      "moves": {
+        "forward": "bowMoveForward",
+        "back": "bowMoveBack",
+        "left": "bowMoveLeft",
+        "right": "bowMoveRight"
+      },
+      "anticipation": "bowAnticipation",
+      "recovery": "bowRecovery",
+      "turn": {
+        "left": "bowTurnLeft",
+        "right": "bowTurnRight"
+      },
+      "recoil": "bowRecoil"
+    }
+  },
+  "architecture": {
+    "baseLocomotion": "shared v124/v126 8-way lower-body",
+    "weaponLayer": "Linked Anim Layer per weapon family",
+    "directionalOverlays": "F/B/L/R; diagonals via Orientation Warping",
+    "attackOverlayOrder": [
+      "anticipation",
+      "authored attack montage",
+      "recovery/recoil"
+    ],
+    "turnOwnership": "base combat turn-in-place owns root rotation; weapon turn overlay only corrects upper-body/weapon pose"
+  },
+  "polish": {
+    "weaponLagInputs": [
+      "Acceleration",
+      "TurnRate",
+      "Speed"
+    ],
+    "stanceVariantBTriggers": [
+      "LockOn",
+      "BlockHeld",
+      "AimHeld"
+    ],
+    "heavyAndRangedRecoveryUsesRecoil": true,
+    "twoHandSpearHighLagUsesDragRecoil": true
+  },
+  "network": {
+    "deriveCosmeticFromReplicatedMovementAndAction": true,
+    "replicatePerFramePolishState": false,
+    "gameplayHitTimingUnaffected": true
+  },
+  "skeletonTopologyChanged": false,
+  "productionNote": "Contracts/overlay targets only until final female Skeletal Mesh and production animation clips exist."
+}

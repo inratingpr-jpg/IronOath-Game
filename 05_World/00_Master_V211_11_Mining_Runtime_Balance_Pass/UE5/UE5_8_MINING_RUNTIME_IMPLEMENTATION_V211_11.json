@@ -1,0 +1,44 @@
+{
+  "version": "V211_11",
+  "engine_target": "Unreal Engine 5.8",
+  "network_model": "server_authoritative",
+  "actors": {
+    "BP_IO_MineWorkface": "replicated actor/component representing one active extraction face",
+    "BP_IO_MineController": "server-side controller per mine; activates designated workfaces up to scale cap and rotates to new face after recovery",
+    "DT_IO_OreMiningBalance": "import from DataTables/DT_IO_OreMiningBalance_V211_11.csv",
+    "DT_IO_MiningToolTiers": "import from DataTables/DT_IO_MiningToolTiers_V211_11.csv"
+  },
+  "state_machine": [
+    "AVAILABLE",
+    "CLAIMED",
+    "DEPLETED",
+    "WAITING_NEW_FACE",
+    "AVAILABLE"
+  ],
+  "hit_formula": "effective_work = tool_efficiency * 10; remaining_work_units -= effective_work; only server changes state",
+  "tool_gate": "reject hit if tool tier is below RequiredToolTier or ore not in tool AllowedOres",
+  "yield": "on depletion roll integer [YieldMin,YieldMax] raw ore chunks and grant through existing inventory hook",
+  "persistence": [
+    "mine_id",
+    "workface_cluster_id",
+    "state",
+    "remaining_work_units",
+    "next_exposure_utc",
+    "active_face_seed"
+  ],
+  "anti_exploit": [
+    "no client-authored yield",
+    "no reset on logout",
+    "no reset on level streaming unload",
+    "server restart restores UTC exposure timers",
+    "one miner claim slot per face with 8 s release"
+  ],
+  "not_added": [
+    "new mining skill",
+    "rope traversal",
+    "explosives",
+    "mine carts",
+    "surface metal nodes",
+    "instanced personal ore nodes"
+  ]
+}

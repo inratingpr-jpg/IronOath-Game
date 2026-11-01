@@ -1,0 +1,51 @@
+{
+  "version": "v210",
+  "name": "Female B Final Production Merge",
+  "baseProject": "IronOath_v209_BODY_SKELETON_PREVIEW_FIX",
+  "activeFemaleB": {
+    "asset": "01_Character/01_Models/Female_B/GameMesh_v210_UE5_SOURCE/IronOath_Female_B_v210_UE5_SOURCE.fbx",
+    "role": "UE5 production source / topology+rig+weights baseline",
+    "vertices": 38012,
+    "triangles": 75475,
+    "skeletonBones": 61,
+    "unweightedVertices": 0,
+    "maxInfluences": 4,
+    "embeddedMorphTargetsInCurrentSource": 0,
+    "librarySourceSha256": "3c4139b42547ddb77a37c83c43413075116ffb91e7eb5c2c9b828d24a9711ff9",
+    "projectSha256": "3c4139b42547ddb77a37c83c43413075116ffb91e7eb5c2c9b828d24a9711ff9",
+    "libraryByteIdentical": true
+  },
+  "removedActiveVisualBranches": [
+    "GameMesh_v09_SURFACE_REPAIR",
+    "GameMesh_v10_FACE_REPAIR",
+    "GameMesh_v11_HAIR_CLEANUP"
+  ],
+  "removedOldHairCleanupBinarySha256": "a217ea72ba6c4a9985891f1f0b43e1d8be99f98a66c94238466a58f447d16e79",
+  "productionPipeline": {
+    "patchesMerged": [
+      "v183",
+      "v184",
+      "v185",
+      "v186",
+      "v187",
+      "v188",
+      "v189",
+      "v190",
+      "v191",
+      "v192",
+      "v193",
+      "v194"
+    ],
+    "targetTopologyVertices": 38012,
+    "expectedFinalShapeKeys": 88,
+    "expectedNonBasisMorphs": 87,
+    "finalAutoUvTool": "15_AUTO_FIND_SAFE_UV_REPAIR_CURRENT_V19.py",
+    "note": "The Library contains the production source FBX and patch scripts, but no already-generated v19 final FBX. Generate the 88-key candidate in Blender 5.2+ using the included pipeline before final UE5 Morph Target validation."
+  },
+  "webPreview": "diagnostic proxy only; not production Female B",
+  "status": "FULL_PROJECT_MERGED_AND_LEGACY_VISUAL_BINARY_REMOVED; FINAL_88_KEY_FBX_REQUIRES_DCC_GENERATION",
+  "sourceArchive": {
+    "highPolyFemaleB": "01_Character/99_SourceArchive/Female_B_HighPoly_Source_v02",
+    "runtimeImport": false
+  }
+}

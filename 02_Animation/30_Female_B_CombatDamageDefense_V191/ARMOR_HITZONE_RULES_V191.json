@@ -1,0 +1,18 @@
+{
+  "bone_to_zone": {
+    "head|neck": "Head",
+    "upperarm|lowerarm|hand|clavicle": "Arms",
+    "thigh|calf|foot|ball": "Legs",
+    "spine|pelvis|root": "Torso",
+    "fallback": "Unknown"
+  },
+  "armor_formula": "effective_armor = armor/(armor+100) * (1-penetration); total_reduction = clamp(effective_armor + typed_resistance, -1.0, 0.90); final_damage = incoming * (1-total_reduction)",
+  "typed_resistance_mapping": {
+    "Slash": "SlashResistance",
+    "Chop": "SlashResistance",
+    "Pierce": "PierceResistance",
+    "Blunt": "BluntResistance",
+    "Mining": "BluntResistance"
+  },
+  "default_armor": "0 on every zone; equipment system should populate server-side"
+}

@@ -1,0 +1,2070 @@
+{
+  "version": "V212.7",
+  "oasis": "desert_oasis_01",
+  "placements": [
+    {
+      "id": "populus_euphratica_001",
+      "species_id": "populus_euphratica",
+      "x": 4280.15,
+      "y": -2154.39,
+      "z": 111.8,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "populus_euphratica_002",
+      "species_id": "populus_euphratica",
+      "x": 3981.0,
+      "y": -2169.7,
+      "z": 106.85,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "populus_euphratica_003",
+      "species_id": "populus_euphratica",
+      "x": 4094.07,
+      "y": -2218.06,
+      "z": 106.7,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "populus_euphratica_004",
+      "species_id": "populus_euphratica",
+      "x": 4112.6,
+      "y": -2046.98,
+      "z": 106.88,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "populus_euphratica_005",
+      "species_id": "populus_euphratica",
+      "x": 3957.1,
+      "y": -2131.2,
+      "z": 109.64,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "populus_euphratica_006",
+      "species_id": "populus_euphratica",
+      "x": 3963.22,
+      "y": -2126.86,
+      "z": 107.81,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "populus_euphratica_007",
+      "species_id": "populus_euphratica",
+      "x": 3984.66,
+      "y": -2211.41,
+      "z": 110.01,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "populus_euphratica_008",
+      "species_id": "populus_euphratica",
+      "x": 4050.66,
+      "y": -2229.42,
+      "z": 106.87,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "populus_euphratica_009",
+      "species_id": "populus_euphratica",
+      "x": 4116.51,
+      "y": -2234.05,
+      "z": 106.81,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "populus_euphratica_010",
+      "species_id": "populus_euphratica",
+      "x": 4009.11,
+      "y": -2109.48,
+      "z": 106.73,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "populus_euphratica_011",
+      "species_id": "populus_euphratica",
+      "x": 4037.75,
+      "y": -2175.07,
+      "z": 106.59,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "populus_euphratica_012",
+      "species_id": "populus_euphratica",
+      "x": 4244.28,
+      "y": -2232.33,
+      "z": 114.1,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "populus_euphratica_013",
+      "species_id": "populus_euphratica",
+      "x": 3999.5,
+      "y": -2179.85,
+      "z": 106.79,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "populus_euphratica_014",
+      "species_id": "populus_euphratica",
+      "x": 3965.6,
+      "y": -2076.05,
+      "z": 111.39,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "populus_euphratica_015",
+      "species_id": "populus_euphratica",
+      "x": 4286.81,
+      "y": -2141.96,
+      "z": 112.68,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "populus_euphratica_016",
+      "species_id": "populus_euphratica",
+      "x": 4114.09,
+      "y": -2205.92,
+      "z": 106.6,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "populus_euphratica_017",
+      "species_id": "populus_euphratica",
+      "x": 4118.56,
+      "y": -2229.47,
+      "z": 106.78,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "populus_euphratica_018",
+      "species_id": "populus_euphratica",
+      "x": 4182.96,
+      "y": -2198.32,
+      "z": 106.69,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "populus_euphratica_019",
+      "species_id": "populus_euphratica",
+      "x": 4029.41,
+      "y": -2144.78,
+      "z": 106.57,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "populus_euphratica_020",
+      "species_id": "populus_euphratica",
+      "x": 4023.39,
+      "y": -2110.95,
+      "z": 106.66,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "populus_euphratica_021",
+      "species_id": "populus_euphratica",
+      "x": 4266.4,
+      "y": -2203.12,
+      "z": 113.17,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "populus_euphratica_022",
+      "species_id": "populus_euphratica",
+      "x": 4125.77,
+      "y": -2064.09,
+      "z": 106.73,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "populus_euphratica_023",
+      "species_id": "populus_euphratica",
+      "x": 3967.22,
+      "y": -2162.11,
+      "z": 107.48,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "populus_euphratica_024",
+      "species_id": "populus_euphratica",
+      "x": 4190.2,
+      "y": -2074.65,
+      "z": 106.79,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "populus_euphratica_025",
+      "species_id": "populus_euphratica",
+      "x": 4135.16,
+      "y": -2016.99,
+      "z": 111.5,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "populus_euphratica_026",
+      "species_id": "populus_euphratica",
+      "x": 4108.58,
+      "y": -2206.07,
+      "z": 106.6,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "populus_euphratica_027",
+      "species_id": "populus_euphratica",
+      "x": 4163.12,
+      "y": -2089.9,
+      "z": 106.61,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "populus_euphratica_028",
+      "species_id": "populus_euphratica",
+      "x": 4152.63,
+      "y": -2233.46,
+      "z": 106.85,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_001",
+      "species_id": "tamarix",
+      "x": 4127.67,
+      "y": -2198.22,
+      "z": 106.55,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_002",
+      "species_id": "tamarix",
+      "x": 4186.43,
+      "y": -2114.83,
+      "z": 106.57,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_003",
+      "species_id": "tamarix",
+      "x": 3977.56,
+      "y": -2269.56,
+      "z": 117.99,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_004",
+      "species_id": "tamarix",
+      "x": 3904.96,
+      "y": -2080.46,
+      "z": 118.79,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_005",
+      "species_id": "tamarix",
+      "x": 4024.12,
+      "y": -2102.98,
+      "z": 106.69,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_006",
+      "species_id": "tamarix",
+      "x": 4071.66,
+      "y": -2080.72,
+      "z": 106.65,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_007",
+      "species_id": "tamarix",
+      "x": 4074.13,
+      "y": -2067.73,
+      "z": 106.74,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_008",
+      "species_id": "tamarix",
+      "x": 4154.13,
+      "y": -2132.3,
+      "z": 106.36,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_009",
+      "species_id": "tamarix",
+      "x": 3968.94,
+      "y": -2105.14,
+      "z": 109.16,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_010",
+      "species_id": "tamarix",
+      "x": 4065.2,
+      "y": -2125.77,
+      "z": 106.41,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_011",
+      "species_id": "tamarix",
+      "x": 4036.99,
+      "y": -2098.68,
+      "z": 106.65,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_012",
+      "species_id": "tamarix",
+      "x": 4180.8,
+      "y": -2094.56,
+      "z": 106.64,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_013",
+      "species_id": "tamarix",
+      "x": 4202.23,
+      "y": -2106.69,
+      "z": 106.68,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_014",
+      "species_id": "tamarix",
+      "x": 4251.07,
+      "y": -2087.61,
+      "z": 110.25,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_015",
+      "species_id": "tamarix",
+      "x": 3961.05,
+      "y": -2027.12,
+      "z": 116.84,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_016",
+      "species_id": "tamarix",
+      "x": 4229.93,
+      "y": -2274.84,
+      "z": 120.82,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_017",
+      "species_id": "tamarix",
+      "x": 3992.44,
+      "y": -2010.83,
+      "z": 115.84,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_018",
+      "species_id": "tamarix",
+      "x": 3965.89,
+      "y": -2107.27,
+      "z": 109.5,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_019",
+      "species_id": "tamarix",
+      "x": 3948.63,
+      "y": -2190.16,
+      "z": 112.01,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_020",
+      "species_id": "tamarix",
+      "x": 4315.66,
+      "y": -2220.26,
+      "z": 126.2,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_021",
+      "species_id": "tamarix",
+      "x": 3889.24,
+      "y": -2103.73,
+      "z": 119.85,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_022",
+      "species_id": "tamarix",
+      "x": 4131.63,
+      "y": -2096.59,
+      "z": 106.49,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_023",
+      "species_id": "tamarix",
+      "x": 4000.79,
+      "y": -2264.65,
+      "z": 114.57,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_024",
+      "species_id": "tamarix",
+      "x": 4072.51,
+      "y": -2294.27,
+      "z": 114.61,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_025",
+      "species_id": "tamarix",
+      "x": 4223.55,
+      "y": -2229.26,
+      "z": 111.09,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_026",
+      "species_id": "tamarix",
+      "x": 4314.86,
+      "y": -2112.12,
+      "z": 117.94,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_027",
+      "species_id": "tamarix",
+      "x": 4199.41,
+      "y": -2039.89,
+      "z": 111.17,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_028",
+      "species_id": "tamarix",
+      "x": 4245.96,
+      "y": -2113.51,
+      "z": 106.89,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_029",
+      "species_id": "tamarix",
+      "x": 4122.02,
+      "y": -2062.04,
+      "z": 106.75,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_030",
+      "species_id": "tamarix",
+      "x": 3910.49,
+      "y": -2167.28,
+      "z": 116.2,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_031",
+      "species_id": "tamarix",
+      "x": 4115.74,
+      "y": -2310.42,
+      "z": 117.39,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_032",
+      "species_id": "tamarix",
+      "x": 4188.68,
+      "y": -2174.77,
+      "z": 106.59,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_033",
+      "species_id": "tamarix",
+      "x": 3967.72,
+      "y": -2154.39,
+      "z": 106.99,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_034",
+      "species_id": "tamarix",
+      "x": 4078.53,
+      "y": -1981.8,
+      "z": 116.15,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_035",
+      "species_id": "tamarix",
+      "x": 4064.57,
+      "y": -2151.86,
+      "z": 106.39,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_036",
+      "species_id": "tamarix",
+      "x": 4216.4,
+      "y": -2204.42,
+      "z": 106.85,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_037",
+      "species_id": "tamarix",
+      "x": 4227.18,
+      "y": -2147.49,
+      "z": 106.74,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_038",
+      "species_id": "tamarix",
+      "x": 4183.62,
+      "y": -2062.66,
+      "z": 106.86,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_039",
+      "species_id": "tamarix",
+      "x": 4175.82,
+      "y": -2271.19,
+      "z": 113.63,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_040",
+      "species_id": "tamarix",
+      "x": 4233.74,
+      "y": -2191.53,
+      "z": 106.89,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_041",
+      "species_id": "tamarix",
+      "x": 4228.86,
+      "y": -2093.03,
+      "z": 106.86,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_042",
+      "species_id": "tamarix",
+      "x": 3912.59,
+      "y": -2077.21,
+      "z": 117.88,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_043",
+      "species_id": "tamarix",
+      "x": 3954.22,
+      "y": -2151.05,
+      "z": 109.92,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_044",
+      "species_id": "tamarix",
+      "x": 4075.56,
+      "y": -2057.72,
+      "z": 106.81,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_045",
+      "species_id": "tamarix",
+      "x": 4084.12,
+      "y": -2276.67,
+      "z": 111.95,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_046",
+      "species_id": "tamarix",
+      "x": 4113.66,
+      "y": -2248.2,
+      "z": 108.18,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_047",
+      "species_id": "tamarix",
+      "x": 4180.69,
+      "y": -2109.15,
+      "z": 106.57,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_048",
+      "species_id": "tamarix",
+      "x": 4194.08,
+      "y": -2134.24,
+      "z": 106.56,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_049",
+      "species_id": "tamarix",
+      "x": 4123.03,
+      "y": -2079.54,
+      "z": 106.61,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_050",
+      "species_id": "tamarix",
+      "x": 4190.02,
+      "y": -2103.23,
+      "z": 106.64,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_051",
+      "species_id": "tamarix",
+      "x": 4162.06,
+      "y": -2215.12,
+      "z": 106.73,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_052",
+      "species_id": "tamarix",
+      "x": 4178.58,
+      "y": -2203.62,
+      "z": 106.7,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_053",
+      "species_id": "tamarix",
+      "x": 3927.07,
+      "y": -2177.9,
+      "z": 114.16,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_054",
+      "species_id": "tamarix",
+      "x": 4154.88,
+      "y": -2040.93,
+      "z": 108.66,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "tamarix_055",
+      "species_id": "tamarix",
+      "x": 4166.28,
+      "y": -2226.35,
+      "z": 106.82,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_001",
+      "species_id": "phragmites",
+      "x": 4127.89,
+      "y": -2138.32,
+      "z": 106.22,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_002",
+      "species_id": "phragmites",
+      "x": 4119.26,
+      "y": -2176.08,
+      "z": 106.37,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_003",
+      "species_id": "phragmites",
+      "x": 4071.82,
+      "y": -2120.34,
+      "z": 106.4,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_004",
+      "species_id": "phragmites",
+      "x": 4103.17,
+      "y": -2139.76,
+      "z": 106.18,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_005",
+      "species_id": "phragmites",
+      "x": 4109.42,
+      "y": -2155.26,
+      "z": 106.22,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_006",
+      "species_id": "phragmites",
+      "x": 4075.43,
+      "y": -2135.02,
+      "z": 106.33,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_007",
+      "species_id": "phragmites",
+      "x": 4128.88,
+      "y": -2149.15,
+      "z": 106.22,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_008",
+      "species_id": "phragmites",
+      "x": 4097.98,
+      "y": -2143.88,
+      "z": 106.2,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_009",
+      "species_id": "phragmites",
+      "x": 4081.54,
+      "y": -2173.58,
+      "z": 106.41,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_010",
+      "species_id": "phragmites",
+      "x": 4144.73,
+      "y": -2125.22,
+      "z": 106.35,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_011",
+      "species_id": "phragmites",
+      "x": 4152.68,
+      "y": -2171.05,
+      "z": 106.42,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_012",
+      "species_id": "phragmites",
+      "x": 4121.78,
+      "y": -2175.37,
+      "z": 106.37,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_013",
+      "species_id": "phragmites",
+      "x": 4070.4,
+      "y": -2143.0,
+      "z": 106.35,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_014",
+      "species_id": "phragmites",
+      "x": 4094.64,
+      "y": -2138.65,
+      "z": 106.23,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_015",
+      "species_id": "phragmites",
+      "x": 4079.12,
+      "y": -2139.06,
+      "z": 106.3,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_016",
+      "species_id": "phragmites",
+      "x": 4137.51,
+      "y": -2122.72,
+      "z": 106.33,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_017",
+      "species_id": "phragmites",
+      "x": 4095.41,
+      "y": -2108.64,
+      "z": 106.4,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_018",
+      "species_id": "phragmites",
+      "x": 4083.35,
+      "y": -2151.67,
+      "z": 106.29,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_019",
+      "species_id": "phragmites",
+      "x": 4150.2,
+      "y": -2145.43,
+      "z": 106.33,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_020",
+      "species_id": "phragmites",
+      "x": 4150.04,
+      "y": -2127.85,
+      "z": 106.36,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_021",
+      "species_id": "phragmites",
+      "x": 4161.0,
+      "y": -2159.02,
+      "z": 106.41,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_022",
+      "species_id": "phragmites",
+      "x": 4107.18,
+      "y": -2179.73,
+      "z": 106.4,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_023",
+      "species_id": "phragmites",
+      "x": 4097.21,
+      "y": -2167.01,
+      "z": 106.32,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_024",
+      "species_id": "phragmites",
+      "x": 4130.4,
+      "y": -2127.14,
+      "z": 106.28,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_025",
+      "species_id": "phragmites",
+      "x": 4119.87,
+      "y": -2168.24,
+      "z": 106.32,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_026",
+      "species_id": "phragmites",
+      "x": 4114.08,
+      "y": -2109.63,
+      "z": 106.38,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_027",
+      "species_id": "phragmites",
+      "x": 4090.66,
+      "y": -2165.15,
+      "z": 106.32,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_028",
+      "species_id": "phragmites",
+      "x": 4122.93,
+      "y": -2132.64,
+      "z": 106.22,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_029",
+      "species_id": "phragmites",
+      "x": 4060.13,
+      "y": -2130.9,
+      "z": 106.42,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_030",
+      "species_id": "phragmites",
+      "x": 4068.69,
+      "y": -2158.53,
+      "z": 106.38,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_031",
+      "species_id": "phragmites",
+      "x": 4132.12,
+      "y": -2119.24,
+      "z": 106.34,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_032",
+      "species_id": "phragmites",
+      "x": 4063.83,
+      "y": -2125.04,
+      "z": 106.42,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_033",
+      "species_id": "phragmites",
+      "x": 4102.59,
+      "y": -2117.26,
+      "z": 106.33,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_034",
+      "species_id": "phragmites",
+      "x": 4083.36,
+      "y": -2169.49,
+      "z": 106.37,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_035",
+      "species_id": "phragmites",
+      "x": 4123.42,
+      "y": -2145.22,
+      "z": 106.19,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_036",
+      "species_id": "phragmites",
+      "x": 4091.23,
+      "y": -2134.85,
+      "z": 106.25,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_037",
+      "species_id": "phragmites",
+      "x": 4116.72,
+      "y": -2108.05,
+      "z": 106.39,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_038",
+      "species_id": "phragmites",
+      "x": 4084.58,
+      "y": -2156.68,
+      "z": 106.3,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_039",
+      "species_id": "phragmites",
+      "x": 4113.33,
+      "y": -2133.61,
+      "z": 106.2,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_040",
+      "species_id": "phragmites",
+      "x": 4118.42,
+      "y": -2117.1,
+      "z": 106.33,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_041",
+      "species_id": "phragmites",
+      "x": 4129.73,
+      "y": -2169.73,
+      "z": 106.34,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_042",
+      "species_id": "phragmites",
+      "x": 4086.43,
+      "y": -2174.25,
+      "z": 106.39,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_043",
+      "species_id": "phragmites",
+      "x": 4142.69,
+      "y": -2141.9,
+      "z": 106.29,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_044",
+      "species_id": "phragmites",
+      "x": 4144.25,
+      "y": -2158.43,
+      "z": 106.33,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_045",
+      "species_id": "phragmites",
+      "x": 4118.52,
+      "y": -2123.16,
+      "z": 106.28,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_046",
+      "species_id": "phragmites",
+      "x": 4105.11,
+      "y": -2175.08,
+      "z": 106.37,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_047",
+      "species_id": "phragmites",
+      "x": 4079.17,
+      "y": -2172.61,
+      "z": 106.41,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_048",
+      "species_id": "phragmites",
+      "x": 4121.33,
+      "y": -2156.61,
+      "z": 106.23,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_049",
+      "species_id": "phragmites",
+      "x": 4103.4,
+      "y": -2126.7,
+      "z": 106.26,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_050",
+      "species_id": "phragmites",
+      "x": 4137.09,
+      "y": -2166.85,
+      "z": 106.34,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_051",
+      "species_id": "phragmites",
+      "x": 4072.39,
+      "y": -2122.17,
+      "z": 106.39,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_052",
+      "species_id": "phragmites",
+      "x": 4137.84,
+      "y": -2117.27,
+      "z": 106.37,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_053",
+      "species_id": "phragmites",
+      "x": 4154.5,
+      "y": -2119.57,
+      "z": 106.41,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_054",
+      "species_id": "phragmites",
+      "x": 4164.4,
+      "y": -2154.7,
+      "z": 106.41,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_055",
+      "species_id": "phragmites",
+      "x": 4090.19,
+      "y": -2115.57,
+      "z": 106.37,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_056",
+      "species_id": "phragmites",
+      "x": 4147.26,
+      "y": -2128.68,
+      "z": 106.34,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_057",
+      "species_id": "phragmites",
+      "x": 4102.93,
+      "y": -2164.94,
+      "z": 106.29,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_058",
+      "species_id": "phragmites",
+      "x": 4081.66,
+      "y": -2113.62,
+      "z": 106.4,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_059",
+      "species_id": "phragmites",
+      "x": 4107.74,
+      "y": -2164.16,
+      "z": 106.28,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_060",
+      "species_id": "phragmites",
+      "x": 4153.86,
+      "y": -2117.16,
+      "z": 106.42,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_061",
+      "species_id": "phragmites",
+      "x": 4097.2,
+      "y": -2175.84,
+      "z": 106.38,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_062",
+      "species_id": "phragmites",
+      "x": 4125.9,
+      "y": -2156.02,
+      "z": 106.24,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_063",
+      "species_id": "phragmites",
+      "x": 4106.1,
+      "y": -2174.12,
+      "z": 106.36,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_064",
+      "species_id": "phragmites",
+      "x": 4153.0,
+      "y": -2136.18,
+      "z": 106.35,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_065",
+      "species_id": "phragmites",
+      "x": 4086.3,
+      "y": -2113.51,
+      "z": 106.39,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_066",
+      "species_id": "phragmites",
+      "x": 4089.92,
+      "y": -2133.29,
+      "z": 106.27,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_067",
+      "species_id": "phragmites",
+      "x": 4063.42,
+      "y": -2161.87,
+      "z": 106.42,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_068",
+      "species_id": "phragmites",
+      "x": 4085.38,
+      "y": -2173.86,
+      "z": 106.4,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_069",
+      "species_id": "phragmites",
+      "x": 4110.28,
+      "y": -2119.0,
+      "z": 106.31,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_070",
+      "species_id": "phragmites",
+      "x": 4079.12,
+      "y": -2115.67,
+      "z": 106.4,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_071",
+      "species_id": "phragmites",
+      "x": 4123.65,
+      "y": -2126.94,
+      "z": 106.26,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_072",
+      "species_id": "phragmites",
+      "x": 4134.1,
+      "y": -2114.79,
+      "z": 106.37,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_073",
+      "species_id": "phragmites",
+      "x": 4106.41,
+      "y": -2146.79,
+      "z": 106.17,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_074",
+      "species_id": "phragmites",
+      "x": 4150.33,
+      "y": -2159.45,
+      "z": 106.36,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_075",
+      "species_id": "phragmites",
+      "x": 4097.56,
+      "y": -2169.39,
+      "z": 106.34,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_076",
+      "species_id": "phragmites",
+      "x": 4103.02,
+      "y": -2146.58,
+      "z": 106.18,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_077",
+      "species_id": "phragmites",
+      "x": 4155.46,
+      "y": -2162.17,
+      "z": 106.39,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_078",
+      "species_id": "phragmites",
+      "x": 4091.21,
+      "y": -2168.93,
+      "z": 106.35,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_079",
+      "species_id": "phragmites",
+      "x": 4153.0,
+      "y": -2128.71,
+      "z": 106.37,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_080",
+      "species_id": "phragmites",
+      "x": 4129.81,
+      "y": -2179.03,
+      "z": 106.41,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_081",
+      "species_id": "phragmites",
+      "x": 4121.12,
+      "y": -2119.01,
+      "z": 106.32,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_082",
+      "species_id": "phragmites",
+      "x": 4080.79,
+      "y": -2168.04,
+      "z": 106.37,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_083",
+      "species_id": "phragmites",
+      "x": 4066.51,
+      "y": -2135.17,
+      "z": 106.38,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_084",
+      "species_id": "phragmites",
+      "x": 4109.73,
+      "y": -2164.15,
+      "z": 106.28,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_085",
+      "species_id": "phragmites",
+      "x": 4080.53,
+      "y": -2165.8,
+      "z": 106.36,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_086",
+      "species_id": "phragmites",
+      "x": 4152.23,
+      "y": -2119.59,
+      "z": 106.4,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_087",
+      "species_id": "phragmites",
+      "x": 4123.05,
+      "y": -2154.28,
+      "z": 106.22,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_088",
+      "species_id": "phragmites",
+      "x": 4124.92,
+      "y": -2164.83,
+      "z": 106.3,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_089",
+      "species_id": "phragmites",
+      "x": 4119.49,
+      "y": -2166.83,
+      "z": 106.3,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "phragmites_090",
+      "species_id": "phragmites",
+      "x": 4142.6,
+      "y": -2161.94,
+      "z": 106.34,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_001",
+      "species_id": "typha",
+      "x": 4127.45,
+      "y": -2148.81,
+      "z": 106.22,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_002",
+      "species_id": "typha",
+      "x": 4112.77,
+      "y": -2162.68,
+      "z": 106.27,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_003",
+      "species_id": "typha",
+      "x": 4106.12,
+      "y": -2155.86,
+      "z": 106.22,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_004",
+      "species_id": "typha",
+      "x": 4129.73,
+      "y": -2128.61,
+      "z": 106.27,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_005",
+      "species_id": "typha",
+      "x": 4130.55,
+      "y": -2117.3,
+      "z": 106.35,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_006",
+      "species_id": "typha",
+      "x": 4110.7,
+      "y": -2163.77,
+      "z": 106.28,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_007",
+      "species_id": "typha",
+      "x": 4109.95,
+      "y": -2120.36,
+      "z": 106.3,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_008",
+      "species_id": "typha",
+      "x": 4105.85,
+      "y": -2156.69,
+      "z": 106.23,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_009",
+      "species_id": "typha",
+      "x": 4084.63,
+      "y": -2135.49,
+      "z": 106.28,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_010",
+      "species_id": "typha",
+      "x": 4074.95,
+      "y": -2140.28,
+      "z": 106.32,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_011",
+      "species_id": "typha",
+      "x": 4076.99,
+      "y": -2142.99,
+      "z": 106.31,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_012",
+      "species_id": "typha",
+      "x": 4099.52,
+      "y": -2125.43,
+      "z": 106.28,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_013",
+      "species_id": "typha",
+      "x": 4078.36,
+      "y": -2158.0,
+      "z": 106.34,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_014",
+      "species_id": "typha",
+      "x": 4110.48,
+      "y": -2137.16,
+      "z": 106.18,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_015",
+      "species_id": "typha",
+      "x": 4084.91,
+      "y": -2125.95,
+      "z": 106.32,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_016",
+      "species_id": "typha",
+      "x": 4107.5,
+      "y": -2129.76,
+      "z": 106.23,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_017",
+      "species_id": "typha",
+      "x": 4125.87,
+      "y": -2117.68,
+      "z": 106.33,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_018",
+      "species_id": "typha",
+      "x": 4103.06,
+      "y": -2129.65,
+      "z": 106.24,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_019",
+      "species_id": "typha",
+      "x": 4117.79,
+      "y": -2118.87,
+      "z": 106.31,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_020",
+      "species_id": "typha",
+      "x": 4134.17,
+      "y": -2140.6,
+      "z": 106.24,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_021",
+      "species_id": "typha",
+      "x": 4127.72,
+      "y": -2119.63,
+      "z": 106.32,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_022",
+      "species_id": "typha",
+      "x": 4100.8,
+      "y": -2138.44,
+      "z": 106.2,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_023",
+      "species_id": "typha",
+      "x": 4143.51,
+      "y": -2139.52,
+      "z": 106.29,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_024",
+      "species_id": "typha",
+      "x": 4079.73,
+      "y": -2146.01,
+      "z": 106.3,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_025",
+      "species_id": "typha",
+      "x": 4120.15,
+      "y": -2171.92,
+      "z": 106.34,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_026",
+      "species_id": "typha",
+      "x": 4144.14,
+      "y": -2136.5,
+      "z": 106.3,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_027",
+      "species_id": "typha",
+      "x": 4122.4,
+      "y": -2137.19,
+      "z": 106.2,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_028",
+      "species_id": "typha",
+      "x": 4090.47,
+      "y": -2121.43,
+      "z": 106.33,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_029",
+      "species_id": "typha",
+      "x": 4103.25,
+      "y": -2164.11,
+      "z": 106.29,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_030",
+      "species_id": "typha",
+      "x": 4133.81,
+      "y": -2155.04,
+      "z": 106.27,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_031",
+      "species_id": "typha",
+      "x": 4088.04,
+      "y": -2148.2,
+      "z": 106.26,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_032",
+      "species_id": "typha",
+      "x": 4125.18,
+      "y": -2125.45,
+      "z": 106.28,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_033",
+      "species_id": "typha",
+      "x": 4106.25,
+      "y": -2172.46,
+      "z": 106.35,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_034",
+      "species_id": "typha",
+      "x": 4119.79,
+      "y": -2152.09,
+      "z": 106.2,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_035",
+      "species_id": "typha",
+      "x": 4138.16,
+      "y": -2135.55,
+      "z": 106.27,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_036",
+      "species_id": "typha",
+      "x": 4075.98,
+      "y": -2147.15,
+      "z": 106.32,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_037",
+      "species_id": "typha",
+      "x": 4132.98,
+      "y": -2123.93,
+      "z": 106.31,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_038",
+      "species_id": "typha",
+      "x": 4083.24,
+      "y": -2151.54,
+      "z": 106.29,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_039",
+      "species_id": "typha",
+      "x": 4080.32,
+      "y": -2158.62,
+      "z": 106.33,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_040",
+      "species_id": "typha",
+      "x": 4105.38,
+      "y": -2140.1,
+      "z": 106.17,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_041",
+      "species_id": "typha",
+      "x": 4140.85,
+      "y": -2164.07,
+      "z": 106.34,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_042",
+      "species_id": "typha",
+      "x": 4112.15,
+      "y": -2121.94,
+      "z": 106.29,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_043",
+      "species_id": "typha",
+      "x": 4090.02,
+      "y": -2165.08,
+      "z": 106.33,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_044",
+      "species_id": "typha",
+      "x": 4096.74,
+      "y": -2130.61,
+      "z": 106.25,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "typha_045",
+      "species_id": "typha",
+      "x": 4142.92,
+      "y": -2147.85,
+      "z": 106.29,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "date_palm_001",
+      "species_id": "date_palm",
+      "x": 4013.03,
+      "y": -2117.75,
+      "z": 106.69,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "date_palm_002",
+      "species_id": "date_palm",
+      "x": 4045.1,
+      "y": -2152.21,
+      "z": 106.49,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "date_palm_003",
+      "species_id": "date_palm",
+      "x": 4188.6,
+      "y": -2164.78,
+      "z": 106.56,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "date_palm_004",
+      "species_id": "date_palm",
+      "x": 4020.06,
+      "y": -2153.3,
+      "z": 106.62,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "date_palm_005",
+      "species_id": "date_palm",
+      "x": 4014.54,
+      "y": -2114.61,
+      "z": 106.69,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "date_palm_006",
+      "species_id": "date_palm",
+      "x": 4008.09,
+      "y": -2167.55,
+      "z": 106.71,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "date_palm_007",
+      "species_id": "date_palm",
+      "x": 4079.53,
+      "y": -2190.36,
+      "z": 106.52,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "date_palm_008",
+      "species_id": "date_palm",
+      "x": 4032.08,
+      "y": -2179.42,
+      "z": 106.63,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "date_palm_009",
+      "species_id": "date_palm",
+      "x": 4177.26,
+      "y": -2085.77,
+      "z": 106.68,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "date_palm_010",
+      "species_id": "date_palm",
+      "x": 4218.32,
+      "y": -2168.93,
+      "z": 106.72,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "ephedra_001",
+      "species_id": "ephedra",
+      "x": 4234.29,
+      "y": -2248.1,
+      "z": 115.55,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "ephedra_002",
+      "species_id": "ephedra",
+      "x": 4280.33,
+      "y": -2037.03,
+      "z": 119.55,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "ephedra_003",
+      "species_id": "ephedra",
+      "x": 4229.34,
+      "y": -2335.33,
+      "z": 129.47,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "ephedra_004",
+      "species_id": "ephedra",
+      "x": 3895.63,
+      "y": -2227.23,
+      "z": 123.89,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "ephedra_005",
+      "species_id": "ephedra",
+      "x": 4169.47,
+      "y": -2268.03,
+      "z": 112.7,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "ephedra_006",
+      "species_id": "ephedra",
+      "x": 4310.51,
+      "y": -2119.64,
+      "z": 116.94,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "ephedra_007",
+      "species_id": "ephedra",
+      "x": 4053.0,
+      "y": -1999.49,
+      "z": 113.88,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "ephedra_008",
+      "species_id": "ephedra",
+      "x": 4091.44,
+      "y": -2267.02,
+      "z": 110.81,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "ephedra_009",
+      "species_id": "ephedra",
+      "x": 4267.94,
+      "y": -2304.32,
+      "z": 131.33,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "ephedra_010",
+      "species_id": "ephedra",
+      "x": 4123.42,
+      "y": -2288.19,
+      "z": 113.72,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "ephedra_011",
+      "species_id": "ephedra",
+      "x": 4409.75,
+      "y": -2116.33,
+      "z": 128.51,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "ephedra_012",
+      "species_id": "ephedra",
+      "x": 3968.92,
+      "y": -2197.96,
+      "z": 110.36,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "ephedra_013",
+      "species_id": "ephedra",
+      "x": 4071.67,
+      "y": -2356.49,
+      "z": 121.33,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "ephedra_014",
+      "species_id": "ephedra",
+      "x": 4280.63,
+      "y": -2110.4,
+      "z": 112.43,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "ephedra_015",
+      "species_id": "ephedra",
+      "x": 4224.97,
+      "y": -2000.66,
+      "z": 119.59,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "ephedra_016",
+      "species_id": "ephedra",
+      "x": 4300.58,
+      "y": -2119.01,
+      "z": 115.22,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "ephedra_017",
+      "species_id": "ephedra",
+      "x": 3914.14,
+      "y": -2298.84,
+      "z": 126.49,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "ephedra_018",
+      "species_id": "ephedra",
+      "x": 4355.38,
+      "y": -2193.57,
+      "z": 129.95,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "ephedra_019",
+      "species_id": "ephedra",
+      "x": 3960.81,
+      "y": -2024.87,
+      "z": 117.16,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "ephedra_020",
+      "species_id": "ephedra",
+      "x": 4014.44,
+      "y": -2306.38,
+      "z": 119.97,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "ephedra_021",
+      "species_id": "ephedra",
+      "x": 4342.48,
+      "y": -2028.39,
+      "z": 124.3,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "ephedra_022",
+      "species_id": "ephedra",
+      "x": 3983.55,
+      "y": -2231.4,
+      "z": 111.95,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "ephedra_023",
+      "species_id": "ephedra",
+      "x": 4346.4,
+      "y": -2050.2,
+      "z": 124.29,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "ephedra_024",
+      "species_id": "ephedra",
+      "x": 4302.34,
+      "y": -2094.96,
+      "z": 116.62,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "ephedra_025",
+      "species_id": "ephedra",
+      "x": 4223.93,
+      "y": -2232.71,
+      "z": 111.64,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "ephedra_026",
+      "species_id": "ephedra",
+      "x": 3959.53,
+      "y": -1972.86,
+      "z": 120.98,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "ephedra_027",
+      "species_id": "ephedra",
+      "x": 4318.88,
+      "y": -2136.03,
+      "z": 118.42,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "ephedra_028",
+      "species_id": "ephedra",
+      "x": 3857.37,
+      "y": -2052.28,
+      "z": 122.8,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "ephedra_029",
+      "species_id": "ephedra",
+      "x": 4193.15,
+      "y": -2292.66,
+      "z": 119.73,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    },
+    {
+      "id": "ephedra_030",
+      "species_id": "ephedra",
+      "x": 3911.27,
+      "y": -2261.09,
+      "z": 124.58,
+      "status": "PLACEMENT_MARKER_3D_ASSET_PENDING"
+    }
+  ]
+}

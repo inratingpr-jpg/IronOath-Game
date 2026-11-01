@@ -1,0 +1,51 @@
+{
+  "version": "V201",
+  "runtime": "1.20.0",
+  "setting": "China XII century survival",
+  "movement_rules": {
+    "modern_slide": false,
+    "voluntary_dive_roll": false,
+    "sprint_vault": false,
+    "arcade_dodges": false,
+    "low_obstacle": "cautious step-over",
+    "medium_obstacle": "mantle/climb",
+    "high_obstacle": "slow climb or inaccessible",
+    "ledge_transfer": "limited and probabilistic",
+    "outer_corner_turn": "disabled in historical risk mode"
+  },
+  "rock_climbing": {
+    "guaranteed_grab": false,
+    "max_transfer_horizontal_cm": 155,
+    "max_transfer_up_cm": 65,
+    "max_transfer_down_cm": 100,
+    "stamina_costs": {
+      "grab": 7,
+      "transfer": 16,
+      "climb_up": 12,
+      "hang_per_second": 2.0,
+      "shimmy_per_second": 5.0
+    },
+    "failure": "returns to MOVE_Falling; V194/V201 fall damage resolves impact/death",
+    "external_condition": "ExternalGripCondition01 allows wet/cold/injury penalties later",
+    "stamina_regen_while_hanging": false
+  },
+  "falls": {
+    "lethal_distance_cm": 1800,
+    "lethal_impact_speed_cm_s": 1800,
+    "large_cliffs": "death ragdoll; no get-up"
+  },
+  "rope_vine": {
+    "gameplay": false,
+    "inventory_item": false,
+    "traversal": false,
+    "hand_pose": "EdgeGrip replaces RopeGrip"
+  },
+  "historical_replacements": [
+    "gongshou/chashou greeting",
+    "cart instead of generic vehicle",
+    "traction trebuchet crew",
+    "bed crossbow crew",
+    "crossbow foot cock",
+    "decoction instead of quick potion"
+  ]
+}

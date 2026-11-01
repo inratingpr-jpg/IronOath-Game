@@ -1,0 +1,21 @@
+﻿area,test,expected,severity
+COMPILE,Plugin,Project compiles with IronOathAnimationRuntime 1.21.0,BLOCKER
+LOCOMOTION,Idle/Walk/Run/Sprint,No foot slide; robe/underwear/body do not intersect,BLOCKER
+LOCOMOTION,Back/Strafe/Diagonal,No modern athletic backward sprint; torso follows believable direction,HIGH
+FOOT_IK,Slope/Stairs/Rocks,Feet align without pelvis popping or ankle inversion,BLOCKER
+COMBAT,Dao/Jian replacement,Generic 1H states must not be approved until period-specific clip exists,BLOCKER
+COMBAT,Long-dao/2H replacement,Generic greatsword-like choreography must not ship,BLOCKER
+COMBAT,Spear/Bow/Crossbow,No spin-heavy spear; bow/quiver/crossbow reload clears clothing,HIGH
+SOCIAL,Gongshou/Chashou,No handshake/modern salute in formal greeting,HIGH
+MUSIC,Pipa,Replace lute clip; upright pipa/finger-pluck posture,BLOCKER
+TRAVERSAL,Step/Mantle,Slow effortful traversal; no sprint vault or dive roll,BLOCKER
+CLIFF,Ledge catch,Repeat test: some valid catches fail according to stamina/speed/distance,BLOCKER
+CLIFF,Ledge transfer,Missed transfer enters Falling; no snapping to target,BLOCKER
+FALL,Large cliff >=18m,High-energy fall resolves death ragdoll; no Get-Up,BLOCKER
+FALL,Medium fall,Hard landing/knockdown only; no accidental lethal result,HIGH
+RAGDOLL,Death vs Recovery,Dead actor can never recover via ragdoll recovery path,BLOCKER
+SWIM,Surface/Underwater,Foot IK/combat ground states do not fight swimming,HIGH
+LADDER,Up/Down/Exit,Hands/feet align to rungs; no floating/teleport,HIGH
+PROPS,Shield/Lantern/Cart/Bedroll,All silhouettes are Chinese XII-century-specific,HIGH
+SIEGE,Bed crossbow/traction trebuchet,Crew action reads as Chinese crew-operated siege equipment,HIGH
+NETWORK,2-player traversal/combat,Server owns hit/grip/fall outcomes; no client guaranteed catch,BLOCKER

@@ -1,0 +1,67 @@
+[
+  {
+    "path": "05_World/00_Master_V211_7_MMO_Mine_Distribution_Pass/Assets/IronOath_V211_7_22_MINE_WORLD_PROXIES.glb",
+    "sha256": "6c8384a5e1d9bdfe819b35bec7345a6d1f0b730d4919841f312884df1106492f",
+    "size": 73576
+  },
+  {
+    "path": "05_World/00_Master_V211_7_MMO_Mine_Distribution_Pass/Assets/IronOath_V211_7_22_MINE_WORLD_PROXIES.obj",
+    "sha256": "c8e1bd947662c3a55e88b9de7361e47df11961838fb90c2c3a61f597c961ff2a",
+    "size": 168480
+  },
+  {
+    "path": "05_World/00_Master_V211_7_MMO_Mine_Distribution_Pass/Blender_Prep/MINE_ENTRANCES_V211_7.csv",
+    "sha256": "c0e47be44c0d3d305b5133dc0714f649b6f225f685f52e64caba2a815c01096a",
+    "size": 3772
+  },
+  {
+    "path": "05_World/00_Master_V211_7_MMO_Mine_Distribution_Pass/Blender_Prep/MINE_ENTRANCES_V211_7.json",
+    "sha256": "b0d1a3fd0c189daef478cd0fe01de37368c0e14b72c88893390122fc1c330203",
+    "size": 18164
+  },
+  {
+    "path": "05_World/00_Master_V211_7_MMO_Mine_Distribution_Pass/Blender_Prep/OPEN_IRONOATH_PART4_V211_7_22_MINES_IN_BLENDER.py",
+    "sha256": "ae38b372aa3089afe68658f0549d02f758bc58c3d801267bab0a6b8d93e49598",
+    "size": 782
+  },
+  {
+    "path": "05_World/00_Master_V211_7_MMO_Mine_Distribution_Pass/MINE_DISTRIBUTION_RULES_V211_7.json",
+    "sha256": "725dcb665de9a0c798cf689070acb1ac446e2885f984e02d9be6f2abd69338a5",
+    "size": 1802
+  },
+  {
+    "path": "05_World/00_Master_V211_7_MMO_Mine_Distribution_Pass/MINE_INTERIOR_PROFILES_V211_7.json",
+    "sha256": "e4f3e394f951bbf991869bc4de6e5b031c19f53e933fe42c91a7b09d6cfb0db9",
+    "size": 22287
+  },
+  {
+    "path": "05_World/00_Master_V211_7_MMO_Mine_Distribution_Pass/MMO_20_PLAYER_RESOURCE_BALANCE_V211_7.json",
+    "sha256": "816830cb4ee8b808ef1ba90bbd3efa05ac208a9945c0a04f612a77a281978e1f",
+    "size": 727
+  },
+  {
+    "path": "05_World/00_Master_V211_7_MMO_Mine_Distribution_Pass/PART4_WORLD_V211_7_MANIFEST.json",
+    "sha256": "c3cd84be17341d73f4a4f4abb74aeb694b8bafd6113e653edb084207cbed9905",
+    "size": 507
+  },
+  {
+    "path": "05_World/00_Master_V211_7_MMO_Mine_Distribution_Pass/QA/MINE_DISTRIBUTION_QA_V211_7.json",
+    "sha256": "611a76aa7b50e0323b3bb030a7265364d29f045a70920c2bacf4707bbae7abe8",
+    "size": 913
+  },
+  {
+    "path": "05_World/00_Master_V211_7_MMO_Mine_Distribution_Pass/QA/VALIDATE_22_MINE_CANON_V211_7.py",
+    "sha256": "6dfd554e16349b6739b9b244de67e8d3086e7a5ba66a4e8e4c07d83fdc28b89e",
+    "size": 605
+  },
+  {
+    "path": "05_World/00_Master_V211_7_MMO_Mine_Distribution_Pass/README_PART4_V211_7_22_MINES_RU.txt",
+    "sha256": "50d2121dae3b9fd2383dcf0bc8a519e8baae19ffbd36e55677b5f13f80e11d57",
+    "size": 1972
+  },
+  {
+    "path": "05_World/00_Master_V211_7_MMO_Mine_Distribution_Pass/References/V211_7_22_MINES_EXACT_PLACEMENT_OVERLAY.png",
+    "sha256": "3abd07d2b6007950f3ae1249d4e8fd54eec130003aa1d61f8a1076c0ce4e016e",
+    "size": 34544
+  }
+]

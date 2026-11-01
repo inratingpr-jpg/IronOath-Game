@@ -1,0 +1,160 @@
+{
+  "version": "v131",
+  "system": "female injury + condition animation runtime",
+  "base": "v130 interaction + v129 traversal + v128 facial + v126 MMO combat",
+  "stateRange": [
+    251,
+    292
+  ],
+  "stateCount": 42,
+  "inputs": {
+    "healthNormalized": {
+      "range": [
+        0,
+        1
+      ],
+      "default": 1,
+      "source": "gameplay health component"
+    },
+    "staminaNormalized": {
+      "range": [
+        0,
+        1
+      ],
+      "default": 1,
+      "source": "gameplay stamina component"
+    },
+    "pain": {
+      "range": [
+        0,
+        1
+      ],
+      "default": 0,
+      "source": "damage event + decay"
+    },
+    "dizziness": {
+      "range": [
+        0,
+        1
+      ],
+      "default": 0,
+      "source": "status effect"
+    },
+    "injury": {
+      "leftLeg": [
+        0,
+        1
+      ],
+      "rightLeg": [
+        0,
+        1
+      ],
+      "leftArm": [
+        0,
+        1
+      ],
+      "rightArm": [
+        0,
+        1
+      ],
+      "torso": [
+        0,
+        1
+      ]
+    }
+  },
+  "thresholds": {
+    "lowHealth": 0.4,
+    "criticalHealth": 0.2,
+    "tiredStamina": 0.35,
+    "exhaustedStamina": 0.12,
+    "limbInjury": 0.35,
+    "severeLimbInjury": 0.65,
+    "dizzy": 0.45
+  },
+  "layering": {
+    "additive": [
+      "conditionIdleMild",
+      "conditionIdleSevere",
+      "injuredArmIdleLeft",
+      "injuredArmIdleRight",
+      "injuredArmWalkLeft",
+      "injuredArmWalkRight",
+      "heavyBreathingStand",
+      "heavyBreathingCrouch",
+      "painFlinchFront",
+      "painFlinchBack",
+      "painFlinchLeft",
+      "painFlinchRight",
+      "painTorso",
+      "painArmLeft",
+      "painArmRight",
+      "painLegLeft",
+      "painLegRight",
+      "dizzyIdle",
+      "dizzyRecover"
+    ],
+    "locomotionOverride": [
+      "limpWalkLeft",
+      "limpWalkRight",
+      "limpRunLeft",
+      "limpRunRight",
+      "lowHealthIdle",
+      "lowHealthWalk",
+      "lowHealthRun",
+      "exhaustedIdle",
+      "exhaustedWalk",
+      "exhaustedRun",
+      "dizzyStep"
+    ],
+    "combatOverlay": [
+      "woundedCombatIdle",
+      "woundedCombatMove",
+      "criticalCombatIdle",
+      "criticalCombatMove"
+    ],
+    "fullBody": [
+      "conditionStumble",
+      "conditionStumbleRecover",
+      "exhaustedKneelEnter",
+      "exhaustedKneelLoop",
+      "exhaustedKneelExit",
+      "exhaustedCollapse",
+      "exhaustedGroundIdle",
+      "exhaustedRise"
+    ]
+  },
+  "priority": [
+    "death/ragdoll/knockdown",
+    "traversal",
+    "interaction",
+    "active combat montage",
+    "condition full-body",
+    "condition locomotion override",
+    "condition additive/combat overlay",
+    "base locomotion"
+  ],
+  "weaponSafety": {
+    "armInjuryDoesNotForceDrop": true,
+    "twoHandAndBowPenaltyIsGameplayOwned": true,
+    "animationOnlyExposesSeverityAndSide": true,
+    "handIKRemainsAuthoritativeDuringCombat": true
+  },
+  "facialSuggestion": {
+    "pain": "pain",
+    "exhaustion": "tired",
+    "criticalHealth": "pain"
+  },
+  "network": {
+    "deriveFromReplicatedGameplayState": true,
+    "replicateEvents": [
+      "pain direction/region/intensity",
+      "collapse/kneel/rise command when authoritative"
+    ],
+    "doNotReplicatePerFrame": [
+      "additive weights",
+      "breathing phase"
+    ]
+  },
+  "productionNote": "Animation/state contract only. Final UE clips require the production female Skeletal Mesh and retarget/authoring."
+}

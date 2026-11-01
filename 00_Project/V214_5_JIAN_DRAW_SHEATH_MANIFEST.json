@@ -1,0 +1,20 @@
+{
+  "version": "V214.5",
+  "name": "JIAN_DRAW_SHEATH_ANIMATION_FOUNDATION",
+  "base": "IronOath_v214_4_JIAN_SCABBARD_SOURCE_MASTER.zip",
+  "scope": [
+    "scabbard fit recipe",
+    "4 draw/sheath animation generator clips",
+    "left-hip storage binding",
+    "runtime equip component",
+    "animation attach notify",
+    "UE5 import guard script"
+  ],
+  "worldChanges": false,
+  "swordSourceModified": false,
+  "scabbardSourceModified": false,
+  "blenderExecuted": false,
+  "generatedAnimationFBX": false,
+  "ue5CompilePIE": "NOT_RUN",
+  "status": "FOUNDATION_READY_EXTERNAL_BLENDER_AND_UE_VALIDATION_REQUIRED"
+}

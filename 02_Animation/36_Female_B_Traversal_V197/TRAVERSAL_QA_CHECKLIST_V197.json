@@ -1,0 +1,16 @@
+{
+  "checks": [
+    "LowVault 40-95 cm",
+    "HighVault <=135 cm",
+    "MantleLow <=150 cm",
+    "MantleHigh <=190 cm",
+    "ClimbOver <=225 cm",
+    "300 cm wall rejected",
+    "deep obstacle not vaulted",
+    "blocked landing rejected",
+    "ragdoll/dead/swimming/climbing rejected",
+    "fall state reset when air mantle starts",
+    "FootIK/Combat suppressed during traversal",
+    "server re-detects request"
+  ]
+}

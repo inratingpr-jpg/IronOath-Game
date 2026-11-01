@@ -1,0 +1,62 @@
+{
+  "version": "V212.9",
+  "base": "V212.8.3",
+  "mode": "RENDER_VALIDATION_ONLY",
+  "terrain_mutated": false,
+  "engine_render": false,
+  "source": "actual V212.8.3 4033x2269 F32 heightfield + canonical biome/water/road/pass overlays",
+  "result": "FAIL_VISUAL_TERRAIN_TRANSITIONS",
+  "findings": [
+    {
+      "id": "SNOW_RIDGE_WALL",
+      "severity": "HIGH",
+      "result": "FAIL",
+      "detail": "Snow-to-ridge transition reads as a long abrupt wall/cliff in multiple oblique renders.",
+      "boundary_slope_median_deg": 37.65,
+      "boundary_slope_p95_deg": 51.95,
+      "boundary_over_45deg_pct": 18.58
+    },
+    {
+      "id": "JUNGLE_RIDGE_ABRUPT",
+      "severity": "MEDIUM_HIGH",
+      "result": "FAIL",
+      "detail": "Jungle-to-ridge transition is too abrupt in several corridors; broad foothill transition is insufficient.",
+      "boundary_slope_median_deg": 36.82,
+      "boundary_slope_p95_deg": 52.01,
+      "boundary_over_45deg_pct": 13.16
+    },
+    {
+      "id": "RIDGE_DESERT",
+      "severity": "LOW",
+      "result": "PASS_WITH_REVIEW",
+      "detail": "Ridge-to-desert transition is substantially more natural than snow/jungle seams.",
+      "boundary_slope_median_deg": 22.29,
+      "boundary_slope_p95_deg": 38.01,
+      "boundary_over_45deg_pct": 1.38
+    },
+    {
+      "id": "DESERT_MACROFORM",
+      "severity": "LOW",
+      "result": "PASS",
+      "detail": "Desert macro-relief renders coherently; no old geometric rings/stripes detected visually."
+    },
+    {
+      "id": "LEGACY_ARTIFACTS",
+      "severity": "LOW",
+      "result": "PASS",
+      "detail": "Old oval/stripe/geometric heightfield artifacts are no longer visible in the V212.8.3 render."
+    },
+    {
+      "id": "ROAD_DEBUG_OVERLAY",
+      "severity": "INFO",
+      "result": "NOT_TERRAIN",
+      "detail": "Thin brown lines in QA renders are road debug overlays; portions outside cropped surface are a renderer overlay artifact, not terrain geometry."
+    }
+  ],
+  "render_vertical_scale": {
+    "world_true_scale": 1.0,
+    "qa_closeups": 1.35,
+    "world_exaggerated": 1.55
+  },
+  "recommended_next_pass": "V212.9.1_TRANSITION_RELIEF_FIX: broaden ridge foothills and snow/jungle transition bands without touching approved XY geography, oases, mines, caves, roads or water."
+}

@@ -1,0 +1,8 @@
+{
+  "part": "PART_3_ANIMATION_UE5",
+  "fix": 19,
+  "version": "V198",
+  "runtime": "1.17.0",
+  "base": "FIX18/V197",
+  "status": "STATIC_QA_PASS_AWAITING_UE58_COMPILE_PIE"
+}

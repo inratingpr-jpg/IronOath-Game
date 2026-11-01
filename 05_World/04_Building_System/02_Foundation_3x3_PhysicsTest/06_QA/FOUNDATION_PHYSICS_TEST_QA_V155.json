@@ -1,0 +1,20 @@
+{
+  "build": "v155",
+  "asset": "SM_IO_Foundation_PhysicsTest_3x3",
+  "meshDimensionsCm": [
+    300,
+    300,
+    20
+  ],
+  "pivotBottomZ": 0,
+  "simpleCollision": "one box",
+  "snapSocketCount": 9,
+  "visualDetailedFoundationPreserved": true,
+  "checks": {
+    "zeroThicknessCollisionAvoided": true,
+    "complexAsSimpleRequired": false,
+    "foundationSimulatePhysicsDefault": false,
+    "gridStepCm": 300,
+    "rotationStepDegrees": 90
+  }
+}

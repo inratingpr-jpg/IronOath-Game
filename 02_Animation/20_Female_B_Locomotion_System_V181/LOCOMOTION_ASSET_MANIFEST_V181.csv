@@ -1,0 +1,4 @@
+﻿asset,type,axis_x,axis_y,samples
+BS_FemaleB_Grounded,BlendSpace2D,Direction -180..180,Speed 0..450,Idle + walk forward/back + strafe L/R + forward run
+BS_FemaleB_Crouch,BlendSpace1D,Speed 0..180,,Crouch Idle + Crouch Walk
+ABP_FemaleB,AnimBlueprint,Speed/Direction + locomotion booleans,,LocomotionSM contract

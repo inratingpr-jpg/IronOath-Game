@@ -1,0 +1,78 @@
+{
+  "version": "v150",
+  "system": "IronOath.EquipmentRuntime",
+  "authoritativeLayer": "server inventory/equipment state; visual attachment is replicated consequence",
+  "states": [
+    "Stored",
+    "DrawRequested",
+    "Drawing",
+    "Equipped",
+    "SwapRequested",
+    "HolsterRequested",
+    "Holstering",
+    "Dropped",
+    "Disabled"
+  ],
+  "transitions": [
+    {
+      "from": "Stored",
+      "to": "Drawing",
+      "requires": [
+        "server item ownership",
+        "compatible active slot",
+        "animation/action not hard-blocked"
+      ]
+    },
+    {
+      "from": "Drawing",
+      "to": "Equipped",
+      "commit": "AnimNotify_AttachActive"
+    },
+    {
+      "from": "Equipped",
+      "to": "Holstering",
+      "requires": [
+        "holster request or forced state"
+      ]
+    },
+    {
+      "from": "Holstering",
+      "to": "Stored",
+      "commit": "AnimNotify_AttachStorage"
+    },
+    {
+      "from": "Equipped",
+      "to": "Dropped",
+      "commit": "server drop/spawn confirmation"
+    },
+    {
+      "from": "Stored",
+      "to": "Dropped",
+      "commit": "server drop/spawn confirmation"
+    }
+  ],
+  "hardBlocks": [
+    "ragdoll",
+    "death",
+    "knockdown",
+    "fullBodyTraversal",
+    "underwaterSwim"
+  ],
+  "softPolicy": {
+    "sprint": "allow only classes flagged sprintCarry",
+    "crouch": "allowed unless item-specific restriction",
+    "prone": "force holster large back/hand items or switch to prone-compatible profile"
+  },
+  "networkRules": [
+    "Client never creates/despawns authoritative item from animation notify.",
+    "Attach notify requests visual switch only after replicated equipment state permits it.",
+    "Secondary hand IK and finger curl are cosmetic and client-derived.",
+    "Dropped world item transform remains server authoritative."
+  ],
+  "references": {
+    "sockets": "01_Sockets/FEMALE_B_SOCKET_REGISTRY_V150.json",
+    "poses": "02_Hand_Poses/HAND_POSE_LIBRARY_V150.json",
+    "profiles": "03_Item_Profiles/ITEM_ATTACHMENT_PROFILES_V150.json",
+    "rules": "04_Attachment_Rules/EQUIPMENT_ATTACHMENT_RULES_V150.json"
+  }
+}

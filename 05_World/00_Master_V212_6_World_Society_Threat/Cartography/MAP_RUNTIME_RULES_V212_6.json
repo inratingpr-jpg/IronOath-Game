@@ -1,0 +1,82 @@
+{
+  "version": "V212.6",
+  "base_style": "Song-inspired physical chart with clear mineral-pigment biome tint",
+  "biome_colors_rgb": {
+    "JUNGLE": [
+      79,
+      107,
+      58
+    ],
+    "DESERT": [
+      198,
+      155,
+      90
+    ],
+    "SNOW": [
+      220,
+      230,
+      234
+    ],
+    "RIDGE": [
+      108,
+      102,
+      94
+    ]
+  },
+  "water_rgb": [
+    78,
+    112,
+    137
+  ],
+  "layers": [
+    "base_geography",
+    "biome_pigment",
+    "elevation/topography",
+    "threat_subzones_optional",
+    "ink_map",
+    "memory_overlay",
+    "dynamic_structures",
+    "community_shared_map",
+    "manual_markers"
+  ],
+  "dynamic_markers": [
+    {
+      "id": "CAMPFIRE_TEMP",
+      "label_ru": "Костёр",
+      "visibility": "owner only by default"
+    },
+    {
+      "id": "HOME_HEARTH",
+      "label_ru": "Домашний очаг",
+      "visibility": "owner + explicitly shared"
+    },
+    {
+      "id": "SHE_HEARTH",
+      "label_ru": "Очаг общины",
+      "visibility": "members after map sync"
+    },
+    {
+      "id": "PLAYER_COORD_SNAPSHOT",
+      "label_ru": "Координата игрока",
+      "visibility": "any selected recipient"
+    },
+    {
+      "id": "MANUAL_PIN",
+      "label_ru": "Личная отметка",
+      "visibility": "owner; optionally share copy"
+    },
+    {
+      "id": "DISCOVERED_MINE",
+      "label_ru": "Найденная шахта",
+      "visibility": "owner; community after contribution"
+    },
+    {
+      "id": "DISCOVERED_CAVE",
+      "label_ru": "Найденная пещера",
+      "visibility": "owner; community after contribution"
+    }
+  ],
+  "home_base_rule": "Any temporary campfire can appear as personal dynamic marker. Player may designate one valid hearth/base anchor as HOME_HEARTH; it is the persistent personal base icon while structure exists.",
+  "community_map_sync": "Persistent shared ink/knowledge synchronizes through cartography table or physical copied map, not remote magic.",
+  "threat_display": "Biome color always remains primary. Threat tier is represented by light/dark pigment and optional hatch/legend, so jungle/desert/snow/ridge remain immediately readable."
+}

@@ -1,0 +1,11 @@
+{
+  "version": "V203",
+  "base": "V202 FINAL ANIMATION QA FULL",
+  "change": "PART 4 WORLD MAP audit + Blender layout preparation",
+  "animation_status": "V202 retained unchanged",
+  "world_status": "Layout Blender-ready; physical relief source still missing",
+  "world_size_m": [
+    16000,
+    9000
+  ]
+}

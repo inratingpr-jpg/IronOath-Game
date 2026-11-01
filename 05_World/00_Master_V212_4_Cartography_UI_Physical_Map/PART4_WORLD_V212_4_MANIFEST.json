@@ -1,0 +1,29 @@
+{
+  "part": "PART 4",
+  "version": "V212.4",
+  "title": "CARTOGRAPHY_UI_PHYSICAL_MAP",
+  "base": "V212.3_GAME_CARTOGRAPHY_SYSTEM",
+  "canonical_path": "05_World/00_Master_V212_4_Cartography_UI_Physical_Map",
+  "world_size_m": [
+    16000,
+    9000
+  ],
+  "geography_changed": false,
+  "features": [
+    "physical 3x2 fold map prop",
+    "4096x2304 authoritative base-chart texture",
+    "owner memory overlay vs physical ink separation",
+    "RenderTarget/UMG material contracts",
+    "original map icon set",
+    "Blender prop generator",
+    "interactive physical-map demo"
+  ],
+  "constraints": {
+    "no_gps_arrow": true,
+    "no_minimap": true,
+    "no_world_route_line": true,
+    "map_requires_item": true,
+    "multiplayer_pause": false
+  },
+  "status": "DATA_UI_PROP_CONTRACT_PASS; CHARACTER_ANIMATION_PENDING; UE5_UASSETS_NOT_GENERATED"
+}

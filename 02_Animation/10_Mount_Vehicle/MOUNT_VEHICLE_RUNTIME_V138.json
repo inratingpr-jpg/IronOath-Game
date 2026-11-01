@@ -1,0 +1,232 @@
+{
+  "version": "v138",
+  "base": "v137",
+  "system": "mount-vehicle-ready-animation-hooks",
+  "stateRange": [
+    490,
+    536
+  ],
+  "stateCount": 47,
+  "totalAnimationStates": 537,
+  "modes": [
+    "mount",
+    "vehicleSeat"
+  ],
+  "gaits": {
+    "idleMaxMps": 0.25,
+    "walkMaxMps": 2.2,
+    "trotMaxMps": 4.6,
+    "canterMaxMps": 7.4,
+    "gallopAboveMps": 7.4
+  },
+  "thresholds": {
+    "approachMaxMps": 0.45,
+    "safeDismountMaxMps": 0.65,
+    "turnInPlaceRadS": 0.3,
+    "leanTurnRadS": 0.24,
+    "slopePoseDeg": 9,
+    "accelerateMps2": 1.5,
+    "brakeMps2": -1.8
+  },
+  "anchors": {
+    "seat": "MountSeatAnchor",
+    "mountApproach": "MountApproachAnchor",
+    "leftStirrup": "MountStirrupL",
+    "rightStirrup": "MountStirrupR",
+    "leftRein": "MountReinL",
+    "rightRein": "MountReinR",
+    "vehicleSeat": "VehicleSeatAnchor",
+    "vehicleSteeringLeft": "VehicleSteeringL",
+    "vehicleSteeringRight": "VehicleSteeringR"
+  },
+  "ikTargets": [
+    "MountReinL",
+    "MountReinR",
+    "MountStirrupL",
+    "MountStirrupR",
+    "VehicleSteeringL",
+    "VehicleSteeringR"
+  ],
+  "motionWarpTargets": [
+    "MountApproachAnchor",
+    "MountSeatAnchor",
+    "VehicleSeatAnchor"
+  ],
+  "actions": {
+    "mountLeft": {
+      "state": "mountFromLeft",
+      "mode": "enter",
+      "kind": "mount"
+    },
+    "mountRight": {
+      "state": "mountFromRight",
+      "mode": "enter",
+      "kind": "mount"
+    },
+    "dismountLeft": {
+      "state": "dismountLeft",
+      "mode": "exit",
+      "kind": "mount"
+    },
+    "dismountRight": {
+      "state": "dismountRight",
+      "mode": "exit",
+      "kind": "mount"
+    },
+    "jumpStart": {
+      "state": "mountedJumpStart",
+      "mode": "oneShot",
+      "kind": "mount"
+    },
+    "jumpAir": {
+      "state": "mountedJumpAir",
+      "mode": "hold",
+      "kind": "mount"
+    },
+    "jumpLand": {
+      "state": "mountedJumpLand",
+      "mode": "oneShot",
+      "kind": "mount"
+    },
+    "rear": {
+      "state": "mountedRearBrace",
+      "mode": "oneShot",
+      "kind": "mount"
+    },
+    "spookLeft": {
+      "state": "mountedSpookLeft",
+      "mode": "oneShot",
+      "kind": "mount"
+    },
+    "spookRight": {
+      "state": "mountedSpookRight",
+      "mode": "oneShot",
+      "kind": "mount"
+    },
+    "hitFront": {
+      "state": "mountedHitFront",
+      "mode": "oneShot",
+      "kind": "mount"
+    },
+    "hitLeft": {
+      "state": "mountedHitLeft",
+      "mode": "oneShot",
+      "kind": "mount"
+    },
+    "hitRight": {
+      "state": "mountedHitRight",
+      "mode": "oneShot",
+      "kind": "mount"
+    },
+    "hitHeavy": {
+      "state": "mountedHeavyHit",
+      "mode": "oneShot",
+      "kind": "mount"
+    },
+    "recover": {
+      "state": "mountedRecover",
+      "mode": "oneShot",
+      "kind": "mount"
+    },
+    "oneHandStrike": {
+      "state": "mountedOneHandStrike",
+      "mode": "oneShot",
+      "kind": "mount",
+      "combatHook": true
+    },
+    "block": {
+      "state": "mountedBlock",
+      "mode": "hold",
+      "kind": "mount",
+      "combatHook": true
+    },
+    "bowAim": {
+      "state": "mountedBowAim",
+      "mode": "hold",
+      "kind": "mount",
+      "combatHook": true
+    },
+    "bowDraw": {
+      "state": "mountedBowDraw",
+      "mode": "oneShot",
+      "kind": "mount",
+      "combatHook": true
+    },
+    "bowRelease": {
+      "state": "mountedBowRelease",
+      "mode": "oneShot",
+      "kind": "mount",
+      "combatHook": true
+    },
+    "vehicleImpactFront": {
+      "state": "vehicleImpactFront",
+      "mode": "oneShot",
+      "kind": "vehicleSeat"
+    },
+    "vehicleImpactLeft": {
+      "state": "vehicleImpactLeft",
+      "mode": "oneShot",
+      "kind": "vehicleSeat"
+    },
+    "vehicleImpactRight": {
+      "state": "vehicleImpactRight",
+      "mode": "oneShot",
+      "kind": "vehicleSeat"
+    },
+    "vehicleImpactHeavy": {
+      "state": "vehicleImpactHeavy",
+      "mode": "oneShot",
+      "kind": "vehicleSeat"
+    },
+    "vehicleRecover": {
+      "state": "vehicleRecover",
+      "mode": "oneShot",
+      "kind": "vehicleSeat"
+    }
+  },
+  "eligibility": {
+    "requiresGroundedDryForEnter": true,
+    "blocksCombat": true,
+    "blocksTraversal": true,
+    "blocksInteraction": true,
+    "blocksSocial": true,
+    "blocksSwimming": true,
+    "blocksRagdoll": true,
+    "requiresEntityId": true,
+    "requiresSeatAnchor": true
+  },
+  "mountedCombat": {
+    "scope": "animation hooks only",
+    "gameplayDamageWindowsOwnedByCombatSystem": true,
+    "supportedHooks": [
+      "oneHandStrike",
+      "block",
+      "bowAim",
+      "bowDraw",
+      "bowRelease"
+    ]
+  },
+  "network": {
+    "serverAuthoritativeAttachment": true,
+    "replicate": [
+      "active",
+      "kind",
+      "entityId",
+      "seatId",
+      "side",
+      "phase",
+      "gait",
+      "state",
+      "serverStartTime"
+    ],
+    "clientDerived": [
+      "secondary lean",
+      "micro recoil",
+      "hair/cloth response"
+    ],
+    "rootMotionRule": "mount/vehicle entity owns world transform while seated; rider root motion only for enter/exit alignment"
+  },
+  "skeletonTopologyChanged": false,
+  "requiresProductionMountAssetsForFinalClips": true,
+  "productionNote": "Generic animation contract only. Final saddle/seat offsets, reins/steering IK, collision, horse/vehicle movement and authored UE clips require production mount/vehicle assets."
+}

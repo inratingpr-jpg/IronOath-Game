@@ -1,0 +1,46 @@
+{
+  "version": "V213.9_PREBLENDER",
+  "water_authority": "05_World/00_Master_V212_8_1_Desert_Oasis_Network/Cartography/Rasters/WATER_V212_8_1_WITH_3_OASES_4096x2304.png",
+  "water_raster_orientation": "north-up verified against DESERT_OASIS_NETWORK_WATER_V212_8_1.geojson",
+  "general_vegetation": {
+    "jungle_trees": {
+      "before": 18085,
+      "removed_in_water": 0,
+      "after": 18085
+    },
+    "jungle_understory": {
+      "before": 32339,
+      "removed_in_water": 0,
+      "after": 32339
+    },
+    "snow_conifers": {
+      "before": 1533,
+      "removed_in_water": 0,
+      "after": 1533
+    },
+    "snow_shrubs": {
+      "before": 2844,
+      "removed_in_water": 0,
+      "after": 2844
+    },
+    "desert_cactus": {
+      "before": 1935,
+      "removed_in_water": 9,
+      "after": 1926
+    },
+    "desert_scrub": {
+      "before": 3373,
+      "removed_in_water": 9,
+      "after": 3364
+    }
+  },
+  "oasis_vegetation": {
+    "before": 477,
+    "removed_non_aquatic_in_water": 73,
+    "after": 404,
+    "aquatic_species_allowed_in_water": [
+      "phragmites",
+      "typha"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "checks": [
+    "ladder component forward convention",
+    "rung spacing >=10cm",
+    "Female B core arm/leg bones",
+    "ClimbingComponent added to Character",
+    "FullBodyClimb slot exists",
+    "top and bottom exits do not intersect floor/wall",
+    "death/ragdoll cancels climb",
+    "swimming does not override climb",
+    "rung IK visually reaches hands/feet"
+  ],
+  "expected_assets": 7,
+  "expected_montages": 4,
+  "expected_blendspaces": 1
+}

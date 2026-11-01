@@ -1,0 +1,22 @@
+{
+  "project": "IronOath v212",
+  "merge": "PART3 V202 + PART4 V211_6_1 NATURAL CAVE CANON NO-ROPE HOTFIX",
+  "source_merge": "IronOath_v212_WORKING_MERGE_PART3_V202_PLUS_PART4_V211_5_MINES_CANON_REBUILD.zip",
+  "part3": "V202 FINAL ANIMATION QA base (unchanged by this pass)",
+  "part4_current": "V211_6_1 NATURAL CAVE CANON NO-ROPE HOTFIX on V211_5/V208 base",
+  "mine_rule": "1 mine = 1 ore; 5 canonical resource mines unchanged",
+  "cave_rule": "5 natural mountain caves; no metal ore veins; caves cannot become resource mines; no rope mechanics",
+  "caves": [
+    "ridge_shelter_cave_01",
+    "ridge_predator_den_02",
+    "ridge_fissure_cave_03",
+    "ridge_spring_cave_04",
+    "ridge_collapsed_cave_05"
+  ],
+  "known_missing_merge_layers": [
+    "V209 WATER FINAL archive not available",
+    "V210 ROAD FINAL archive not available"
+  ],
+  "status": "CAVE_CANON_STATIC_PASS; NO_ROPE_HOTFIX; BLENDER_REVIEW_READY; UE5_NOT_YET_VALIDATED",
+  "project_constraint_rope": "NOT IMPLEMENTED / DO NOT USE"
+}

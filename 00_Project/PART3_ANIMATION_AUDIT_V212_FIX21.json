@@ -1,0 +1,15 @@
+{
+  "status": "STATIC_QA_PASS",
+  "fix": 21,
+  "version": "V200-ANIMATION",
+  "updated_component": "UIronOathLedgeComponent",
+  "animation_assets_scripted": 18,
+  "skeleton_changed": false,
+  "ue_editor_compile": true,
+  "requires_pie": true,
+  "requires_multiplayer_test": true,
+  "python_syntax": "PASS",
+  "json": "PASS",
+  "cpp_structure": "PASS",
+  "zip_integrity": "PASS"
+}

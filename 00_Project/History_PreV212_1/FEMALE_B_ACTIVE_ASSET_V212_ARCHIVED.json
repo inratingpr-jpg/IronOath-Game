@@ -1,0 +1,31 @@
+{
+  "version": "v212",
+  "status": "ACTIVE_PRE_BLENDER_FINAL_CHARACTER_POLISH",
+  "activeFbx": "01_Character/01_Models/Female_B/GameMesh_v212_FINAL_CHARACTER_POLISH/IronOath_Female_B_v212_FINAL_CHARACTER_POLISH.fbx",
+  "vertices": 38012,
+  "morphTargets": 87,
+  "shapeKeysIncludingBasis": 88,
+  "skinClusters": 60,
+  "baseMorphs": 74,
+  "correctiveMorphs": 13,
+  "bodyPresets": [
+    "Slim",
+    "Athletic",
+    "Strong",
+    "Sturdy"
+  ],
+  "facePresets": [
+    "Natural",
+    "Soft",
+    "Defined",
+    "Strong",
+    "Delicate"
+  ],
+  "neutralSurfacePolish": {
+    "underwearClearance": true,
+    "hairScalpClearance": true,
+    "maxAutomatedShiftMm": 1.8
+  },
+  "nextGate": "BLENDER_VISUAL_QA_AND_FINAL_MANUAL_SCULPT",
+  "unrealStatus": "NOT_STARTED_BY_DESIGN"
+}

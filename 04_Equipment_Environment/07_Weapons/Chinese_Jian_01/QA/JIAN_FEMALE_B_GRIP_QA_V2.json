@@ -1,0 +1,61 @@
+{
+  "version": "JIAN_GRIP_QA_V2",
+  "checks": [
+    {
+      "name": "source_length_90_105cm",
+      "pass": true,
+      "value": 98.60534668
+    },
+    {
+      "name": "grip_marker_uses_grip_part_only",
+      "pass": true,
+      "value": [
+        -2.1762,
+        84.2407,
+        0.8681
+      ]
+    },
+    {
+      "name": "trace_base_outside_guard_hand_zone",
+      "pass": true,
+      "value": [
+        -2.0718,
+        68.0,
+        0.8319
+      ]
+    },
+    {
+      "name": "trace_tip_inside_physical_point",
+      "pass": true,
+      "value": [
+        -2.0718,
+        0.8,
+        0.8319
+      ]
+    },
+    {
+      "name": "right_hand_one_hand_profile",
+      "pass": true,
+      "value": "sword1H / Sword"
+    },
+    {
+      "name": "weapon_scale_locked_1",
+      "pass": true,
+      "value": 1.0
+    },
+    {
+      "name": "scabbard_not_required_this_pass",
+      "pass": true,
+      "value": "DEFERRED_USER_ASSET"
+    },
+    {
+      "name": "female_b_mesh_visual_intersection_checked",
+      "pass": false,
+      "blockingForItemSpaceMarkers": false,
+      "blockingForFinalProductionSignoff": true,
+      "value": "Female B mesh absent from accessible merge/library"
+    }
+  ],
+  "result": "PASS_WITH_CHARACTER_VISUAL_QA_PENDING",
+  "truthfulnessNote": "No final palm/finger clipping claim is made without the Female B mesh."
+}

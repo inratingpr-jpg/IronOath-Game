@@ -1,0 +1,11 @@
+UNREAL v142 — КРУПНЫЙ ПЛАН КАМЕРЫ БЕЗ ПОТЕРИ КАЧЕСТВА
+
+1. Камера Third/Orbit может приближаться до ~0.72 м. Это режим осмотра, не автоматический переход в first person.
+2. Внутри 2.25 м включать quality lock: SkeletalMesh LOD0. Выход только после 2.75 м — гистерезис, чтобы LOD не дёргался на границе.
+3. Face LOD0 держать до 3.0 м, Groom — самый качественный практически доступный LOD до 2.75 м.
+4. В close-up не отключать morph targets/коррективы/eye aim/eyelids/visemes. Они должны считаться full-rate.
+5. Texture Streaming: поднять приоритет текстур тела/лица/одежды/волос и при необходимости заранее Prefetch/Pstream, но не отключать streaming глобально.
+6. Near clip целевой ~3.5 см для close-up. Проверить ресницы, нос, волосы и одежду на clipping после появления реального mesh.
+7. Не позволять SpringArm/CameraComponent входить внутрь тела. Collision test остаётся включённым; near-camera shoulder offset уменьшается.
+8. Для creator/inspection можно дать отдельный preset с более узким FOV, но v142 не меняет gameplay FOV автоматически сверх существующих профилей.
+9. Финальная проверка только на production Skeletal Mesh: 4K/1440p/1080p, лицо, волосы, кожа, одежда, extreme morphs, разные FOV и освещение.

@@ -1,0 +1,112 @@
+[
+  {
+    "path": "05_World/00_Master_V204_Terrain_Recovery/Blender_Prep/IronOath_v212_PART4_V204_BIOME_MASK_837x471.png",
+    "bytes": 3416,
+    "sha256": "6fefe4b41d1f159126917f70ea5cc0601d5375a6262440ffedc6aa7e5659589a"
+  },
+  {
+    "path": "05_World/00_Master_V204_Terrain_Recovery/Blender_Prep/IronOath_v212_PART4_V204_EXACT_WATER_MASK_1672x941.png",
+    "bytes": 11324,
+    "sha256": "b39865104749bc7940e0c0f9122d24558d871d7da3e556c9a90a7444a6fea637"
+  },
+  {
+    "path": "05_World/00_Master_V204_Terrain_Recovery/Blender_Prep/IronOath_v212_PART4_V204_FINAL_HEIGHTMAP_837x471_16BIT.png",
+    "bytes": 505559,
+    "sha256": "f7958b071dc52eb7b9d6e69a8629a2d88b32f359f55a3b8637ee784075c06fc1"
+  },
+  {
+    "path": "05_World/00_Master_V204_Terrain_Recovery/Blender_Prep/IronOath_v212_PART4_V204_FINAL_TERRAIN_837x471_F32.raw",
+    "bytes": 1576908,
+    "sha256": "df09be407e1ed1a245fdceb323c86b902133045c29fe4d773ac319d5c5f89191"
+  },
+  {
+    "path": "05_World/00_Master_V204_Terrain_Recovery/Blender_Prep/IronOath_v212_PART4_V204_FINAL_WEB_RUNTIME_TERRAIN_16x9km.ply",
+    "bytes": 16523812,
+    "sha256": "0fd296e81d86562a3691c46029a2e2bfc2691e66f9e8213bc0cb736b73d8c036"
+  },
+  {
+    "path": "05_World/00_Master_V204_Terrain_Recovery/Blender_Prep/IronOath_v212_PART4_V204_ROADS_FINAL_CENTERLINES.json",
+    "bytes": 218905,
+    "sha256": "958ce6c0e5deb76c19159eb349f06f444002a85ab3919ead8dba417129842846"
+  },
+  {
+    "path": "05_World/00_Master_V204_Terrain_Recovery/Blender_Prep/IronOath_v212_PART4_V204_ROADS_FINAL_CENTERLINES.obj",
+    "bytes": 96523,
+    "sha256": "91a6253a564df4dc82079865f54e84bf9922add1e14dbbc5ce38683243f3ff7a"
+  },
+  {
+    "path": "05_World/00_Master_V204_Terrain_Recovery/Blender_Prep/IronOath_v212_PART4_V204_SOURCE_BASE_HEIGHTFIELD_837x471.ply",
+    "bytes": 14946823,
+    "sha256": "eb1e2a63024928f8a2b3a01750df16ea4f02355dd68cbb424d57c9b39d2ecd87"
+  },
+  {
+    "path": "05_World/00_Master_V204_Terrain_Recovery/Blender_Prep/IronOath_v212_PART4_V204_WATER_SURFACE.ply",
+    "bytes": 1082079,
+    "sha256": "963868102d7876084f0d20568844121bec4230ca26ec43abd33f9bbafd291c83"
+  },
+  {
+    "path": "05_World/00_Master_V204_Terrain_Recovery/Blender_Prep/IronOath_v212_PART4_V204_WORLD_GRID_1KM.obj",
+    "bytes": 1026,
+    "sha256": "f8e9a7551ed74f6477c670733410a2ac01fc62a83c742788a9f9a5e66ccd1249"
+  },
+  {
+    "path": "05_World/00_Master_V204_Terrain_Recovery/Blender_Prep/OPEN_IRONOATH_PART4_V204_IN_BLENDER.py",
+    "bytes": 2045,
+    "sha256": "36775982574e09a75545a048fdae5bc61837c419278b0ae524e56e5809d507b8"
+  },
+  {
+    "path": "05_World/00_Master_V204_Terrain_Recovery/PART4_WORLD_V204_MANIFEST.json",
+    "bytes": 1598,
+    "sha256": "0ac39156c8459b1765727701a1813ed7afb1bc01eae04d41491c2d23ef00ae11"
+  },
+  {
+    "path": "05_World/00_Master_V204_Terrain_Recovery/QA/STATIC_RECOVERY_QA_V204.json",
+    "bytes": 545,
+    "sha256": "e6d9ab4600ff278dcfed8c67c36ee8f3d6c5fe3fc7029ffb500a661722335315"
+  },
+  {
+    "path": "05_World/00_Master_V204_Terrain_Recovery/README_PART4_WORLD_V204_RU.txt",
+    "bytes": 1091,
+    "sha256": "b7f77098358e8160e26744ca8ea998014568515e821bd743cda622b96b705a4f"
+  },
+  {
+    "path": "05_World/00_Master_V204_Terrain_Recovery/Source_WebPreview/08_WebPreview_SOURCE_SNAPSHOT.zip",
+    "bytes": 98734943,
+    "sha256": "44beaae4f575cc74d654ab31c76d8abe1753258f2239081da9c0d88efff7bf68"
+  },
+  {
+    "path": "05_World/00_Master_V204_Terrain_Recovery/Source_WebPreview/IronOath_v212_PART4_V204_SOURCE_HEIGHTS_837x471_U16.raw",
+    "bytes": 788454,
+    "sha256": "9ee7b25792a813bd272d51a57ac0cac617f50e604910667d792879ab5fb9d6d4"
+  },
+  {
+    "path": "05_World/00_Master_V204_Terrain_Recovery/Source_WebPreview/collider_mask.png",
+    "bytes": 5662,
+    "sha256": "90a69e63aa36c42832a0a8b2e1387d5314c199f8a5a07ab7f6a2ac2edea07a64"
+  },
+  {
+    "path": "05_World/00_Master_V204_Terrain_Recovery/Source_WebPreview/index.html",
+    "bytes": 61765,
+    "sha256": "530089bc33488c2b0737fe297011ca957c8b8d7f492d61bce3351e403b5166d7"
+  },
+  {
+    "path": "05_World/00_Master_V204_Terrain_Recovery/Source_WebPreview/map_concept.png",
+    "bytes": 4083049,
+    "sha256": "84cc2a84ffb2d71735d1c9aa26d694e3a2914493752adfa8124a350071ac0b63"
+  },
+  {
+    "path": "05_World/00_Master_V204_Terrain_Recovery/Source_WebPreview/map_exact.png",
+    "bytes": 249368,
+    "sha256": "c0659e94996d4577c7f4b4bc9fb265f2cee350b6f0fb7063629fbb78645e32c5"
+  },
+  {
+    "path": "05_World/00_Master_V204_Terrain_Recovery/Source_WebPreview/webgl_game.js",
+    "bytes": 6270734,
+    "sha256": "dd63db54d2671dde42adc91402f8771e4e1d9498562dd2a6ad019dbd9e303306"
+  },
+  {
+    "path": "05_World/00_Master_V204_Terrain_Recovery/Source_WebPreview/world_data.js",
+    "bytes": 3453093,
+    "sha256": "6a0a30473258458e5d6230cc471700c2fa53dae711ebd59b280e73c19b468295"
+  }
+]

@@ -1,0 +1,10 @@
+IronOath V199 STATIC QA: PASS
+- Python syntax: PASS (5 scripts)
+- JSON parse: PASS
+- C++ brace/paren/bracket structure: PASS
+- ledge component required symbols: PASS
+- conflict gates: Traversal/Agility/Ladder/Combat vs Ledge: PASS
+- AnimInstance Ledge bridge + RopeGrip suppression: PASS
+- synthetic ledge tangent math: PASS
+- ZIP integrity: PASS
+- UE5.8 compile/AnimGraph/PIE/multiplayer: REQUIRED

@@ -1,0 +1,44 @@
+﻿road,previous_route_class,effective_route_class_v214_3,roadbed_width_m,surface_max_grade_deg,traversal_policy,status
+road_01,cart_road,cart_road,4.0,14.71,CART_AND_MOUNTED_HORSE,PASS
+road_02,cart_road,cart_road,4.0,9.54,CART_AND_MOUNTED_HORSE,PASS
+road_03,mountain_road,mountain_road,3.0,19.64,MOUNTED_HORSE_AND_PACK; NO_WAGON,PASS
+road_04,steep_pack_trail,steep_pack_trail,1.6,27.74,FOOT_OR_LED_ANIMAL; NO_WAGON,PASS
+road_05,steep_pack_trail,steep_pack_trail,1.6,31.92,FOOT_OR_LED_ANIMAL; NO_WAGON,PASS
+road_06,pack_trail,pack_trail,2.1,26.32,PACK_ANIMAL_OR_CAUTION_MOUNT; NO_WAGON,PASS
+road_07,steep_pack_trail,steep_pack_trail,1.6,35.04,FOOT_OR_LED_ANIMAL; NO_WAGON,PASS
+road_08,cart_road,cart_road,4.0,14.8,CART_AND_MOUNTED_HORSE,PASS
+road_09,cart_road,cart_road,4.0,12.39,CART_AND_MOUNTED_HORSE,PASS
+road_10,pack_trail,pack_trail,2.1,26.99,PACK_ANIMAL_OR_CAUTION_MOUNT; NO_WAGON,PASS
+road_11,steep_pack_trail,steep_pack_trail,1.6,28.0,FOOT_OR_LED_ANIMAL; NO_WAGON,PASS
+road_12,cart_road,cart_road,4.0,14.67,CART_AND_MOUNTED_HORSE,PASS
+road_13,cart_road,cart_road,4.0,6.44,CART_AND_MOUNTED_HORSE,PASS
+road_14,mountain_road,mountain_road,3.0,18.84,MOUNTED_HORSE_AND_PACK; NO_WAGON,PASS
+road_15,pack_trail,pack_trail,2.1,26.67,PACK_ANIMAL_OR_CAUTION_MOUNT; NO_WAGON,PASS
+road_16,cart_road,cart_road,4.0,13.5,CART_AND_MOUNTED_HORSE,PASS
+road_17,steep_pack_trail,steep_pack_trail,1.6,27.77,FOOT_OR_LED_ANIMAL; NO_WAGON,PASS
+road_18,mountain_road,mountain_road,3.0,17.24,MOUNTED_HORSE_AND_PACK; NO_WAGON,PASS
+road_19,mountain_road,mountain_road,3.0,19.76,MOUNTED_HORSE_AND_PACK; NO_WAGON,PASS
+road_20,pack_trail,pack_trail,2.1,26.27,PACK_ANIMAL_OR_CAUTION_MOUNT; NO_WAGON,PASS
+road_21,steep_pack_trail,steep_pack_trail,1.6,27.69,FOOT_OR_LED_ANIMAL; NO_WAGON,PASS
+road_22,steep_pack_trail,steep_pack_trail,1.6,27.99,FOOT_OR_LED_ANIMAL; NO_WAGON,PASS
+road_23,pack_trail,pack_trail,2.1,23.09,PACK_ANIMAL_OR_CAUTION_MOUNT; NO_WAGON,PASS
+road_24,steep_pack_trail,steep_pack_trail,1.6,30.49,FOOT_OR_LED_ANIMAL; NO_WAGON,PASS
+road_25,steep_pack_trail,steep_pack_trail,1.6,28.23,FOOT_OR_LED_ANIMAL; NO_WAGON,PASS
+road_26,mountain_road,mountain_road,3.0,19.19,MOUNTED_HORSE_AND_PACK; NO_WAGON,PASS
+road_27,cart_road,cart_road,4.0,11.16,CART_AND_MOUNTED_HORSE,PASS
+road_28,cart_road,cart_road,4.0,8.88,CART_AND_MOUNTED_HORSE,PASS
+road_29,mountain_road,mountain_road,3.0,19.25,MOUNTED_HORSE_AND_PACK; NO_WAGON,PASS
+road_30,mountain_road,mountain_road,3.0,19.17,MOUNTED_HORSE_AND_PACK; NO_WAGON,PASS
+road_31,cart_road,cart_road,4.0,14.57,CART_AND_MOUNTED_HORSE,PASS
+road_32,cart_road,cart_road,4.0,7.06,CART_AND_MOUNTED_HORSE,PASS
+road_33,cart_road,cart_road,4.0,2.47,CART_AND_MOUNTED_HORSE,PASS
+road_34,cart_road,cart_road,4.0,13.72,CART_AND_MOUNTED_HORSE,PASS
+road_35,cart_road,mountain_road,3.0,15.15,MOUNTED_HORSE_AND_PACK; NO_WAGON,PASS
+road_36,steep_pack_trail,steep_pack_trail,1.6,29.37,FOOT_OR_LED_ANIMAL; NO_WAGON,PASS
+road_37,steep_pack_trail,steep_pack_trail,1.6,35.21,FOOT_OR_LED_ANIMAL; NO_WAGON,PASS
+road_38,steep_pack_trail,steep_pack_trail,1.6,29.0,FOOT_OR_LED_ANIMAL; NO_WAGON,PASS
+road_39,pack_trail,pack_trail,2.1,26.81,PACK_ANIMAL_OR_CAUTION_MOUNT; NO_WAGON,PASS
+road_40,steep_pack_trail,steep_pack_trail,1.6,29.28,FOOT_OR_LED_ANIMAL; NO_WAGON,PASS
+road_41,cart_road,mountain_road,3.0,16.24,MOUNTED_HORSE_AND_PACK; NO_WAGON,PASS
+road_42,cart_road,cart_road,4.0,14.77,CART_AND_MOUNTED_HORSE,PASS
+road_43,pack_trail,pack_trail,2.1,26.13,PACK_ANIMAL_OR_CAUTION_MOUNT; NO_WAGON,PASS

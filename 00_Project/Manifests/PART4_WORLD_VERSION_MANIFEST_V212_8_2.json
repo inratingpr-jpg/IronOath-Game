@@ -1,0 +1,22 @@
+{
+  "version": "V212.8.2",
+  "title": "TERRAIN_RESCUE_MOUNTAIN_REBUILD",
+  "base": "V212.8.1",
+  "canonical_path": "05_World/00_Master_V212_8_2_Terrain_Rescue_Mountain_Rebuild",
+  "world_size_m": [
+    16000,
+    9000
+  ],
+  "authoritative_terrain": "Terrain_Master/IronOath_V212_8_2_REBUILT_ELEVATION_4033x2269_F32.raw",
+  "legacy_heightfield_shape_source": false,
+  "preserved": {
+    "biome_masks": 4,
+    "roads_xy": 43,
+    "river_segments_xy": 39,
+    "mines_xy": 22,
+    "caves_xy": 5,
+    "mountain_passes": 6,
+    "oases": 3
+  },
+  "status": "PASS; NEW_TERRAIN_AUTHORITATIVE; UE5_IMPORT_PENDING"
+}

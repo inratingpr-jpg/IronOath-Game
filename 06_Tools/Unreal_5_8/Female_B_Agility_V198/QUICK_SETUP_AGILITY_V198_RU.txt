@@ -1,0 +1,9 @@
+V198 QUICK SETUP
+
+Компонент персонажа: UIronOathAgilityComponent.
+Sprint Vault: UIronOathTraversalComponent автоматически классифицирует SprintVault при скорости >=480 см/с и высоте <=110 см.
+Slide: TrySlide().
+Dive Roll: TryDiveRoll().
+Контекстная кнопка: TryContextAgility(bPreferSlide).
+Slot для slide/roll: FullBodyAgility. SprintVault: FullBodyTraversal.
+Технические анимации in-place; production root-motion подключается позже без изменения API.

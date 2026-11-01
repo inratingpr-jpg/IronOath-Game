@@ -1,0 +1,53 @@
+{
+  "version": "V211_11",
+  "tools": [
+    {
+      "tier": 0,
+      "id": "stone_hammer_hardwood_wedge",
+      "label_ru": "Каменный молот + твёрдый деревянный клин",
+      "efficiency": 0.55,
+      "swing_seconds": 1.8,
+      "stamina_per_swing": 8.0,
+      "durability_effective_hits": 70,
+      "allowed_ores": [
+        "copper",
+        "tin"
+      ],
+      "period_ok": true
+    },
+    {
+      "tier": 1,
+      "id": "bronze_mining_pick",
+      "label_ru": "Бронзовая горная кирка",
+      "efficiency": 1.0,
+      "swing_seconds": 1.45,
+      "stamina_per_swing": 6.0,
+      "durability_effective_hits": 160,
+      "allowed_ores": [
+        "copper",
+        "tin",
+        "iron",
+        "lead"
+      ],
+      "period_ok": true
+    },
+    {
+      "tier": 2,
+      "id": "iron_mining_pick",
+      "label_ru": "Железная горная кирка",
+      "efficiency": 1.35,
+      "swing_seconds": 1.3,
+      "stamina_per_swing": 5.0,
+      "durability_effective_hits": 280,
+      "allowed_ores": [
+        "copper",
+        "tin",
+        "iron",
+        "lead",
+        "silver",
+        "gold"
+      ],
+      "period_ok": true
+    }
+  ]
+}

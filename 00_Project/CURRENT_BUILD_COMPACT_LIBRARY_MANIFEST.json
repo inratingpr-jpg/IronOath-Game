@@ -1,0 +1,10 @@
+{
+  "build": "IronOath v212 FULL CURRENT V212.9.1",
+  "purpose": "Current playable/development project package optimized for Library download",
+  "base_tree_files": 1975,
+  "omitted_files": 59,
+  "omitted_bytes": 782511548,
+  "omission_policy": "Only obsolete/intermediate V212-series F32 terrain diagnostic RAWs, duplicate Jian source archive, and historical file-index CSVs were omitted. Final V212.9.1 elevation RAW is retained.",
+  "final_terrain_retained": "05_World/00_Master_V212_9_1_Transition_Relief_Fix/Terrain_Master/IronOath_V212_9_1_TRANSITION_FIXED_ELEVATION_4033x2269_F32.raw",
+  "status": "CURRENT_BUILD_COMPACT_LIBRARY_PACKAGE"
+}

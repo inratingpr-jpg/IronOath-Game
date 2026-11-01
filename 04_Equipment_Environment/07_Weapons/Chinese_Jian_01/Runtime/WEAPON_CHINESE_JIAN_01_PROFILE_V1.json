@@ -1,0 +1,21 @@
+{
+  "version": "JIAN_V1",
+  "system": "IronOath.WeaponProfile",
+  "asset": "SM_IO_Chinese_Jian_01",
+  "itemClass": "sword_1h",
+  "category": "oneHandMelee",
+  "storageSocket": "SCK_Hip_R_Weapon",
+  "activeSocket": "SCK_Hand_R_Primary",
+  "primaryPose": "sword1H",
+  "weaponTraceProfile": "Sword",
+  "traceRadiusCm": 4.5,
+  "traceSamples": 5,
+  "traceBaseSocket": "Trace_Base",
+  "traceTipSocket": "Trace_Tip",
+  "sourceLengthCm": 98.61,
+  "requiresSocketCalibrationInBlenderOrUE5": true,
+  "requiresHandGripVisualQA": true,
+  "requiresScabbardPairing": true,
+  "damageStats": "NOT_SET_IN_THIS_PASS",
+  "durabilityStats": "NOT_SET_IN_THIS_PASS"
+}

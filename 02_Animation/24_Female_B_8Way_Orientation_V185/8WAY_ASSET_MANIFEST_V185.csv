@@ -1,0 +1,13 @@
+﻿asset,kind,direction_deg,speed_row,source
+A_FemaleB_Walk_FR_V185,AnimSequence,45,170,generated
+A_FemaleB_Walk_BR_V185,AnimSequence,135,170,generated
+A_FemaleB_Walk_BL_V185,AnimSequence,-135,170,generated
+A_FemaleB_Walk_FL_V185,AnimSequence,-45,170,generated
+A_FemaleB_Run_FR_V185,AnimSequence,45,380,generated
+A_FemaleB_Run_R_V185,AnimSequence,90,380,generated
+A_FemaleB_Run_BR_V185,AnimSequence,135,380,generated
+A_FemaleB_Run_B_V185,AnimSequence,180,380,generated
+A_FemaleB_Run_BL_V185,AnimSequence,-135,380,generated
+A_FemaleB_Run_L_V185,AnimSequence,-90,380,generated
+A_FemaleB_Run_FL_V185,AnimSequence,-45,380,generated
+BS_FemaleB_8Way,BlendSpace,-180..180,0..600,core+V185 clips

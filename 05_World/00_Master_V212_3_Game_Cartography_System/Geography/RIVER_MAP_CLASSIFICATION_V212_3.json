@@ -1,0 +1,317 @@
+{
+  "version": "V212.3",
+  "segments": [
+    {
+      "id": "river_seg_001",
+      "length_m": 975.5,
+      "tier": "MEDIUM",
+      "base_chart_visible": true,
+      "charted_when_cell_known": true,
+      "flow_status": "FLOW_ALIGNED"
+    },
+    {
+      "id": "river_seg_002",
+      "length_m": 169.2,
+      "tier": "MINOR",
+      "base_chart_visible": false,
+      "charted_when_cell_known": true,
+      "flow_status": "FLOW_ALIGNED"
+    },
+    {
+      "id": "river_seg_003",
+      "length_m": 187.5,
+      "tier": "MINOR",
+      "base_chart_visible": false,
+      "charted_when_cell_known": true,
+      "flow_status": "BED_PROFILE_REVIEW"
+    },
+    {
+      "id": "river_seg_004",
+      "length_m": 2100.8,
+      "tier": "MAJOR",
+      "base_chart_visible": true,
+      "charted_when_cell_known": true,
+      "flow_status": "FLOW_ALIGNED"
+    },
+    {
+      "id": "river_seg_005",
+      "length_m": 193.8,
+      "tier": "MINOR",
+      "base_chart_visible": false,
+      "charted_when_cell_known": true,
+      "flow_status": "FLOW_ALIGNED"
+    },
+    {
+      "id": "river_seg_006",
+      "length_m": 214.1,
+      "tier": "MINOR",
+      "base_chart_visible": false,
+      "charted_when_cell_known": true,
+      "flow_status": "FLOW_ALIGNED"
+    },
+    {
+      "id": "river_seg_007",
+      "length_m": 225.8,
+      "tier": "MINOR",
+      "base_chart_visible": false,
+      "charted_when_cell_known": true,
+      "flow_status": "FLOW_ALIGNED"
+    },
+    {
+      "id": "river_seg_008",
+      "length_m": 225.1,
+      "tier": "MINOR",
+      "base_chart_visible": false,
+      "charted_when_cell_known": true,
+      "flow_status": "FLOW_ALIGNED"
+    },
+    {
+      "id": "river_seg_009",
+      "length_m": 1682.6,
+      "tier": "MAJOR",
+      "base_chart_visible": true,
+      "charted_when_cell_known": true,
+      "flow_status": "FLOW_ALIGNED"
+    },
+    {
+      "id": "river_seg_010",
+      "length_m": 167.6,
+      "tier": "MINOR",
+      "base_chart_visible": false,
+      "charted_when_cell_known": true,
+      "flow_status": "BED_PROFILE_REVIEW"
+    },
+    {
+      "id": "river_seg_011",
+      "length_m": 175.3,
+      "tier": "MINOR",
+      "base_chart_visible": false,
+      "charted_when_cell_known": true,
+      "flow_status": "FLOW_ALIGNED"
+    },
+    {
+      "id": "river_seg_012",
+      "length_m": 142.5,
+      "tier": "MINOR",
+      "base_chart_visible": false,
+      "charted_when_cell_known": true,
+      "flow_status": "FLOW_ALIGNED"
+    },
+    {
+      "id": "river_seg_013",
+      "length_m": 243.1,
+      "tier": "MINOR",
+      "base_chart_visible": false,
+      "charted_when_cell_known": true,
+      "flow_status": "FLOW_ALIGNED"
+    },
+    {
+      "id": "river_seg_014",
+      "length_m": 147.0,
+      "tier": "MINOR",
+      "base_chart_visible": false,
+      "charted_when_cell_known": true,
+      "flow_status": "FLOW_ALIGNED"
+    },
+    {
+      "id": "river_seg_015",
+      "length_m": 695.3,
+      "tier": "MINOR",
+      "base_chart_visible": false,
+      "charted_when_cell_known": true,
+      "flow_status": "FLOW_ALIGNED"
+    },
+    {
+      "id": "river_seg_016",
+      "length_m": 681.2,
+      "tier": "MINOR",
+      "base_chart_visible": false,
+      "charted_when_cell_known": true,
+      "flow_status": "FLOW_ALIGNED"
+    },
+    {
+      "id": "river_seg_017",
+      "length_m": 234.4,
+      "tier": "MINOR",
+      "base_chart_visible": false,
+      "charted_when_cell_known": true,
+      "flow_status": "FLOW_ALIGNED"
+    },
+    {
+      "id": "river_seg_018",
+      "length_m": 156.2,
+      "tier": "MINOR",
+      "base_chart_visible": false,
+      "charted_when_cell_known": true,
+      "flow_status": "FLOW_ALIGNED"
+    },
+    {
+      "id": "river_seg_019",
+      "length_m": 163.1,
+      "tier": "MINOR",
+      "base_chart_visible": false,
+      "charted_when_cell_known": true,
+      "flow_status": "FLOW_ALIGNED"
+    },
+    {
+      "id": "river_seg_020",
+      "length_m": 173.0,
+      "tier": "MINOR",
+      "base_chart_visible": false,
+      "charted_when_cell_known": true,
+      "flow_status": "FLOW_ALIGNED"
+    },
+    {
+      "id": "river_seg_021",
+      "length_m": 140.6,
+      "tier": "MINOR",
+      "base_chart_visible": false,
+      "charted_when_cell_known": true,
+      "flow_status": "FLOW_ALIGNED"
+    },
+    {
+      "id": "river_seg_022",
+      "length_m": 894.2,
+      "tier": "MEDIUM",
+      "base_chart_visible": true,
+      "charted_when_cell_known": true,
+      "flow_status": "FLOW_ALIGNED"
+    },
+    {
+      "id": "river_seg_023",
+      "length_m": 262.9,
+      "tier": "MINOR",
+      "base_chart_visible": false,
+      "charted_when_cell_known": true,
+      "flow_status": "FLOW_ALIGNED"
+    },
+    {
+      "id": "river_seg_024",
+      "length_m": 429.3,
+      "tier": "MINOR",
+      "base_chart_visible": false,
+      "charted_when_cell_known": true,
+      "flow_status": "FLOW_ALIGNED"
+    },
+    {
+      "id": "river_seg_025",
+      "length_m": 250.0,
+      "tier": "MINOR",
+      "base_chart_visible": false,
+      "charted_when_cell_known": true,
+      "flow_status": "FLOW_ALIGNED"
+    },
+    {
+      "id": "river_seg_026",
+      "length_m": 156.2,
+      "tier": "MINOR",
+      "base_chart_visible": false,
+      "charted_when_cell_known": true,
+      "flow_status": "FLOW_ALIGNED"
+    },
+    {
+      "id": "river_seg_027",
+      "length_m": 329.4,
+      "tier": "MINOR",
+      "base_chart_visible": false,
+      "charted_when_cell_known": true,
+      "flow_status": "FLOW_ALIGNED"
+    },
+    {
+      "id": "river_seg_028",
+      "length_m": 188.1,
+      "tier": "MINOR",
+      "base_chart_visible": false,
+      "charted_when_cell_known": true,
+      "flow_status": "FLOW_ALIGNED"
+    },
+    {
+      "id": "river_seg_029",
+      "length_m": 179.3,
+      "tier": "MINOR",
+      "base_chart_visible": false,
+      "charted_when_cell_known": true,
+      "flow_status": "FLOW_ALIGNED"
+    },
+    {
+      "id": "river_seg_030",
+      "length_m": 176.8,
+      "tier": "MINOR",
+      "base_chart_visible": false,
+      "charted_when_cell_known": true,
+      "flow_status": "FLOW_ALIGNED"
+    },
+    {
+      "id": "river_seg_031",
+      "length_m": 316.6,
+      "tier": "MINOR",
+      "base_chart_visible": false,
+      "charted_when_cell_known": true,
+      "flow_status": "FLOW_ALIGNED"
+    },
+    {
+      "id": "river_seg_032",
+      "length_m": 223.8,
+      "tier": "MINOR",
+      "base_chart_visible": false,
+      "charted_when_cell_known": true,
+      "flow_status": "FLOW_ALIGNED"
+    },
+    {
+      "id": "river_seg_033",
+      "length_m": 225.2,
+      "tier": "MINOR",
+      "base_chart_visible": false,
+      "charted_when_cell_known": true,
+      "flow_status": "FLOW_ALIGNED"
+    },
+    {
+      "id": "river_seg_034",
+      "length_m": 154.7,
+      "tier": "MINOR",
+      "base_chart_visible": false,
+      "charted_when_cell_known": true,
+      "flow_status": "FLOW_ALIGNED"
+    },
+    {
+      "id": "river_seg_035",
+      "length_m": 210.5,
+      "tier": "MINOR",
+      "base_chart_visible": false,
+      "charted_when_cell_known": true,
+      "flow_status": "FLOW_ALIGNED"
+    },
+    {
+      "id": "river_seg_036",
+      "length_m": 194.0,
+      "tier": "MINOR",
+      "base_chart_visible": false,
+      "charted_when_cell_known": true,
+      "flow_status": "FLOW_ALIGNED"
+    },
+    {
+      "id": "river_seg_037",
+      "length_m": 169.2,
+      "tier": "MINOR",
+      "base_chart_visible": false,
+      "charted_when_cell_known": true,
+      "flow_status": "FLOW_ALIGNED"
+    },
+    {
+      "id": "river_seg_038",
+      "length_m": 168.1,
+      "tier": "MINOR",
+      "base_chart_visible": false,
+      "charted_when_cell_known": true,
+      "flow_status": "FLOW_ALIGNED"
+    },
+    {
+      "id": "river_seg_039",
+      "length_m": 140.5,
+      "tier": "MINOR",
+      "base_chart_visible": false,
+      "charted_when_cell_known": true,
+      "flow_status": "FLOW_ALIGNED"
+    }
+  ]
+}

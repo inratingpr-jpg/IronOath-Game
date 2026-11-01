@@ -1,0 +1,19 @@
+{
+  "required_sequences": 15,
+  "required_montages": 15,
+  "required_notifies_per_action": [
+    "HitWindow",
+    "CombatImpact",
+    "ComboWindow"
+  ],
+  "checks": [
+    "Female B skeleton unchanged",
+    "Plugin runtime 1.8.0 compiles",
+    "UpperBodyCombat slot exists in ABP/Skeleton",
+    "Hit window starts before impact and ends after impact",
+    "Combo window starts no earlier than hit window midpoint",
+    "No duplicate notify track after rerun",
+    "Hand IK/Finger Grip remain active for two-hand tools",
+    "PIE: no montage locks locomotion lower body unexpectedly"
+  ]
+}

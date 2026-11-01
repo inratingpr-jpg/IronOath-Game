@@ -1,0 +1,14 @@
+{
+  "authority": "server",
+  "landed_velocity_source": "ACharacter.LandedDelegate impact-time velocity",
+  "replicated": [
+    "LastFallOutcome",
+    "LastImpactSpeed",
+    "LastFallDistance",
+    "LastFallDamage",
+    "bLandingReactionActive",
+    "bLandingRollActive"
+  ],
+  "lethal_client_authority": false,
+  "fall_distance_source": "highest airborne Z minus landing Z (apex-aware)"
+}

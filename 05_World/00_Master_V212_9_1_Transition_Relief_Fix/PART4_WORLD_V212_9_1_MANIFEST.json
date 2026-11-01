@@ -1,0 +1,9 @@
+{
+  "version": "V212.9.1",
+  "title": "TRANSITION_RELIEF_FIX",
+  "base": "V212.8.3",
+  "canonical_path": "05_World/00_Master_V212_9_1_Transition_Relief_Fix",
+  "terrain_authority": "IronOath_V212_9_1_TRANSITION_FIXED_ELEVATION_4033x2269_F32.raw",
+  "road_authority": "V212.8.3 remains provisional; 4 routes require local reprofile",
+  "status": "PASS_TERRAIN; ORIENTATION_QA_CORRECTED; 4_ROUTES_REPROFILE_REQUIRED; UE5_IMPORT_PENDING"
+}

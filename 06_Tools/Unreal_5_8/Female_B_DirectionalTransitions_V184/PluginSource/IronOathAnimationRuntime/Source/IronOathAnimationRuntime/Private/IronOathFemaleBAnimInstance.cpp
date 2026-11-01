@@ -1,0 +1,410 @@
+#include "IronOathFemaleBAnimInstance.h"
+#include "GameFramework/Pawn.h"
+#include "GameFramework/Character.h"
+#include "GameFramework/CharacterMovementComponent.h"
+#include "Components/SkeletalMeshComponent.h"
+#include "Engine/World.h"
+
+void UIronOathFemaleBAnimInstance::NativeInitializeAnimation()
+{
+    Super::NativeInitializeAnimation();
+    bWasInAir = false;
+    MostNegativeFallSpeed = 0.f;
+    LandingFlagRemaining = 0.f;
+    bLastLandingWasHard = false;
+    FootIKAlpha = 0.f;
+    PelvisIKOffsetZ = 0.f;
+    LeftFootIKOffset = RightFootIKOffset = FVector::ZeroVector;
+    LeftFootIKRotation = RightFootIKRotation = FRotator::ZeroRotator;
+    LeftFootGroundNormal = RightFootGroundNormal = FVector::UpVector;
+    bLeftFootGrounded = bRightFootGrounded = false;
+    GroundSlopeAngle = 0.f;
+    LocomotionPlayRate = 1.f;
+    StrideScaleSuggested = 1.f;
+    LeftFootPlantCurve = RightFootPlantCurve = 0.f;
+    LeftFootLockAlpha = RightFootLockAlpha = 0.f;
+    LeftFootLockOffset = RightFootLockOffset = FVector::ZeroVector;
+    bLeftFootLocked = bRightFootLocked = false;
+    bLeftFootLockedInternal = bRightFootLockedInternal = false;
+    LeftFootLockWorld = RightFootLockWorld = FVector::ZeroVector;
+    PreviousSpeed = 0.f;
+    StartFlagRemaining = StopFlagRemaining = PivotFlagRemaining = 0.f;
+    bHadMovementInput = bStartLatched = bStopLatched = false;
+    LastPivotAngle = 0.f;
+    DesiredDirection = DirectionDeltaToInput = PivotAngle = MovementInputAmount = StopDistancePredicted = SpeedDelta = 0.f;
+    bHasMovementInput = bIsStarting = bIsStopping = bIsPivoting = false;
+    bPivotLeft = bPivotRight = bPivot180 = false;
+    LocomotionPhase = EIronOathLocomotionPhase::Idle;
+    CardinalDirection = EIronOathCardinalDirection::Forward;
+}
+
+bool UIronOathFemaleBAnimInstance::TraceFoot(const FName FootBone, FVector& OutOffsetCS, FRotator& OutRotationCS, FVector& OutNormalWS, FVector& OutPlantWorld, float& OutSlopeDeg) const
+{
+    USkeletalMeshComponent* Mesh = GetSkelMeshComponent();
+    APawn* Pawn = TryGetPawnOwner();
+    UWorld* World = GetWorld();
+    if (!Mesh || !Pawn || !World || !Mesh->DoesSocketExist(FootBone))
+    {
+        return false;
+    }
+
+    const FVector FootWS = Mesh->GetSocketLocation(FootBone);
+    const FVector Start = FootWS + FVector::UpVector * FootTraceUp;
+    const FVector End = FootWS - FVector::UpVector * FootTraceDown;
+    FCollisionQueryParams Params(SCENE_QUERY_STAT(IronOathFootIK), false, Pawn);
+    Params.AddIgnoredActor(Pawn);
+
+    FHitResult Hit;
+    if (!World->LineTraceSingleByChannel(Hit, Start, End, ECC_Visibility, Params) || !Hit.bBlockingHit)
+    {
+        return false;
+    }
+
+    const FVector N = Hit.ImpactNormal.GetSafeNormal();
+    OutNormalWS = N;
+    OutPlantWorld = FVector(FootWS.X, FootWS.Y, Hit.ImpactPoint.Z + FootSoleHeight);
+    OutSlopeDeg = FMath::RadiansToDegrees(FMath::Acos(FMath::Clamp(FVector::DotProduct(N, FVector::UpVector), -1.f, 1.f)));
+
+    const float RawZ = OutPlantWorld.Z - FootWS.Z;
+    const float ClampedZ = FMath::Clamp(RawZ, -MaxFootDown, MaxFootUp);
+    const FVector WorldOffset = FVector::UpVector * ClampedZ;
+    OutOffsetCS = Mesh->GetComponentTransform().InverseTransformVectorNoScale(WorldOffset);
+
+    const FVector LocalN = Mesh->GetComponentTransform().InverseTransformVectorNoScale(N).GetSafeNormal();
+    const float Pitch = FMath::Clamp(FMath::RadiansToDegrees(FMath::Atan2(-LocalN.X, FMath::Max(0.001f, LocalN.Z))), -MaxFootPitch, MaxFootPitch);
+    const float Roll = FMath::Clamp(FMath::RadiansToDegrees(FMath::Atan2(LocalN.Y, FMath::Max(0.001f, LocalN.Z))), -MaxFootRoll, MaxFootRoll);
+    OutRotationCS = FRotator(Pitch, 0.f, Roll);
+    return true;
+}
+
+void UIronOathFemaleBAnimInstance::ResetFootIK(float DeltaSeconds)
+{
+    FootIKAlpha = FMath::FInterpTo(FootIKAlpha, 0.f, DeltaSeconds, FootIKAlphaInterpSpeed);
+    PelvisIKOffsetZ = FMath::FInterpTo(PelvisIKOffsetZ, 0.f, DeltaSeconds, PelvisInterpSpeed);
+    LeftFootIKOffset = FMath::VInterpTo(LeftFootIKOffset, FVector::ZeroVector, DeltaSeconds, FootLocationInterpSpeed);
+    RightFootIKOffset = FMath::VInterpTo(RightFootIKOffset, FVector::ZeroVector, DeltaSeconds, FootLocationInterpSpeed);
+    LeftFootIKRotation = FMath::RInterpTo(LeftFootIKRotation, FRotator::ZeroRotator, DeltaSeconds, FootRotationInterpSpeed);
+    RightFootIKRotation = FMath::RInterpTo(RightFootIKRotation, FRotator::ZeroRotator, DeltaSeconds, FootRotationInterpSpeed);
+    bLeftFootGrounded = bRightFootGrounded = false;
+    GroundSlopeAngle = 0.f;
+}
+
+void UIronOathFemaleBAnimInstance::ResetFootLock(float DeltaSeconds)
+{
+    bLeftFootLockedInternal = bRightFootLockedInternal = false;
+    bLeftFootLocked = bRightFootLocked = false;
+    LeftFootLockAlpha = FMath::FInterpTo(LeftFootLockAlpha, 0.f, DeltaSeconds, FootUnlockInterpSpeed);
+    RightFootLockAlpha = FMath::FInterpTo(RightFootLockAlpha, 0.f, DeltaSeconds, FootUnlockInterpSpeed);
+    LeftFootLockOffset = FMath::VInterpTo(LeftFootLockOffset, FVector::ZeroVector, DeltaSeconds, FootUnlockInterpSpeed);
+    RightFootLockOffset = FMath::VInterpTo(RightFootLockOffset, FVector::ZeroVector, DeltaSeconds, FootUnlockInterpSpeed);
+}
+
+float UIronOathFemaleBAnimInstance::GetReferenceGaitSpeed() const
+{
+    if (bIsCrouching) return FMath::Max(1.f, CrouchReferenceSpeed);
+    if (bIsSprinting) return FMath::Max(1.f, SprintReferenceSpeed);
+    return FMath::Max(1.f, Speed < RunGaitSwitchSpeed ? WalkReferenceSpeed : RunReferenceSpeed);
+}
+
+void UIronOathFemaleBAnimInstance::UpdateStrideCalibration(float DeltaSeconds)
+{
+    float TargetPlayRate = 1.f;
+    float TargetStride = 1.f;
+    if (bShouldMove && !bIsInAir && !bIsStarting && !bIsStopping && !bIsPivoting)
+    {
+        const float RefSpeed = GetReferenceGaitSpeed();
+        const float Ratio = Speed / FMath::Max(1.f, RefSpeed);
+        TargetPlayRate = FMath::Clamp(Ratio, MinLocomotionPlayRate, MaxLocomotionPlayRate);
+        TargetStride = FMath::Clamp(Ratio, MinSuggestedStrideScale, MaxSuggestedStrideScale);
+    }
+    LocomotionPlayRate = FMath::FInterpTo(LocomotionPlayRate, TargetPlayRate, DeltaSeconds, PlayRateInterpSpeed);
+    StrideScaleSuggested = FMath::FInterpTo(StrideScaleSuggested, TargetStride, DeltaSeconds, PlayRateInterpSpeed);
+}
+
+
+EIronOathCardinalDirection UIronOathFemaleBAnimInstance::ResolveCardinal(float AngleDeg) const
+{
+    const float A = FMath::UnwindDegrees(AngleDeg);
+    if (A >= -45.f && A < 45.f) return EIronOathCardinalDirection::Forward;
+    if (A >= 45.f && A < 135.f) return EIronOathCardinalDirection::Right;
+    if (A <= -45.f && A > -135.f) return EIronOathCardinalDirection::Left;
+    return EIronOathCardinalDirection::Backward;
+}
+
+void UIronOathFemaleBAnimInstance::UpdateDirectionalTransitions(APawn* Pawn, UCharacterMovementComponent* Move, float DeltaSeconds)
+{
+    const float SafeDt = FMath::Max(0.0001f, DeltaSeconds);
+    SpeedDelta = (Speed - PreviousSpeed) / SafeDt;
+
+    const FVector InputAccel = Move ? FVector(Move->GetCurrentAcceleration().X, Move->GetCurrentAcceleration().Y, 0.f) : FVector::ZeroVector;
+    const float MaxAccel = Move ? FMath::Max(1.f, Move->GetMaxAcceleration()) : 1.f;
+    MovementInputAmount = FMath::Clamp(InputAccel.Size() / MaxAccel, 0.f, 1.f);
+    bHasMovementInput = MovementInputAmount >= MovementInputThreshold;
+
+    if (bHasMovementInput && Pawn)
+    {
+        const FVector LocalInput = Pawn->GetActorTransform().InverseTransformVectorNoScale(InputAccel.GetSafeNormal());
+        DesiredDirection = FMath::RadiansToDegrees(FMath::Atan2(LocalInput.Y, LocalInput.X));
+    }
+    else
+    {
+        DesiredDirection = bShouldMove ? Direction : 0.f;
+    }
+
+    DirectionDeltaToInput = (bHasMovementInput && bShouldMove) ? FMath::FindDeltaAngleDegrees(Direction, DesiredDirection) : 0.f;
+    CardinalDirection = ResolveCardinal(bHasMovementInput ? DesiredDirection : Direction);
+
+    const bool bGroundedTransitionAllowed = !bIsInAir && !bIsCrouching && !bJustLanded;
+    const bool bStartEdge = bGroundedTransitionAllowed && !bHadMovementInput && bHasMovementInput && Speed <= StartMaxSpeed;
+    const bool bStopEdge = bGroundedTransitionAllowed && bHadMovementInput && !bHasMovementInput && PreviousSpeed >= StopMinSpeed;
+    const float AbsDirDelta = FMath::Abs(DirectionDeltaToInput);
+    const bool bPivotTrigger = bGroundedTransitionAllowed && bHasMovementInput && Speed >= PivotMinSpeed && AbsDirDelta >= PivotAngleThreshold;
+
+    if (bStartEdge)
+    {
+        bStartLatched = true;
+        bStopLatched = false;
+        StartFlagRemaining = StartHoldTime;
+    }
+    if (bStopEdge)
+    {
+        bStopLatched = true;
+        bStartLatched = false;
+        StopFlagRemaining = StopHoldTime;
+    }
+    if (bPivotTrigger)
+    {
+        PivotFlagRemaining = FMath::Max(PivotFlagRemaining, PivotHoldTime);
+        LastPivotAngle = DirectionDeltaToInput;
+        bStartLatched = false;
+        bStopLatched = false;
+        StartFlagRemaining = 0.f;
+        StopFlagRemaining = 0.f;
+    }
+
+    StartFlagRemaining = FMath::Max(0.f, StartFlagRemaining - DeltaSeconds);
+    StopFlagRemaining = FMath::Max(0.f, StopFlagRemaining - DeltaSeconds);
+    PivotFlagRemaining = FMath::Max(0.f, PivotFlagRemaining - DeltaSeconds);
+
+    if (!bGroundedTransitionAllowed)
+    {
+        bStartLatched = bStopLatched = false;
+        StartFlagRemaining = StopFlagRemaining = PivotFlagRemaining = 0.f;
+    }
+    if (!bHasMovementInput || Speed >= StartExitSpeed)
+    {
+        bStartLatched = false;
+        if (Speed >= StartExitSpeed) StartFlagRemaining = 0.f;
+    }
+    if (bHasMovementInput || Speed <= MoveThreshold)
+    {
+        bStopLatched = false;
+        if (bHasMovementInput || Speed <= MoveThreshold) StopFlagRemaining = 0.f;
+    }
+
+    bIsPivoting = PivotFlagRemaining > 0.f;
+    bIsStarting = !bIsPivoting && (bStartLatched || StartFlagRemaining > 0.f) && bHasMovementInput;
+    bIsStopping = !bIsPivoting && (bStopLatched || StopFlagRemaining > 0.f) && !bHasMovementInput && Speed > MoveThreshold;
+
+    PivotAngle = bIsPivoting ? LastPivotAngle : 0.f;
+    bPivotLeft = bIsPivoting && PivotAngle < 0.f;
+    bPivotRight = bIsPivoting && PivotAngle > 0.f;
+    bPivot180 = bIsPivoting && FMath::Abs(PivotAngle) >= Pivot180Threshold;
+
+    const float BrakingDecel = Move ? FMath::Max(MinimumBrakingDeceleration, Move->BrakingDecelerationWalking) : MinimumBrakingDeceleration;
+    StopDistancePredicted = (!bHasMovementInput && Speed > MoveThreshold) ? (Speed * Speed) / (2.f * FMath::Max(1.f, BrakingDecel)) : 0.f;
+
+    if (bIsInAir) LocomotionPhase = EIronOathLocomotionPhase::Airborne;
+    else if (bIsPivoting) LocomotionPhase = EIronOathLocomotionPhase::Pivoting;
+    else if (bIsStarting) LocomotionPhase = EIronOathLocomotionPhase::Starting;
+    else if (bIsStopping) LocomotionPhase = EIronOathLocomotionPhase::Stopping;
+    else if (bShouldMove) LocomotionPhase = EIronOathLocomotionPhase::Moving;
+    else LocomotionPhase = EIronOathLocomotionPhase::Idle;
+
+    bHadMovementInput = bHasMovementInput;
+    PreviousSpeed = Speed;
+}
+
+void UIronOathFemaleBAnimInstance::UpdateFootLockForSide(bool bLeft, const FVector& CurrentFootWorld, const FVector& PlantWorld, bool bHasGround, float PlantCurve, float DeltaSeconds)
+{
+    USkeletalMeshComponent* Mesh = GetSkelMeshComponent();
+    if (!Mesh) return;
+
+    bool& bLockedInternal = bLeft ? bLeftFootLockedInternal : bRightFootLockedInternal;
+    FVector& LockWorld = bLeft ? LeftFootLockWorld : RightFootLockWorld;
+    float& LockAlpha = bLeft ? LeftFootLockAlpha : RightFootLockAlpha;
+    FVector& LockOffset = bLeft ? LeftFootLockOffset : RightFootLockOffset;
+    bool& bLockedPublic = bLeft ? bLeftFootLocked : bRightFootLocked;
+
+    const bool bTurning = bTurnLeft90 || bTurnRight90 || bIsPivoting;
+    const bool bCurvePlant = bEnableCurveFootLock && PlantCurve >= FootPlantCurveThreshold;
+    const bool bAllowLock = bHasGround && !bIsInAir && !bTurning && FootIKAlpha > 0.05f && bCurvePlant;
+
+    float ModeWeight = 1.f;
+    if (bIsSprinting) ModeWeight *= FMath::Clamp(SprintFootLockWeight, 0.f, 1.f);
+    if (bIsCrouching) ModeWeight *= FMath::Clamp(CrouchFootLockWeight, 0.f, 1.f);
+
+    if (bAllowLock && !bLockedInternal)
+    {
+        bLockedInternal = true;
+        LockWorld = FVector(CurrentFootWorld.X, CurrentFootWorld.Y, PlantWorld.Z);
+    }
+
+    FVector DesiredOffsetCS = FVector::ZeroVector;
+    float TargetAlpha = 0.f;
+    if (bLockedInternal)
+    {
+        FVector DeltaWS = LockWorld - CurrentFootWorld;
+        DeltaWS.Z = 0.f; // vertical contact remains owned by FIX3 ground placement
+        const float Correction = FVector(DeltaWS.X, DeltaWS.Y, 0.f).Size();
+        const bool bForceRelease = !bAllowLock || Correction > MaxFootLockCorrection;
+        if (bForceRelease)
+        {
+            bLockedInternal = false;
+        }
+        else
+        {
+            DesiredOffsetCS = Mesh->GetComponentTransform().InverseTransformVectorNoScale(DeltaWS);
+            TargetAlpha = FMath::Clamp(PlantCurve * ModeWeight * FootIKAlpha, 0.f, 1.f);
+        }
+    }
+
+    if (!bLockedInternal)
+    {
+        TargetAlpha = 0.f;
+        DesiredOffsetCS = FVector::ZeroVector;
+    }
+
+    const float AlphaSpeed = TargetAlpha > LockAlpha ? FootLockInterpSpeed : FootUnlockInterpSpeed;
+    LockAlpha = FMath::FInterpTo(LockAlpha, TargetAlpha, DeltaSeconds, AlphaSpeed);
+    LockOffset = FMath::VInterpTo(LockOffset, DesiredOffsetCS, DeltaSeconds, AlphaSpeed);
+    bLockedPublic = bLockedInternal && LockAlpha > 0.05f;
+}
+
+void UIronOathFemaleBAnimInstance::NativeUpdateAnimation(float DeltaSeconds)
+{
+    Super::NativeUpdateAnimation(DeltaSeconds);
+
+    APawn* Pawn = TryGetPawnOwner();
+    if (!Pawn)
+    {
+        Speed = Direction = VerticalSpeed = Acceleration = YawDelta = 0.f;
+        DesiredDirection = DirectionDeltaToInput = PivotAngle = MovementInputAmount = StopDistancePredicted = SpeedDelta = 0.f;
+        bIsInAir = bIsCrouching = bIsSprinting = bShouldMove = false;
+        bJustLanded = bHardLand = bTurnLeft90 = bTurnRight90 = false;
+        bHasMovementInput = bIsStarting = bIsStopping = bIsPivoting = false;
+        bPivotLeft = bPivotRight = bPivot180 = false;
+        LocomotionPhase = EIronOathLocomotionPhase::Idle;
+        CardinalDirection = EIronOathCardinalDirection::Forward;
+        PreviousSpeed = 0.f;
+        StartFlagRemaining = StopFlagRemaining = PivotFlagRemaining = 0.f;
+        bHadMovementInput = bStartLatched = bStopLatched = false;
+        LocomotionPlayRate = StrideScaleSuggested = 1.f;
+        LeftFootPlantCurve = RightFootPlantCurve = 0.f;
+        ResetFootIK(DeltaSeconds);
+        ResetFootLock(DeltaSeconds);
+        return;
+    }
+
+    const FVector Velocity = Pawn->GetVelocity();
+    const FVector GroundVelocity(Velocity.X, Velocity.Y, 0.f);
+    Speed = GroundVelocity.Size();
+    VerticalSpeed = Velocity.Z;
+    bShouldMove = Speed > MoveThreshold;
+
+    if (bShouldMove)
+    {
+        const FVector LocalVelocity = Pawn->GetActorTransform().InverseTransformVectorNoScale(GroundVelocity);
+        Direction = FMath::RadiansToDegrees(FMath::Atan2(LocalVelocity.Y, LocalVelocity.X));
+    }
+    else Direction = 0.f;
+
+    ACharacter* Character = Cast<ACharacter>(Pawn);
+    UCharacterMovementComponent* Move = Character ? Character->GetCharacterMovement() : nullptr;
+    const bool bNowInAir = Move ? Move->IsFalling() : false;
+    bIsInAir = bNowInAir;
+    bIsCrouching = Character ? Character->bIsCrouched : false;
+    Acceleration = Move ? Move->GetCurrentAcceleration().Size() : 0.f;
+    bIsSprinting = bShouldMove && !bIsInAir && !bIsCrouching && Speed >= SprintSpeedThreshold;
+
+    const float ActorYaw = Pawn->GetActorRotation().Yaw;
+    const float AimYaw = Pawn->GetBaseAimRotation().Yaw;
+    YawDelta = FMath::FindDeltaAngleDegrees(ActorYaw, AimYaw);
+    bTurnLeft90 = !bShouldMove && !bIsInAir && !bIsCrouching && YawDelta <= -TurnInPlaceThreshold;
+    bTurnRight90 = !bShouldMove && !bIsInAir && !bIsCrouching && YawDelta >= TurnInPlaceThreshold;
+
+    if (bNowInAir)
+    {
+        if (!bWasInAir) MostNegativeFallSpeed = VerticalSpeed;
+        MostNegativeFallSpeed = FMath::Min(MostNegativeFallSpeed, VerticalSpeed);
+    }
+    else if (bWasInAir)
+    {
+        bLastLandingWasHard = MostNegativeFallSpeed <= HardLandingVelocityThreshold;
+        LandingFlagRemaining = 0.25f;
+        MostNegativeFallSpeed = 0.f;
+    }
+    LandingFlagRemaining = FMath::Max(0.f, LandingFlagRemaining - FMath::Max(0.f, DeltaSeconds));
+    bJustLanded = LandingFlagRemaining > 0.f;
+    bHardLand = bJustLanded && bLastLandingWasHard;
+    bWasInAir = bNowInAir;
+
+    UpdateDirectionalTransitions(Pawn, Move, DeltaSeconds);
+    UpdateStrideCalibration(DeltaSeconds);
+    LeftFootPlantCurve = FMath::Clamp(GetCurveValue(TEXT("FootPlant_L")), 0.f, 1.f);
+    RightFootPlantCurve = FMath::Clamp(GetCurveValue(TEXT("FootPlant_R")), 0.f, 1.f);
+
+    const bool bWalkableFloor = Move && Move->CurrentFloor.IsWalkableFloor();
+    if (bIsInAir || !bWalkableFloor)
+    {
+        ResetFootIK(DeltaSeconds);
+        ResetFootLock(DeltaSeconds);
+        return;
+    }
+
+    USkeletalMeshComponent* Mesh = GetSkelMeshComponent();
+    FVector LOff=FVector::ZeroVector, ROff=FVector::ZeroVector;
+    FRotator LRot=FRotator::ZeroRotator, RRot=FRotator::ZeroRotator;
+    FVector LNorm=FVector::UpVector, RNorm=FVector::UpVector;
+    FVector LPlant=FVector::ZeroVector, RPlant=FVector::ZeroVector;
+    float LSlope=0.f, RSlope=0.f;
+    const bool LHit=TraceFoot(TEXT("foot_l"), LOff, LRot, LNorm, LPlant, LSlope);
+    const bool RHit=TraceFoot(TEXT("foot_r"), ROff, RRot, RNorm, RPlant, RSlope);
+
+    bLeftFootGrounded = LHit;
+    bRightFootGrounded = RHit;
+    LeftFootGroundNormal = LHit ? LNorm : FVector::UpVector;
+    RightFootGroundNormal = RHit ? RNorm : FVector::UpVector;
+    GroundSlopeAngle = FMath::Max(LSlope, RSlope);
+
+    float SlopeWeight = 1.f;
+    if (GroundSlopeAngle > SlopeFadeStart)
+    {
+        SlopeWeight = 1.f - FMath::GetRangePct(SlopeFadeStart, FMath::Max(SlopeFadeStart + 0.01f, SlopeFadeEnd), FMath::Min(GroundSlopeAngle, SlopeFadeEnd));
+        SlopeWeight = FMath::Clamp(SlopeWeight, 0.f, 1.f);
+    }
+    float ModeWeight = 1.f;
+    if (bIsSprinting) ModeWeight *= FMath::Clamp(SprintFootIKWeight, 0.f, 1.f);
+    if (bIsCrouching) ModeWeight *= FMath::Clamp(CrouchFootIKWeight, 0.f, 1.f);
+    const float TargetAlpha = (LHit || RHit) ? (SlopeWeight * ModeWeight) : 0.f;
+    FootIKAlpha = FMath::FInterpTo(FootIKAlpha, TargetAlpha, DeltaSeconds, FootIKAlphaInterpSpeed);
+
+    LeftFootIKOffset = FMath::VInterpTo(LeftFootIKOffset, LHit ? LOff : FVector::ZeroVector, DeltaSeconds, FootLocationInterpSpeed);
+    RightFootIKOffset = FMath::VInterpTo(RightFootIKOffset, RHit ? ROff : FVector::ZeroVector, DeltaSeconds, FootLocationInterpSpeed);
+    LeftFootIKRotation = FMath::RInterpTo(LeftFootIKRotation, LHit ? LRot : FRotator::ZeroRotator, DeltaSeconds, FootRotationInterpSpeed);
+    RightFootIKRotation = FMath::RInterpTo(RightFootIKRotation, RHit ? RRot : FRotator::ZeroRotator, DeltaSeconds, FootRotationInterpSpeed);
+
+    float RawPelvis = 0.f;
+    if (LHit && RHit) RawPelvis = FMath::Min(LOff.Z, ROff.Z);
+    else if (LHit) RawPelvis = FMath::Min(0.f, LOff.Z);
+    else if (RHit) RawPelvis = FMath::Min(0.f, ROff.Z);
+    RawPelvis = FMath::Clamp(RawPelvis, -MaxPelvisDown, MaxPelvisUp);
+    PelvisIKOffsetZ = FMath::FInterpTo(PelvisIKOffsetZ, RawPelvis * FootIKAlpha, DeltaSeconds, PelvisInterpSpeed);
+
+    if (Mesh && Mesh->DoesSocketExist(TEXT("foot_l")) && Mesh->DoesSocketExist(TEXT("foot_r")))
+    {
+        UpdateFootLockForSide(true, Mesh->GetSocketLocation(TEXT("foot_l")), LPlant, LHit, LeftFootPlantCurve, DeltaSeconds);
+        UpdateFootLockForSide(false, Mesh->GetSocketLocation(TEXT("foot_r")), RPlant, RHit, RightFootPlantCurve, DeltaSeconds);
+    }
+    else ResetFootLock(DeltaSeconds);
+}

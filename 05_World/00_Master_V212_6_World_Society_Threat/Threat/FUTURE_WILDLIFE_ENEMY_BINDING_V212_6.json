@@ -1,0 +1,62 @@
+{
+  "version": "V212.6",
+  "status": "CONTRACT_ONLY_NO_SPAWN_TABLES_YET",
+  "examples_not_final": [
+    {
+      "archetype": "large_jungle_snake",
+      "allowed_zones": [
+        "J2_RIVER_GREEN",
+        "J3_DENSE_JUNGLE",
+        "J4_DEEP_JUNGLE"
+      ],
+      "suggested_level_band": [
+        12,
+        24
+      ]
+    },
+    {
+      "archetype": "desert_rhinoceros",
+      "allowed_zones": [
+        "D2_DRY_WADI",
+        "D3_DEEP_DESERT"
+      ],
+      "suggested_level_band": [
+        30,
+        44
+      ]
+    },
+    {
+      "archetype": "desert_elephant",
+      "allowed_zones": [
+        "D3_DEEP_DESERT"
+      ],
+      "suggested_level_band": [
+        38,
+        45
+      ]
+    },
+    {
+      "archetype": "snow_predator",
+      "allowed_zones": [
+        "S2_FROZEN_VALLEYS",
+        "S3_HIGH_SNOW"
+      ],
+      "suggested_level_band": [
+        45,
+        60
+      ]
+    },
+    {
+      "archetype": "high_ridge_predator",
+      "allowed_zones": [
+        "R3_HIGH_RIDGE",
+        "R4_SUMMIT_WILDS"
+      ],
+      "suggested_level_band": [
+        52,
+        70
+      ]
+    }
+  ],
+  "note": "Animal species and exact levels are future content; this file only proves zone hooks."
+}

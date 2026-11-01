@@ -1,0 +1,350 @@
+{
+  "version": "V212.3",
+  "roads": [
+    {
+      "id": "road_01",
+      "road_class": "REGIONAL",
+      "base_chart_visible": true,
+      "reveal_when_traversed": false,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 9.76
+    },
+    {
+      "id": "road_02",
+      "road_class": "REGIONAL",
+      "base_chart_visible": true,
+      "reveal_when_traversed": false,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 9.47
+    },
+    {
+      "id": "road_03",
+      "road_class": "REGIONAL",
+      "base_chart_visible": true,
+      "reveal_when_traversed": false,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 10.03
+    },
+    {
+      "id": "road_04",
+      "road_class": "REGIONAL",
+      "base_chart_visible": true,
+      "reveal_when_traversed": false,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 10.07
+    },
+    {
+      "id": "road_05",
+      "road_class": "REGIONAL",
+      "base_chart_visible": true,
+      "reveal_when_traversed": false,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 10.05
+    },
+    {
+      "id": "road_06",
+      "road_class": "REGIONAL",
+      "base_chart_visible": true,
+      "reveal_when_traversed": false,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 11.57
+    },
+    {
+      "id": "road_07",
+      "road_class": "REGIONAL",
+      "base_chart_visible": true,
+      "reveal_when_traversed": false,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 10.27
+    },
+    {
+      "id": "road_08",
+      "road_class": "REGIONAL",
+      "base_chart_visible": true,
+      "reveal_when_traversed": false,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 8.62
+    },
+    {
+      "id": "road_09",
+      "road_class": "REGIONAL",
+      "base_chart_visible": true,
+      "reveal_when_traversed": false,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 10.12
+    },
+    {
+      "id": "road_10",
+      "road_class": "REGIONAL",
+      "base_chart_visible": true,
+      "reveal_when_traversed": false,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 10.02
+    },
+    {
+      "id": "road_11",
+      "road_class": "REGIONAL",
+      "base_chart_visible": true,
+      "reveal_when_traversed": false,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 11.0
+    },
+    {
+      "id": "road_12",
+      "road_class": "LOCAL",
+      "base_chart_visible": false,
+      "reveal_when_traversed": true,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 8.62
+    },
+    {
+      "id": "road_13",
+      "road_class": "LOCAL",
+      "base_chart_visible": false,
+      "reveal_when_traversed": true,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 3.42
+    },
+    {
+      "id": "road_14",
+      "road_class": "LOCAL",
+      "base_chart_visible": false,
+      "reveal_when_traversed": true,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 12.0
+    },
+    {
+      "id": "road_15",
+      "road_class": "LOCAL",
+      "base_chart_visible": false,
+      "reveal_when_traversed": true,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 12.17
+    },
+    {
+      "id": "road_16",
+      "road_class": "LOCAL",
+      "base_chart_visible": false,
+      "reveal_when_traversed": true,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 12.11
+    },
+    {
+      "id": "road_17",
+      "road_class": "LOCAL",
+      "base_chart_visible": false,
+      "reveal_when_traversed": true,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 12.0
+    },
+    {
+      "id": "road_18",
+      "road_class": "LOCAL",
+      "base_chart_visible": false,
+      "reveal_when_traversed": true,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 12.06
+    },
+    {
+      "id": "road_19",
+      "road_class": "LOCAL",
+      "base_chart_visible": false,
+      "reveal_when_traversed": true,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 12.0
+    },
+    {
+      "id": "road_20",
+      "road_class": "LOCAL",
+      "base_chart_visible": false,
+      "reveal_when_traversed": true,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 12.0
+    },
+    {
+      "id": "road_21",
+      "road_class": "LOCAL",
+      "base_chart_visible": false,
+      "reveal_when_traversed": true,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 12.0
+    },
+    {
+      "id": "road_22",
+      "road_class": "LOCAL",
+      "base_chart_visible": false,
+      "reveal_when_traversed": true,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 12.0
+    },
+    {
+      "id": "road_23",
+      "road_class": "LOCAL",
+      "base_chart_visible": false,
+      "reveal_when_traversed": true,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 7.84
+    },
+    {
+      "id": "road_24",
+      "road_class": "LOCAL",
+      "base_chart_visible": false,
+      "reveal_when_traversed": true,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 7.76
+    },
+    {
+      "id": "road_25",
+      "road_class": "LOCAL",
+      "base_chart_visible": false,
+      "reveal_when_traversed": true,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 12.0
+    },
+    {
+      "id": "road_26",
+      "road_class": "LOCAL",
+      "base_chart_visible": false,
+      "reveal_when_traversed": true,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 12.0
+    },
+    {
+      "id": "road_27",
+      "road_class": "LOCAL",
+      "base_chart_visible": false,
+      "reveal_when_traversed": true,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 9.14
+    },
+    {
+      "id": "road_28",
+      "road_class": "LOCAL",
+      "base_chart_visible": false,
+      "reveal_when_traversed": true,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 12.0
+    },
+    {
+      "id": "road_29",
+      "road_class": "LOCAL",
+      "base_chart_visible": false,
+      "reveal_when_traversed": true,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 12.0
+    },
+    {
+      "id": "road_30",
+      "road_class": "LOCAL",
+      "base_chart_visible": false,
+      "reveal_when_traversed": true,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 7.2
+    },
+    {
+      "id": "road_31",
+      "road_class": "CONNECTOR",
+      "base_chart_visible": false,
+      "reveal_when_traversed": true,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 14.0
+    },
+    {
+      "id": "road_32",
+      "road_class": "CONNECTOR",
+      "base_chart_visible": false,
+      "reveal_when_traversed": true,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 13.68
+    },
+    {
+      "id": "road_33",
+      "road_class": "CONNECTOR",
+      "base_chart_visible": false,
+      "reveal_when_traversed": true,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 2.17
+    },
+    {
+      "id": "road_34",
+      "road_class": "CONNECTOR",
+      "base_chart_visible": false,
+      "reveal_when_traversed": true,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 11.71
+    },
+    {
+      "id": "road_35",
+      "road_class": "CONNECTOR",
+      "base_chart_visible": false,
+      "reveal_when_traversed": true,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 14.24
+    },
+    {
+      "id": "road_36",
+      "road_class": "CONNECTOR",
+      "base_chart_visible": false,
+      "reveal_when_traversed": true,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 10.63
+    },
+    {
+      "id": "road_37",
+      "road_class": "CONNECTOR",
+      "base_chart_visible": false,
+      "reveal_when_traversed": true,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 4.55
+    },
+    {
+      "id": "road_38",
+      "road_class": "CONNECTOR",
+      "base_chart_visible": false,
+      "reveal_when_traversed": true,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 12.17
+    },
+    {
+      "id": "road_39",
+      "road_class": "CONNECTOR",
+      "base_chart_visible": false,
+      "reveal_when_traversed": true,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 9.0
+    },
+    {
+      "id": "road_40",
+      "road_class": "CONNECTOR",
+      "base_chart_visible": false,
+      "reveal_when_traversed": true,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 14.01
+    },
+    {
+      "id": "road_41",
+      "road_class": "CONNECTOR",
+      "base_chart_visible": false,
+      "reveal_when_traversed": true,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 14.0
+    },
+    {
+      "id": "road_42",
+      "road_class": "CONNECTOR",
+      "base_chart_visible": false,
+      "reveal_when_traversed": true,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 12.07
+    },
+    {
+      "id": "road_43",
+      "road_class": "CONNECTOR",
+      "base_chart_visible": false,
+      "reveal_when_traversed": true,
+      "reveal_distance_m": 35,
+      "design_max_grade_deg": 4.02
+    }
+  ],
+  "planned_connectors_visible": false
+}

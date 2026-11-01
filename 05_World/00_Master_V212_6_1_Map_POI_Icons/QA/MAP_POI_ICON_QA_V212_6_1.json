@@ -1,0 +1,16 @@
+{
+  "version": "V212.6.1",
+  "status": "PASS",
+  "checks": {
+    "mine_count": 22,
+    "cave_count": 5,
+    "unknown_mines_base_visible": 0,
+    "unknown_caves_base_visible": 0,
+    "svg_icon_count": 15,
+    "png128_count": 15,
+    "png256_count": 15,
+    "one_mine_one_ore_unchanged": true,
+    "no_rope_unchanged": true,
+    "world_coordinates_unchanged": true
+  }
+}

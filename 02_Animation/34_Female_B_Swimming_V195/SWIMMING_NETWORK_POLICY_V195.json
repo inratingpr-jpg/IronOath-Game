@@ -1,0 +1,7 @@
+{
+  "movement_replication": "Use UE5.8 CharacterMovement MOVE_Swimming network prediction/replication",
+  "component_replication": ["bIsSwimming", "bIsUnderwater", "bIsSurfaceSwimming", "bHasWaterSurface", "WaterSurfaceZ", "HeadDepthCm", "CurrentSwimState"],
+  "input": "AddMovementInput remains local-owner CharacterMovement input; dive/fast intent mirrors to server RPC",
+  "water_surface": "external surface override mirrors to server RPC; dynamic water projects should refresh surface height",
+  "damage_policy": "V195 does not implement drowning/oxygen damage; reserve for later survival gameplay"
+}

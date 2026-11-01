@@ -1,0 +1,20 @@
+{
+  "version": "V211_11",
+  "status": "PASS",
+  "checks": {
+    "mine_count_22": true,
+    "active_workfaces_101": true,
+    "surface_metal_nodes_0": true,
+    "one_mine_one_ore": true,
+    "starter_progression_without_surface_ore": true,
+    "rope_gameplay_0": true,
+    "vertical_required_0": true,
+    "server_authoritative_specified": true,
+    "persistence_specified": true
+  },
+  "active_workfaces_total": 101,
+  "notes": [
+    "C++ is an integration scaffold and still requires UE5.8 project compile/PIE network test.",
+    "No .uasset files are generated outside Unreal Editor."
+  ]
+}

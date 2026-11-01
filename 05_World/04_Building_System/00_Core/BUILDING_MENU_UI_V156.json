@@ -1,0 +1,19 @@
+{
+  "build": "v156",
+  "openKey": "B",
+  "rotateKey": "R",
+  "removeKey": "X",
+  "cancelKey": "Escape",
+  "tabs": [
+    "foundation",
+    "wall",
+    "ceiling",
+    "roof"
+  ],
+  "showLocked": true,
+  "lockedCardsClickable": false,
+  "selectedCardShowsControls": true,
+  "thumbnailSource": "00_Core/Thumbnails and 08_WebPreview/assets/building",
+  "ue5WidgetTarget": "WBP_BuildingMenu",
+  "separateFromInventory": true
+}

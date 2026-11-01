@@ -1,0 +1,13 @@
+parameter,value,unit,notes
+HardLandingSpeed,900,cm/s,visual hard landing threshold
+DamageStartSpeed,1050,cm/s,health damage begins
+RollMinSpeed,1100,cm/s,roll lower bound
+RollMaxSpeed,1500,cm/s,roll upper bound
+RollMinHorizontalSpeed,260,cm/s,requires forward momentum
+KnockdownSpeed,1650,cm/s,V193 live knockdown
+LethalFallSpeed,2500,cm/s,requires lethal distance too
+LethalFallDistance,2200,cm,very high fall gate
+MaxNonLethalFallDamage,85,HP,max curve value before lethal
+DamageExponent,1.35,power,fall damage response
+LandingRollDamageMultiplier,0.55,multiplier,roll mitigates damage
+KnockdownMinTime,1.05,s,minimum V193 ragdoll down time

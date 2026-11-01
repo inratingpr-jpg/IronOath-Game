@@ -1,0 +1,16 @@
+{
+  "version": "V198",
+  "checks": [
+    "SprintVault selected only for low obstacle <=110cm and speed >=480cm/s",
+    "SprintVault still passes V197 top/depth/landing/capsule clearance",
+    "Slide rejected while airborne/swimming/climbing/traversing/ragdoll/dead",
+    "Slide crouches capsule and restores movement settings",
+    "Slide ends on duration, low speed or leaving ground",
+    "DiveRoll rejected below min speed and during cooldown",
+    "Combat cancelled on agility start",
+    "Fall accumulator reset at agility start",
+    "Death/ragdoll cancels agility",
+    "FullBodyAgility slot exists",
+    "Multiplayer server correction acceptable in PIE"
+  ]
+}

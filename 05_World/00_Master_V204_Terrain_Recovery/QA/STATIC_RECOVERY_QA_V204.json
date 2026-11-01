@@ -1,0 +1,19 @@
+{
+  "zipSourcePresent": true,
+  "worldDataDecoded": true,
+  "finalHeightCount": 394227,
+  "expectedHeightCount": 394227,
+  "heightCountMatch": true,
+  "baseHeightfieldCells": 392920,
+  "baseHeightfieldTriangles": 785840,
+  "baseInvalidSamples": 0,
+  "legacyColliderTrianglesMetadata": 127650,
+  "legacyColliderVerticesMetadata": 64626,
+  "legacyColliderMetadataIsActiveGeometry": false,
+  "finalTerrainVertices": 394227,
+  "finalTerrainTriangles": 785840,
+  "roads": 43,
+  "waterMeshTriangles": 55458,
+  "minZ": 2.5,
+  "maxZ": 2060.57470703125
+}

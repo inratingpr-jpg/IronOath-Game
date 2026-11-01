@@ -1,0 +1,15 @@
+{
+  "version": "V211_8",
+  "implementation": "UE5_8_LANDSCAPE_VISIBILITY_AND_MINE_SHELL_GUIDE",
+  "steps": [
+    "Import structural proxy GLB only for alignment/reference; do not ship proxy boxes as final art.",
+    "At each named LANDSCAPE_VISIBILITY_CUT_GUIDE, paint Landscape Visibility to open the terrain mouth.",
+    "Place/sculpt final rock shell around cut so no Landscape surface renders through tunnel interior.",
+    "Keep collision on mine shell; disable collision on cut-guide proxy.",
+    "Build walkable mine floor from static meshes/rock shell following centerline; no rope or vertical mandatory access.",
+    "Place timber sets only according to support_density/support_spacing metadata.",
+    "Populate only the mine assigned ore; never add secondary metal ores.",
+    "Run player capsule, camera, navmesh and multiplayer concurrency checks after final mesh replacement."
+  ],
+  "final_art_not_in_this_pass": true
+}

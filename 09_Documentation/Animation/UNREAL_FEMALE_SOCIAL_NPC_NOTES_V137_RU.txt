@@ -1,0 +1,10 @@
+IronOath v137 — Social / NPC Animation System
+
+1. Standing dialogue: upper-body overlays over calm standing locomotion pose.
+2. Seated dialogue: overlays only when interaction state is sitChairIdle/sitBenchIdle.
+3. Synchronized partner scenes: handshake, item exchange, shoulder comfort, supportive hug use SocialAnchor + SocialPartner Motion Warping.
+4. Reuse v128 head/eye aim to look at partner. Do not rotate neck beyond existing limits; orient torso if target yaw is large.
+5. Hand contacts: final Hand IK targets SocialPartnerHand / SocialItem must be calibrated on production meshes.
+6. Multiplayer: server chooses synchronized action/role/anchor/start time; clients derive blink/micro-head/listen variation. Do not replicate per-bone transforms.
+7. Skeleton v115 remains frozen; no new bones.
+8. Final montage sync markers/contact QA require real player and NPC Skeletal Meshes.

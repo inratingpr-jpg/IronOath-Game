@@ -1,0 +1,5 @@
+﻿orientation,sequence,montage,frames,fps,approx_seconds,slot,production_status
+Back,A_FemaleB_GetUp_Back_V193,AM_FemaleB_GetUp_Back_V193,54,30,1.8,FullBodyRecovery,technical scaffold
+Front,A_FemaleB_GetUp_Front_V193,AM_FemaleB_GetUp_Front_V193,60,30,2.0,FullBodyRecovery,technical scaffold
+LeftSide,A_FemaleB_GetUp_Left_V193,AM_FemaleB_GetUp_Left_V193,48,30,1.6,FullBodyRecovery,technical scaffold
+RightSide,A_FemaleB_GetUp_Right_V193,AM_FemaleB_GetUp_Right_V193,48,30,1.6,FullBodyRecovery,technical scaffold

@@ -1,0 +1,20 @@
+{
+  "status": "STATIC_QA_PASS_AWAITING_UE58_COMPILE_PIE",
+  "fix": 16,
+  "version": "V195-ANIMATION",
+  "added_component": "UIronOathSwimmingComponent",
+  "animation_assets_scripted": 16,
+  "water_surface_modes": [
+    "PhysicsVolume fallback",
+    "External surface Z"
+  ],
+  "ground_ik_suppressed_in_swimming": true,
+  "v194_compile_regression_fixed": true,
+  "requires_editor_compile": true,
+  "requires_pie": true,
+  "requires_multiplayer_test": true,
+  "python_syntax": "PASS",
+  "json": "PASS",
+  "cpp_structure": "PASS",
+  "zip_integrity": "PASS"
+}

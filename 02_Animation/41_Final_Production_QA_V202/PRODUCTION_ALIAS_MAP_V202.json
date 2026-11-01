@@ -1,0 +1,73 @@
+{
+  "version": "V202",
+  "aliases": {
+    "lutePlayStandLoop": {
+      "target": "pipaPlayStandLoop",
+      "targetClip": "A_Female_Instrument_Pipa_Stand_Loop"
+    },
+    "lutePlaySeatedLoop": {
+      "target": "pipaPlaySeatedLoop",
+      "targetClip": "A_Female_Instrument_Pipa_Seated_Loop"
+    },
+    "guildSaluteFormal": {
+      "target": "factionGongshouFormal",
+      "targetClip": "A_Female_Faction_Gongshou_Formal"
+    },
+    "combatIdleOneHand": {
+      "target": "combatIdleDao",
+      "targetClip": "A_Female_Combat_Idle_Dao"
+    },
+    "equipOneHand": {
+      "target": "equipDao",
+      "targetClip": "A_Female_Equip_Dao"
+    },
+    "unequipOneHand": {
+      "target": "unequipDao",
+      "targetClip": "A_Female_Unequip_Dao"
+    },
+    "oneHandLight1": {
+      "target": "daoCut1",
+      "targetClip": "A_Female_Dao_Cut_01"
+    },
+    "oneHandLight2": {
+      "target": "daoCut2",
+      "targetClip": "A_Female_Dao_Cut_02"
+    },
+    "oneHandLight3": {
+      "target": "daoCut3",
+      "targetClip": "A_Female_Dao_Cut_03"
+    },
+    "oneHandHeavy": {
+      "target": "daoHeavyCut",
+      "targetClip": "A_Female_Dao_Heavy_Cut"
+    },
+    "combatIdleTwoHand": {
+      "target": "combatIdleLongDao",
+      "targetClip": "A_Female_Combat_Idle_LongDao"
+    },
+    "equipTwoHand": {
+      "target": "equipLongDao",
+      "targetClip": "A_Female_Equip_LongDao"
+    },
+    "unequipTwoHand": {
+      "target": "unequipLongDao",
+      "targetClip": "A_Female_Unequip_LongDao"
+    },
+    "twoHandLight1": {
+      "target": "longDaoCut1",
+      "targetClip": "A_Female_LongDao_Cut_01"
+    },
+    "twoHandLight2": {
+      "target": "longDaoCut2",
+      "targetClip": "A_Female_LongDao_Cut_02"
+    },
+    "twoHandLight3": {
+      "target": "longDaoCut3",
+      "targetClip": "A_Female_LongDao_Cut_03"
+    },
+    "twoHandHeavy": {
+      "target": "longDaoHeavyCut",
+      "targetClip": "A_Female_LongDao_Heavy_Cut"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "version": "V203",
+  "profileKey": "jian1H",
+  "inherits": "MMORPG_COMBAT_RUNTIME_V126",
+  "linkedLayer": "ABP_Female_Combat_Jian1H",
+  "stance": "combatIdleJian",
+  "moveOverlay": "combatMoveJian",
+  "lightChain": [
+    "jianLight1",
+    "jianLight2",
+    "jianLight3"
+  ],
+  "heavy": "jianHeavy",
+  "lunge": "jianLunge",
+  "parry": "parry",
+  "parrySuccess": "parrySuccess",
+  "counter": "jianCounterThrust",
+  "guardBreak": "guardBreak",
+  "guardBreakRecover": "guardBreakRecover",
+  "blockHold": null,
+  "blockPolicy": "NO_SHIELD_STYLE_HELD_BLOCK",
+  "weaponTrace": {
+    "profile": "Sword",
+    "base": "Trace_Base",
+    "tip": "Trace_Tip",
+    "radiusCm": 4.5,
+    "samples": 5
+  },
+  "rootMotion": {
+    "jianHeavy": {
+      "distanceM": 0.28
+    },
+    "jianLunge": {
+      "distanceM": 0.65,
+      "motionWarpMaxM": 0.55,
+      "motionWarpMaxYawDeg": 28
+    }
+  },
+  "status": "RUNTIME_CONTRACT_READY_CLIPS_PENDING"
+}

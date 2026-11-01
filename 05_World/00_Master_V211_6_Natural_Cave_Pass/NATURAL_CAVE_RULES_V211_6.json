@@ -1,0 +1,84 @@
+{
+  "project": "IronOath v212",
+  "version": "V211_6_1",
+  "system": "NATURAL_CAVE_CANON",
+  "hard_rules": {
+    "natural_caves_are_not_mines": true,
+    "metal_ore_veins_in_natural_caves": false,
+    "mine_conversion_allowed": false,
+    "resource_mine_rule_remains": "1 mine = 1 ore",
+    "resource_mines_remain_separate_from_caves": true,
+    "caves_are_in_mountain_ridge": true,
+    "explosive_excavation": false,
+    "industrial_supports_rails_electricity": false,
+    "base_building_requires_cleared_and_stabilized_state": true,
+    "buildable_caves": [
+      "ridge_shelter_cave_01",
+      "ridge_collapsed_cave_05"
+    ],
+    "non_buildable_caves": [
+      "ridge_predator_den_02",
+      "ridge_fissure_cave_03",
+      "ridge_spring_cave_04"
+    ],
+    "rope_mechanic_available": false,
+    "rope_traversal_forbidden": true
+  },
+  "lifecycle": [
+    "wild",
+    "occupied",
+    "cleared",
+    "stabilized",
+    "settled",
+    "abandoned"
+  ],
+  "lifecycle_rules": {
+    "wild": "natural state; no ownership",
+    "occupied": "wildlife or later NPC-system occupant hook; must be cleared before stabilization",
+    "cleared": "immediate threats removed; cave still structurally unsafe until checked",
+    "stabilized": "dangerous loose rock addressed with period-appropriate hand work/timber support where needed",
+    "settled": "allowed only on caves marked settlement_capable; limited cave-safe build pieces",
+    "abandoned": "former settlement no longer maintained; hazards may gradually return through gameplay systems"
+  },
+  "historical_12c_contract": {
+    "allowed": [
+      "wooden braces",
+      "wedges",
+      "hammer",
+      "pick for loose rock only",
+      "basket",
+      "torch/oil lamp",
+      "simple wooden racks",
+      "bedroll",
+      "fire only where ventilation permits"
+    ],
+    "forbidden": [
+      "explosives",
+      "rail carts",
+      "electric lights",
+      "modern concrete",
+      "steel rock bolts",
+      "powered drills",
+      "fantasy ore crystals",
+      "rope traversal (gameplay system not implemented/canonical)"
+    ]
+  },
+  "cave_safe_building": {
+    "allowed_after_stabilization": [
+      "bedroll",
+      "storage chest",
+      "simple rack",
+      "small firepit if ventilation check passes",
+      "wooden divider",
+      "limited timber support"
+    ],
+    "forbidden": [
+      "full 3x3 stone foundation clipping into rock",
+      "fortress wall inside narrow cave",
+      "blocking the only exit",
+      "construction in active water channel",
+      "building inside resource mines"
+    ]
+  },
+  "hotfix": "NO_ROPE_CANON_CORRECTION"
+}

@@ -1,0 +1,24 @@
+{
+  "project": "IronOath",
+  "part": "PART_3_ANIMATION_UE5",
+  "fix": "FIX17",
+  "version": "V196",
+  "runtime_version": "1.15.0",
+  "base": "V195/FIX16",
+  "features": [
+    "ladder actor component",
+    "climbing character component",
+    "bottom/top entry and exit",
+    "rung hand/foot IK targets",
+    "7 technical sequences",
+    "1 ladder blendspace",
+    "4 transition montages",
+    "AnimInstance climbing bridge",
+    "death/ragdoll cancellation"
+  ],
+  "skeleton_changed": false,
+  "ue": "5.8",
+  "status": "source prepared; UE compile and PIE required",
+  "static_qa": "PASS",
+  "ue_editor_compile": "required"
+}

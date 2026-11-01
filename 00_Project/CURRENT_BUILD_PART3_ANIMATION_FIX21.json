@@ -1,0 +1,8 @@
+{
+  "part": "PART_3_ANIMATION_UE5",
+  "fix": 21,
+  "version": "V200",
+  "runtime": "1.19.0",
+  "base": "FIX20/V199",
+  "status": "STATIC_QA_PASS"
+}

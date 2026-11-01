@@ -1,0 +1,29 @@
+{
+  "pivotPolicy": {
+    "preferred": "ground_center_or_building_snap_origin",
+    "freezeAfterScale": true
+  },
+  "snapPoints": [
+    {
+      "id": "Snap.Foundation",
+      "status": "PENDING_GEOMETRY_CALIBRATION"
+    },
+    {
+      "id": "Snap.Entrance",
+      "status": "PENDING_GEOMETRY_CALIBRATION"
+    }
+  ],
+  "clearance": {
+    "entrance": "PENDING",
+    "chimney": "PENDING",
+    "interaction": "PENDING"
+  },
+  "slopeValidation": {
+    "enabled": true,
+    "maxSlopeDegrees": "PROJECT_SETTING_PENDING"
+  },
+  "overlapValidation": {
+    "enabled": true,
+    "serverAuthoritative": true
+  }
+}

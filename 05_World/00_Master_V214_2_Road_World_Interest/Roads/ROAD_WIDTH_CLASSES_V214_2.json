@@ -1,0 +1,47 @@
+{
+  "version": "V214.2",
+  "historical_target": "12th-century China survival-scale roads",
+  "world_map_km": [
+    16,
+    9
+  ],
+  "profiles": {
+    "cart_road": {
+      "roadbed_width_m": 4.0,
+      "terrain_core_halfwidth_m": 8.0,
+      "terrain_shoulder_halfwidth_m": 18.0,
+      "visual_edge_m": 1.0
+    },
+    "mountain_road": {
+      "roadbed_width_m": 3.0,
+      "terrain_core_halfwidth_m": 7.0,
+      "terrain_shoulder_halfwidth_m": 16.0,
+      "visual_edge_m": 0.8
+    },
+    "pack_trail": {
+      "roadbed_width_m": 2.1,
+      "terrain_core_halfwidth_m": 6.0,
+      "terrain_shoulder_halfwidth_m": 14.0,
+      "visual_edge_m": 0.7
+    },
+    "steep_pack_trail": {
+      "roadbed_width_m": 1.6,
+      "terrain_core_halfwidth_m": 5.0,
+      "terrain_shoulder_halfwidth_m": 12.0,
+      "visual_edge_m": 0.6
+    }
+  },
+  "special_local_widths": {
+    "short_access_track_m": 2.0,
+    "cart_access_corridor_m": 3.2,
+    "military_access_corridor_m": 4.2,
+    "final_citadel_main_approach_m": 5.8,
+    "settlement_gate_or_market_local_max_m": 7.5
+  },
+  "webpreview_fix": {
+    "previous_forced_min_core_halfwidth_m": 68,
+    "previous_forced_min_shoulder_halfwidth_m": 125,
+    "new_policy": "Visual roadbed uses real-world width; terrain smoothing corridor is separate and narrow.",
+    "reason": "Old preview inflated historical roads into 136m flat cores / 250m smoothing corridors."
+  }
+}

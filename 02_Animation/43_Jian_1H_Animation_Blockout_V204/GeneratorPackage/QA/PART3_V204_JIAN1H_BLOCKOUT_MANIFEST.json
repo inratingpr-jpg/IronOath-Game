@@ -1,0 +1,21 @@
+{
+  "version": "PART3_V204_JIAN1H_ANIMATION_BLOCKOUT",
+  "sourceProfile": "V203_JIAN_1H_PROFILE_SPEC",
+  "femaleBSource": "v212.1P FULL CHARACTER PRODUCTION READY",
+  "weapon": "SM_IO_Chinese_Jian_01 Grip V2",
+  "pendingAssetResolution": {
+    "pendingAssets": 19,
+    "generatedBlenderActions": 18,
+    "ueBlendSpace": 1
+  },
+  "equipUnequip": "DEFERRED_UNTIL_SCABBARD",
+  "sharedExisting": [
+    "A_Female_Parry",
+    "A_Female_Parry_Success",
+    "A_Female_Guard_Break",
+    "A_Female_GuardBreak_Recover"
+  ],
+  "fingerPolicy": "V188 sword1H runtime additive; not baked into combat clips",
+  "status": "GENERATOR_READY_REQUIRES_BLENDER_EXECUTION_AND_VISUAL_QA",
+  "truthBoundary": "No .blend/.fbx animation outputs are claimed until the Blender generator is actually executed. This package contains real Female B/Jian source assets and the deterministic authoring generator."
+}

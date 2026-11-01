@@ -1,0 +1,155 @@
+{
+  "version": "V212.4",
+  "files": [
+    {
+      "path": "DataTables/DT_IO_MapIconRules_V212_4.csv",
+      "size": 432,
+      "sha256": "ff01599898b73a5b9bd0eb5192155fec05379e16d21825a45080b09f33a962f3"
+    },
+    {
+      "path": "DataTables/DT_IO_PhysicalMapStates_V212_4.csv",
+      "size": 658,
+      "sha256": "419ad07a1154b336636250b372f9fd434afc20d345d514ace345e8e56c2be947"
+    },
+    {
+      "path": "PART4_WORLD_V212_4_MANIFEST.json",
+      "size": 848,
+      "sha256": "65fe34d8ccc75ded2db3d741b55e50229190448f593db3ba5a1fc7fe8101f477"
+    },
+    {
+      "path": "PhysicalMap/Blender/BUILD_IO_PHYSICAL_MAP_PROP_V212_4.py",
+      "size": 3072,
+      "sha256": "216b9ca1959fdb4cd5c82e84faf105f8a769a86299dc5bb6f35be2b6dace767e"
+    },
+    {
+      "path": "PhysicalMap/Blender/RUN_BUILD_IO_PHYSICAL_MAP_PROP_V212_4.bat",
+      "size": 660,
+      "sha256": "d218001f23e65881f57e83cdf37d1160d4629e4b9376c113adad43df6e7b6c2b"
+    },
+    {
+      "path": "PhysicalMap/FEMALE_B_PHYSICAL_MAP_ANIMATION_CONTRACT_V212_4.json",
+      "size": 1499,
+      "sha256": "dd2440b01866e02e934fe876875e3cb5e901684e0b5b1df833518f9aaf9c8c05"
+    },
+    {
+      "path": "PhysicalMap/IO_PhysicalMap_FoldLayout_3x2_V212_4.svg",
+      "size": 545,
+      "sha256": "9b23d4bc1fd3a68c6765d10fb140d0f03b5810d2125dbf68d74ad94697b4922c"
+    },
+    {
+      "path": "PhysicalMap/Meshes/SM_IO_PhysicalMap_Folded_V212_4.mtl",
+      "size": 125,
+      "sha256": "d085794ebd3fae7fc31a17d3de28390b1275e6a3a9dcc9e3bb6668fe3145761d"
+    },
+    {
+      "path": "PhysicalMap/Meshes/SM_IO_PhysicalMap_Folded_V212_4.obj",
+      "size": 1645,
+      "sha256": "6658106050d9ee9d369c00196ec02ef122cc1ef042c8c686e4d24e0b4d17db81"
+    },
+    {
+      "path": "PhysicalMap/Meshes/SM_IO_PhysicalMap_Open_V212_4.mtl",
+      "size": 125,
+      "sha256": "d085794ebd3fae7fc31a17d3de28390b1275e6a3a9dcc9e3bb6668fe3145761d"
+    },
+    {
+      "path": "PhysicalMap/Meshes/SM_IO_PhysicalMap_Open_V212_4.obj",
+      "size": 1619,
+      "sha256": "3c00ce3961096c09f0a7844b2b474c1449a16627c829476b023e077bec4f382d"
+    },
+    {
+      "path": "PhysicalMap/Textures/T_IO_Map_BaseChart_V212_4_4096x2304.png",
+      "size": 788283,
+      "sha256": "5a4ebbb8a4ba56fb7b58a9ea785b022ac240cc2b5d1868a50a628be51d1efb82"
+    },
+    {
+      "path": "QA/CARTOGRAPHY_UI_PHYSICAL_MAP_QA_V212_4.json",
+      "size": 970,
+      "sha256": "b013aefbd993d7c015e0e54cdfdff5b0d38d4a4733db4e8b60a5c68f694c539a"
+    },
+    {
+      "path": "README_PART4_V212_4_CARTOGRAPHY_UI_PHYSICAL_MAP_RU.txt",
+      "size": 2796,
+      "sha256": "20180f839faef6493e2cd5e2dcdcad41a722d89af6018242c3da097693788779"
+    },
+    {
+      "path": "References/V212_4_PHYSICAL_MAP_BASE_PREVIEW_1600x900.png",
+      "size": 534961,
+      "sha256": "c31822e17e1802c18aac42bf73cecbedda281da0297521b9aa099f463f0e65a4"
+    },
+    {
+      "path": "SaveGame/SAVEGAME_PHYSICAL_MAP_LAYERING_V212_4.json",
+      "size": 713,
+      "sha256": "1f3b49debf94d067d30163b154d55442d50bae6d2bc60775c1e2b0c21929eea9"
+    },
+    {
+      "path": "UE5/IronOathCartographyUIV212_4.cpp",
+      "size": 951,
+      "sha256": "6703428b70505fa968a9ad58f15559c3f899669dcbb3d54eb27cfb1157555751"
+    },
+    {
+      "path": "UE5/README_UE5_CARTOGRAPHY_UI_V212_4_RU.txt",
+      "size": 1394,
+      "sha256": "b0bab820c9d439bee59beb913f573da605d94ee202de035b63154700ad41f64a"
+    },
+    {
+      "path": "UE5/UE5_CARTOGRAPHY_UI_IMPLEMENTATION_SPEC_V212_4.json",
+      "size": 1697,
+      "sha256": "d7c75f1811ed0084be887607443f2b168a7cad5baf019b7000de5c002c5036f7"
+    },
+    {
+      "path": "UI/CARTOGRAPHY_UI_RUNTIME_RULES_V212_4.json",
+      "size": 2618,
+      "sha256": "8b8b3e58dee2363717d78f19daa0875b79f11626e197093e7067781d078a8a15"
+    },
+    {
+      "path": "UI/Icons/IO_MapIcon_cave.svg",
+      "size": 331,
+      "sha256": "51d5a88100c3258c5b1f5cea47a3d103eab4096af61f6e68c605e3ea1ecdf456"
+    },
+    {
+      "path": "UI/Icons/IO_MapIcon_charcoal_pin.svg",
+      "size": 287,
+      "sha256": "d5f54192d3aa2465ae0754b2ae510a419a8f6489c65db63b10588a33c5b55683"
+    },
+    {
+      "path": "UI/Icons/IO_MapIcon_danger.svg",
+      "size": 298,
+      "sha256": "35b6410085f8dcb3e1a2714f29cac5b579a1a0432dfc5cf5a033e35ca8201ba8"
+    },
+    {
+      "path": "UI/Icons/IO_MapIcon_meeting.svg",
+      "size": 426,
+      "sha256": "6c560ff69329f0140265ed36c31cbac7287738194c55c18b3024cf329623004e"
+    },
+    {
+      "path": "UI/Icons/IO_MapIcon_mine.svg",
+      "size": 392,
+      "sha256": "58680af92be6ac3521d2517137ab67c03844c798962674b2fe0c2b564cd20b47"
+    },
+    {
+      "path": "UI/Icons/IO_MapIcon_mountain_pass.svg",
+      "size": 304,
+      "sha256": "e8e8434bb2afb9d04e379c144c90b080a72d5bb1ca82b70d9b37e89ea784beb7"
+    },
+    {
+      "path": "UI/Icons/IO_MapIcon_note.svg",
+      "size": 298,
+      "sha256": "7c2fb8333fee7b118724ff47f3f2f6b6a75803c7f7104759d26e484d1807c07a"
+    },
+    {
+      "path": "UI/WBP_IO_PhysicalMap_WIDGET_TREE_SPEC_V212_4.json",
+      "size": 1639,
+      "sha256": "78d0ef456b2e4e0bfc87a0ce457ddef45eb17ee9e418a7d3e43f40ec10bfb5c8"
+    },
+    {
+      "path": "WebPreview/IronOath_V212_4_PHYSICAL_MAP_DEMO.html",
+      "size": 195360,
+      "sha256": "a95c976ba0ebb3de0cbb590854df6aaef9208f975389650029b7b051e8670d1f"
+    },
+    {
+      "path": "WebPreview/V212_4_map_embed.jpg",
+      "size": 139927,
+      "sha256": "5511b7841eb6c202d2e4eb0f411ceaabc7ef7f37bb11fca88e97efc99a1c9031"
+    }
+  ]
+}

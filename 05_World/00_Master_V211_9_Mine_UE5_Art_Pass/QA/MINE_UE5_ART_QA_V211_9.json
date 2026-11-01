@@ -1,0 +1,15 @@
+{
+  "version": "V211_9",
+  "status": "PASS",
+  "issues": [],
+  "mine_count": 22,
+  "visibility_cut_count": 22,
+  "rock_shell_count": 22,
+  "collision_geometry_count": 66,
+  "navmesh_proxy_segment_count": 83,
+  "vegetation_sets_cleaned": 6,
+  "vegetation_instances_removed_total": 15,
+  "surface_ore_nodes_total": 0,
+  "rope_required_count": 0,
+  "note": "V211.9 creates engine-ready masks/meshes/cleanup lists. Actual UE Landscape Visibility painting and final material/sculpt review must still be executed in UE5/Blender."
+}

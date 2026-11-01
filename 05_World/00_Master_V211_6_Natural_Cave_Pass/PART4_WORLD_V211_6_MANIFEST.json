@@ -1,0 +1,31 @@
+{
+  "project": "IronOath v212",
+  "part": "PART 4",
+  "version": "V211_6_1",
+  "title": "NATURAL CAVE CANON PASS — NO ROPE HOTFIX",
+  "base_version": "V211_5_MINE_RESOURCE_CANON_PASS on V208 terrain",
+  "cave_count": 5,
+  "caves": [
+    "ridge_shelter_cave_01",
+    "ridge_predator_den_02",
+    "ridge_fissure_cave_03",
+    "ridge_spring_cave_04",
+    "ridge_collapsed_cave_05"
+  ],
+  "cave_types": [
+    "dry_rock_shelter",
+    "predator_den",
+    "deep_fissure",
+    "underground_spring",
+    "collapsed_multi_chamber"
+  ],
+  "hard_separation": "natural caves contain no metal ore veins and cannot become resource mines",
+  "mine_rule_preserved": "1 mine = 1 ore",
+  "assets": [
+    "Assets/IronOath_V211_6_NATURAL_CAVE_WORLD_PROXIES.glb",
+    "Assets/IronOath_V211_6_NATURAL_CAVE_WORLD_PROXIES.obj"
+  ],
+  "status": "STATIC_CANON_PASS; NO_ROPE_HOTFIX; BLENDER_REVIEW_READY; UE5_NOT_YET_VALIDATED",
+  "known_dependency": "V209 WATER FINAL + V210 ROAD FINAL need remerge if recovered",
+  "rope_mechanic": "NOT_AVAILABLE; FORBIDDEN IN CAVE/MINE TRAVERSAL"
+}

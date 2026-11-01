@@ -1,0 +1,566 @@
+{
+  "version": "V211_10",
+  "policy": "markers are art/collision cues; no damage/stat logic introduced",
+  "mines": [
+    {
+      "mine_id": "jungle_copper_mine_01",
+      "hazards": [
+        {
+          "type": "small_rubble_choke",
+          "local_center_m": [
+            39.382,
+            -0.518,
+            -3.187
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        },
+        {
+          "type": "damp_floor_patch",
+          "local_center_m": [
+            59.06,
+            -1.38,
+            -5.03
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        }
+      ]
+    },
+    {
+      "mine_id": "jungle_copper_mine_02",
+      "hazards": [
+        {
+          "type": "root_intrusion_near_mouth",
+          "local_center_m": [
+            38.606,
+            1.727,
+            -3.811
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        },
+        {
+          "type": "small_rubble_choke",
+          "local_center_m": [
+            57.729,
+            4.636,
+            -5.731
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        }
+      ]
+    },
+    {
+      "mine_id": "jungle_copper_mine_03",
+      "hazards": [
+        {
+          "type": "minor_seep",
+          "local_center_m": [
+            27.312,
+            -3.685,
+            -2.518
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        },
+        {
+          "type": "root_intrusion_near_mouth",
+          "local_center_m": [
+            39.677,
+            -0.715,
+            -3.869
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        }
+      ]
+    },
+    {
+      "mine_id": "jungle_copper_mine_04",
+      "hazards": [
+        {
+          "type": "root_intrusion_near_mouth",
+          "local_center_m": [
+            40.599,
+            1.783,
+            -3.5
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        },
+        {
+          "type": "small_rubble_choke",
+          "local_center_m": [
+            60.691,
+            4.707,
+            -5.322
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        }
+      ]
+    },
+    {
+      "mine_id": "jungle_copper_mine_05",
+      "hazards": [
+        {
+          "type": "damp_floor_patch",
+          "local_center_m": [
+            52.738,
+            6.331,
+            -4.386
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        },
+        {
+          "type": "minor_seep",
+          "local_center_m": [
+            79.038,
+            5.258,
+            -7.19
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        },
+        {
+          "type": "root_intrusion_near_mouth",
+          "local_center_m": [
+            105.248,
+            -0.083,
+            -9.947
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        }
+      ]
+    },
+    {
+      "mine_id": "jungle_copper_mine_06",
+      "hazards": [
+        {
+          "type": "minor_seep",
+          "local_center_m": [
+            23.99,
+            2.213,
+            -2.063
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        },
+        {
+          "type": "root_intrusion_near_mouth",
+          "local_center_m": [
+            35.51,
+            5.637,
+            -3.105
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        }
+      ]
+    },
+    {
+      "mine_id": "jungle_tin_mine_01",
+      "hazards": [
+        {
+          "type": "minor_seep",
+          "local_center_m": [
+            37.976,
+            -4.468,
+            -3.828
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        },
+        {
+          "type": "root_intrusion_near_mouth",
+          "local_center_m": [
+            55.505,
+            -0.877,
+            -5.92
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        }
+      ]
+    },
+    {
+      "mine_id": "jungle_tin_mine_02",
+      "hazards": [
+        {
+          "type": "damp_floor_patch",
+          "local_center_m": [
+            38.721,
+            -2.723,
+            -3.029
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        },
+        {
+          "type": "minor_seep",
+          "local_center_m": [
+            57.454,
+            -0.531,
+            -4.771
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        }
+      ]
+    },
+    {
+      "mine_id": "jungle_tin_mine_03",
+      "hazards": [
+        {
+          "type": "minor_seep",
+          "local_center_m": [
+            25.316,
+            -2.126,
+            -1.954
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        },
+        {
+          "type": "root_intrusion_near_mouth",
+          "local_center_m": [
+            37.587,
+            -5.597,
+            -2.915
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        }
+      ]
+    },
+    {
+      "mine_id": "jungle_tin_mine_04",
+      "hazards": [
+        {
+          "type": "minor_seep",
+          "local_center_m": [
+            42.553,
+            1.601,
+            -2.738
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        },
+        {
+          "type": "root_intrusion_near_mouth",
+          "local_center_m": [
+            63.669,
+            4.239,
+            -4.173
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        }
+      ]
+    },
+    {
+      "mine_id": "ridge_iron_mine_01",
+      "hazards": [
+        {
+          "type": "low_clearance_section",
+          "local_center_m": [
+            38.992,
+            0.075,
+            -2.68
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        },
+        {
+          "type": "fractured_ceiling_visual",
+          "local_center_m": [
+            58.488,
+            0.2,
+            -4.23
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        }
+      ]
+    },
+    {
+      "mine_id": "ridge_iron_mine_02",
+      "hazards": [
+        {
+          "type": "low_clearance_section",
+          "local_center_m": [
+            42.775,
+            -3.767,
+            -3.93
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        },
+        {
+          "type": "fractured_ceiling_visual",
+          "local_center_m": [
+            63.135,
+            -0.734,
+            -6.146
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        }
+      ]
+    },
+    {
+      "mine_id": "ridge_iron_mine_03",
+      "hazards": [
+        {
+          "type": "angular_scree",
+          "local_center_m": [
+            27.221,
+            5.788,
+            -1.695
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        },
+        {
+          "type": "rockfall_blocked_side_working",
+          "local_center_m": [
+            39.495,
+            0.567,
+            -2.634
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        }
+      ]
+    },
+    {
+      "mine_id": "ridge_iron_mine_04",
+      "hazards": [
+        {
+          "type": "angular_scree",
+          "local_center_m": [
+            38.586,
+            -0.752,
+            -3.157
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        },
+        {
+          "type": "rockfall_blocked_side_working",
+          "local_center_m": [
+            57.851,
+            -2.0,
+            -4.98
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        }
+      ]
+    },
+    {
+      "mine_id": "snow_silver_mine_01",
+      "hazards": [
+        {
+          "type": "cold_seep",
+          "local_center_m": [
+            42.749,
+            2.957,
+            -3.426
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        },
+        {
+          "type": "frost_near_mouth",
+          "local_center_m": [
+            63.666,
+            7.855,
+            -5.128
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        }
+      ]
+    },
+    {
+      "mine_id": "snow_silver_mine_02",
+      "hazards": [
+        {
+          "type": "cold_seep",
+          "local_center_m": [
+            44.207,
+            -2.661,
+            -3.719
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        },
+        {
+          "type": "frost_near_mouth",
+          "local_center_m": [
+            65.771,
+            -0.523,
+            -5.871
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        }
+      ]
+    },
+    {
+      "mine_id": "snow_silver_mine_03",
+      "hazards": [
+        {
+          "type": "loose_slab_rubble",
+          "local_center_m": [
+            25.577,
+            4.948,
+            -2.201
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        },
+        {
+          "type": "cold_seep",
+          "local_center_m": [
+            37.283,
+            0.447,
+            -3.436
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        }
+      ]
+    },
+    {
+      "mine_id": "snow_lead_mine_01",
+      "hazards": [
+        {
+          "type": "cold_seep",
+          "local_center_m": [
+            39.326,
+            1.714,
+            -4.118
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        },
+        {
+          "type": "frost_near_mouth",
+          "local_center_m": [
+            58.815,
+            4.608,
+            -6.196
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        }
+      ]
+    },
+    {
+      "mine_id": "snow_lead_mine_02",
+      "hazards": [
+        {
+          "type": "cold_seep",
+          "local_center_m": [
+            41.89,
+            -4.575,
+            -3.567
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        },
+        {
+          "type": "frost_near_mouth",
+          "local_center_m": [
+            61.403,
+            -0.893,
+            -5.539
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        }
+      ]
+    },
+    {
+      "mine_id": "desert_gold_mine_01",
+      "hazards": [
+        {
+          "type": "sand_ingress_near_mouth",
+          "local_center_m": [
+            40.936,
+            1.035,
+            -2.846
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        },
+        {
+          "type": "dry_dust_zone",
+          "local_center_m": [
+            61.353,
+            2.749,
+            -4.481
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        }
+      ]
+    },
+    {
+      "mine_id": "desert_gold_mine_02",
+      "hazards": [
+        {
+          "type": "sand_ingress_near_mouth",
+          "local_center_m": [
+            39.851,
+            -0.782,
+            -2.862
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        },
+        {
+          "type": "dry_dust_zone",
+          "local_center_m": [
+            59.747,
+            -2.08,
+            -4.511
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        }
+      ]
+    },
+    {
+      "mine_id": "desert_gold_mine_03",
+      "hazards": [
+        {
+          "type": "dry_rubble_choke",
+          "local_center_m": [
+            25.275,
+            0.24,
+            -1.963
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        },
+        {
+          "type": "sand_ingress_near_mouth",
+          "local_center_m": [
+            37.909,
+            0.64,
+            -3.1
+          ],
+          "implementation": "level_art_and_collision_cue_only",
+          "damage_logic_enabled": false
+        }
+      ]
+    }
+  ]
+}

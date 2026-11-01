@@ -1,0 +1,42 @@
+{
+  "version": "V198",
+  "ue": "5.8",
+  "runtime": "1.17.0",
+  "component": "UIronOathAgilityComponent",
+  "features": {
+    "SprintVault": {
+      "component": "UIronOathTraversalComponent",
+      "min_speed_cm_s": 480,
+      "max_height_cm": 110,
+      "duration_s": 0.44,
+      "warp_target": "TraversalEnd"
+    },
+    "Slide": {
+      "ground_only": true,
+      "min_start_speed_cm_s": 360,
+      "max_duration_s": 0.92,
+      "initial_speed_floor_cm_s": 520,
+      "max_speed_cm_s": 760,
+      "deceleration_cm_s2": 390,
+      "exit_speed_cm_s": 180
+    },
+    "DiveRoll": {
+      "ground_only": true,
+      "min_start_speed_cm_s": 220,
+      "duration_s": 0.74,
+      "speed_cm_s": 600,
+      "cooldown_s": 0.35
+    }
+  },
+  "priority": [
+    "Death/Ragdoll",
+    "RagdollRecovery",
+    "Traversal/SprintVault",
+    "Agility Slide/DiveRoll",
+    "Climbing",
+    "Swimming",
+    "FallLanding",
+    "GroundLocomotion"
+  ],
+  "skeleton_changed": false
+}

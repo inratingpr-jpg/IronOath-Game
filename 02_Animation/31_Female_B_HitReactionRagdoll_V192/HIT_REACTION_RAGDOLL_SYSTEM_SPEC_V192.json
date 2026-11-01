@@ -1,0 +1,54 @@
+{
+  "version": "V192",
+  "base": "V191",
+  "runtime": "IronOathAnimationRuntime 1.11.0",
+  "ue_target": "5.8",
+  "goal": "directional hit reactions, stagger/knockback, death montage and Physics Asset ragdoll",
+  "reaction_pipeline": [
+    "V190 weapon trace",
+    "V191 damage/defense resolution",
+    "V192 reaction selection",
+    "directional montage",
+    "optional knockback",
+    "death montage",
+    "Physics Asset ragdoll"
+  ],
+  "reaction_types": [
+    "LightHit",
+    "HeavyHit",
+    "GuardBreak",
+    "PoiseBreak",
+    "ParriedStagger",
+    "Knockback",
+    "Death"
+  ],
+  "directions": [
+    "Front",
+    "Back",
+    "Left",
+    "Right"
+  ],
+  "server_authoritative": [
+    "reaction selection",
+    "knockback",
+    "death state",
+    "ragdoll start decision"
+  ],
+  "multicast_cosmetic": [
+    "reaction montage",
+    "ragdoll activation",
+    "partial physics hit response"
+  ],
+  "ragdoll": {
+    "requires_physics_asset": true,
+    "root_bone": "pelvis",
+    "death_delay_s": 0.42,
+    "collision_profile": "Ragdoll",
+    "dead_recovery": false
+  },
+  "partial_physics": {
+    "enabled_by_default": false,
+    "reason": "must be tuned against production Physics Asset before enabling broadly"
+  },
+  "skeleton_topology_changed": false
+}

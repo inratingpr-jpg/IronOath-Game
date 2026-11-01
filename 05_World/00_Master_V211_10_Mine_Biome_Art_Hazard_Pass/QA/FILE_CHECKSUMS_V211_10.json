@@ -1,0 +1,85 @@
+{
+  "version": "V211_10",
+  "files": [
+    {
+      "path": "05_World/00_Master_V211_10_Mine_Biome_Art_Hazard_Pass/Assets/IronOath_V211_10_DEBUG_HAZARD_MARKERS.glb",
+      "size_bytes": 28392,
+      "sha256": "65f2b54e988926007bef10eec100b3d97d6e0b3a2f7f55db294f4ec370c53cbf"
+    },
+    {
+      "path": "05_World/00_Master_V211_10_Mine_Biome_Art_Hazard_Pass/Assets/IronOath_V211_10_DEBUG_HAZARD_MARKERS.obj",
+      "size_bytes": 37201,
+      "sha256": "52e577194764e172511e9b7060126e5aa4e15d0a6ad4a8c286e3000833c02351"
+    },
+    {
+      "path": "05_World/00_Master_V211_10_Mine_Biome_Art_Hazard_Pass/Assets/IronOath_V211_10_ORE_WORKFACE_MARKERS_PROXY.glb",
+      "size_bytes": 67900,
+      "sha256": "5192e52358751e3c5fe14740f7c1162463c5e2ef3ef6dd50867ba25529396d1d"
+    },
+    {
+      "path": "05_World/00_Master_V211_10_Mine_Biome_Art_Hazard_Pass/Assets/IronOath_V211_10_ORE_WORKFACE_MARKERS_PROXY.obj",
+      "size_bytes": 297829,
+      "sha256": "01a64eaf6c8195b4cf3a44055f098ddb02a76c9b76628bf21a631958786f4534"
+    },
+    {
+      "path": "05_World/00_Master_V211_10_Mine_Biome_Art_Hazard_Pass/Assets/IronOath_V211_10_PERIOD_TIMBER_SUPPORTS_PROXY.glb",
+      "size_bytes": 569152,
+      "sha256": "22a902bee796dd3682fba1e01d96c6dddd63e5b79eff3f8a7664d823894c6c55"
+    },
+    {
+      "path": "05_World/00_Master_V211_10_Mine_Biome_Art_Hazard_Pass/Assets/IronOath_V211_10_PERIOD_TIMBER_SUPPORTS_PROXY.obj",
+      "size_bytes": 820627,
+      "sha256": "45b79237923724fbc9a4d8fd5e0b8269b67809186d4b6a8f71faff662c1e7d8d"
+    },
+    {
+      "path": "05_World/00_Master_V211_10_Mine_Biome_Art_Hazard_Pass/Blender_Prep/OPEN_IRONOATH_PART4_V211_10_MINE_ART_IN_BLENDER.py",
+      "size_bytes": 734,
+      "sha256": "0cdbb906b35437afb8a3ce8237b9b37acf11337f61249d6e1808a81ac3879190"
+    },
+    {
+      "path": "05_World/00_Master_V211_10_Mine_Biome_Art_Hazard_Pass/MINE_ART_STYLE_MATRIX_V211_10.csv",
+      "size_bytes": 3400,
+      "sha256": "b178993a3e7faba9b5029d5c8b912886477a0c06a3eba334c5a9308c8b1ccebe"
+    },
+    {
+      "path": "05_World/00_Master_V211_10_Mine_Biome_Art_Hazard_Pass/MINE_BIOME_ART_PROFILES_V211_10.json",
+      "size_bytes": 113175,
+      "sha256": "6f341693f48a841dcaea4ca44f6cd73b72fc44f7827b099f7ff37b34f8eb58b2"
+    },
+    {
+      "path": "05_World/00_Master_V211_10_Mine_Biome_Art_Hazard_Pass/MINE_BIOME_ART_RULES_V211_10.json",
+      "size_bytes": 896,
+      "sha256": "5443ac35dfed2c56d2cbc56a2f62c65744805924e26e349e85d0e068f5280f4c"
+    },
+    {
+      "path": "05_World/00_Master_V211_10_Mine_Biome_Art_Hazard_Pass/PART4_WORLD_V211_10_MANIFEST.json",
+      "size_bytes": 564,
+      "sha256": "24ec77ab0a689f62a6a456cf4f09be4c1b249aab9e40e1b706c3898b23ca7daa"
+    },
+    {
+      "path": "05_World/00_Master_V211_10_Mine_Biome_Art_Hazard_Pass/QA/MINE_BIOME_ART_QA_V211_10.json",
+      "size_bytes": 683,
+      "sha256": "6a18973c0ba1eee1429ba2ac4ee7e483cb1530ad6241c15ebb6b8d15044c8bdd"
+    },
+    {
+      "path": "05_World/00_Master_V211_10_Mine_Biome_Art_Hazard_Pass/README_PART4_V211_10_MINE_BIOME_ART_RU.txt",
+      "size_bytes": 2027,
+      "sha256": "b361fc70067225f8f9662de72801e3e5654834d5b1db5223c1335c131c337b93"
+    },
+    {
+      "path": "05_World/00_Master_V211_10_Mine_Biome_Art_Hazard_Pass/UE5/MINE_ENVIRONMENT_HAZARD_MARKERS_V211_10.json",
+      "size_bytes": 13802,
+      "sha256": "f5c1a73c946bdf3f29ba57eff593182ebd0412b3fd0fbbc0af1135334d073df5"
+    },
+    {
+      "path": "05_World/00_Master_V211_10_Mine_Biome_Art_Hazard_Pass/UE5/MINE_MATERIAL_SLOT_MAP_V211_10.json",
+      "size_bytes": 4990,
+      "sha256": "efd3adc6bb361e95d8cc409f0cb1358818525a0d7a3ff128971f27f261b9e7c7"
+    },
+    {
+      "path": "05_World/00_Master_V211_10_Mine_Biome_Art_Hazard_Pass/UE5/UE5_8_MINE_BIOME_ART_IMPLEMENTATION_V211_10.json",
+      "size_bytes": 1331,
+      "sha256": "324dc73807b222c73fdfc9ebbbc06f3e5a1834aa234d50e3a3365ad5f63a4737"
+    }
+  ]
+}

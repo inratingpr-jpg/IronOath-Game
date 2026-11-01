@@ -1,0 +1,25 @@
+{
+  "version": "V189",
+  "result": "prepared",
+  "generatedAssets": 0,
+  "newRuntimeFeatures": [
+    "15 combat/tool action definitions",
+    "Windup/Active/Recovery phases",
+    "HitWindow state",
+    "ComboWindow state",
+    "CombatImpact serial + ToolImpact sync",
+    "queued combo input",
+    "C++ custom AnimNotify and AnimNotifyState classes"
+  ],
+  "preserved": [
+    "V182 Foot IK",
+    "V183 Anti-Slide/Foot Lock",
+    "V184 Start/Stop/Pivot",
+    "V185 8-Way locomotion",
+    "V186 Aim/Look",
+    "V187 Hand IK/Grip/Recoil",
+    "V188 Finger Grip"
+  ],
+  "knownConstraint": "Procedural V189 attack clips are editable production scaffolds, not mocap. Final feel and reach must be tuned in UE5.8 with the actual weapon meshes and gameplay collision traces.",
+  "validation": "Static package checks pass outside UE. Compile plugin 1.8.0, generate assets/notifies in Editor, wire UpperBodyCombat slot, then PIE test and server-authoritative hit traces."
+}

@@ -1,0 +1,22 @@
+{
+  "project": "IronOath v212",
+  "version": "V211_9",
+  "base": "V211_8",
+  "folder": "05_World/00_Master_V211_9_Mine_UE5_Art_Pass",
+  "mine_count": 22,
+  "world_size_m": [
+    16000,
+    9000
+  ],
+  "status": "UE5_ART_IMPLEMENTATION_PACKAGE_QA_PASS",
+  "deliverables": [
+    "22 rock shells",
+    "22 terrain cutters",
+    "visibility mask",
+    "vegetation exclusion mask",
+    "cleaned vegetation instance CSVs",
+    "collision proxies",
+    "navmesh proxies",
+    "UE5 metadata"
+  ]
+}

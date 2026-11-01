@@ -1,0 +1,10 @@
+{
+  "authority": "server redetects obstacle; client does not submit trusted target transforms",
+  "movement_scaffold": "server procedural movement replicates through Character actor movement",
+  "future_upgrade": "MOVE_Custom / root-motion source for tighter client prediction",
+  "anti_cheat": [
+    "server performs all traces",
+    "server validates height/depth/clearance",
+    "death/ragdoll/swimming/climbing reject traversal"
+  ]
+}

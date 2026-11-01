@@ -1,0 +1,244 @@
+{
+  "version": "v150",
+  "system": "IronOath.ItemAttachmentProfiles",
+  "profileCount": 21,
+  "profiles": [
+    {
+      "itemClass": "sword_1h",
+      "category": "oneHandMelee",
+      "storageSocket": "SCK_Hip_R_Weapon",
+      "activeSocket": "SCK_Hand_R_Primary",
+      "primaryPose": "sword1H",
+      "secondarySkeletonSocket": null,
+      "itemIKTarget": null,
+      "activeSocketCalibrationRequired": true,
+      "itemMeshCalibrationRequired": true
+    },
+    {
+      "itemClass": "axe_1h",
+      "category": "oneHandToolMelee",
+      "storageSocket": "SCK_Belt_R_Tool",
+      "activeSocket": "SCK_Hand_R_Primary",
+      "primaryPose": "axe1H",
+      "secondarySkeletonSocket": null,
+      "itemIKTarget": null,
+      "activeSocketCalibrationRequired": true,
+      "itemMeshCalibrationRequired": true
+    },
+    {
+      "itemClass": "hammer_1h",
+      "category": "tool",
+      "storageSocket": "SCK_Belt_R_Tool",
+      "activeSocket": "SCK_Hand_R_Primary",
+      "primaryPose": "hammer1H",
+      "secondarySkeletonSocket": null,
+      "itemIKTarget": null,
+      "activeSocketCalibrationRequired": true,
+      "itemMeshCalibrationRequired": true
+    },
+    {
+      "itemClass": "knife",
+      "category": "smallBlade",
+      "storageSocket": "SCK_Belt_L_Tool",
+      "activeSocket": "SCK_Hand_R_Primary",
+      "primaryPose": "sword1H",
+      "secondarySkeletonSocket": null,
+      "itemIKTarget": null,
+      "activeSocketCalibrationRequired": true,
+      "itemMeshCalibrationRequired": true
+    },
+    {
+      "itemClass": "sword_2h",
+      "category": "twoHandMelee",
+      "storageSocket": "SCK_Back_Weapon_Main",
+      "activeSocket": "SCK_Hand_R_Primary",
+      "primaryPose": "twoHandPrimary",
+      "secondarySkeletonSocket": "SCK_Hand_L_Primary",
+      "itemIKTarget": "IK_Grip_L",
+      "activeSocketCalibrationRequired": true,
+      "itemMeshCalibrationRequired": true
+    },
+    {
+      "itemClass": "great_axe",
+      "category": "twoHandMelee",
+      "storageSocket": "SCK_Back_Weapon_Main",
+      "activeSocket": "SCK_Hand_R_Primary",
+      "primaryPose": "twoHandPrimary",
+      "secondarySkeletonSocket": "SCK_Hand_L_Primary",
+      "itemIKTarget": "IK_Grip_L",
+      "activeSocketCalibrationRequired": true,
+      "itemMeshCalibrationRequired": true
+    },
+    {
+      "itemClass": "spear",
+      "category": "polearm",
+      "storageSocket": "SCK_Back_Weapon_Main",
+      "activeSocket": "SCK_Hand_R_Primary",
+      "primaryPose": "spearPrimary",
+      "secondarySkeletonSocket": "SCK_Hand_L_Primary",
+      "itemIKTarget": "IK_Grip_L",
+      "activeSocketCalibrationRequired": true,
+      "itemMeshCalibrationRequired": true
+    },
+    {
+      "itemClass": "bow",
+      "category": "bow",
+      "storageSocket": "SCK_Back_Bow",
+      "activeSocket": "SCK_Hand_L_Primary",
+      "primaryPose": "bowSupport",
+      "secondarySkeletonSocket": "SCK_Hand_R_Primary",
+      "itemIKTarget": "IK_String_R",
+      "activeSocketCalibrationRequired": true,
+      "itemMeshCalibrationRequired": true
+    },
+    {
+      "itemClass": "quiver",
+      "category": "ammoContainer",
+      "storageSocket": "SCK_Back_Quiver",
+      "activeSocket": null,
+      "primaryPose": null,
+      "secondarySkeletonSocket": null,
+      "itemIKTarget": null,
+      "activeSocketCalibrationRequired": true,
+      "itemMeshCalibrationRequired": true
+    },
+    {
+      "itemClass": "crossbow",
+      "category": "crossbow",
+      "storageSocket": "SCK_Back_Weapon_Secondary",
+      "activeSocket": "SCK_Hand_R_Primary",
+      "primaryPose": "crossbowPrimary",
+      "secondarySkeletonSocket": "SCK_Hand_L_Primary",
+      "itemIKTarget": "IK_Grip_L",
+      "activeSocketCalibrationRequired": true,
+      "itemMeshCalibrationRequired": true
+    },
+    {
+      "itemClass": "shield",
+      "category": "shield",
+      "storageSocket": "SCK_Back_Shield",
+      "activeSocket": "SCK_Hand_L_Primary",
+      "primaryPose": "shieldGrip",
+      "secondarySkeletonSocket": null,
+      "itemIKTarget": null,
+      "activeSocketCalibrationRequired": true,
+      "itemMeshCalibrationRequired": true
+    },
+    {
+      "itemClass": "torch",
+      "category": "light",
+      "storageSocket": "SCK_Belt_L_Tool",
+      "activeSocket": "SCK_Hand_R_Primary",
+      "primaryPose": "torchGrip",
+      "secondarySkeletonSocket": null,
+      "itemIKTarget": null,
+      "activeSocketCalibrationRequired": true,
+      "itemMeshCalibrationRequired": true
+    },
+    {
+      "itemClass": "lantern",
+      "category": "light",
+      "storageSocket": "SCK_Belt_Front_Item",
+      "activeSocket": "SCK_Hand_R_Primary",
+      "primaryPose": "lanternHandle",
+      "secondarySkeletonSocket": null,
+      "itemIKTarget": null,
+      "activeSocketCalibrationRequired": true,
+      "itemMeshCalibrationRequired": true
+    },
+    {
+      "itemClass": "pickaxe",
+      "category": "tool2H",
+      "storageSocket": "SCK_Back_Weapon_Secondary",
+      "activeSocket": "SCK_Hand_R_Primary",
+      "primaryPose": "pickaxePrimary",
+      "secondarySkeletonSocket": "SCK_Hand_L_Primary",
+      "itemIKTarget": "IK_Grip_L",
+      "activeSocketCalibrationRequired": true,
+      "itemMeshCalibrationRequired": true
+    },
+    {
+      "itemClass": "wood_axe_2h",
+      "category": "tool2H",
+      "storageSocket": "SCK_Back_Weapon_Secondary",
+      "activeSocket": "SCK_Hand_R_Primary",
+      "primaryPose": "twoHandPrimary",
+      "secondarySkeletonSocket": "SCK_Hand_L_Primary",
+      "itemIKTarget": "IK_Grip_L",
+      "activeSocketCalibrationRequired": true,
+      "itemMeshCalibrationRequired": true
+    },
+    {
+      "itemClass": "fishing_rod",
+      "category": "fishing",
+      "storageSocket": "SCK_Back_Weapon_Secondary",
+      "activeSocket": "SCK_Hand_R_Primary",
+      "primaryPose": "fishingPrimary",
+      "secondarySkeletonSocket": "SCK_Hand_L_Primary",
+      "itemIKTarget": "IK_Grip_L",
+      "activeSocketCalibrationRequired": true,
+      "itemMeshCalibrationRequired": true
+    },
+    {
+      "itemClass": "bottle",
+      "category": "consumable",
+      "storageSocket": "SCK_Belt_Front_Item",
+      "activeSocket": "SCK_Hand_R_Primary",
+      "primaryPose": "bottleSmall",
+      "secondarySkeletonSocket": null,
+      "itemIKTarget": null,
+      "activeSocketCalibrationRequired": true,
+      "itemMeshCalibrationRequired": true
+    },
+    {
+      "itemClass": "medicine_small",
+      "category": "consumable",
+      "storageSocket": "SCK_Belt_Front_Item",
+      "activeSocket": "SCK_Hand_R_Primary",
+      "primaryPose": "medicinePinch",
+      "secondarySkeletonSocket": null,
+      "itemIKTarget": null,
+      "activeSocketCalibrationRequired": true,
+      "itemMeshCalibrationRequired": true
+    },
+    {
+      "itemClass": "bandage",
+      "category": "medical",
+      "storageSocket": "SCK_Belt_Front_Item",
+      "activeSocket": "SCK_Hand_R_Primary",
+      "primaryPose": "bandageWork",
+      "secondarySkeletonSocket": "SCK_Hand_L_Primary",
+      "itemIKTarget": null,
+      "activeSocketCalibrationRequired": true,
+      "itemMeshCalibrationRequired": true
+    },
+    {
+      "itemClass": "carry_box",
+      "category": "carry",
+      "storageSocket": null,
+      "activeSocket": "SCK_Carry_Chest",
+      "primaryPose": "carryBox",
+      "secondarySkeletonSocket": "SCK_Hand_L_Primary",
+      "itemIKTarget": "IK_Carry_L",
+      "activeSocketCalibrationRequired": true,
+      "itemMeshCalibrationRequired": true
+    },
+    {
+      "itemClass": "carry_shoulder",
+      "category": "carry",
+      "storageSocket": null,
+      "activeSocket": "SCK_Carry_Shoulder_R",
+      "primaryPose": "carryBox",
+      "secondarySkeletonSocket": null,
+      "itemIKTarget": null,
+      "activeSocketCalibrationRequired": true,
+      "itemMeshCalibrationRequired": true
+    }
+  ],
+  "rules": [
+    "An item instance can occupy one storage or active attachment state at a time.",
+    "Two-hand items require item-owned IK_Grip_L or equivalent before production use.",
+    "Quiver remains storage-only; arrows/bolts are separate replicated inventory/ammo entities.",
+    "No clothing meshes are included in v150."
+  ]
+}

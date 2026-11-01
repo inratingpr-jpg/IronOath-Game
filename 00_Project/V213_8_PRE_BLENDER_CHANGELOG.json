@@ -1,0 +1,38 @@
+{
+  "version": "V213.8",
+  "base": "V213.7",
+  "changed_or_added_files": [
+    "build/00_Project/CURRENT_BUILD_PART4_WORLD.json",
+    "build/00_Project/V213_8_PRE_BLENDER_CHANGELOG.json",
+    "build/00_Project/V213_8_PRE_BLENDER_MANIFEST.json",
+    "build/05_World/00_Master_V213_8_PreBlender_Sync/Blender_Prep/TERRAIN_PREVIEW_METADATA_V213_8.json",
+    "build/05_World/00_Master_V213_8_PreBlender_Sync/Blender_Prep/TERRAIN_PREVIEW_Z_F32_STEP8.npy",
+    "build/05_World/00_Master_V213_8_PreBlender_Sync/POI/CAVE_ENTRANCES_V213_8_PREBLENDER.json",
+    "build/05_World/00_Master_V213_8_PreBlender_Sync/POI/MINE_ENTRANCES_V213_8_PREBLENDER.json",
+    "build/05_World/00_Master_V213_8_PreBlender_Sync/PREBLENDER_ASSET_REGISTRY_V213_8.json",
+    "build/05_World/00_Master_V213_8_PreBlender_Sync/QA/PREBLENDER_SYNC_QA_V213_8.json",
+    "build/05_World/00_Master_V213_8_PreBlender_Sync/README_V213_8_PREBLENDER_RU.txt",
+    "build/05_World/00_Master_V213_8_PreBlender_Sync/Vegetation/Repinned/DESERT_CACTUS_V213_8.csv",
+    "build/05_World/00_Master_V213_8_PreBlender_Sync/Vegetation/Repinned/DESERT_SCRUB_V213_8.csv",
+    "build/05_World/00_Master_V213_8_PreBlender_Sync/Vegetation/Repinned/JUNGLE_TREES_V213_8.csv",
+    "build/05_World/00_Master_V213_8_PreBlender_Sync/Vegetation/Repinned/JUNGLE_UNDERSTORY_V213_8.csv",
+    "build/05_World/00_Master_V213_8_PreBlender_Sync/Vegetation/Repinned/OASIS_NETWORK_VEGETATION_V213_8.json",
+    "build/05_World/00_Master_V213_8_PreBlender_Sync/Vegetation/Repinned/OASIS_NON_AQUATIC_WATER_EXCLUSIONS_V213_8.json",
+    "build/05_World/00_Master_V213_8_PreBlender_Sync/Vegetation/Repinned/SNOW_CONIFERS_V213_8.csv",
+    "build/05_World/00_Master_V213_8_PreBlender_Sync/Vegetation/Repinned/SNOW_SHRUBS_V213_8.csv",
+    "build/05_World/00_Master_V213_8_PreBlender_Sync/Vegetation/Repinned/WATER_EXCLUSION_SUMMARY_V213_8.json",
+    "build/05_World/CURRENT_WORLD_BUILD.json",
+    "build/06_Tools/Blender/IronOath_World_V213_8/OPEN_IRONOATH_WORLD_V213_8_PREBLENDER.py",
+    "build/06_Tools/Blender/IronOath_World_V213_8/README_V213_8_PREBLENDER_RU.txt",
+    "build/06_Tools/Blender/IronOath_World_V213_8/RUN_IRONOATH_WORLD_V213_8_PREBLENDER.bat"
+  ],
+  "changed_file_count": 23,
+  "runtime_cpp_modified": false,
+  "plugin_modified": false,
+  "historical_world_branches_modified": false,
+  "notes": [
+    "Only current world pointers are replaced; historical V212.x folders remain untouched.",
+    "All PRE-BLENDER generated data lives under 05_World/00_Master_V213_8_PreBlender_Sync.",
+    "Blender loader lives under 06_Tools/Blender/IronOath_World_V213_8."
+  ]
+}

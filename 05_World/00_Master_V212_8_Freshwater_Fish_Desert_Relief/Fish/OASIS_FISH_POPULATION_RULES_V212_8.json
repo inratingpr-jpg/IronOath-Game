@@ -1,0 +1,23 @@
+{
+  "version": "V212.8",
+  "oasis_id": "desert_oasis_01",
+  "water_origin": "SPRING_FED_ISOLATED",
+  "default_natural_large_fish_population": false,
+  "natural_candidate_if_subsurface_connectivity_confirmed": [
+    "yarkand_loach"
+  ],
+  "human_stocking_future": [
+    "common_carp",
+    "crucian_carp"
+  ],
+  "stocking_requirements": [
+    "charted_oasis",
+    "settlement_access",
+    "fish_transport_container",
+    "minimum_water_quality",
+    "population_cap"
+  ],
+  "no_magic_respawn": true,
+  "fish_population_server_persistent": true,
+  "note_ru": "Оазис не получает крупных рыб автоматически. Карп/карась появляются только после заселения людьми; мелкий голец допустим лишь при подтверждённой природной гидрологической связи."
+}

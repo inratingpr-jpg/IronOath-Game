@@ -1,0 +1,73 @@
+{
+  "project": "IronOath",
+  "version": "V212.9.2",
+  "authority_terrain": "V212.9.1 transition-fixed heightfield",
+  "terrain_modified": false,
+  "road_count_total": 43,
+  "roads_inherited": 39,
+  "roads_reprofiled": [
+    "road_04",
+    "road_11",
+    "road_18",
+    "road_21"
+  ],
+  "method": "A* terrain-following switchback search at 10 m grid + grade-aware simplification sampled at <=5 m",
+  "endpoints_xy_preserved": true,
+  "global_terrain_sculpt_m": 0.0,
+  "results": {
+    "road_04": {
+      "road": "road_04",
+      "route_class": "steep_pack_trail",
+      "method": "A_STAR_SWITCHBACK_REPROFILE",
+      "control_points": 39,
+      "length_m": 4182.8,
+      "max_grade_deg": 27.74,
+      "p95_grade_deg": 26.98,
+      "grade_limit_deg": 28.0,
+      "terrain_global_change_m": 0.0,
+      "status": "PASS"
+    },
+    "road_11": {
+      "road": "road_11",
+      "route_class": "steep_pack_trail",
+      "method": "A_STAR_SWITCHBACK_REPROFILE",
+      "control_points": 41,
+      "length_m": 2253.2,
+      "max_grade_deg": 28.0,
+      "p95_grade_deg": 27.57,
+      "grade_limit_deg": 28.0,
+      "terrain_global_change_m": 0.0,
+      "status": "PASS"
+    },
+    "road_18": {
+      "road": "road_18",
+      "route_class": "mountain_road",
+      "method": "A_STAR_SWITCHBACK_REPROFILE",
+      "control_points": 30,
+      "length_m": 1299.2,
+      "max_grade_deg": 17.24,
+      "p95_grade_deg": 16.98,
+      "grade_limit_deg": 18.0,
+      "terrain_global_change_m": 0.0,
+      "status": "PASS"
+    },
+    "road_21": {
+      "road": "road_21",
+      "route_class": "steep_pack_trail",
+      "method": "A_STAR_SWITCHBACK_REPROFILE",
+      "control_points": 23,
+      "length_m": 1230.3,
+      "max_grade_deg": 27.69,
+      "p95_grade_deg": 27.13,
+      "grade_limit_deg": 28.0,
+      "terrain_global_change_m": 0.0,
+      "status": "PASS"
+    }
+  },
+  "status": "PASS_43_OF_43",
+  "notes_ru": [
+    "road_04, road_11, road_18, road_21 больше не требуют больших выемок в склоне.",
+    "Высоты новых маршрутов берутся с финального terrain V212.9.1.",
+    "В UE5 допускается только локальный spline micro-conform, без глобального изменения хребта."
+  ]
+}

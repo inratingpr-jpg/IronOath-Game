@@ -1,0 +1,1504 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_001",
+        "length_m": 975.5,
+        "upstream_bed_z_m": 387.28,
+        "downstream_bed_z_m": 377.48,
+        "net_drop_m": 9.8,
+        "uphill_step_fraction": 0.048,
+        "flow_status": "FLOW_ALIGNED",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "jungle",
+        "fish_habitat_id": "WARM_LARGE_RIVER",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1859.38,
+            4484.38
+          ],
+          [
+            -1906.25,
+            4468.75
+          ],
+          [
+            -1953.12,
+            4421.88
+          ],
+          [
+            -1968.75,
+            4328.12
+          ],
+          [
+            -2031.25,
+            4218.75
+          ],
+          [
+            -2062.5,
+            4078.12
+          ],
+          [
+            -2062.5,
+            3984.38
+          ],
+          [
+            -1937.5,
+            3875.0
+          ],
+          [
+            -1703.12,
+            3859.38
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_002",
+        "length_m": 169.2,
+        "upstream_bed_z_m": 295.41,
+        "downstream_bed_z_m": 289.79,
+        "net_drop_m": 5.63,
+        "uphill_step_fraction": 0.0,
+        "flow_status": "FLOW_ALIGNED",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "snow",
+        "fish_habitat_id": "SNOW_MELTWATER",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            3781.25,
+            4250.0
+          ],
+          [
+            3656.25,
+            4250.0
+          ],
+          [
+            3625.0,
+            4281.25
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_003",
+        "length_m": 187.5,
+        "upstream_bed_z_m": 291.85,
+        "downstream_bed_z_m": 290.49,
+        "net_drop_m": 1.35,
+        "uphill_step_fraction": 0.25,
+        "flow_status": "BED_PROFILE_REVIEW",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "snow",
+        "fish_habitat_id": "SNOW_MELTWATER",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            3500.0,
+            4062.5
+          ],
+          [
+            3500.0,
+            4250.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_004",
+        "length_m": 2100.8,
+        "upstream_bed_z_m": 375.78,
+        "downstream_bed_z_m": 247.58,
+        "net_drop_m": 128.2,
+        "uphill_step_fraction": 0.0,
+        "flow_status": "FLOW_ALIGNED",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "ridge",
+        "fish_habitat_id": "RIDGE_STREAM",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1593.75,
+            3859.38
+          ],
+          [
+            -1546.88,
+            3843.75
+          ],
+          [
+            -1484.38,
+            3859.38
+          ],
+          [
+            -1203.12,
+            3843.75
+          ],
+          [
+            -1140.62,
+            3812.5
+          ],
+          [
+            -1093.75,
+            3812.5
+          ],
+          [
+            -1000.0,
+            3718.75
+          ],
+          [
+            -968.75,
+            3640.62
+          ],
+          [
+            -984.38,
+            3593.75
+          ],
+          [
+            -968.75,
+            3406.25
+          ],
+          [
+            -921.88,
+            3359.38
+          ],
+          [
+            -781.25,
+            3281.25
+          ],
+          [
+            -671.88,
+            3171.88
+          ],
+          [
+            -671.88,
+            3109.38
+          ],
+          [
+            -515.62,
+            2953.12
+          ],
+          [
+            -515.62,
+            2906.25
+          ],
+          [
+            -593.75,
+            2781.25
+          ],
+          [
+            -593.75,
+            2578.12
+          ],
+          [
+            -609.38,
+            2562.5
+          ],
+          [
+            -593.75,
+            2515.62
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_005",
+        "length_m": 193.8,
+        "upstream_bed_z_m": 290.06,
+        "downstream_bed_z_m": 288.1,
+        "net_drop_m": 1.96,
+        "uphill_step_fraction": 0.0,
+        "flow_status": "FLOW_ALIGNED",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "snow",
+        "fish_habitat_id": "SNOW_MELTWATER",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            2890.62,
+            2734.38
+          ],
+          [
+            2890.62,
+            2828.12
+          ],
+          [
+            2953.12,
+            2906.25
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_006",
+        "length_m": 214.1,
+        "upstream_bed_z_m": 289.96,
+        "downstream_bed_z_m": 289.52,
+        "net_drop_m": 0.44,
+        "uphill_step_fraction": 0.0,
+        "flow_status": "FLOW_ALIGNED",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "snow",
+        "fish_habitat_id": "SNOW_MELTWATER",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            2890.62,
+            2718.75
+          ],
+          [
+            2921.88,
+            2703.12
+          ],
+          [
+            2937.5,
+            2718.75
+          ],
+          [
+            3093.75,
+            2734.38
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_007",
+        "length_m": 225.8,
+        "upstream_bed_z_m": 289.97,
+        "downstream_bed_z_m": 289.95,
+        "net_drop_m": 0.02,
+        "uphill_step_fraction": 0.0,
+        "flow_status": "FLOW_ALIGNED",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "snow",
+        "fish_habitat_id": "SNOW_MELTWATER",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            2875.0,
+            2718.75
+          ],
+          [
+            2812.5,
+            2625.0
+          ],
+          [
+            2765.62,
+            2625.0
+          ],
+          [
+            2718.75,
+            2578.12
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_008",
+        "length_m": 225.1,
+        "upstream_bed_z_m": 295.68,
+        "downstream_bed_z_m": 290.29,
+        "net_drop_m": 5.39,
+        "uphill_step_fraction": 0.0,
+        "flow_status": "FLOW_ALIGNED",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "snow",
+        "fish_habitat_id": "SNOW_MELTWATER",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            2890.62,
+            2562.5
+          ],
+          [
+            2843.75,
+            2484.38
+          ],
+          [
+            2796.88,
+            2468.75
+          ],
+          [
+            2734.38,
+            2468.75
+          ],
+          [
+            2718.75,
+            2484.38
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_009",
+        "length_m": 1682.6,
+        "upstream_bed_z_m": 287.9,
+        "downstream_bed_z_m": 273.05,
+        "net_drop_m": 14.85,
+        "uphill_step_fraction": 0.0,
+        "flow_status": "FLOW_ALIGNED",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "snow",
+        "fish_habitat_id": "SNOW_MELTWATER",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            2359.38,
+            2484.38
+          ],
+          [
+            2343.75,
+            2468.75
+          ],
+          [
+            2171.88,
+            2453.12
+          ],
+          [
+            2109.38,
+            2421.88
+          ],
+          [
+            2031.25,
+            2421.88
+          ],
+          [
+            1968.75,
+            2390.62
+          ],
+          [
+            1843.75,
+            2375.0
+          ],
+          [
+            1703.12,
+            2328.12
+          ],
+          [
+            1328.12,
+            2281.25
+          ],
+          [
+            1281.25,
+            2250.0
+          ],
+          [
+            1000.0,
+            2234.38
+          ],
+          [
+            859.38,
+            2171.88
+          ],
+          [
+            734.38,
+            2156.25
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_010",
+        "length_m": 167.6,
+        "upstream_bed_z_m": 288.45,
+        "downstream_bed_z_m": 288.31,
+        "net_drop_m": 0.15,
+        "uphill_step_fraction": 0.375,
+        "flow_status": "BED_PROFILE_REVIEW",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "snow",
+        "fish_habitat_id": "SNOW_MELTWATER",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            2375.0,
+            2468.75
+          ],
+          [
+            2390.62,
+            2406.25
+          ],
+          [
+            2437.5,
+            2406.25
+          ],
+          [
+            2468.75,
+            2453.12
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_011",
+        "length_m": 175.3,
+        "upstream_bed_z_m": 299.77,
+        "downstream_bed_z_m": 289.17,
+        "net_drop_m": 10.6,
+        "uphill_step_fraction": 0.0,
+        "flow_status": "FLOW_ALIGNED",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "snow",
+        "fish_habitat_id": "SNOW_MELTWATER",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5593.75,
+            2390.62
+          ],
+          [
+            5593.75,
+            2359.38
+          ],
+          [
+            5500.0,
+            2250.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_012",
+        "length_m": 142.5,
+        "upstream_bed_z_m": 230.39,
+        "downstream_bed_z_m": 223.19,
+        "net_drop_m": 7.21,
+        "uphill_step_fraction": 0.0,
+        "flow_status": "FLOW_ALIGNED",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "ridge",
+        "fish_habitat_id": "RIDGE_STREAM",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -750.0,
+            2265.62
+          ],
+          [
+            -703.12,
+            2328.12
+          ],
+          [
+            -640.62,
+            2343.75
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_013",
+        "length_m": 243.1,
+        "upstream_bed_z_m": 221.05,
+        "downstream_bed_z_m": 217.38,
+        "net_drop_m": 3.67,
+        "uphill_step_fraction": 0.0,
+        "flow_status": "FLOW_ALIGNED",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "ridge",
+        "fish_habitat_id": "RIDGE_STREAM",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -390.62,
+            2281.25
+          ],
+          [
+            -359.38,
+            2250.0
+          ],
+          [
+            -250.0,
+            2234.38
+          ],
+          [
+            -187.5,
+            2171.88
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_014",
+        "length_m": 147.0,
+        "upstream_bed_z_m": 271.13,
+        "downstream_bed_z_m": 235.17,
+        "net_drop_m": 35.96,
+        "uphill_step_fraction": 0.0,
+        "flow_status": "FLOW_ALIGNED",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "ridge",
+        "fish_habitat_id": "RIDGE_STREAM",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            703.12,
+            2125.0
+          ],
+          [
+            687.5,
+            2078.12
+          ],
+          [
+            640.62,
+            2031.25
+          ],
+          [
+            609.38,
+            2031.25
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_015",
+        "length_m": 695.3,
+        "upstream_bed_z_m": 169.74,
+        "downstream_bed_z_m": 140.84,
+        "net_drop_m": 28.9,
+        "uphill_step_fraction": 0.062,
+        "flow_status": "FLOW_ALIGNED",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "jungle",
+        "fish_habitat_id": "WARM_SLOW_RIVER",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -453.12,
+            1671.88
+          ],
+          [
+            -562.5,
+            1671.88
+          ],
+          [
+            -828.12,
+            1578.12
+          ],
+          [
+            -890.62,
+            1515.62
+          ],
+          [
+            -890.62,
+            1484.38
+          ],
+          [
+            -953.12,
+            1406.25
+          ],
+          [
+            -953.12,
+            1343.75
+          ],
+          [
+            -968.75,
+            1328.12
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_016",
+        "length_m": 681.2,
+        "upstream_bed_z_m": 89.86,
+        "downstream_bed_z_m": 84.44,
+        "net_drop_m": 5.42,
+        "uphill_step_fraction": 0.0,
+        "flow_status": "FLOW_ALIGNED",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "jungle",
+        "fish_habitat_id": "WARM_SLOW_RIVER",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1609.38,
+            1187.5
+          ],
+          [
+            -1625.0,
+            1203.12
+          ],
+          [
+            -1796.88,
+            1203.12
+          ],
+          [
+            -1812.5,
+            1187.5
+          ],
+          [
+            -1953.12,
+            1187.5
+          ],
+          [
+            -2000.0,
+            1156.25
+          ],
+          [
+            -2140.62,
+            1156.25
+          ],
+          [
+            -2187.5,
+            1140.62
+          ],
+          [
+            -2234.38,
+            1078.12
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_017",
+        "length_m": 234.4,
+        "upstream_bed_z_m": 89.95,
+        "downstream_bed_z_m": 89.86,
+        "net_drop_m": 0.09,
+        "uphill_step_fraction": 0.0,
+        "flow_status": "FLOW_ALIGNED",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "jungle",
+        "fish_habitat_id": "WARM_SLOW_RIVER",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1593.75,
+            1187.5
+          ],
+          [
+            -1359.38,
+            1187.5
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_018",
+        "length_m": 156.2,
+        "upstream_bed_z_m": 71.33,
+        "downstream_bed_z_m": 71.23,
+        "net_drop_m": 0.1,
+        "uphill_step_fraction": 0.0,
+        "flow_status": "FLOW_ALIGNED",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "jungle",
+        "fish_habitat_id": "WARM_SLOW_RIVER",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1484.38,
+            -500.0
+          ],
+          [
+            -1640.62,
+            -500.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_019",
+        "length_m": 163.1,
+        "upstream_bed_z_m": 69.14,
+        "downstream_bed_z_m": 68.16,
+        "net_drop_m": 0.98,
+        "uphill_step_fraction": 0.0,
+        "flow_status": "FLOW_ALIGNED",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "jungle",
+        "fish_habitat_id": "WARM_SLOW_RIVER",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1187.5,
+            -609.38
+          ],
+          [
+            -1031.25,
+            -656.25
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_020",
+        "length_m": 173.0,
+        "upstream_bed_z_m": 67.28,
+        "downstream_bed_z_m": 65.99,
+        "net_drop_m": 1.28,
+        "uphill_step_fraction": 0.0,
+        "flow_status": "FLOW_ALIGNED",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "jungle",
+        "fish_habitat_id": "WARM_SLOW_RIVER",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -968.75,
+            -687.5
+          ],
+          [
+            -890.62,
+            -765.62
+          ],
+          [
+            -890.62,
+            -828.12
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_021",
+        "length_m": 140.6,
+        "upstream_bed_z_m": 69.71,
+        "downstream_bed_z_m": 65.96,
+        "net_drop_m": 3.75,
+        "uphill_step_fraction": 0.0,
+        "flow_status": "FLOW_ALIGNED",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "jungle",
+        "fish_habitat_id": "WARM_SLOW_RIVER",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -812.5,
+            -953.12
+          ],
+          [
+            -812.5,
+            -890.62
+          ],
+          [
+            -875.0,
+            -843.75
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_022",
+        "length_m": 894.2,
+        "upstream_bed_z_m": 65.92,
+        "downstream_bed_z_m": 61.45,
+        "net_drop_m": 4.47,
+        "uphill_step_fraction": 0.0,
+        "flow_status": "FLOW_ALIGNED",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "jungle",
+        "fish_habitat_id": "WARM_LARGE_RIVER",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -890.62,
+            -859.38
+          ],
+          [
+            -937.5,
+            -984.38
+          ],
+          [
+            -1031.25,
+            -1046.88
+          ],
+          [
+            -1234.38,
+            -1125.0
+          ],
+          [
+            -1359.38,
+            -1203.12
+          ],
+          [
+            -1406.25,
+            -1296.88
+          ],
+          [
+            -1406.25,
+            -1359.38
+          ],
+          [
+            -1359.38,
+            -1406.25
+          ],
+          [
+            -1343.75,
+            -1453.12
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_023",
+        "length_m": 262.9,
+        "upstream_bed_z_m": 59.99,
+        "downstream_bed_z_m": 59.89,
+        "net_drop_m": 0.1,
+        "uphill_step_fraction": 0.0,
+        "flow_status": "FLOW_ALIGNED",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "jungle",
+        "fish_habitat_id": "WARM_SLOW_RIVER",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1640.62,
+            -1734.38
+          ],
+          [
+            -1609.38,
+            -1703.12
+          ],
+          [
+            -1468.75,
+            -1703.12
+          ],
+          [
+            -1421.88,
+            -1640.62
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_024",
+        "length_m": 429.3,
+        "upstream_bed_z_m": 59.99,
+        "downstream_bed_z_m": 59.12,
+        "net_drop_m": 0.88,
+        "uphill_step_fraction": 0.0,
+        "flow_status": "FLOW_ALIGNED",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "jungle",
+        "fish_habitat_id": "WARM_SLOW_RIVER",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1640.62,
+            -1734.38
+          ],
+          [
+            -1750.0,
+            -1734.38
+          ],
+          [
+            -1812.5,
+            -1765.62
+          ],
+          [
+            -2062.5,
+            -1765.62
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_025",
+        "length_m": 250.0,
+        "upstream_bed_z_m": 59.05,
+        "downstream_bed_z_m": 58.3,
+        "net_drop_m": 0.75,
+        "uphill_step_fraction": 0.0,
+        "flow_status": "FLOW_ALIGNED",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "jungle",
+        "fish_habitat_id": "WARM_SLOW_RIVER",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -2093.75,
+            -1765.62
+          ],
+          [
+            -2343.75,
+            -1765.62
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_026",
+        "length_m": 156.2,
+        "upstream_bed_z_m": 54.09,
+        "downstream_bed_z_m": 53.14,
+        "net_drop_m": 0.96,
+        "uphill_step_fraction": 0.0,
+        "flow_status": "FLOW_ALIGNED",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "jungle",
+        "fish_habitat_id": "WARM_SLOW_RIVER",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -2890.62,
+            -2171.88
+          ],
+          [
+            -3015.62,
+            -2265.62
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_027",
+        "length_m": 329.4,
+        "upstream_bed_z_m": 46.68,
+        "downstream_bed_z_m": 45.83,
+        "net_drop_m": 0.85,
+        "uphill_step_fraction": 0.0,
+        "flow_status": "FLOW_ALIGNED",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "jungle",
+        "fish_habitat_id": "WARM_SLOW_RIVER",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5093.75,
+            -2234.38
+          ],
+          [
+            -5109.38,
+            -2218.75
+          ],
+          [
+            -5234.38,
+            -2218.75
+          ],
+          [
+            -5343.75,
+            -2281.25
+          ],
+          [
+            -5375.0,
+            -2328.12
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_028",
+        "length_m": 188.1,
+        "upstream_bed_z_m": 48.23,
+        "downstream_bed_z_m": 47.25,
+        "net_drop_m": 0.97,
+        "uphill_step_fraction": 0.0,
+        "flow_status": "FLOW_ALIGNED",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "jungle",
+        "fish_habitat_id": "WARM_SLOW_RIVER",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4546.88,
+            -2250.0
+          ],
+          [
+            -4734.38,
+            -2234.38
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_029",
+        "length_m": 179.3,
+        "upstream_bed_z_m": 49.31,
+        "downstream_bed_z_m": 48.77,
+        "net_drop_m": 0.54,
+        "uphill_step_fraction": 0.0,
+        "flow_status": "FLOW_ALIGNED",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "jungle",
+        "fish_habitat_id": "WARM_SLOW_RIVER",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4265.62,
+            -2328.12
+          ],
+          [
+            -4328.12,
+            -2296.88
+          ],
+          [
+            -4437.5,
+            -2296.88
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_030",
+        "length_m": 176.8,
+        "upstream_bed_z_m": 45.83,
+        "downstream_bed_z_m": 42.66,
+        "net_drop_m": 3.18,
+        "uphill_step_fraction": 0.0,
+        "flow_status": "FLOW_ALIGNED",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "jungle",
+        "fish_habitat_id": "WARM_SLOW_RIVER",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5375.0,
+            -2328.12
+          ],
+          [
+            -5500.0,
+            -2453.12
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_031",
+        "length_m": 316.6,
+        "upstream_bed_z_m": 52.98,
+        "downstream_bed_z_m": 49.52,
+        "net_drop_m": 3.46,
+        "uphill_step_fraction": 0.0,
+        "flow_status": "FLOW_ALIGNED",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "jungle",
+        "fish_habitat_id": "WARM_SLOW_RIVER",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -3984.38,
+            -2515.62
+          ],
+          [
+            -4015.62,
+            -2375.0
+          ],
+          [
+            -4187.5,
+            -2359.38
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_032",
+        "length_m": 223.8,
+        "upstream_bed_z_m": 51.3,
+        "downstream_bed_z_m": 50.45,
+        "net_drop_m": 0.86,
+        "uphill_step_fraction": 0.0,
+        "flow_status": "FLOW_ALIGNED",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "jungle",
+        "fish_habitat_id": "WARM_SLOW_RIVER",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -3718.75,
+            -2437.5
+          ],
+          [
+            -3843.75,
+            -2437.5
+          ],
+          [
+            -3937.5,
+            -2406.25
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_033",
+        "length_m": 225.2,
+        "upstream_bed_z_m": 52.02,
+        "downstream_bed_z_m": 52.01,
+        "net_drop_m": 0.0,
+        "uphill_step_fraction": 0.0,
+        "flow_status": "FLOW_ALIGNED",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "jungle",
+        "fish_habitat_id": "WARM_SLOW_RIVER",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -3609.38,
+            -2421.88
+          ],
+          [
+            -3406.25,
+            -2421.88
+          ],
+          [
+            -3390.62,
+            -2406.25
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_034",
+        "length_m": 154.7,
+        "upstream_bed_z_m": 20.91,
+        "downstream_bed_z_m": 14.67,
+        "net_drop_m": 6.24,
+        "uphill_step_fraction": 0.0,
+        "flow_status": "FLOW_ALIGNED",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "jungle",
+        "fish_habitat_id": "WARM_SLOW_RIVER",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5859.38,
+            -2718.75
+          ],
+          [
+            -5875.0,
+            -2828.12
+          ],
+          [
+            -5843.75,
+            -2859.38
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_035",
+        "length_m": 210.5,
+        "upstream_bed_z_m": 15.13,
+        "downstream_bed_z_m": 13.7,
+        "net_drop_m": 1.43,
+        "uphill_step_fraction": 0.0,
+        "flow_status": "FLOW_ALIGNED",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "jungle",
+        "fish_habitat_id": "WARM_SLOW_RIVER",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5640.62,
+            -2937.5
+          ],
+          [
+            -5718.75,
+            -3015.62
+          ],
+          [
+            -5796.88,
+            -2953.12
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_036",
+        "length_m": 194.0,
+        "upstream_bed_z_m": 7.82,
+        "downstream_bed_z_m": 7.34,
+        "net_drop_m": 0.48,
+        "uphill_step_fraction": 0.0,
+        "flow_status": "FLOW_ALIGNED",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "jungle",
+        "fish_habitat_id": "WARM_SLOW_RIVER",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -6875.0,
+            -3734.38
+          ],
+          [
+            -7046.88,
+            -3734.38
+          ],
+          [
+            -7062.5,
+            -3750.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_037",
+        "length_m": 169.2,
+        "upstream_bed_z_m": 7.25,
+        "downstream_bed_z_m": 5.54,
+        "net_drop_m": 1.71,
+        "uphill_step_fraction": 0.0,
+        "flow_status": "FLOW_ALIGNED",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "jungle",
+        "fish_habitat_id": "WARM_SLOW_RIVER",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -7078.12,
+            -3750.0
+          ],
+          [
+            -7203.12,
+            -3750.0
+          ],
+          [
+            -7234.38,
+            -3781.25
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_038",
+        "length_m": 168.1,
+        "upstream_bed_z_m": 5.18,
+        "downstream_bed_z_m": 3.49,
+        "net_drop_m": 1.69,
+        "uphill_step_fraction": 0.0,
+        "flow_status": "FLOW_ALIGNED",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "jungle",
+        "fish_habitat_id": "WARM_SLOW_RIVER",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -7250.0,
+            -3796.88
+          ],
+          [
+            -7312.5,
+            -3859.38
+          ],
+          [
+            -7390.62,
+            -3875.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "river_segment_id": "river_seg_039",
+        "length_m": 140.5,
+        "upstream_bed_z_m": 12.29,
+        "downstream_bed_z_m": 0.97,
+        "net_drop_m": 11.32,
+        "uphill_step_fraction": 0.0,
+        "flow_status": "FLOW_ALIGNED",
+        "source": "EXISTING_WATER_FOOTPRINT_SKELETON+V212_2_TERRAIN",
+        "biome": "jungle",
+        "fish_habitat_id": "WARM_SLOW_RIVER",
+        "fish_map_visibility": "HABITAT_KNOWLEDGE_ONLY_NO_LIVE_FISH_RADAR"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -7500.0,
+            -4406.25
+          ],
+          [
+            -7546.88,
+            -4375.0
+          ],
+          [
+            -7578.12,
+            -4296.88
+          ]
+        ]
+      }
+    }
+  ]
+}

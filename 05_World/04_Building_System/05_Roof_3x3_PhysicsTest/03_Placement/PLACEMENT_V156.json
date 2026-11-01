@@ -1,0 +1,14 @@
+{
+  "assetId": "Building.Roof.Test.3x3",
+  "dimensionsCm": [
+    300,
+    300,
+    83
+  ],
+  "pivotPolicy": "BOTTOM_CENTER",
+  "snapRule": "CEILING_CENTER",
+  "supportedBy": [
+    "Ceiling"
+  ],
+  "rotationStepDegrees": 90
+}

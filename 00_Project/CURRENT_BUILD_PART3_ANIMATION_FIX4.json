@@ -1,0 +1,11 @@
+{
+  "part": "PART_3_ANIMATION_UE5",
+  "build": "FIX4",
+  "version": "V183",
+  "engine": "Unreal Engine 5.8",
+  "base": "FIX3/V182",
+  "feature": "Foot Lock / Anti-Slide + Play-rate calibration",
+  "latestPlugin": "IronOathAnimationRuntime 1.2.0",
+  "skeletonTopologyChanged": false,
+  "editorValidationRequired": true
+}

@@ -1,0 +1,13 @@
+{
+  "poi_id": "desert_oasis_01",
+  "type": "OASIS",
+  "world_xy": [
+    4112.33,
+    -2143.51
+  ],
+  "world_z_water": 108.52,
+  "coordinate_snapshot": "S25-14/C1-2",
+  "visibility": "BASE_CHART_WATER_VISIBLE; POI_NAME_DISCOVERY_OPTIONAL",
+  "map_icon": "OASIS_WATER",
+  "notes_ru": "Водоём является реальной частью water layer V212.7; животные отображаются только как наблюдения/следы по правилам V212.6.2."
+}

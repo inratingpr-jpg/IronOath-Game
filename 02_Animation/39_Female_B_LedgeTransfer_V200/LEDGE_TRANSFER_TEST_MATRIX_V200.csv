@@ -1,0 +1,14 @@
+case,expected
+outer_corner_left,turn_and_hang
+outer_corner_right,turn_and_hang
+inner_corner_left,turn_and_hang
+inner_corner_right,turn_and_hang
+corner_top_delta_over_48,reject
+transfer_side_180cm,transfer_catch
+transfer_up_100cm,transfer_catch
+transfer_down_130cm,transfer_catch
+transfer_over_280cm,reject
+transfer_arc_blocked,reject_or_fall
+target_capsule_blocked,reject
+death_during_transfer,death_override
+ragdoll_during_corner,ragdoll_override

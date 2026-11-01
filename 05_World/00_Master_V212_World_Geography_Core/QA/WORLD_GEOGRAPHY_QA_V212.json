@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "errors": [],
+  "master_shape": [
+    4033,
+    2269
+  ],
+  "terrain_minmax_m": [
+    2.5,
+    2060.57470703125
+  ],
+  "sector_count": 576,
+  "knowledge_cell_count": 9216,
+  "roads": 43,
+  "mines": 22,
+  "caves": 5,
+  "passes": 6,
+  "water_polygon_count": 9,
+  "topographic_contours": 324,
+  "coordinate_roundtrip_max_error_m": 1.3642420526593924e-12,
+  "poi_source_z_vs_v204_sample_max_abs_m": 3.142,
+  "no_random_height_noise": true,
+  "data_driven_map": true
+}

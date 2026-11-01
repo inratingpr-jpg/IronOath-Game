@@ -1,0 +1,74 @@
+{
+  "version": "V212.4",
+  "target": "UE 5.8",
+  "implementation_status": "SCAFFOLD_ONLY_NO_UASSET_CLAIM",
+  "assets_to_create": [
+    {
+      "type": "SkeletalMesh",
+      "name": "SKM_IO_PhysicalMap",
+      "source": "Blender generated prop or supplied open OBJ for static QA"
+    },
+    {
+      "type": "Texture2D",
+      "name": "T_IO_Map_BaseChart",
+      "source": "T_IO_Map_BaseChart_V212_4_4096x2304.png",
+      "srgb": true
+    },
+    {
+      "type": "RenderTarget2D",
+      "name": "RT_IO_MapOverlay",
+      "size": [
+        2048,
+        1152
+      ],
+      "format": "RGBA8"
+    },
+    {
+      "type": "RenderTarget2D",
+      "name": "RT_IO_MapMemory",
+      "size": [
+        2048,
+        1152
+      ],
+      "format": "RGBA8",
+      "owner_only": true
+    },
+    {
+      "type": "Material",
+      "name": "M_IO_PhysicalMap",
+      "parameters": [
+        "BaseChart",
+        "OverlayRT",
+        "MemoryRT",
+        "PaperRoughness",
+        "FoldDarkening"
+      ]
+    },
+    {
+      "type": "WidgetBlueprint",
+      "name": "WBP_IO_PhysicalMap",
+      "render_space": "RenderTarget / physical mesh, not fullscreen by default"
+    },
+    {
+      "type": "ActorComponent",
+      "name": "BP_IO_CartographyComponent",
+      "authority": "server for discoveries and persistent ink writes"
+    }
+  ],
+  "material_rules": {
+    "emissive": 0,
+    "roughness_range": [
+      0.72,
+      0.92
+    ],
+    "metallic": 0,
+    "two_sided": true,
+    "subtle_normal_only": true
+  },
+  "multiplayer": {
+    "map_open_does_not_pause": true,
+    "other_players_see_prop": true,
+    "other_players_do_not_see_owner_memory_overlay": true,
+    "persistent_ink_can_be_shared_explicitly": true
+  }
+}

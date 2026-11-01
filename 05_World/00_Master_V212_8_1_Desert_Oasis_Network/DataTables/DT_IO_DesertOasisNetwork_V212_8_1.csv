@@ -1,0 +1,4 @@
+﻿oasis_id,role,center_x,center_y,water_z,water_rx_m,water_ry_m,wet_rx_m,wet_ry_m,permanent_water_area_m2,coordinate_snapshot,nearest_road_m,nearest_mine_or_cave_m,palm_count,permanent_core,seasonal_expansion
+desert_oasis_01,PRIMARY_PERMANENT,4112.33,-2143.51,108.52,150.0,105.0,330.0,250.0,49480.1,S25-14/C1-2,503.6,1469.0,10,1,0
+desert_oasis_02,EASTERN_PERMANENT,6968.25,-3281.75,143.45,112.0,76.0,255.0,190.0,26741.2,S30-16/C4-3,549.7,1467.0,6,1,0
+desert_oasis_03,NORTHERN_MINOR_SPRING,2857.14,-428.57,204.15,52.0,36.0,122.0,90.0,5881.1,S22-10/C3-4,547.3,1797.6,2,1,1

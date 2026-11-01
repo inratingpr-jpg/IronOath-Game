@@ -1,0 +1,7 @@
+﻿observation_type,label_ru,default_ttl_seconds,persistent,visibility_owner,render_mode,notes_ru
+WILDLIFE_TRACK,Следы животных,14400,0,observer,snapshot,Не показывает точную текущую позицию животного.
+WILDLIFE_SIGHTING,Наблюдение животного,3600,0,observer,snapshot,"Последнее место наблюдения, со временем устаревает."
+WILDLIFE_HABITAT,Известный ареал,0,1,personal_or_she,area,Только после обследования/картографирования; не гарантирует наличие животного.
+ENEMY_SIGHTING,Наблюдение врага,1800,0,observer,snapshot,"Статичная точка встречи, не слежение."
+ENEMY_CAMP,Разведанный лагерь,0,1,personal_or_she,poi,"Постоянен, пока лагерь существует или пока информация не подтверждена устаревшей."
+DANGER_WARNING,Предупреждение,0,1,personal_or_she,poi_or_area,Только известная опасность.

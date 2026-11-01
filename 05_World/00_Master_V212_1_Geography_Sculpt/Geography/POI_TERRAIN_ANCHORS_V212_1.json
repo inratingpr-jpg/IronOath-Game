@@ -1,0 +1,220 @@
+{
+  "poi_landings": [
+    {
+      "id": "jungle_copper_mine_01",
+      "kind": "mine",
+      "target_z": 567.97,
+      "before_z": 557.83,
+      "after_z": 567.59,
+      "error_m": -0.38
+    },
+    {
+      "id": "jungle_copper_mine_02",
+      "kind": "mine",
+      "target_z": 253.05,
+      "before_z": 236.18,
+      "after_z": 252.41,
+      "error_m": -0.636
+    },
+    {
+      "id": "jungle_copper_mine_03",
+      "kind": "mine",
+      "target_z": 356.98,
+      "before_z": 329.18,
+      "after_z": 356.82,
+      "error_m": -0.161
+    },
+    {
+      "id": "jungle_copper_mine_04",
+      "kind": "mine",
+      "target_z": 373.15,
+      "before_z": 367.33,
+      "after_z": 373.01,
+      "error_m": -0.142
+    },
+    {
+      "id": "jungle_copper_mine_05",
+      "kind": "mine",
+      "target_z": 206.23,
+      "before_z": 205.48,
+      "after_z": 206.21,
+      "error_m": -0.02
+    },
+    {
+      "id": "jungle_copper_mine_06",
+      "kind": "mine",
+      "target_z": 337.73,
+      "before_z": 340.88,
+      "after_z": 337.81,
+      "error_m": 0.078
+    },
+    {
+      "id": "jungle_tin_mine_01",
+      "kind": "mine",
+      "target_z": 112.03,
+      "before_z": 136.47,
+      "after_z": 112.96,
+      "error_m": 0.929
+    },
+    {
+      "id": "jungle_tin_mine_02",
+      "kind": "mine",
+      "target_z": 296.62,
+      "before_z": 283.03,
+      "after_z": 296.19,
+      "error_m": -0.427
+    },
+    {
+      "id": "jungle_tin_mine_03",
+      "kind": "mine",
+      "target_z": 368.62,
+      "before_z": 337.28,
+      "after_z": 368.32,
+      "error_m": -0.305
+    },
+    {
+      "id": "jungle_tin_mine_04",
+      "kind": "mine",
+      "target_z": 428.5,
+      "before_z": 425.05,
+      "after_z": 428.38,
+      "error_m": -0.124
+    },
+    {
+      "id": "ridge_iron_mine_01",
+      "kind": "mine",
+      "target_z": 811.35,
+      "before_z": 812.05,
+      "after_z": 811.37,
+      "error_m": 0.024
+    },
+    {
+      "id": "ridge_iron_mine_02",
+      "kind": "mine",
+      "target_z": 853.61,
+      "before_z": 846.62,
+      "after_z": 853.35,
+      "error_m": -0.258
+    },
+    {
+      "id": "ridge_iron_mine_03",
+      "kind": "mine",
+      "target_z": 575.45,
+      "before_z": 576.9,
+      "after_z": 575.48,
+      "error_m": 0.026
+    },
+    {
+      "id": "ridge_iron_mine_04",
+      "kind": "mine",
+      "target_z": 394.83,
+      "before_z": 392.09,
+      "after_z": 394.78,
+      "error_m": -0.054
+    },
+    {
+      "id": "snow_silver_mine_01",
+      "kind": "mine",
+      "target_z": 690.72,
+      "before_z": 684.22,
+      "after_z": 690.49,
+      "error_m": -0.235
+    },
+    {
+      "id": "snow_silver_mine_02",
+      "kind": "mine",
+      "target_z": 415.17,
+      "before_z": 421.66,
+      "after_z": 415.39,
+      "error_m": 0.216
+    },
+    {
+      "id": "snow_silver_mine_03",
+      "kind": "mine",
+      "target_z": 431.18,
+      "before_z": 425.4,
+      "after_z": 431.05,
+      "error_m": -0.125
+    },
+    {
+      "id": "snow_lead_mine_01",
+      "kind": "mine",
+      "target_z": 638.98,
+      "before_z": 639.38,
+      "after_z": 638.99,
+      "error_m": 0.014
+    },
+    {
+      "id": "snow_lead_mine_02",
+      "kind": "mine",
+      "target_z": 907.86,
+      "before_z": 892.13,
+      "after_z": 907.51,
+      "error_m": -0.353
+    },
+    {
+      "id": "desert_gold_mine_01",
+      "kind": "mine",
+      "target_z": 178.62,
+      "before_z": 188.94,
+      "after_z": 178.97,
+      "error_m": 0.348
+    },
+    {
+      "id": "desert_gold_mine_02",
+      "kind": "mine",
+      "target_z": 142.05,
+      "before_z": 142.29,
+      "after_z": 142.06,
+      "error_m": 0.008
+    },
+    {
+      "id": "desert_gold_mine_03",
+      "kind": "mine",
+      "target_z": 177.4,
+      "before_z": 177.98,
+      "after_z": 177.42,
+      "error_m": 0.017
+    },
+    {
+      "id": "ridge_shelter_cave_01",
+      "kind": "cave",
+      "target_z": 787.11,
+      "before_z": 781.2,
+      "after_z": 787.11,
+      "error_m": 0.0
+    },
+    {
+      "id": "ridge_predator_den_02",
+      "kind": "cave",
+      "target_z": 618.69,
+      "before_z": 612.77,
+      "after_z": 618.64,
+      "error_m": -0.048
+    },
+    {
+      "id": "ridge_fissure_cave_03",
+      "kind": "cave",
+      "target_z": 761.22,
+      "before_z": 753.39,
+      "after_z": 760.94,
+      "error_m": -0.276
+    },
+    {
+      "id": "ridge_spring_cave_04",
+      "kind": "cave",
+      "target_z": 370.29,
+      "before_z": 357.51,
+      "after_z": 370.13,
+      "error_m": -0.158
+    },
+    {
+      "id": "ridge_collapsed_cave_05",
+      "kind": "cave",
+      "target_z": 271.65,
+      "before_z": 275.77,
+      "after_z": 271.78,
+      "error_m": 0.127
+    }
+  ]
+}

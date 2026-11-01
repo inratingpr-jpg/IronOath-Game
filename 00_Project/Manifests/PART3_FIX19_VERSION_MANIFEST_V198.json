@@ -1,0 +1,22 @@
+{
+  "project": "IronOath",
+  "part": "PART_3_ANIMATION_UE5",
+  "fix": "FIX19",
+  "version": "V198",
+  "runtime_version": "1.17.0",
+  "base": "V197/FIX18",
+  "features": [
+    "SprintVault traversal type",
+    "UIronOathAgilityComponent",
+    "crouch slide",
+    "dive roll",
+    "3 technical sequences",
+    "3 montages",
+    "AnimInstance agility bridge"
+  ],
+  "skeleton_changed": false,
+  "ue": "5.8",
+  "status": "source prepared; UE compile and PIE required",
+  "static_qa": "PASS",
+  "ue_editor_compile": "required"
+}

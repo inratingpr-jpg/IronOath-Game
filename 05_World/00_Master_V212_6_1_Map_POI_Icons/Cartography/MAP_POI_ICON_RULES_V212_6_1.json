@@ -1,0 +1,61 @@
+{
+  "version": "V212.6.1",
+  "title": "MAP_POI_ICONS_AND_SYMBOLS",
+  "base": "V212.6",
+  "principles": {
+    "unknown_mines_caves_render": false,
+    "discovery_does_not_reveal_ore_type": true,
+    "map_icon_is_visualization_not_authority": true,
+    "world_object_data_is_authoritative": true,
+    "shared_marker_does_not_track_player": true,
+    "shared_marker_does_not_reveal_surrounding_cells": true,
+    "community_sync_requires_cartography_table_or_map_copy": true
+  },
+  "mine": {
+    "base_icon": "mine",
+    "states": [
+      "HIDDEN",
+      "DISCOVERED_MEMORY",
+      "CHARTED_PERSONAL",
+      "SHE_SHARED",
+      "DIRECT_SHARED_COPY"
+    ],
+    "ore_badges": [
+      "copper",
+      "tin",
+      "iron",
+      "silver",
+      "lead",
+      "gold"
+    ],
+    "ore_badge_visibility": "after resource_identified"
+  },
+  "cave": {
+    "base_icon": "cave",
+    "states": [
+      "HIDDEN",
+      "DISCOVERED_MEMORY",
+      "CHARTED_PERSONAL",
+      "SHE_SHARED",
+      "DIRECT_SHARED_COPY"
+    ],
+    "danger_badge": "danger",
+    "danger_badge_visibility": "only if danger knowledge exists"
+  },
+  "render_priority": [
+    "she_hearth",
+    "home_hearth",
+    "resource_mine",
+    "natural_cave",
+    "mountain_pass",
+    "campfire_temp",
+    "player_coord_snapshot",
+    "manual_pin"
+  ],
+  "zoom": {
+    "world": "bases, community, passes",
+    "regional": "mines/caves only when charted/shared",
+    "local": "all known POI + personal annotations"
+  },
+  "icon_scale_behavior": "screen-space constant with small zoom-dependent clamp"
+}

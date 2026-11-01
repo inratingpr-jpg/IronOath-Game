@@ -1,0 +1,25 @@
+{
+  "format": "IronOath Local Elevation Raster V1",
+  "width": 4033,
+  "height": 2269,
+  "world_bounds_m": {
+    "xmin": -8000.0,
+    "xmax": 8000.0,
+    "ymin": -4500.0,
+    "ymax": 4500.0
+  },
+  "pixel_spacing_m": [
+    3.9682539682539684,
+    3.9682539682539684
+  ],
+  "source_raster_orientation": "row0=south; columns west_to_east",
+  "cartography_orientation": "north-up via vertical flip",
+  "authoritative_file": "IronOath_V212_MASTER_ELEVATION_4033x2269_F32.raw",
+  "u16_encoding": {
+    "file": "IronOath_V212_MASTER_HEIGHTMAP_4033x2269_U16.png",
+    "min_elevation_m": 2.5,
+    "max_elevation_m": 2060.57470703125,
+    "formula": "elev=min+(u16/65535)*(max-min)"
+  },
+  "refinement_policy": "RESAMPLED_FROM_V204_ONLY_NO_RANDOM_NOISE; final local sculpting must be constrained by V212 geographic layers."
+}

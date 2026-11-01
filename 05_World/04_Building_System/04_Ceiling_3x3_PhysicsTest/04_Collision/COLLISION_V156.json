@@ -1,0 +1,7 @@
+{
+  "collisionType": "SIMPLE_BOX",
+  "walkableTop": true,
+  "blocksPlayer": true,
+  "simulatesPhysics": false,
+  "structuralChild": true
+}

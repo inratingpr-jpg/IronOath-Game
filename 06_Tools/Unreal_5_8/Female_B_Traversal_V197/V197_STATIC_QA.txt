@@ -1,0 +1,9 @@
+IronOath PART 3 FIX18 / V197 STATIC QA
+Python syntax: PASS
+JSON parse: PASS
+C++ delimiter structure: PASS
+Traversal symbols: PASS
+AnimInstance bridge: PASS
+Skeleton topology changed: NO
+UE5.8 C++ compile: REQUIRED
+PIE obstacle/multiplayer test: REQUIRED

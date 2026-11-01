@@ -1,0 +1,51 @@
+{
+  "project": "IronOath",
+  "version": "V213.9_WORLD_CANON_FIX",
+  "base_project": "V213.9_PRE_BLENDER_MASTER",
+  "world_authority": {
+    "terrain_version": "V212.9.1",
+    "roads_version": "V212.9.2",
+    "map_size_km": [
+      16,
+      9
+    ],
+    "world_bounds_m": {
+      "xmin": -8000.0,
+      "xmax": 8000.0,
+      "ymin": -4500.0,
+      "ymax": 4500.0
+    },
+    "heightmap": "05_World/00_Master_V212_9_2_Road_Reprofile/Terrain_Master/IronOath_V212_9_1_TRANSITION_FIXED_HEIGHTMAP_NORTHUP_4033x2269_U16.png",
+    "roads": "05_World/00_Master_V212_9_2_Road_Reprofile/Roads/ROADS_CONFORMED_LOCAL_M_V212_9_2.geojson",
+    "mountain_passes": "05_World/00_Master_V212_9_2_Road_Reprofile/Geography/MOUNTAIN_PASS_SADDLES_V212_9_1.json",
+    "rivers": "05_World/00_Master_V212_2_Road_River_Geography/Hydrology/RIVER_CENTERLINES_FLOW_LOCAL_M_V212_2.geojson",
+    "oasis_water": "05_World/00_Master_V212_8_1_Desert_Oasis_Network/Cartography/Vectors/DESERT_OASIS_NETWORK_WATER_V212_8_1.geojson"
+  },
+  "preblender": {
+    "terrain_preview_npy": "05_World/00_Master_V213_9_World_Canon_Fix/Blender_Prep/TERRAIN_PREVIEW_Z_F32_STEP8.npy",
+    "terrain_preview_metadata": "05_World/00_Master_V213_9_World_Canon_Fix/Blender_Prep/TERRAIN_PREVIEW_METADATA_V213_9.json",
+    "mines": "05_World/00_Master_V213_9_World_Canon_Fix/POI/MINE_ENTRANCES_V213_9_PREBLENDER.json",
+    "caves": "05_World/00_Master_V213_9_World_Canon_Fix/POI/CAVE_ENTRANCES_V213_9_PREBLENDER.json",
+    "vegetation_csv": {
+      "jungle_trees": "05_World/00_Master_V213_9_World_Canon_Fix/Vegetation/Repinned/JUNGLE_TREES_V213_9.csv",
+      "jungle_understory": "05_World/00_Master_V213_9_World_Canon_Fix/Vegetation/Repinned/JUNGLE_UNDERSTORY_V213_9.csv",
+      "snow_conifers": "05_World/00_Master_V213_9_World_Canon_Fix/Vegetation/Repinned/SNOW_CONIFERS_V213_9.csv",
+      "snow_shrubs": "05_World/00_Master_V213_9_World_Canon_Fix/Vegetation/Repinned/SNOW_SHRUBS_V213_9.csv",
+      "desert_cactus": "05_World/00_Master_V213_9_World_Canon_Fix/Vegetation/Repinned/DESERT_CACTUS_V213_9.csv",
+      "desert_scrub": "05_World/00_Master_V213_9_World_Canon_Fix/Vegetation/Repinned/DESERT_SCRUB_V213_9.csv"
+    },
+    "oasis_vegetation": "05_World/00_Master_V213_9_World_Canon_Fix/Vegetation/Repinned/OASIS_NETWORK_VEGETATION_V213_9.json"
+  },
+  "constraints": {
+    "natural_caves_separate_from_resource_mines": true,
+    "one_mine_one_ore": true,
+    "bronze_ore_forbidden": true,
+    "tin_is_mineable": true,
+    "bronze_is_crafted_alloy": true,
+    "rope_or_grapple_traversal": false,
+    "large_cliff_falls_lethal": true,
+    "historical_reference": "12th-century China survival",
+    "snow_primary_ore": "silver_only",
+    "lead_ore_active": false
+  }
+}

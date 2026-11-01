@@ -1,0 +1,15 @@
+﻿zone_id,species_ids,species_count
+J1_OUTER_JUNGLE,wild_boar;muntjac;macaque,3
+J2_RIVER_GREEN,wild_boar;muntjac;macaque;gibbon;burmese_python;asian_elephant,6
+J3_DENSE_JUNGLE,wild_boar;muntjac;macaque;gibbon;burmese_python;dhole;asiatic_black_bear;clouded_leopard,8
+J4_DEEP_JUNGLE,gibbon;burmese_python;dhole;asiatic_black_bear;clouded_leopard;south_china_tiger;asian_elephant;asian_rhino,8
+D1_OASIS_MARGIN,goitered_gazelle;kulan;wild_bactrian_camel;corsac_fox;desert_wolf;jerboa,6
+D2_DRY_WADI,goitered_gazelle;kulan;wild_bactrian_camel;corsac_fox;desert_wolf;jerboa,6
+D3_DEEP_DESERT,goitered_gazelle;kulan;wild_bactrian_camel;corsac_fox;desert_wolf;jerboa,6
+S1_SNOW_FOOTHILLS,musk_deer;pika,2
+S2_FROZEN_VALLEYS,musk_deer;bharal;argali;siberian_ibex;tibetan_wolf;brown_bear_highland;pika,7
+S3_HIGH_SNOW,bharal;argali;siberian_ibex;wild_yak;tibetan_wolf;brown_bear_highland;snow_leopard;pika,8
+R1_LOWER_RIDGE,wild_boar;dhole;asiatic_black_bear;chinese_goral;serow;giant_panda;golden_snub_nosed_monkey;leopard,8
+R2_MOUNTAIN_PASSES,dhole;asiatic_black_bear;chinese_goral;serow;takin;giant_panda;golden_snub_nosed_monkey;leopard;musk_deer;pika,10
+R3_HIGH_RIDGE,chinese_goral;takin;golden_snub_nosed_monkey;leopard;bharal;argali;siberian_ibex;tibetan_wolf;brown_bear_highland;snow_leopard;pika,11
+R4_SUMMIT_WILDS,bharal;argali;siberian_ibex;wild_yak;tibetan_wolf;snow_leopard,6

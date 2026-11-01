@@ -1,0 +1,19 @@
+{
+  "version": "V211_10",
+  "engine_target": "UE 5.8",
+  "base": "V211_9",
+  "steps": [
+    "Keep V211.9 terrain cuts, collision and NavMesh corridors unchanged unless visual QA finds a physical obstruction.",
+    "Assign host rock material by biome using MINE_MATERIAL_SLOT_MAP_V211_10.json.",
+    "Assign exactly one active ore work-face material per mine. Gangue/host rock is visual geology and is not a second mineable resource.",
+    "Use support proxy frames as period visual reference; final supports should be rough-hewn timber, irregular, and only where needed.",
+    "Convert DEBUG hazard markers into rock/rubble/puddle/sand set dressing and collision as appropriate; delete marker meshes before shipping.",
+    "Do not add damage, oxygen, poison-gas, rope, ladder, rail, cart, explosive or electricity systems in this pass.",
+    "Entrance lighting may use daylight; deeper galleries remain dark. Do not use glowing ore or modern fixtures.",
+    "Run first- and third-person camera traversal QA, then multiplayer congestion QA at high-value mine entrances."
+  ],
+  "material_notes": {
+    "gold_quartz_gangue": "visual gangue only; quartz is not harvested as a separate resource in this mine system",
+    "lead_galena": "lead resource only; silver by-product extraction disabled to preserve separate silver mines"
+  }
+}

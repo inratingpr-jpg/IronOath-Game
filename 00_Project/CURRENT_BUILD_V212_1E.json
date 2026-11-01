@@ -1,0 +1,9 @@
+{
+  "version": "v212.1E",
+  "base": "v212.1D",
+  "strictOrderStage": 5,
+  "activeFemaleB": "01_Character/01_Models/Female_B/GameMesh_v212_1E_FACE_STRUCTURAL_POLISH/IronOath_Female_B_v212_1E_FACE_STRUCTURAL_POLISH.fbx",
+  "changedFaceMorphs": 30,
+  "safeFaceMorphsAfter": 36,
+  "note": "neutral face unchanged; only unsafe face morph delta fields stabilized"
+}
