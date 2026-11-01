@@ -1,0 +1,39 @@
+{
+  "project": "IronOath",
+  "candidate_version": "V214.6",
+  "candidate_name": "WEAPON_ATTACHMENT_GRIP_SYSTEM",
+  "updated": "2026-11-01",
+  "engine": "Unreal Engine 5.8",
+  "branch": "feature/v214-6-weapon-grip-system",
+  "status": "CANDIDATE_NOT_CANONICAL",
+  "baseline": {
+    "archive": "IronOath_v214_5_JIAN_DRAW_SHEATH_FOUNDATION_MASTER.zip",
+    "repository_base": "main",
+    "preserve_original_v214_5": true,
+    "old_v212_v213_are_not_task_bases": true
+  },
+  "subsystem_status": {
+    "weapon_attachment_grip": "Runtime/data foundation present in candidate branch",
+    "jian_draw_sheath": "V214.5 source contracts retained; Blender-generated clips and visual calibration pending",
+    "world": "V214.3 data authority remains unchanged; 43/43 roads metadata PASS; pre-Blender readiness false; 3D buildings pending",
+    "animation_registry": "V202 has 949 states: 666 KEEP, 220 POLISH, 49 REPLACE, 14 REMOVE; visual approval pending"
+  },
+  "repository_asset_boundary": {
+    "unreal_uasset": 0,
+    "unreal_umap": 0,
+    "jian_animation_clips_generated": false,
+    "source_meshes_and_data_present": true
+  },
+  "verification": {
+    "selected_static_source_and_metadata_review": "DONE",
+    "full_repository_json_csv_lint": "NOT RUN",
+    "ue58_compile": "NOT RUN",
+    "pie": "NOT RUN",
+    "blender_generation": "NOT RUN"
+  },
+  "notes": [
+    "Legacy V212/V213 files remain for provenance and compatibility; they are not the current task baseline.",
+    "No canonical master is changed by this candidate branch.",
+    "Do not mark visual animation fit or UE build as PASS until checked in the installed tools."
+  ]
+}

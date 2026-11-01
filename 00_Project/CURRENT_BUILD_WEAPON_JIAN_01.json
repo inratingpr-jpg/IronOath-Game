@@ -20,5 +20,14 @@
     "Import generated FBX to UE5.8",
     "Compile plugin",
     "PIE/network validation"
-  ]
+  ],
+  "latest_candidate": "V214.6_WEAPON_ATTACHMENT_GRIP_SYSTEM",
+  "candidate_branch": "feature/v214-6-weapon-grip-system",
+  "candidate_status": "CANDIDATE_NOT_CANONICAL",
+  "verification_boundary": {
+    "blender_generation": "NOT RUN",
+    "ue58_compile": "NOT RUN",
+    "pie": "NOT RUN",
+    "visual_alignment": "NOT VERIFIED"
+  }
 }

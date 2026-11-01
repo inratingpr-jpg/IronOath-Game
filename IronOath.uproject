@@ -2,7 +2,7 @@
   "FileVersion": 3,
   "EngineAssociation": "5.8",
   "Category": "Games",
-  "Description": "IronOath V213.7 unified final-candidate master. V213.5/V213.6 systems preserved; final F7 character asset pending; UE5.8 Compile/PIE not run.",
+  "Description": "IronOath V214.6 weapon attachment/grip candidate based on V214.5. Candidate only; UE5.8 compile/PIE not run.",
   "Modules": [
     {
       "Name": "IronOath",

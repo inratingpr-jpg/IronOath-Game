@@ -44,5 +44,9 @@
       ]
     }
   ],
-  "important": "This overlay does not contain the user-local Blender scene with applied F3-F7. Final .blend/.fbx must be saved/exported from Blender after F7 visual approval."
+  "important": "This overlay does not contain the user-local Blender scene with applied F3-F7. Final .blend/.fbx must be saved/exported from Blender after F7 visual approval.",
+  "record_status": "HISTORICAL_PART2_INTEGRATION_REFERENCE",
+  "current_baseline": "IronOath_v214_5_JIAN_DRAW_SHEATH_FOUNDATION_MASTER.zip",
+  "active_candidate_branch": "feature/v214-6-weapon-grip-system",
+  "is_current_baseline": false
 }
