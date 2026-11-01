@@ -150,7 +150,6 @@ bool UIronOathWeaponEquipComponent::SwitchToWeapon(int32 InventoryIndex)
     if(CarryState==EIronOathWeaponCarryState::InHand)
     {
         if(!BeginSheath()) { PendingWeaponIndex=INDEX_NONE; return false; }
-        OnWeaponNotifyEvent.Broadcast(TEXT("PlaySheath"),GripAlpha);
         return true;
     }
     if(CarryState==EIronOathWeaponCarryState::Stored)
