@@ -7,13 +7,17 @@
     "profileJsonParse": "PASS",
     "notifyCsvShape": "PASS_8_ROWS",
     "requiredNotifyEvents": "PASS_8_OF_8",
-    "componentDeclarations": "PASS_23_DEFINITIONS_MATCHED",
+    "componentDeclarations": "PASS_23_DEFINITIONS_MATCHED_HEADER",
     "femaleBAnimInstanceBridge": "PASS_STATIC_WIRING_TO_V187_V188_CHANNELS",
     "buildCs": "PASS_EXISTING_CORE_COREUOBJECT_ENGINE",
     "legacyJianContract": "PASS_PRESERVED",
-    "duplicateProfileTypes": "PASS_INSPECTED_ACTIVE_PLUGIN"
+    "duplicateProfileTypes": "PASS_INSPECTED_ACTIVE_PLUGIN",
+    "cplusplusIncludes": "PASS_SOURCE_REVIEW",
+    "uhtDeclarations": "PASS_STATIC_REVIEW_COMPILE_NOT_RUN",
+    "profileAnimationHelper": "PASS_DECLARED_DEFINED_MONTAGE_AND_BLUEPRINT_FALLBACK",
+    "notifySemanticDispatch": "PASS_EVENT_BROADCAST_HAND_AND_STORAGE_ROUTES"
   },
-  "staticQa": "PASS_SOURCE_AND_CONFIG_CONSISTENCY",
+  "staticQa": "PASS_STATIC_SOURCE_AND_CONFIG_REVIEW",
   "compile": "NOT RUN",
   "pie": "NOT RUN",
   "knownRemaining": [
@@ -22,7 +26,9 @@
     "Jian/scabbard transforms require UE visual calibration",
     "Runtime inventory registry needs component references per equipped item",
     "AllowedStances enforcement remains project integration work",
-    "Network and montage interruption behavior require UE PIE validation"
+    "Network and montage interruption behavior require UE PIE validation",
+    "Assign actual UAnimMontage assets to profile data assets in Unreal; non-montage assets use Blueprint PlayDraw/PlaySheath events",
+    "Separate candidate ZIP filename is unavailable through the GitHub connector; use branch Download ZIP"
   ],
   "archive": "GitHub branch ZIP; separately named candidate ZIP not generated"
 }
