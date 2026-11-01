@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "weaponId": "SM_IO_Chinese_Jian_01",
+  "weaponType": "Sword",
+  "equipMode": "OneHanded",
+  "storedSocket": "SCK_Hip_L_Weapon",
+  "activeHandSocket": "SCK_Hand_R_Primary",
+  "storedTransform": { "translation": [0, 0, 0], "rotationEuler": [0, 0, 0], "scale": [1, 1, 1], "calibration": "PENDING_VISUAL_ALIGNMENT" },
+  "handGripTransform": { "translation": [0, 0, 0], "rotationEuler": [0, 0, 0], "scale": [1, 1, 1], "calibration": "PENDING_VISUAL_ALIGNMENT" },
+  "drawHand": "Right",
+  "supportHand": "Left",
+  "holder": {
+    "enabled": true,
+    "isSeparateObject": true,
+    "componentTag": "IronOathJianScabbard",
+    "socket": "SCK_Hip_L_Weapon",
+    "remainsAttachedDuringDraw": true,
+    "transform": "PENDING_VISUAL_ALIGNMENT"
+  },
+  "animations": {
+    "draw": "A_Female_Jian1H_Draw",
+    "sheath": "A_Female_Jian1H_Sheath",
+    "drawFast": "A_Female_Jian1H_Draw_Fast",
+    "sheathFast": "A_Female_Jian1H_Sheath_Fast"
+  },
+  "allowedStances": ["Sword1H"],
+  "supportHandIK": { "enabled": false, "target": "PENDING_RIG_CALIBRATION" },
+  "gripProfile": {
+    "id": "Jian_OneHand_Right",
+    "palmGripOffset": "PENDING_VISUAL_ALIGNMENT",
+    "wristRotationEuler": [0, 0, 0],
+    "rightHand": { "thumbCurl": 0.42, "thumbOpposition": 0.58, "indexCurl": 0.5, "middleCurl": 0.58, "ringCurl": 0.62, "pinkyCurl": 0.64 },
+    "leftHandSupport": { "thumbCurl": 0.35, "thumbOpposition": 0.5, "indexCurl": 0.4, "middleCurl": 0.45, "ringCurl": 0.45, "pinkyCurl": 0.45 },
+    "gripStrength": 1.0,
+    "interpolationSpeed": 5.0,
+    "characterGripCorrection": "IDENTITY_PENDING_FEMALE_B_VISUAL_QA"
+  },
+  "gripPhases": ["Open", "Contact", "Grip", "Release"],
+  "stateFlow": ["Stored", "Drawing", "InHand", "Sheathing"],
+  "notifyContracts": ["GripContact", "GripClosed", "WeaponAttachHand", "BladeClearMouth", "TipAlignMouth", "BladeInsertionBegin", "WeaponAttachStorage", "GripRelease"],
+  "status": "DATA_PROFILE_FOUNDATION; RUNTIME_BINDING_AND_VISUAL_CALIBRATION_PENDING"
+}
