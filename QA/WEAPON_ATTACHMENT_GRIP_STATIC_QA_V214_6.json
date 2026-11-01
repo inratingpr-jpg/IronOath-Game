@@ -20,12 +20,19 @@
     "jianDrawSheathNotifySequence": "PASS_ORDER_METADATA_ONLY_TIMING_VISUAL_UNVERIFIED",
     "animationSourceAssets": "NOT_PRESENT_NO_UE_ANIMATION_ASSETS_OR_JIAN_CLIPS",
     "animationVisualFit": "NOT VERIFIED_NO_PLAYABLE_ANIMATION_ASSETS_OR_UE5_8",
-    "productionAnimationBlockers": "63_REPLACE_OR_REMOVE_NOT_APPROVED"
+    "productionAnimationBlockers": "63_REPLACE_OR_REMOVE_NOT_APPROVED",
+    "fullRepositoryDataLint": "PASS_800_FILES_591_JSON_OR_UPROJECT_209_CSV",
+    "activeCppStructuralReview": "PASS_66_CPP_FILES_32_REFLECTED_HEADERS_19_UNIQUE_REFLECTED_TYPES",
+    "projectPrefixedIncludes": "PASS_110_NO_MISSING_LOCAL_PROJECT_HEADERS",
+    "delimiterBalance": "PASS_64_CPP_HEADER_FILES",
+    "buildTargetsAndPluginMetadata": "PASS_STATIC_REVIEW_NO_UE58_TOOLCHAIN"
   },
-  "staticQa": "PASS_SOURCE_CONFIG_AND_METADATA_AUDIT; VISUAL_FIT_NOT_VERIFIED",
+  "staticQa": "PASS_STATIC_SYNTAX_AND_SOURCE_STRUCTURE; ANIMATION_VISUAL_FIT_NOT_VERIFIED",
   "compile": "NOT RUN",
   "pie": "NOT RUN",
   "knownRemaining": [
+    "Full repository lint is syntax/shape validation only; it does not prove semantic correctness or asset references.",
+    "No Unreal Engine 5.8 compiler or editor/PIE runtime was available in the execution environment.",
     "No serialized AnimBP assets are present",
     "Blueprint must bind PlayDraw and PlaySheath to profile animations",
     "Jian/scabbard transforms require UE visual calibration",
